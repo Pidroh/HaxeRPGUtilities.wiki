@@ -21,3 +21,6 @@ Attack, Defense, Speed, Magic (Magic would be magic defense, but some equipment 
 +3% to damage dealt, +5% damage received
 ### Change damage formula 
 Ignore defense, add speed to attack, add magic to attack, add magic to defense, add defense to magic defense
+
+## Battle system
+There are areas. Areas have different enemy types (enemies usually get at least a little bit stronger but they are also of different types, like high defense low hp, high attack and high speed but low HP and defense. Some areas give more money, others more XP. Areas are procedurally generated.
