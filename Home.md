@@ -12,6 +12,8 @@ Has only attack and life. Player attacks, then enemy attacks. Delay of 0.5s.
 ## Prototype 1.0
 ### Stat System
 Attack, Defense, Speed, Magic (Magic would be magic defense, but some equipment can add magic to attack)
+
+After accumulating enough XP, level up and gain a fixed bonus to every stat.
 ### Equipment System
 #### Raw bonuses to stat
 +2 attack
