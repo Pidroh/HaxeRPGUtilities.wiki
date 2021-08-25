@@ -1,13 +1,16 @@
 Welcome to the HaxeRPGUtilities wiki!
 
 
-## Prototype 0.01
+## Prototype 0.01 (21/08/25)
 - Advances on keyboard
 - Will always fight against the same opponent
 - When die, goes to not fighting state with full health
 
 #### Battle System
 Has only attack and life. Player attacks, then enemy attacks. Things advance through button presses. One button ends the game. 
+
+## 0.02: UI, delta timing
+## 0.03: Levelling up and areas, with going back to previous areas
 
 ## Prototype 1.0
 ### Stat System
