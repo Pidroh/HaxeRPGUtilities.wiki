@@ -7,7 +7,7 @@ Welcome to the HaxeRPGUtilities wiki!
 - When die, goes to not fighting state with full health
 
 #### Battle System
-Has only attack and life. Player attacks, then enemy attacks. Delay of 0.5s. 
+Has only attack and life. Player attacks, then enemy attacks. Things advance through button presses. One button ends the game. 
 
 ## Prototype 1.0
 ### Stat System
