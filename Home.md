@@ -2,7 +2,7 @@ Welcome to the HaxeRPGUtilities wiki!
 
 
 ## Prototype 0.01
-- Can start fighting through a button
+- Advances on keyboard
 - Will always fight against the same opponent
 - When die, goes to not fighting state with full health
 
