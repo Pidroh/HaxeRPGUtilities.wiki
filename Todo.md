@@ -1,4 +1,5 @@
 # TODO
+```
 first wiki commit try
 Create todo file and change notes to this file
 create file for wiki repositories in homebase
@@ -12,3 +13,4 @@ PROTOTYPE 0.02 DONE
   Tone down prototype 0.03
   Investigate how projects communicate
   Unit testing setup
+```
