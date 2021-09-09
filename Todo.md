@@ -9,8 +9,8 @@ add cds to runner thing
 windows build and run scripts on homebase
 UI label working
 Delta time functional with 1s between actions
-PROTOTYPE 0.02 DONE
-  Tone down prototype 0.03
+PROTOTYPE 0.02A DONE
+  Write tasks of 0.02B
   Investigate how projects communicate
   Unit testing setup
 ```
