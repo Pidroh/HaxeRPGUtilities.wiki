@@ -9,11 +9,29 @@ Welcome to the HaxeRPGUtilities wiki!
 #### Battle System
 Has only attack and life. Player attacks, then enemy attacks. Things advance through button presses. One button ends the game. 
 
-## 0.02A: UI, delta timing
-## 0.02B: Leveling up
-## 0.02C: Different areas with stronger enemies
-## 0.02D: Persistence
-## 0.02E: Playable
+## 0.02A
+UI, delta timing
+## 0.02B
+Leveling up
+## 0.02C
+Different areas with stronger enemies
+### 0.02C1
+Keeps track of how many enemies you killed in each area
+### 0.02C2
+Unlock areas after killing X enemies
+## 0.02D
+Persistence of level and areas unlocked
+## 0.02E
+Playable page
+
+## 0.03A
+Has sword. Can equip and un-equip. Attack stat grows higher
+## 0.03B
+Enemies drop swords somewhat randomly
+## 0.03C
+Some swords can increase max life
+## 0.03D
+Persistence of equipment
 
 ## Prototype 1.0
 ### Stat System
