@@ -14,6 +14,8 @@ create structure for level with XP and maxXP
 actor get XP and levelling up after defeating enemy
 add initialValue to scaling resource, show player stats at the battle manager strings, at first, battle event at second
 PROTOTYPE 0.02B DONE
+let me know if there are compiler errors
+ create python commit system
  Have int for area in battle manager
  Procedurally generate enemy based on area
  advance areas through  
