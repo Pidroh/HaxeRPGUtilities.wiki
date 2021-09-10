@@ -12,6 +12,8 @@ Has only attack and life. Player attacks, then enemy attacks. Things advance thr
 ## 0.02A: UI, delta timing
 ## 0.02B: Leveling up
 ## 0.02C: Different areas with stronger enemies
+## 0.02D: Persistence
+## 0.02E: Playable
 
 ## Prototype 1.0
 ### Stat System
