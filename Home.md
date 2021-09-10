@@ -32,6 +32,8 @@ Enemies drop swords somewhat randomly
 Some swords can increase max life
 ## 0.03D
 Persistence of equipment
+## 0.03E
+Playable page
 
 ## Prototype 1.0
 ### Stat System
