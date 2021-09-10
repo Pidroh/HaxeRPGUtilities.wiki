@@ -14,7 +14,9 @@ create structure for level with XP and maxXP
 actor get XP and levelling up after defeating enemy
 add initialValue to scaling resource, show player stats at the battle manager strings, at first, battle event at second
 PROTOTYPE 0.02B DONE
-  Write tasks of 0.02C
-  Investigate how projects communicate
-  Unit testing setup
+ Have int for area in battle manager
+ Procedurally generate enemy based on area
+ advance areas through  
+ Investigate how projects communicate
+ Unit testing setup
 ```
