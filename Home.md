@@ -19,6 +19,7 @@ Attack, Defense, Speed, Magic (Magic would be magic defense, but some equipment 
 
 After accumulating enough XP, level up and gain a fixed bonus to every stat.
 ### Equipment System
+Enemies drop equipment. Can equip stuff. Starts with only swords and armors.
 #### Raw bonuses to stat
 +2 attack
 #### Percent-based bonuses to stat
