@@ -19,6 +19,8 @@ create python commit system
 Have int for area in battle manager
 create first test function that will change area to hard area, then update 10 times and test if character died
 Procedurally generate enemy based on area
+show latest task in python
+ auto run test on commit
  advance areas through a button
  commit PROJECTNAME should not use PROJECTNAME as a commit message, instead do a regular commit 
 
