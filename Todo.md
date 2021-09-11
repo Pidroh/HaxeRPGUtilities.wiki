@@ -16,7 +16,7 @@ add initialValue to scaling resource, show player stats at the battle manager st
 PROTOTYPE 0.02B DONE
 let me know if there are compiler errors
 create python commit system
- Have int for area in battle manager
+Have int for area in battle manager
  create first test function that will change area to hard area, then update 10 times and test if character died
  Procedurally generate enemy based on area
  advance areas through a button
