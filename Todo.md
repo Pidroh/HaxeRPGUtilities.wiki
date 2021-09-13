@@ -23,7 +23,7 @@ show latest task in python
  if no test file in project, ask for test file
  save to data file json after giving test file
  auto run test on commit
- advance areas through a button
+advance areas through a button
  commit PROJECTNAME should not use PROJECTNAME as a commit message, instead do a regular commit 
 
 DISCUSSION:
