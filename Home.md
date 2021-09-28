@@ -9,9 +9,9 @@ Welcome to the HaxeRPGUtilities wiki!
 #### Battle System
 Has only attack and life. Player attacks, then enemy attacks. Things advance through button presses. One button ends the game. 
 
-## 0.02A
+## 0.02A (21/09/09)
 UI, delta timing
-## 0.02B
+## 0.02B (21/09/10)
 Leveling up
 ## 0.02C
 Different areas with stronger enemies

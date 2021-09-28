@@ -21,17 +21,19 @@ create first test function that will change area to hard area, then update 10 ti
 Procedurally generate enemy based on area
 show latest task in python
 advance areas through a button
+fix error
+create build file
+modify manager.py to also request build file
+modify manager.py to also request test file
+ 
+resetup hrpg project
+ build command testing
+ before comitting, if there is a test file, run the test file and check for errors, if there is an error, do not commit
  if no test file in project, ask for test file
  save to data file json after giving test file
  auto run test on commit
- commit PROJECTNAME should not use PROJECTNAME as a commit message, instead do a regular commit 
+ PROTOTYPE 0.02C DONE
+
 
 DISCUSSION:
- Add support for showing latest tasks on python
- support for adding a task with high priority, low priority or to discussion
- separate goals (things decided at meetings) from tasks (how to solve goals, decided in real time)
- unify evertyhing into manager.py so you only have two windows
- add music playing capabilities to manager.py so you completely remove chrome 
- automated google search from manager.py to reduce mouse usage 
- create periodic task for the design meeting (every two weeks?) of both BB and Idle (less context switching by having both)
 ```
