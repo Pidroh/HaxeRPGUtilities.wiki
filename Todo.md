@@ -31,7 +31,7 @@ before comitting, if there is a test file, run the test file and check for error
 add max life to enemy & make enemy revive to max life
 method to draw character, which draws some of the information (HP, max HP, Attack)
 make screen update automatically as soon as you change area
- PROTOTYPE 0.02C DONE
+PROTOTYPE 0.02C DONE
 
 
 DISCUSSION:
