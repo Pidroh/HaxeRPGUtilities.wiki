@@ -28,7 +28,7 @@ modify manager.py to also request test file
  
 resetup hrpg project
 build command testing
- before comitting, if there is a test file, run the test file and check for errors, if there is an error, do not commit
+before comitting, if there is a test file, run the test file and check for errors, if there is an error, do not commit
  if no test file in project, ask for test file
  save to data file json after giving test file
  auto run test on commit
