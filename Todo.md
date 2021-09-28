@@ -30,15 +30,14 @@ build command testing
 before comitting, if there is a test file, run the test file and check for errors, if there is an error, do not commit
 add max life to enemy & make enemy revive to max life
 method to draw character, which draws some of the information (HP, max HP, Attack)
- make screen update automatically as soon as you change area
- enemy spawn time
- tasks to see if 0.02C is done
+make screen update automatically as soon as you change area
  PROTOTYPE 0.02C DONE
 
 
 DISCUSSION:
  DESIGNER
    game is really hard to understand take a look at similar games for inspiration on timing, necessary interactions, etc
+   enemy spawn time
  AUTOMATION
    I really want to separate TODO from DONE, it looks bad on the wiki
 ```
