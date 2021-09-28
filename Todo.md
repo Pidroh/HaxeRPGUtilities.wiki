@@ -32,12 +32,20 @@ add max life to enemy & make enemy revive to max life
 method to draw character, which draws some of the information (HP, max HP, Attack)
 make screen update automatically as soon as you change area
 PROTOTYPE 0.02C DONE
-
+make sure you can backtrack and change back track button name
+    Keeps track of how many enemies you killed in each area
+    Unlock areas after killing X enemies
+    disable advance button if can no longer advance
+    Disable backtrack button if can no longer backtrack
+    Show which area you are in
+    PROTOTYPE 0.02C2 DONE
 
 DISCUSSION:
  DESIGNER
    game is really hard to understand take a look at similar games for inspiration on timing, necessary interactions, etc
-   enemy spawn time
+   enemy spawn time - no enemy when changing areas, takes a while for them to appear. Also some time between enemies
+   Button to level up instead of just leveling up
+
  AUTOMATION
    I really want to separate TODO from DONE, it looks bad on the wiki
 ```

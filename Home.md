@@ -15,12 +15,13 @@ UI, delta timing
 Leveling up
 ## 0.02C
 Different areas with stronger enemies
-### 0.02C1
-Keeps track of how many enemies you killed in each area
 ### 0.02C2
+Keeps track of how many enemies you killed in each area
 Unlock areas after killing X enemies
 ## 0.02D
 Persistence of level and areas unlocked
+## 0.02D2
+Polish
 ## 0.02E
 Playable page
 
@@ -33,6 +34,10 @@ Some swords can increase max life
 ## 0.03D
 Persistence of equipment
 ## 0.03E
+Actual text for enemies and areas (procedural or not)
+## 0.03F
+Polish
+## 0.03G
 Playable page
 
 ## Prototype 1.0
@@ -53,3 +58,9 @@ Ignore defense, add speed to attack, add magic to attack, add magic to defense, 
 
 ### Battle system
 There are areas. Areas have different enemy types (enemies usually get at least a little bit stronger but they are also of different types, like high defense low hp, high attack and high speed but low HP and defense. Some areas give more money, others more XP. Areas are procedurally generated.
+## Decisions:
+### WHAT TO EQUIP?
+### WHERE BEST TO FARM TO REACH MY CURRENT GOAL?
+  Priotize XP
+  Priotize getting to the next area
+  Prioritize money
