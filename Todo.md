@@ -38,4 +38,6 @@ add max life to enemy & make enemy revive to max life
 DISCUSSION:
  DESIGNER
    game is really hard to understand take a look at similar games for inspiration on timing, necessary interactions, etc
+ AUTOMATION
+   I really want to separate TODO from DONE, it looks bad on the wiki
 ```
