@@ -29,11 +29,13 @@ resetup hrpg project
 build command testing
 before comitting, if there is a test file, run the test file and check for errors, if there is an error, do not commit
 add max life to enemy & make enemy revive to max life
- 
+ method to draw character, which draws some of the information (HP, max HP, Attack)
+ make screen update automatically as soon as you change area
  tasks to see if 0.02C is done
  PROTOTYPE 0.02C DONE
 
 
 DISCUSSION:
- game is really hard to understand take a look at similar games for inspiration
+ DESIGNER
+   game is really hard to understand take a look at similar games for inspiration on timing, necessary interactions, etc
 ```
