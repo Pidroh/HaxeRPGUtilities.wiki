@@ -35,6 +35,8 @@ PROTOTYPE 0.02C DONE
 make sure you can backtrack and change back track button name
 Keeps track of how many enemies you killed in each area
 ssh stop password
+create test for attribute adding (hero level up is kinda weird)
+    debug battlemanager freezing bug
     Unlock areas after killing X enemies
     disable advance button if can no longer advance
     Disable backtrack button if can no longer backtrack
