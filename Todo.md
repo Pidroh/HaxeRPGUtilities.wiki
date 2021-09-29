@@ -36,6 +36,7 @@ make sure you can backtrack and change back track button name
 Keeps track of how many enemies you killed in each area
 ssh stop password
 create test for attribute adding (hero level up is kinda weird)
+create optional attribute in manager.py to show output of test
     debug battlemanager freezing bug
     Unlock areas after killing X enemies
     disable advance button if can no longer advance
