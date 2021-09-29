@@ -34,6 +34,7 @@ make screen update automatically as soon as you change area
 PROTOTYPE 0.02C DONE
 make sure you can backtrack and change back track button name
 Keeps track of how many enemies you killed in each area
+ssh stop password
     Unlock areas after killing X enemies
     disable advance button if can no longer advance
     Disable backtrack button if can no longer backtrack
