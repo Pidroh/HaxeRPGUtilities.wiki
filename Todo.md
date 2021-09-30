@@ -41,7 +41,13 @@ debug battlemanager freezing bug
 Unlock areas after killing X enemies
 disable advance button if can no longer advance, Disable backtrack button if can no longer backtrack
 Show which area you are in
-    PROTOTYPE 0.02C2 DONE
+PROTOTYPE 0.02C2 DONE
+    Investigate persistence in haxe
+    implement persistence for battle area and enemies defeated
+    write tests on persistence
+    fix test to use node
+    test in game
+    PROTOTYPE 0.02D DONE
 
 DISCUSSION:
  DESIGNER
