@@ -39,8 +39,8 @@ create test for attribute adding (hero level up is kinda weird)
 create optional attribute in manager.py to show output of test
 debug battlemanager freezing bug
 Unlock areas after killing X enemies
-    disable advance button if can no longer advance, Disable backtrack button if can no longer backtrack
-    Show which area you are in
+disable advance button if can no longer advance, Disable backtrack button if can no longer backtrack
+Show which area you are in
     PROTOTYPE 0.02C2 DONE
 
 DISCUSSION:
@@ -52,7 +52,7 @@ DISCUSSION:
    Button to level up instead of just leveling up
    BRAVE BALL: Schedule stream?
    BRAVE BALL: update testing.md in ActionSoccer Wiki
-   
+   update testing to run on node js
 
 
  AUTOMATION
