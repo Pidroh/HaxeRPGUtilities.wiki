@@ -40,8 +40,9 @@ Polish
 ## 0.03G
 Playable page
 
-## 0.04
+## 0.04 IDEA
 Enemies drop swords they have which are random?!
+Enemies only drop equipment they have
 
 
 ## Prototype 1.0
