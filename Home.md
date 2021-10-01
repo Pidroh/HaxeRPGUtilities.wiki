@@ -40,6 +40,10 @@ Polish
 ## 0.03G
 Playable page
 
+## 0.04
+Enemies drop swords they have which are random?!
+
+
 ## Prototype 1.0
 ### Stat System
 Attack, Defense, Speed, Magic (Magic would be magic defense, but some equipment can add magic to attack)
