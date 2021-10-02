@@ -22,6 +22,9 @@ Unlock areas after killing X enemies
 Persistence of level and areas unlocked
 ## 0.02D2
 Polish
+- Button to level up instead of just leveling up
+- game is really hard to understand take a look at similar games for inspiration on timing, necessary interactions, etc
+- enemy spawn time - no enemy when changing areas, takes a while for them to appear. Also some time between enemies
 ## 0.02E
 Playable page
 
