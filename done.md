@@ -1,5 +1,7 @@
 # TODO
 ```
+    wrote tasks for implementing persistence
+    Investigate persistence in haxe
     investigate out of focus problems on website
     test out commit system 
 ______________________________________________________________________
