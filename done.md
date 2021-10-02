@@ -1,5 +1,6 @@
 # TODO
 ```
+    investigate out of focus problems on website
     test out commit system 
 ______________________________________________________________________
 ### unordered
