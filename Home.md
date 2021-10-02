@@ -43,6 +43,15 @@ Polish
 ## 0.03G
 Playable page
 
+## 0.04 IDEA
+Enemies drop swords they have which are random?!
+Enemies only drop equipment they have
+If an enemy kills you, you can rematch them OR run away.
+Another possibility is that each region has a population of people with certain rarities of weapon (predefined) lol so you are guaranteed to get a certain weapon (or a certain rarity of an weapon). New people come as people die. Then older areas can respawn their rare rarities weapon after some amount of time. That would encourage people to change areas to get rare equipment and come back to the game.
+
+Could also have a boss which can respawn, for that extra XP
+
+
 ## Prototype 1.0
 ### Stat System
 Attack, Defense, Speed, Magic (Magic would be magic defense, but some equipment can add magic to attack)
