@@ -1,5 +1,10 @@
 # TODO
 ```
+revamp data system with typedef separated data
+    write tests on persistence
+    implement persistence for battle area, max area and enemies defeated
+    check if data is being loaded correctly
+    deserialize data in battle manager
     load data in main main
     call method on update and save to local storage in main update
     continue manager json get method by having all 3 datas
