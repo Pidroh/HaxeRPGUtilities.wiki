@@ -1,5 +1,6 @@
 # TODO
 ```
+    continue manager json get method by having all 3 datas
     wrote tasks for implementing persistence
     Investigate persistence in haxe
     investigate out of focus problems on website
