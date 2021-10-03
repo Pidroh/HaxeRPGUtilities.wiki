@@ -1,5 +1,6 @@
 # TODO
 ```
+- Button to level up instead of just leveling up
 PROTOTYPE 0.02D DONE
 test in game
 revamp data system with typedef separated data
