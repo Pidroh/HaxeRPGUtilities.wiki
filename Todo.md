@@ -1,6 +1,5 @@
 # TODO
 ```
-    call method on update and save to local storage in main update
     load data in main main
     deserialize data in battle manager
     check if data is being loaded correctly
