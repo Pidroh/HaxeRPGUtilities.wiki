@@ -18,7 +18,7 @@ Different areas with stronger enemies
 ### 0.02C2
 Keeps track of how many enemies you killed in each area
 Unlock areas after killing X enemies
-## 0.02D
+## 0.02D (21/10/03)
 Persistence of level and areas unlocked
 ## 0.02D2
 Polish
