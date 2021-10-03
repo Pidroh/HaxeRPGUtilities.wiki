@@ -1,5 +1,7 @@
 # TODO
 ```
+PROTOTYPE 0.02D DONE
+test in game
 revamp data system with typedef separated data
     write tests on persistence
     implement persistence for battle area, max area and enemies defeated
