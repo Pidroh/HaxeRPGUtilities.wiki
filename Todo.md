@@ -1,6 +1,5 @@
 # TODO
 ```
-    load data in main main
     deserialize data in battle manager
     check if data is being loaded correctly
     implement persistence for battle area, max area and enemies defeated

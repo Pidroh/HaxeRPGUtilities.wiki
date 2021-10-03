@@ -1,5 +1,6 @@
 # TODO
 ```
+    load data in main main
     call method on update and save to local storage in main update
     continue manager json get method by having all 3 datas
     wrote tasks for implementing persistence
