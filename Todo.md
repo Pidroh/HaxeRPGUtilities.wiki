@@ -1,7 +1,6 @@
 # TODO
 ```
-- Create view class file
-- add a type for character view elements
+- Add label information for hero and enemy
 - HP Bar for both hero and enemy
 - XP bar
 - have bars for HP and XP

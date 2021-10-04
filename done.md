@@ -1,5 +1,8 @@
 # TODO
 ```
+- Constructor for View class that instatiates both hero and enemy view
+- add a type for character view elements
+- Create view class file
 - Button to level up instead of just leveling up
 PROTOTYPE 0.02D DONE
 test in game
