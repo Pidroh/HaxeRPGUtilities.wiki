@@ -1,9 +1,15 @@
 # TODO
 ```
-- Add label information for hero and enemy
-- HP Bar for both hero and enemy
-- XP bar
-- have bars for HP and XP
+- feed Level
+- Area advance view with bar "Enemies: "
+- Area Label with max area
+- enforce area label
+- enforce area advance view
+- XP bar functional
+
+- event logic
+- event log view
+- event log enforce
 - have event log for battle
 - change battle mechanism to be speed based
 - see if ATB bars add or subtract from the experience
