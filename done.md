@@ -1,5 +1,6 @@
 # TODO
 ```
+- do not have anyone act on turn enemy shows up, get XP on kill
 - show attack value on actor
 - XP bar functional
 - enforce area advance view

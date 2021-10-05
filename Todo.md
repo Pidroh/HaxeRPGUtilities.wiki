@@ -1,6 +1,5 @@
 # TODO
 ```
-- do not have anyone act on turn enemy shows up
 - do not have anyone act on turn hero revives
 - Think up how you want to model event logic
 - event logic
