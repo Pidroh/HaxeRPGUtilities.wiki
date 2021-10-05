@@ -1,8 +1,5 @@
 # TODO
 ```
-- enforce area label
-- enforce area advance view
-- XP bar functional
 
 - event logic
 - event log view
