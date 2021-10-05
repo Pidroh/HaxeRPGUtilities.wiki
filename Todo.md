@@ -1,7 +1,5 @@
 # TODO
 ```
-- Area advance view with bar "Enemies: "
-- Area Label with max area
 - enforce area label
 - enforce area advance view
 - XP bar functional

@@ -1,5 +1,7 @@
 # TODO
 ```
+- Area Label with max area
+- Area advance view with bar "Enemies: "
 - feed Level
 - HP Bar for both hero and enemy functional
 - Add label information for hero and enemy
