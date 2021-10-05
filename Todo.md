@@ -1,10 +1,13 @@
 # TODO
 ```
-
+- do not have anyone act on turn enemy shows up
+- do not have anyone act on turn hero revives
+- Think up how you want to model event logic
 - event logic
 - event log view
 - event log enforce
 - have event log for battle
+- separation between area, player info, and battle info
 - change battle mechanism to be speed based
 - see if ATB bars add or subtract from the experience
 

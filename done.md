@@ -1,5 +1,6 @@
 # TODO
 ```
+- show attack value on actor
 - XP bar functional
 - enforce area advance view
 - enforce area label
