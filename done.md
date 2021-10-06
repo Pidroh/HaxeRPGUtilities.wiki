@@ -1,5 +1,6 @@
 # TODO
 ```
+- separation between area, player info, and battle info
 - hide level up and XP while cannot level up
 - confirmation on reset
 - remove legacy stuff
