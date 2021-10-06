@@ -1,5 +1,10 @@
 # TODO
 ```
+- hide actor view if enemy is null
+- method to toggle visibility of actor view
+- action API in model to have persistent action visibility and action enability
+- Method to disable and hide buttons by ID
+- ID system for buttons
 - level up button port
 - area change button port
 - event log enforce
