@@ -1,5 +1,7 @@
 # TODO
 ```
+- ID system for buttons
+- Method to disable and hide buttons by ID
 - Add hero level up event in both view and model
 - list more tasks for other events
 - separation between area, player info, and battle info

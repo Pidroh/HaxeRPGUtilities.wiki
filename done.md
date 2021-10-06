@@ -1,5 +1,7 @@
 # TODO
 ```
+- level up button port
+- area change button port
 - event log enforce
 - event log view
 - look up colored labels
