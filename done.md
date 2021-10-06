@@ -1,5 +1,12 @@
 # TODO
 ```
+- event log enforce
+- event log view
+- look up colored labels
+- Add enemy death event
+- Add hero death event
+- Add take damage event
+- do not have anyone act on turn hero revives
 - do not have anyone act on turn enemy shows up, get XP on kill
 - show attack value on actor
 - XP bar functional
