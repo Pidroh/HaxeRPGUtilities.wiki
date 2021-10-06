@@ -1,5 +1,7 @@
 # TODO
 ```
+- remove legacy stuff
+- start game on area zero which has no enemies and can automatically advance
 - hide actor view if enemy is null
 - method to toggle visibility of actor view
 - action API in model to have persistent action visibility and action enability

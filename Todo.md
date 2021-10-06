@@ -1,7 +1,5 @@
 # TODO
 ```
-- start game on area zero which has no enemies and can automatically advance
-- remove 
 - confirmation on reset
 - hide level up and XP while cannot level up
 - separation between area, player info, and battle info
