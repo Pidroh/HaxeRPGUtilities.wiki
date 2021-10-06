@@ -1,9 +1,10 @@
 # TODO
 ```
-- hide level up and XP while cannot level up
 - separation between area, player info, and battle info
 - Add hero level up event in both view and model
 - list more tasks for other events
+- move reset to the upper right part of the screen
+- have recovery time when you die and then no enemy
 
 - game is really hard to understand take a look at similar games for inspiration on timing, necessary interactions, etc
 - enemy spawn time - no enemy when changing areas, takes a while for them to appear. Also some time between enemies
@@ -15,7 +16,10 @@ Put event system description in Wiki for prototype 0.0D2(new page but mention ve
 
 DISCUSSION:
  Brave Ball: organize feedback from feedback friday
+
+HRPG
 - change battle mechanism to be speed based
 - see if ATB bars add or subtract from the experience
 - button to go straight to latest area
+- 
 ```

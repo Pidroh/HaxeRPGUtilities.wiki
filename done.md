@@ -1,5 +1,6 @@
 # TODO
 ```
+- hide level up and XP while cannot level up
 - confirmation on reset
 - remove legacy stuff
 - start game on area zero which has no enemies and can automatically advance
