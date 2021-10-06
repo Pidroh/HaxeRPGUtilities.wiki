@@ -1,6 +1,5 @@
 # TODO
 ```
-- Add hero level up event in both view and model
 - list more tasks for other events
 - move reset to the upper right part of the screen
 - have recovery time when you die and then no enemy
