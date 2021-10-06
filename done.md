@@ -1,5 +1,6 @@
 # TODO
 ```
+- confirmation on reset
 - remove legacy stuff
 - start game on area zero which has no enemies and can automatically advance
 - hide actor view if enemy is null

@@ -1,6 +1,5 @@
 # TODO
 ```
-- confirmation on reset
 - hide level up and XP while cannot level up
 - separation between area, player info, and battle info
 - Add hero level up event in both view and model
