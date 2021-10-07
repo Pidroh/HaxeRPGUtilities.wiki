@@ -1,5 +1,12 @@
 # TODO
 ```
+- levelling up fully recovers HP and stops recovering
+- when gets to full health, stop recovering
+- no longer recover HP on death
+- if recovering, can change areas but enemies do not spawn
+- if recovering, slowly recover HP
+- if recovering, do not spawn enemies
+- move reset to the upper right part of the screen
 - Add hero level up event in both view and model
 - separation between area, player info, and battle info
 - hide level up and XP while cannot level up
