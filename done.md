@@ -1,5 +1,8 @@
 # TODO
 ```
+- think about how you want to do area and enemy name generation
+- have recovery time when you die and then no enemy
+- fix testing and test recovery
 - levelling up fully recovers HP and stops recovering
 - when gets to full health, stop recovering
 - no longer recover HP on death
