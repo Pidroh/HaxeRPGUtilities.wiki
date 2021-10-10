@@ -1,5 +1,6 @@
 # TODO
 ```
+- create feature for extra XP when completing area
 - think about how you want to do area and enemy name generation
 - have recovery time when you die and then no enemy
 - fix testing and test recovery

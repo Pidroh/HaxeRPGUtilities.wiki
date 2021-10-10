@@ -1,13 +1,27 @@
 # TODO
 ```
+- 
+- balancing typedef - time to kill first enemy
+- balancing typedef - time for first level up
+- balancing typedef - time for first area progress
+- bm enforce balancing time to kill first enemy
+- bm enforce balancing time for first level up
+- bm enforce balancing time for first area progress
+- game not being balanced needs to be fixed before release (most important thing right now I guess)
+- clean log when reset
+- add some kinda of player state on player battle view to show player is recovering (or healthy?)
+- only show area window once you go to area 3
+- make retreat come after advance
+- going to no enemy area should make you rest 
+- fix reset area progress bug
+- Should not show next area progress number, just bar is simpler
+- maybe not show XP necessary for level up either
 - use generate in procedural to create array of procedural units for the areas
 - use area nouns + prefix to generate area names
 - make model have a "area changed this frame" bool
 - have main read the area changed this frame bool and react by recalculating enemy name by using a random predictable method (always generates same enemy for the same area), get a random enemy name and use area prefix to show enemy name
-- list more tasks for other events
 
-- game is really hard to understand take a look at similar games for inspiration on timing, necessary interactions, etc
-- enemy spawn time - no enemy when changing areas, takes a while for them to appear. Also some time between enemies
+- FEATURE: enemy spawn time - no enemy when changing areas, takes a while for them to appear. Also some time between enemies
 
 Put event system description in Wiki for prototype 0.0D2(new page but mention version)
     # Event System
@@ -23,16 +37,6 @@ Put event system description in Wiki for prototype 0.0D2(new page but mention ve
 
 
 DISCUSSION:
- Brave Ball: organize feedback from feedback friday
- Brave Ball: https://www.reddit.com/r/IndieGaming/comments/q30wsi/someones_in_a_bad_mood/ I really like conversations like this mid battle
 
- Marketing: migrate to places with more players and less devs? Maybe later on once the build is up and people can play. Then you can maybe reduce the updates to Tigsource?
- - When to reply to people?? Should be included in the tasks I think. Maybe three times a week with other task stuff?
-
-HRPG
-- shimegiri daiji
-- change battle mechanism to be speed based
-- see if ATB bars add or subtract from the experience
-- button to go straight to latest area
 
 ```
