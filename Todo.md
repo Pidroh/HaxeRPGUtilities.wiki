@@ -1,6 +1,5 @@
 # TODO
 ```
-- 
 - balancing typedef - time to kill first enemy
 - balancing typedef - time for first level up
 - balancing typedef - time for first area progress
