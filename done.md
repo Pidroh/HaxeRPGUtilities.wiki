@@ -1,5 +1,11 @@
 # TODO
 ```
+- really enforce timeForFirstAreaProgress
+- bm enforce balancing area XP bonus percent of first level up cost
+- model area bonus XP as a scalingresource thing
+- bm enforce balancing time for first area progress
+- bm enforce balancing time for first level up
+- bm enforce balancing time to kill first enemy
 - event for receiving XP with special color
 - create feature for extra XP when completing area
 - think about how you want to do area and enemy name generation

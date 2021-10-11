@@ -1,11 +1,6 @@
 # TODO
 ```
-- balancing typedef - time to kill first enemy
-- balancing typedef - time for first level up
-- balancing typedef - time for first area progress
-- bm enforce balancing time to kill first enemy
-- bm enforce balancing time for first level up
-- bm enforce balancing time for first area progress
+- Stop forever grind
 - game not being balanced needs to be fixed before release (most important thing right now I guess)
 - clean log when reset
 - add some kinda of player state on player battle view to show player is recovering (or healthy?)
