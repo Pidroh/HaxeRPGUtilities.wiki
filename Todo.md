@@ -1,13 +1,11 @@
 # TODO
 ```
-- Stop forever grind
-- game not being balanced needs to be fixed before release (most important thing right now I guess)
 - clean log when reset
 - add some kinda of player state on player battle view to show player is recovering (or healthy?)
 - only show area window once you go to area 3
 - make retreat come after advance
 - going to no enemy area should make you rest 
-- fix reset area progress bug
+
 - Should not show next area progress number, just bar is simpler
 - maybe not show XP necessary for level up either
 - use generate in procedural to create array of procedural units for the areas

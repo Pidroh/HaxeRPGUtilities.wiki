@@ -1,5 +1,9 @@
 # TODO
 ```
+- Stop forever grind
+- make enemy count reset if you change area from a complete area
+- Make enemy stop spawning if reached enough enemies
+- fix reset area progress bug
 - really enforce timeForFirstAreaProgress
 - bm enforce balancing area XP bonus percent of first level up cost
 - model area bonus XP as a scalingresource thing
