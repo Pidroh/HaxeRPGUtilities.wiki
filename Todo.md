@@ -1,17 +1,18 @@
 # TODO
 ```
-- clean log when reset
-- add some kinda of player state on player battle view to show player is recovering (or healthy?)
-- only show area window once you go to area 3
-- make retreat come after advance
-- going to no enemy area should make you rest 
+- upload build
+- Finished 0.2E
+- 
 
+- make retreat come after advance
 - Should not show next area progress number, just bar is simpler
 - maybe not show XP necessary for level up either
+
 - use generate in procedural to create array of procedural units for the areas
 - use area nouns + prefix to generate area names
 - make model have a "area changed this frame" bool
 - have main read the area changed this frame bool and react by recalculating enemy name by using a random predictable method (always generates same enemy for the same area), get a random enemy name and use area prefix to show enemy name
+- add some kinda of player state on player battle view to show player is recovering (or healthy?)
 
 - FEATURE: enemy spawn time - no enemy when changing areas, takes a while for them to appear. Also some time between enemies
 

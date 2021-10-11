@@ -1,5 +1,12 @@
 # TODO
 ```
+- Game title and link
+- Finished 0.02D2
+- Fix life go over limit bug
+- Fix area bonus XP
+- going to no enemy area should make you rest 
+- fix log problem bug
+- clean log when reset
 - Stop forever grind
 - make enemy count reset if you change area from a complete area
 - Make enemy stop spawning if reached enough enemies
