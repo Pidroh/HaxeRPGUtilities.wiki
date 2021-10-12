@@ -1,6 +1,5 @@
 # TODO
 ```
-## 0.03B
 Some swords can increase max life
 ## 0.03C
 Save back up system in desktop through node (backup save whenever test, one for each version)
