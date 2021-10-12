@@ -20,7 +20,7 @@ Keeps track of how many enemies you killed in each area
 Unlock areas after killing X enemies
 ## 0.02D (21/10/03)
 Persistence of level and areas unlocked
-## 0.02D2
+## 0.02D2 (21/10/11)
 Polish
 - Button to level up instead of just leveling up
 - game is really hard to understand take a look at similar games for inspiration on timing, necessary interactions, etc
@@ -37,13 +37,26 @@ Some swords can increase max life
 ## 0.03D
 Persistence of equipment
 ## 0.03E
-Actual text for enemies and areas (procedural or not)
-## 0.03F
 Polish
-## 0.03G
+## 0.03F
 Playable page
 
-## 0.04 IDEA
+## 0.04A
+Has armor. Can equip and un-equip. Life grows higher.
+## 0.04B
+Enemies drop armors and they can also increase attack power sometimes
+## 0.04C
+## 0.04D
+Playable page
+
+## 0.05A
+Redesign system to use Speed (design + implementation)
+## 0.05B
+Redesign system to use defense and magic defense
+## 0.05C
+Equipment increase defense, magic defense and speed
+
+## 0.0X IDEA
 Enemies drop swords they have which are random?!
 Enemies only drop equipment they have
 If an enemy kills you, you can rematch them OR run away.
@@ -54,7 +67,7 @@ Could also have a boss which can respawn, for that extra XP
 
 ## Prototype 1.0
 ### Stat System
-Attack, Defense, Speed, Magic (Magic would be magic defense, but some equipment can add magic to attack)
+Attack, Defense, Speed, Magic (Magic would be magic defense, but some equipment can add magic to attack), Life, Max Life
 
 After accumulating enough XP, level up and gain a fixed bonus to every stat.
 ### Equipment System

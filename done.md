@@ -1,5 +1,13 @@
 # TODO
 ```
+- Finished 0.2E
+- upload build
+- link to discord in the game
+- link to brave ball 
+- <a href="url">link text</a>
+  - use HTML text in label 
+- link to road map
+- title
 - Game title and link
 - Finished 0.02D2
 - Fix life go over limit bug

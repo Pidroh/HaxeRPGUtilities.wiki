@@ -1,7 +1,5 @@
 # TODO
 ```
-- upload build
-- Finished 0.2E
 - 
 
 - make retreat come after advance
