@@ -1,5 +1,9 @@
 # TODO
 ```
+- method for creation of equipment view
+- add label to value view for changing the label of the value view
+- equipment tab and battle tab
+- Start game with sword in inventory
 - Finished 0.2E
 - upload build
 - link to discord in the game

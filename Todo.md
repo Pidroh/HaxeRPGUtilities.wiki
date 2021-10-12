@@ -1,6 +1,12 @@
 # TODO
 ```
-- 
+- call equipment view methods in main.hx
+- Sword view for the sword in equipment tab
+- Equip button for the sword
+- Sword equipped increase attack power
+- Can unequip the sword too
+Has sword. Can equip and un-equip. Attack stat grows higher
+## 0.03A DONE
 
 - make retreat come after advance
 - Should not show next area progress number, just bar is simpler

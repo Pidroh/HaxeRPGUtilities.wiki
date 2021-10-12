@@ -34,8 +34,14 @@ Has sword. Can equip and un-equip. Attack stat grows higher
 Enemies drop swords somewhat randomly
 ## 0.03C
 Some swords can increase max life
+## 0.03C2
+Save back up system in desktop through node (backup save whenever test, one for each version)
+## 0.03C3
+System to run tests through some tests in all backed up save data
 ## 0.03D
 Persistence of equipment
+## 0.03D2
+Analytics and consent
 ## 0.03E
 Polish
 ## 0.03F
