@@ -1,10 +1,20 @@
 # TODO
 ```
-Some swords can increase max life
 ## 0.03C
 Save back up system in desktop through node (backup save whenever test, one for each version)
 ## 0.03C2
-
+System to run tests through some tests in all backed up save data
+## 0.03C3
+Persistence of equipment
+## 0.03D
+Analytics and consent
+## 0.03D2
+- event for dropping sword being shown
+- enforce slots
+- button to throw away equipment
+- change equipment from vbox to something else with scroll bar
+Polish
+## 0.03E
 
 
 
@@ -25,11 +35,14 @@ Put event system description in Wiki for prototype 0.0D2(new page but mention ve
 
 
 DISCUSSION:
+
+
 - button for healing faster 
-- event for dropping sword rendering
 - loot pick up area
+
 - Should not show next area progress number, just bar is simpler
 - maybe not show XP necessary for level up either
+
 
 - use generate in procedural to create array of procedural units for the areas
 - use area nouns + prefix to generate area names

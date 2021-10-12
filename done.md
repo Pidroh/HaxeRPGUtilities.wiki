@@ -1,5 +1,6 @@
 # TODO
 ```
+Some swords can increase max life
 ## 0.03B
 Enemies drop swords somewhat randomly
 Drops sword with attack range between 1 and (monster attack / 2) + 2
