@@ -1,5 +1,11 @@
 # TODO
 ```
+Has sword. Can equip and un-equip. Attack stat grows higher
+- Can unequip the sword too
+- Sword equipped increase attack power
+- Equip button for the sword
+- Sword view for the sword in equipment tab
+- call equipment view methods in main.hx
 - method for creation of equipment view
 - add label to value view for changing the label of the value view
 - equipment tab and battle tab
