@@ -1,5 +1,11 @@
 # TODO
 ```
+Enemies drop swords somewhat randomly
+Drops sword with attack range between 1 and (monster attack / 2) + 2
+When defeating opponent, check probability
+Define base probability of equip drop
+- make retreat come after advance
+## 0.03A DONE
 Has sword. Can equip and un-equip. Attack stat grows higher
 - Can unequip the sword too
 - Sword equipped increase attack power
