@@ -1,5 +1,8 @@
 # TODO
 ```
+Save back up system in desktop through node (backup save whenever test, one for each version)
+do a cd before running test program
+## 0.03C
 Some swords can increase max life
 ## 0.03B
 Enemies drop swords somewhat randomly
