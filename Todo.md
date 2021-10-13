@@ -1,6 +1,5 @@
 # TODO
 ```
-## 0.03C3
 Persistence of equipment
 ## 0.03D
 Analytics and consent
