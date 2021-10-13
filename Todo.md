@@ -1,7 +1,5 @@
 # TODO
 ```
-## 0.03C2
-System to run tests through some tests in all backed up save data
 ## 0.03C3
 Persistence of equipment
 ## 0.03D
