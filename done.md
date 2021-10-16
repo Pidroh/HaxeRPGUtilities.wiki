@@ -1,5 +1,7 @@
 # TODO
 ```
+- event for dropping sword being shown
+## 0.03D2
 - Analytics and consent
 - Check if tests are buildable with new JS changes to code
 - add consent and make game not start without consent

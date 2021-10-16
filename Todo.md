@@ -1,7 +1,5 @@
 # TODO
 ```
-## 0.03D2
-- event for dropping sword being shown
 - enforce slots
 - button to throw away equipment
 - change equipment from vbox to something else with scroll bar
