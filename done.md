@@ -1,5 +1,18 @@
 # TODO
 ```
+- Analytics and consent
+- Check if tests are buildable with new JS changes to code
+- add consent and make game not start without consent
+- Save information related to confirmation
+
+- privacy policy has two links and confirmation button
+- create privacy policy stuff view    > instead of modal, use a new view
+- if area unlock, report that as a design event
+- add event for area unlock
+- Make GA usable with Javascript
+- go to integration guide for GA and see if you can get away with Syntax.code
+## 0.03D
+Persistence of equipment
 weird bug of equipment crash
 ## 0.03C3
 System to run tests through some tests in all backed up save data
