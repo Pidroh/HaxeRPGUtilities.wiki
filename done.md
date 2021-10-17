@@ -1,5 +1,6 @@
 # TODO
 ```
+- button to throw away equipment
 - enforce slots
 - event for dropping sword being shown
 ## 0.03D2
