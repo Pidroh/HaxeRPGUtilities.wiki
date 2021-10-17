@@ -1,5 +1,6 @@
 # TODO
 ```
+- enforce slots
 - event for dropping sword being shown
 ## 0.03D2
 - Analytics and consent

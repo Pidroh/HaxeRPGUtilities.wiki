@@ -1,6 +1,5 @@
 # TODO
 ```
-- enforce slots
 - button to throw away equipment
 - change equipment from vbox to something else with scroll bar
 Polish
@@ -10,12 +9,7 @@ Polish
 
 
 
-
-Put event system description in Wiki for prototype 0.0D2(new page but mention version)
-    
-
-
-
 DISCUSSION:
-
+drop down for battle area
+heal button
 ```
