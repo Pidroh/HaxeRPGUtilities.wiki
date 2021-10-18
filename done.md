@@ -1,5 +1,6 @@
 # TODO
 ```
+- show all attributes of equipment correctly
 - change equipment from vbox to something else with scroll bar
 - button to throw away equipment
 - enforce slots
