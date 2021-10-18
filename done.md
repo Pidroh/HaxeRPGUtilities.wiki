@@ -1,5 +1,6 @@
 # TODO
 ```
+- bug of reset and equipment views still there (just refresh browser)
 - show all attributes of equipment correctly
 - change equipment from vbox to something else with scroll bar
 - button to throw away equipment
