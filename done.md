@@ -1,5 +1,7 @@
 # TODO
 ```
+- Change main component from vbox to box
+- Decide on a solution to screen from changing sizes on enemy death (actor view fixed height but hidable? Sounds nice hahaha)
 - bug of reset and equipment views still there (just refresh browser)
 - show all attributes of equipment correctly
 - change equipment from vbox to something else with scroll bar

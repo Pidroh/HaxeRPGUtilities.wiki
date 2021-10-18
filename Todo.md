@@ -1,7 +1,5 @@
 # TODO
 ```
-- Decide on a solution to screen from changing sizes on enemy death (actor view fixed height but hidable? Sounds nice hahaha)
-  === How? How? How?
 Polish
 ## 0.03E
 
