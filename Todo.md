@@ -1,6 +1,5 @@
 # TODO
 ```
-- mechanism to change sleep action to Nap / Wake Up
 - Replay area button
 - make it so if you die you cannot sleep
 - decide if close version here (need new repository)

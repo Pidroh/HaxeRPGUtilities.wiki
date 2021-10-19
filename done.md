@@ -1,5 +1,6 @@
 # TODO
 ```
+- mechanism to change sleep action to Nap / Wake Up
 - make sleep be not have automatic wake up (special bool for now)
 - Have action itself be somewhere else in the main, with a reference to the action too
 - Make wdata action not hold the action itself (stop serialization)
