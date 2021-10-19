@@ -1,5 +1,9 @@
 # TODO
 ```
+- Have action itself be somewhere else in the main, with a reference to the action too
+- Make wdata action not hold the action itself (stop serialization)
+- Sleep button
+- Fix problem of screen UI changing around all the time
 - Change main component from vbox to box
 - Decide on a solution to screen from changing sizes on enemy death (actor view fixed height but hidable? Sounds nice hahaha)
 - bug of reset and equipment views still there (just refresh browser)
