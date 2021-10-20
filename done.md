@@ -1,5 +1,6 @@
 # TODO
 ```
+- make it so if you die you cannot sleep
 - import save function
 - export save button
 - Replay area button
