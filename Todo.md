@@ -1,8 +1,9 @@
 # TODO
 ```
 - Change save key
+- 
 - make it so if you die you cannot sleep
-- create version instructions
+- create version release instructions
 - decide if close version here (need new repository)
 - make get sword mandatory when completing first area
 - make it so that tab equipment is tied to action and that action performed number is being tracked in wdata
