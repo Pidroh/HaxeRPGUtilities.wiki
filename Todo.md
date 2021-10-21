@@ -1,6 +1,5 @@
 # TODO
 ```
-- enemy drop sword bold
 - Get current version save for testing compatibility
 - make development possible in mac too
 - decide if close version here (need new repository?)

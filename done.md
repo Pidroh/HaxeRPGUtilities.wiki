@@ -1,5 +1,6 @@
 # TODO
 ```
+- enemy drop sword bold
 - create version release instructions
 - make it so if you die you cannot sleep
 - import save function
