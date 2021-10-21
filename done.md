@@ -1,5 +1,6 @@
 # TODO
 ```
+changed index.html
 #0.03 patch
 fix game analytics to progression event and added new progression events
 Enemies can drop armor and slots are fixed
