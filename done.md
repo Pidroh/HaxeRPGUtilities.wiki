@@ -1,5 +1,6 @@
 # TODO
 ```
+fix game analytics to progression event and added new progression events
 Enemies can drop armor and slots are fixed
 ## 0.03E
 - make equipment order not change with non-reducing array

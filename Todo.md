@@ -1,5 +1,7 @@
 # TODO
 ```
+#0.03 patch
+
 armor drawn as armor in UI
 armor drawn as armor in event
 Has armor. Can equip and un-equip. Life grows higher.
