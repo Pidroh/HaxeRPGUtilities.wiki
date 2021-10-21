@@ -1,5 +1,8 @@
 # TODO
 ```
+- equipment view border that changes color
+- make development possible in mac too
+- Get current version save for testing compatibility
 - enemy drop sword bold
 - create version release instructions
 - make it so if you die you cannot sleep
