@@ -1,6 +1,5 @@
 # TODO
 ```
-#0.03 patch
 
 armor drawn as armor in UI
 armor drawn as armor in event
