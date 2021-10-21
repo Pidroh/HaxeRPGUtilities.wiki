@@ -1,5 +1,6 @@
 # TODO
 ```
+## 0.03E
 - make equipment order not change with non-reducing array
 - equipment view border that changes color
 - make development possible in mac too
