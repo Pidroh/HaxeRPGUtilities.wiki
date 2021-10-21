@@ -44,7 +44,7 @@ Persistence of equipment
 Analytics and consent
 ## 0.03E
 Polish
-## 0.03F
+## 0.03F (21/10/22)
 Playable page
 
 ## 0.04A
