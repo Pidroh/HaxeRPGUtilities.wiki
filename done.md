@@ -1,5 +1,6 @@
 # TODO
 ```
+Enemies can drop armor and slots are fixed
 ## 0.03E
 - make equipment order not change with non-reducing array
 - equipment view border that changes color
