@@ -1,5 +1,6 @@
 # TODO
 ```
+## 0.05B
 Redesign system to use defense and magic defense
 ## 0.05A
 show new stats in hero only battle view for now
