@@ -1,6 +1,5 @@
 # TODO
 ```
-Equipment increase defense, magic defense and speed
 ## 0.05C
 
 
