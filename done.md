@@ -1,5 +1,6 @@
 # TODO
 ```
+write code to decide who acts next
 add speed, speed counter, defense, magic to actor
 ## 0.04D
 Playable page

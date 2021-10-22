@@ -1,12 +1,12 @@
 # TODO
 ```
-write code to decide who acts next
 show new stats in hero only battle view for now
-IDEAS:
-	FFT style system where speed adds and then goes to 100
-	look up how ATB does it
-
 ## 0.05A
+Redesign system to use defense and magic defense
+## 0.05B
+Equipment increase defense, magic defense and speed
+## 0.05C
+
 
 
 
