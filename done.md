@@ -1,5 +1,17 @@
 # TODO
 ```
+add speed, speed counter, defense, magic to actor
+## 0.04D
+Playable page
+## 0.04C
+Polish
+## 0.04B
+Enemies drop armors and they can also increase attack power sometimes
+## 0.04A
+Has armor. Can equip and un-equip. Life grows higher.
+Removed main and added GA javascript code
+armor drawn as armor in event
+armor drawn as armor in UI
 changed index.html
 #0.03 patch
 fix game analytics to progression event and added new progression events

@@ -1,17 +1,12 @@
 # TODO
 ```
-armor drawn as armor in UI
-armor drawn as armor in event
-Has armor. Can equip and un-equip. Life grows higher.
-## 0.04A
-Enemies drop armors and they can also increase attack power sometimes
-## 0.04B
-Polish
-## 0.04C
-Playable page
-## 0.04D
+write code to decide who acts next
+show new stats in hero only battle view for now
+IDEAS:
+	FFT style system where speed adds and then goes to 100
+	look up how ATB does it
 
-
+## 0.05A
 
 
 

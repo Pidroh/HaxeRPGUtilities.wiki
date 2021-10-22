@@ -53,7 +53,7 @@ Has armor. Can equip and un-equip. Life grows higher.
 Enemies drop armors and they can also increase attack power sometimes
 ## 0.04C
 Polish
-## 0.04D
+## 0.04D 21/10/22
 Playable page
 
 ## 0.05A
