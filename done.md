@@ -1,5 +1,8 @@
 # TODO
 ```
+Redesign system to use defense and magic defense
+## 0.05A
+show new stats in hero only battle view for now
 write code to decide who acts next
 add speed, speed counter, defense, magic to actor
 ## 0.04D

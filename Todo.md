@@ -1,8 +1,5 @@
 # TODO
 ```
-show new stats in hero only battle view for now
-## 0.05A
-Redesign system to use defense and magic defense
 ## 0.05B
 Equipment increase defense, magic defense and speed
 ## 0.05C
