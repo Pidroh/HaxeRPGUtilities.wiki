@@ -1,5 +1,6 @@
 # TODO
 ```
+## 0.05C
 Equipment increase defense, magic defense and speed
 ## 0.05B
 Redesign system to use defense and magic defense
