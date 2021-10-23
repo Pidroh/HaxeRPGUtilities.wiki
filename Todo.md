@@ -1,14 +1,17 @@
 # TODO
 ```
-
-
-
-
-DISCUSSION:
-drop down for battle area selection
-- decide if close version here (need new repository?)
+- cannot discard equiped item
+- Consider taking equiped item to the beginning of the list
+- Create a tavern with cutscenes
+- Unlock more cutscenes as you progress through the areas
+- Cutscenes are you getting to know the bartender
 - make get sword mandatory when completing first area
 - make it so that tab equipment is tied to action and that action performed number is being tracked in wdata
 - Only unlock advance after you go to equipment at least once
-Polish
+- add some kinda of player state on player battle view to show player is recovering (or healthy?)
+Generate enemy based on battlearea in a periodic way
+Change item generation to be based on enemy level instead of attack
+
+
+DISCUSSION:
 ```

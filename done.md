@@ -1,5 +1,14 @@
 # TODO
 ```
+Fix bugs
+Show back level and XP
+Cactuar (average but has piercing attack)
+Turtle (Slow, defense, a bit strong)
+Tonberry (slow, no defense, but strong)
+Wolf (fast and weak)
+Goblin
+Create method to feed enemy generation sheets
+Create typedef for enemy generation sheet
 ## 0.05C
 Equipment increase defense, magic defense and speed
 ## 0.05B

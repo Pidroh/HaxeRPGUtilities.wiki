@@ -60,8 +60,22 @@ Playable page
 Redesign system to use Speed (design + implementation)
 ## 0.05B
 Redesign system to use defense and magic defense
-## 0.05C
+## 0.05C 21/10/23
 Equipment increase defense, magic defense and speed
+
+
+
+Create typedef for enemy generation sheet
+Create method to feed enemy generation sheets
+Goblin
+Wolf (fast and weak)
+Tonberry (slow, no defense, but strong)
+Turtle (Slow, defense, a bit strong)
+Cactuar (average but has piercing attack)
+Generate enemy based on battlearea in a periodic way
+
+
+## 0.06
 
 ## 0.0X IDEA
 Enemies drop swords they have which are random?!
