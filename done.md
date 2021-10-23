@@ -1,5 +1,6 @@
 # TODO
 ```
+- cannot discard equiped item
 Fix bugs
 Show back level and XP
 Cactuar (average but has piercing attack)

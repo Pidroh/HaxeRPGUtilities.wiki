@@ -1,6 +1,5 @@
 # TODO
 ```
-- cannot discard equiped item
 - Consider taking equiped item to the beginning of the list
 - Create a tavern with cutscenes
 - Unlock more cutscenes as you progress through the areas
