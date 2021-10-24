@@ -1,5 +1,6 @@
 # TODO
 ```
+- create new story tab
 - json to json transpiler functional
 - save the transformed json into a folder on haxe rpg
 - create example cutscene
