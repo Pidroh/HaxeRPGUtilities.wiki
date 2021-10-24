@@ -1,6 +1,11 @@
 # TODO
 ```
-- Consider taking equiped item to the beginning of the list
+- json to json transpiler functional
+- create new story tab
+- look up games that have cellphone like story sequences
+- also look at proto 23 for inspiration
+- possibly also a dark room?
+
 - Create a tavern with cutscenes
 - Unlock more cutscenes as you progress through the areas
 - Cutscenes are you getting to know the bartender

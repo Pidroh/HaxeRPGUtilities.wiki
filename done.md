@@ -1,5 +1,7 @@
 # TODO
 ```
+- save the transformed json into a folder on haxe rpg
+- create example cutscene
 - cannot discard equiped item
 Fix bugs
 Show back level and XP
