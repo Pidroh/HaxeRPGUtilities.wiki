@@ -1,6 +1,5 @@
 # TODO
 ```
-- json to json transpiler functional
 - create new story tab
 - look up games that have cellphone like story sequences
 - also look at proto 23 for inspiration
