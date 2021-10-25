@@ -1,9 +1,7 @@
 # TODO
 ```
-- look up games that have cellphone like story sequences
-- also look at proto 23 for inspiration
-- possibly also a dark room?
-
+- Update view with the story message viewer
+- button start first cutscene
 - Create a tavern with cutscenes
 - Unlock more cutscenes as you progress through the areas
 - Cutscenes are you getting to know the bartender
@@ -13,7 +11,7 @@
 - add some kinda of player state on player battle view to show player is recovering (or healthy?)
 Generate enemy based on battlearea in a periodic way
 Change item generation to be based on enemy level instead of attack
-
+	
 
 DISCUSSION:
 ```

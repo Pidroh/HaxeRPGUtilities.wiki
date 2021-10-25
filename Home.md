@@ -63,7 +63,9 @@ Redesign system to use defense and magic defense
 ## 0.05C 21/10/23
 Equipment increase defense, magic defense and speed
 
-
+start cutscene from menu
+unlock cutscenes by advancing max battle area
+## 0.06
 
 Create typedef for enemy generation sheet
 Create method to feed enemy generation sheets
@@ -73,9 +75,7 @@ Tonberry (slow, no defense, but strong)
 Turtle (Slow, defense, a bit strong)
 Cactuar (average but has piercing attack)
 Generate enemy based on battlearea in a periodic way
-
-
-## 0.06
+## 0.07
 
 ## 0.0X IDEA
 Enemies drop swords they have which are random?!
