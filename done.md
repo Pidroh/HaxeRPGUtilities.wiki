@@ -1,5 +1,9 @@
 # TODO
 ```
+- change story dialog layout so that the end button is always in the end
+
+- hide dialog if story is done (cutscene null) (may have to keep track somehow in view)
+- button to start a story from tab stories
 - add a label to the story tab with scrolling
 - make story messages into a popup window
 add advance button to this popup window thing

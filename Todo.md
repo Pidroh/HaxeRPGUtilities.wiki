@@ -1,6 +1,6 @@
 # TODO
 ```
-- button to start a story from tab stories
+- fix wrong order of speaker
 - view method add messages to message label one by one while keep scrolling bar at the lowest level
 - integrate method to show message with the update in story control
 - add color coding to speakers
