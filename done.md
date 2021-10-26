@@ -1,5 +1,8 @@
 # TODO
 ```
+- add a label to the story tab with scrolling
+- make story messages into a popup window
+add advance button to this popup window thing
 - continue StoryControlLogic and integrate with StoryModel
 - cutscene player through static method and typedef for keeping progress
 - create new story tab
