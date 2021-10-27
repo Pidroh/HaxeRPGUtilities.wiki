@@ -62,7 +62,13 @@ Redesign system to use Speed (design + implementation)
 Redesign system to use defense and magic defense
 ## 0.05C 21/10/23
 Equipment increase defense, magic defense and speed
+___________________________________________________________
+___________________________________________________________
+Changed how I write the versions. Now it's the feature list, followed by the version name
 
+This makes it easier to manage the tasks
+___________________________________________________________
+___________________________________________________________
 start cutscene from menu
 unlock cutscenes by advancing max battle area
 ## 0.06
