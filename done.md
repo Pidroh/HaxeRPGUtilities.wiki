@@ -1,5 +1,7 @@
 # TODO
 ```
+- add button to discard worse equipment
+- create test function for discard worse equipment
 - function to remove worse weapons
 - show cutscene title
 - remove garbage from story selection screen
