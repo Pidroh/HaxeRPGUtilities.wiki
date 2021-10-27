@@ -72,7 +72,7 @@ ___________________________________________________________
 - start cutscene from menu
 - Polish
 - Release
-## 0.06
+## 0.06A
 
 - unlock cutscenes by advancing max battle area
 ## 0.06B

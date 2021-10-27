@@ -1,5 +1,6 @@
 # TODO
 ```
+- prepare this for release
 - add button to discard worse equipment
 - create test function for discard worse equipment
 - function to remove worse weapons

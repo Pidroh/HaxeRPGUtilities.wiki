@@ -1,6 +1,6 @@
 # TODO
 ```
-- prepare this for release
+0.06A
 - write cutscene with condition
 - keep track of how many cutscenes you have seen available (need to know when the tab was entered)
 - change story tab name if unlock new story
@@ -9,7 +9,7 @@
 - make it playable OR go back to previous build without story
 - release new version
 - create polish tasks for story (resume watching, watched label, etc)
-## 0.06
+## 0.06B
 
 - make get sword mandatory when completing first area
 - make it so that tab equipment is tied to action and that action performed number is being tracked in wdata
