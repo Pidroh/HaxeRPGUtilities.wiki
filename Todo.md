@@ -1,14 +1,16 @@
 # TODO
 ```
-- view method add messages to message label one by one while keep scrolling bar at the lowest level
-- integrate method to show message with the update in story control
-- add color coding to speakers
-
-- Update view with the story message viewer
-- button start first cutscene
-- Create a tavern with cutscenes
+- show cutscene title
+- write cutscene with condition
+- keep track of how many cutscenes you have seen available (need to know when the tab was entered)
+- change story tab name if unlock new story
+- think about how you want to do cutscene unlock through areas
 - Unlock more cutscenes as you progress through the areas
-- Cutscenes are you getting to know the bartender
+- make it playable OR go back to previous build without story
+- release new version
+- create polish tasks for story (resume watching, watched label, etc)
+## 0.06
+
 - make get sword mandatory when completing first area
 - make it so that tab equipment is tied to action and that action performed number is being tracked in wdata
 - Only unlock advance after you go to equipment at least once

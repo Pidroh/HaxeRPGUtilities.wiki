@@ -1,5 +1,6 @@
 # TODO
 ```
+- remove garbage from story selection screen
 - fix wrong order of speaker
 - change story dialog layout so that the end button is always in the end
 
