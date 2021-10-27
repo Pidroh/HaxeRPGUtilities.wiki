@@ -1,6 +1,5 @@
 # TODO
 ```
-0.06A
 - write cutscene with condition
 - keep track of how many cutscenes you have seen available (need to know when the tab was entered)
 - change story tab name if unlock new story

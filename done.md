@@ -1,5 +1,6 @@
 # TODO
 ```
+0.06A
 - prepare this for release
 - add button to discard worse equipment
 - create test function for discard worse equipment
