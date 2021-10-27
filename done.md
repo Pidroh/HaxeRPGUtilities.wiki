@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix wrong order of speaker
 - change story dialog layout so that the end button is always in the end
 
 - hide dialog if story is done (cutscene null) (may have to keep track somehow in view)
