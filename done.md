@@ -1,5 +1,6 @@
 # TODO
 ```
+- function to remove worse weapons
 - show cutscene title
 - remove garbage from story selection screen
 - fix wrong order of speaker

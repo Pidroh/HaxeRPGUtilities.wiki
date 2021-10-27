@@ -69,18 +69,22 @@ Changed how I write the versions. Now it's the feature list, followed by the ver
 This makes it easier to manage the tasks
 ___________________________________________________________
 ___________________________________________________________
-start cutscene from menu
-unlock cutscenes by advancing max battle area
+- start cutscene from menu
+- Polish
+- Release
 ## 0.06
 
-Create typedef for enemy generation sheet
-Create method to feed enemy generation sheets
-Goblin
-Wolf (fast and weak)
-Tonberry (slow, no defense, but strong)
-Turtle (Slow, defense, a bit strong)
-Cactuar (average but has piercing attack)
-Generate enemy based on battlearea in a periodic way
+- unlock cutscenes by advancing max battle area
+## 0.06B
+
+- Create typedef for enemy generation sheet
+- Create method to feed enemy generation sheets
+- Goblin
+- Wolf (fast and weak)
+- Tonberry (slow, no defense, but strong)
+- Turtle (Slow, defense, a bit strong)
+- Cactuar (average but has piercing attack)
+- Generate enemy based on battlearea in a periodic way (could possibly be a different mode from the previous one...?!)
 ## 0.07
 
 ## 0.0X IDEA
