@@ -1,5 +1,7 @@
 # TODO
 ```
+- have a visible bool and a verifiedVisible bool (gets set to true when the cutscene has been seen and is visible, tab active)
+- model data to have condition haxe script
 0.06A
 - prepare this for release
 - add button to discard worse equipment
