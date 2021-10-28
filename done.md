@@ -1,5 +1,7 @@
 # TODO
 ```
+- read and process CONDITION command in YarnUtil
+- write cutscene with condition in yarn
 - View method to know if tab visible
 - have a visible bool and a verifiedVisible bool (gets set to true when the cutscene has been seen and is visible, tab active)
 - model data to have condition haxe script

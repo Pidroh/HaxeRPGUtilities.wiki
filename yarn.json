@@ -1,11 +1,21 @@
 [
 	{
-		"title": "Leave House",
+		"title": "This kid...",
 		"tags": "",
-		"body": "Mom: Where are you going? <H var bla = 2; H>\nYou: Kill some monsters, mom\nMom: This kid...",
+		"body": "Mom: Where are you going?\nYou: Kill some monsters, mom\nMom: This kid...",
 		"position": {
-			"x": -581,
-			"y": -171
+			"x": -900,
+			"y": -244
+		},
+		"colorID": 0
+	},
+	{
+		"title": "Time for dinner",
+		"tags": "",
+		"body": "<HCONDITION return global[\"maxarea\"] > 2; H>\nYou: I'm back\nMom: Good, it's time for dinner.\nYou: Hey mom...\nMom: What is wrong, dear?\nYou: I'm leaving town\nMom: Hahahahaa, oh You...\nMom: And I'm Mboi, God of Waterways!\nYou: ...\nMom: C'mon, eat up.",
+		"position": {
+			"x": -409,
+			"y": -196
 		},
 		"colorID": 0
 	}
