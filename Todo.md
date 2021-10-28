@@ -1,6 +1,8 @@
 # TODO
 ```
-- write cutscene with condition
+- model data to have condition haxe script
+- have a visible bool and a verifiedVisible bool (gets set to true when the cutscene has been seen and is visible, tab active)
+- write cutscene with condition in yarn
 - keep track of how many cutscenes you have seen available (need to know when the tab was entered)
 - change story tab name if unlock new story
 - think about how you want to do cutscene unlock through areas
