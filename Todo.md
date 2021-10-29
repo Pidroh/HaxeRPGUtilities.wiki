@@ -1,7 +1,5 @@
 # TODO
 ```
-- write code to feed global to the executer
-- test if story unlock works
 - keep track of how many cutscenes you have seen available (need to know when the tab was entered)
 - change story tab name if unlock new story
 - think about how you want to do cutscene unlock through areas

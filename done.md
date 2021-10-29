@@ -1,5 +1,8 @@
 # TODO
 ```
+- fix the wrong cutscene start bug
+- test if story unlock works
+- write code to feed global to the executer
 - enforce visible fields when showing story starter UI
 - initialize story persistence with all cutscenes if no story persistence
 - read and process CONDITION command in YarnUtil
