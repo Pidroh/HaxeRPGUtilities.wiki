@@ -1,6 +1,5 @@
 # TODO
 ```
-- keep track of how many cutscenes you have seen available (need to know when the tab was entered)
 - change story tab name if unlock new story
 - think about how you want to do cutscene unlock through areas
 - Unlock more cutscenes as you progress through the areas

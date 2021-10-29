@@ -1,5 +1,6 @@
 # TODO
 ```
+- keep track of how many cutscenes you have seen available (need to know when the tab was entered)
 - fix the wrong cutscene start bug
 - test if story unlock works
 - write code to feed global to the executer
