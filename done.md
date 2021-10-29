@@ -1,5 +1,7 @@
 # TODO
 ```
+- enforce visible fields when showing story starter UI
+- initialize story persistence with all cutscenes if no story persistence
 - read and process CONDITION command in YarnUtil
 - write cutscene with condition in yarn
 - View method to know if tab visible
