@@ -1,6 +1,5 @@
 # TODO
 ```
-- change story tab name if unlock new story
 - think about how you want to do cutscene unlock through areas
 - Unlock more cutscenes as you progress through the areas
 - make it playable OR go back to previous build without story

@@ -1,5 +1,6 @@
 # TODO
 ```
+- change story tab name if unlock new story
 - keep track of how many cutscenes you have seen available (need to know when the tab was entered)
 - fix the wrong cutscene start bug
 - test if story unlock works
