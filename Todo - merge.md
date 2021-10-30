@@ -1,16 +1,5 @@
 # TODO
 ```
-- retreat is not a good term (because it )
-- level up button disappearing not so good
-- log hard to follow
-- equipment tab know how many new items
-- have the equipment tab go all the way to the bottom
-- find a way to reduce clutter 
-- add some small spell - skill system to the game that could be used in Brave Ball but then have to decide what you want to do to some degree
-- stats in the actual game
-- overlay on mdef for 
-- "Leave house" => sounds like the player is in the house, and leaving would be an action
-- show which stats go up when you level up
 
 - write cutscene with condition
 - keep track of how many cutscenes you have seen available (need to know when the tab was entered)

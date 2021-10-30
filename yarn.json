@@ -2,7 +2,7 @@
 	{
 		"title": "This kid...",
 		"tags": "",
-		"body": "Mom: Where are you going?\nYou: Kill some monsters, mom\nMom: This kid...",
+		"body": "<<HBUTTONLABELWake up>>\nMom: Where are you going?\nYou: Kill some monsters, mom\nMom: This kid...",
 		"position": {
 			"x": -900,
 			"y": -244
@@ -14,8 +14,8 @@
 		"tags": "",
 		"body": "<HCONDITION return global[\"maxarea\"] > 2; H>\nYou: I'm back\nMom: Good, it's time for dinner.\nYou: Hey mom...\nMom: What is wrong, dear?\nYou: I'm leaving town\nMom: Hahahahaa, oh You...\nMom: And I'm Mboi, God of Waterways!\nYou: ...\nMom: C'mon, eat up.",
 		"position": {
-			"x": -409,
-			"y": -196
+			"x": -692,
+			"y": -246
 		},
 		"colorID": 0
 	}
