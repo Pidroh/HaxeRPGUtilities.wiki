@@ -1,5 +1,9 @@
 # TODO
 ```
+- add little text to make it clear it will be a cutscene once you trigger the button
+- change button label when cutscene unlocks
+- code to read the action label
+- if no story to trigger, disable button
 - enforce times cleared
 - make cutscene start button start the cutscene that has not been cleared yet and is visible
 - add cutscene button to view (disabled unless has cutscene) 

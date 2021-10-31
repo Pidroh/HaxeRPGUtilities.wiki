@@ -1,7 +1,5 @@
 # TODO
 ```
-- add little text to make it clear it will be a cutscene once you trigger the button
-- change button label when cutscene unlocks
 - have a bool for in memories to replace the function of the current visible button, if in memories it no longer triggers cutscene button but can be accessed from the battle area. Or maybe don't have in memory and just use times cleared > 0
 - Keep visible button as a way to decide when to show on battle area (also take into account inmemory)
 - Start with wake up button, which triggers the story.
