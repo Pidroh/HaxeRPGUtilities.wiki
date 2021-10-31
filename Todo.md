@@ -1,6 +1,6 @@
 # TODO
 ```
-- make cutscene start button start the cutscene that has not been cleared yet and is visible
+- 
 - add little text to make it clear it will be a cutscene once you trigger the button
 - change button label when cutscene unlocks
 - have a bool for in memories to replace the function of the current visible button, if in memories it no longer triggers cutscene button but can be accessed from the battle area. Or maybe don't have in memory and just use times cleared > 0
@@ -36,6 +36,8 @@ get other tasks from wiki
 	
 
 DISCUSSION:
+Water effects like this game
+https://www.gematsu.com/2021/10/open-world-action-rpg-honor-of-kings-world-announced
 0.07: story scene for choosing between two pieces of equipment. which will explain the difference between them
 Change item generation to be based on enemy level instead of attack
 Generate enemy based on battlearea in a periodic way

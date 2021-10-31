@@ -1,5 +1,6 @@
 # TODO
 ```
+- make cutscene start button start the cutscene that has not been cleared yet and is visible
 - add cutscene button to view (disabled unless has cutscene) 
 - add buttonlabel to cutscene in yarn
 - write down changes you want to make to the beginning of the game structurally
