@@ -1,5 +1,6 @@
 # TODO
 ```
+- have a bool for in memories to replace the function of the current visible button, if in memories it no longer triggers cutscene button but can be accessed from the battle area. Or maybe don't have in memory and just use times cleared > 0
 - add little text to make it clear it will be a cutscene once you trigger the button
 - change button label when cutscene unlocks
 - code to read the action label
