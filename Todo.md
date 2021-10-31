@@ -1,6 +1,5 @@
 # TODO
 ```
-- enforce visibility enability for equipment tab and memory tab
 - hide nap and advance button if never completed first cutscene
 - hide area and progress if never completed first cutscene
 - hide stat ui for hero if never cutscene

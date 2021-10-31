@@ -1,5 +1,6 @@
 # TODO
 ```
+- enforce visibility enability for equipment tab and memory tab
 - create view method to hide tab buttons
 - have a visibility enability thing for equipment tab and memory tab
 - Keep visible button as a way to decide when to show on battle area (also take into account inmemory)
