@@ -1,5 +1,6 @@
 # TODO
 ```
+- enforce times cleared
 - make cutscene start button start the cutscene that has not been cleared yet and is visible
 - add cutscene button to view (disabled unless has cutscene) 
 - add buttonlabel to cutscene in yarn
