@@ -1,6 +1,10 @@
 # TODO
 ```
-- Keep visible button as a way to decide when to show on battle area (also take into account inmemory)
+- enforce visibility enability for equipment tab and memory tab
+- hide nap and advance button if never completed first cutscene
+- hide area and progress if never completed first cutscene
+- hide stat ui for hero if never cutscene
+- hide battle stat ui for hero if never cutscene
 - Start with wake up button, which triggers the story.
 - Then you unlock advance area. 
 - Equip tab only unlocks after you get your first equipment
