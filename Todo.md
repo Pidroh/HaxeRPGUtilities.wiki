@@ -1,6 +1,5 @@
 # TODO
 ```
-- Memory tab only unlocks after you complete one cutscene
 - Memory tab has explanation text saying it is for rewatching cutscenes
 - create data features that allow for "new" "watched" labels, if necessary
 - resume watching
