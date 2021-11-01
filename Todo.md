@@ -1,8 +1,5 @@
 # TODO
 ```
-- hide container that has area and progress if never cutscene
-- hide container stat ui for hero if never cutscene
-- hide battle stat ui for hero if never cutscene
 - Equip tab only unlocks after you get your first equipment
 - Memory tab has explanation text saying it is for rewatching cutscenes
 - Memory tab only unlocks after you complete two cutscenes

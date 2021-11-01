@@ -1,5 +1,8 @@
 # TODO
 ```
+- hide battle stat ui for hero if never cutscene
+- hide container stat ui for hero if never cutscene
+- hide container that has area and progress if never cutscene
 - expose container all 3 containers
 - hide nap and advance button if never completed first cutscene
 - enforce visibility enability for equipment tab and memory tab
