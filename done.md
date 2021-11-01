@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix problems with adding tabs eternally by having a bool to keep track of visibility instead of using parent check shit
 - Equip tab only unlocks after you get your first equipment
 - hide battle stat ui for hero if never cutscene
 - hide container stat ui for hero if never cutscene
