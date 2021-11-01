@@ -1,5 +1,6 @@
 # TODO
 ```
+- Equip tab only unlocks after you get your first equipment
 - hide battle stat ui for hero if never cutscene
 - hide container stat ui for hero if never cutscene
 - hide container that has area and progress if never cutscene

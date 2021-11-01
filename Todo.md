@@ -1,6 +1,5 @@
 # TODO
 ```
-- Equip tab only unlocks after you get your first equipment
 - Memory tab has explanation text saying it is for rewatching cutscenes
 - Memory tab only unlocks after you complete two cutscenes
 - create data features that allow for "new" "watched" labels, if necessary
