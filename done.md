@@ -1,5 +1,6 @@
 # TODO
 ```
+- expose container all 3 containers
 - hide nap and advance button if never completed first cutscene
 - enforce visibility enability for equipment tab and memory tab
 - create view method to hide tab buttons
