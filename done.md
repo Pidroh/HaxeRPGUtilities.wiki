@@ -1,5 +1,6 @@
 # TODO
 ```
+- hide nap and advance button if never completed first cutscene
 - enforce visibility enability for equipment tab and memory tab
 - create view method to hide tab buttons
 - have a visibility enability thing for equipment tab and memory tab

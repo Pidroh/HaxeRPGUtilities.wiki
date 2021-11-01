@@ -1,24 +1,23 @@
 # TODO
 ```
-- hide nap and advance button if never completed first cutscene
-- hide area and progress if never completed first cutscene
-- hide stat ui for hero if never cutscene
+- expose container all 3 containers
+- hide container that has area and progress if never cutscene
+- hide container stat ui for hero if never cutscene
 - hide battle stat ui for hero if never cutscene
-- Start with wake up button, which triggers the story.
-- Then you unlock advance area. 
 - Equip tab only unlocks after you get your first equipment
 - Memory tab has explanation text saying it is for rewatching cutscenes
 - Memory tab only unlocks after you complete two cutscenes
-- create data features that allow for "new" "watched" labels
+- create data features that allow for "new" "watched" labels, if necessary
 - resume watching
 - new cutscene label
 - watched label
 - change story tab to memories
-- prepare 
+- prepare data to allow for skip scene and watch later if necessary
 - create polish tasks for story (resume watching, watched label, etc)
 - "Skip scene" button
 - "Watch later" button
 - closing the window becomes 'watch later' effect
+- persist story progress
 ## 0.06C
 
 - Clear story-themed goal bound into the gameplay
