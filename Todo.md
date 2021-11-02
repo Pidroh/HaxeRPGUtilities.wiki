@@ -1,9 +1,6 @@
 # TODO
 ```
-- resume cutscene button in story widget
-- disable resume cutscene button if not marked
 - resume watching (only available for non-skipped)
-- new cutscene label if only cleared once and marked for watch again
 - change story tab to memories
 - prepare data to allow for skip scene and watch later if necessary
 - create polish tasks for story (resume watching, watched label, etc)

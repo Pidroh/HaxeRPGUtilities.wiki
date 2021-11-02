@@ -1,5 +1,10 @@
 # TODO
 ```
+- show previous messages when doing resume
+- fix bugs with resume watching...
+- disable resume cutscene button if not marked
+- new cutscene label if only cleared once and marked for watch again
+- resume cutscene button in story widget
 - new cutscene label in story widget
 - "Watch later" button
 - "Skip scene" button
