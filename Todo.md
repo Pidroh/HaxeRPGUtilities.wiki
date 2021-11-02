@@ -1,10 +1,5 @@
 # TODO
 ```
-- resume watching (only available for non-skipped)
-- change story tab to memories
-- prepare data to allow for skip scene and watch later if necessary
-- create polish tasks for story (resume watching, watched label, etc)
-- closing the window becomes 'watch later' effect
 - persist story progress
 - support for multi-message advance
 ## 0.06C
