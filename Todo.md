@@ -1,7 +1,5 @@
 # TODO
 ```
-- persist story progress
-- support for multi-message advance
 ## 0.06C
 
 - Clear story-themed goal bound into the gameplay

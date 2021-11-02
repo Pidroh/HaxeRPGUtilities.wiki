@@ -1,5 +1,6 @@
 # TODO
 ```
+- persist story progress
 - closing the window becomes 'watch later' effect
 - create polish tasks for story (resume watching, watched label, etc)
 - prepare data to allow for skip scene and watch later if necessary
