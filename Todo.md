@@ -1,17 +1,15 @@
 # TODO
 ```
-- Memory tab has explanation text saying it is for rewatching cutscenes
-- create data features that allow for "new" "watched" labels, if necessary
-- resume watching
-- new cutscene label
-- watched label
+- resume cutscene button in story widget
+- disable resume cutscene button if not marked
+- resume watching (only available for non-skipped)
+- new cutscene label if only cleared once and marked for watch again
 - change story tab to memories
 - prepare data to allow for skip scene and watch later if necessary
 - create polish tasks for story (resume watching, watched label, etc)
-- "Skip scene" button
-- "Watch later" button
 - closing the window becomes 'watch later' effect
 - persist story progress
+- support for multi-message advance
 ## 0.06C
 
 - Clear story-themed goal bound into the gameplay

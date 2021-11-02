@@ -1,5 +1,10 @@
 # TODO
 ```
+- new cutscene label in story widget
+- "Watch later" button
+- "Skip scene" button
+- prioritize early cutscene on story trigger button
+- Memory tab has explanation text saying it is for rewatching cutscenes
 - Memory tab only unlocks after you complete one cutscene
 - fix problems with adding tabs eternally by having a bool to keep track of visibility instead of using parent check shit
 - Equip tab only unlocks after you get your first equipment
