@@ -1,6 +1,9 @@
 # TODO
 ```
-
+- write code to load old world versions by making use of legacy old area max area
+- adapt to code to stop using legacy data and use new data
+- fix bugs when summoning using sheet
+- change current area and max area when changing regions to latest saved
 - method to feed how many regions and their texts
 - create one sheet and test it
 - Expand battle area system to have area selector menu to the left (click to select)

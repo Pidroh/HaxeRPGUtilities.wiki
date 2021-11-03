@@ -1,5 +1,8 @@
 # TODO
 ```
+- update world version
+- put legacy comments on old area and max area 
+- change data to have multiple area and max area
 - have region action for callback when changing region
 - create drop down for region
 - if area does not have generation sheet, do default generation
