@@ -1,5 +1,6 @@
 # TODO
 ```
+- write code to load old world versions by making use of legacy old area max area
 - update world version
 - put legacy comments on old area and max area 
 - change data to have multiple area and max area
