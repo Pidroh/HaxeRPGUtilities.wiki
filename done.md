@@ -1,5 +1,8 @@
 # TODO
 ```
+- investigate how to do images in haxe ui
+
+## 0.06C
 - persist story progress
 - closing the window becomes 'watch later' effect
 - create polish tasks for story (resume watching, watched label, etc)

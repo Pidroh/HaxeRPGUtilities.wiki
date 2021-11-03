@@ -1,11 +1,9 @@
 # TODO
 ```
-## 0.06C
+decide how to choose between different images
+method to hide all message views
+call method to hide all when main text was reset before
 
-- Clear story-themed goal bound into the gameplay
-  - # Explore town outbounds (get to area 5)
-  - usually ties into the story (?)
-  - When you complete a goal you can click on a button to collect a prize
 ## 0.06D
 
 
@@ -16,6 +14,7 @@ get other tasks from wiki
 	
 
 DISCUSSION:
+Removed goals thing because low priority
 Water effects like this game
 https://www.gematsu.com/2021/10/open-world-action-rpg-honor-of-kings-world-announced
 0.07: story scene for choosing between two pieces of equipment. which will explain the difference between them

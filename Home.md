@@ -81,8 +81,7 @@ ___________________________________________________________
 - Sequential game introduction of features for kinder gameplay lol
 # 0.06C
 
-- Clear story-themed goal bound into the gameplay
-  - # Explore town outbounds (get to area 5)
+Face graphics for conversations
 # 0.06D
 
 - Create typedef for enemy generation sheet
