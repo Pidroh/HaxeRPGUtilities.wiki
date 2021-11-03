@@ -1,6 +1,5 @@
 # TODO
 ```
-decide how to choose between different images
 method to hide all message views
 call method to hide all when main text was reset before
 

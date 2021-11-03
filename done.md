@@ -1,5 +1,6 @@
 # TODO
 ```
+decide how to choose between different images, scroll to end
 - investigate how to do images in haxe ui
 
 ## 0.06C
