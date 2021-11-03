@@ -1,5 +1,12 @@
 # TODO
 ```
+- create drop down for region
+- if area does not have generation sheet, do default generation
+- implement special level stat
+- implement special add stat
+- implement multiplier
+- if above region 0, generate 10 to 10 levels of that enemy
+- area region data
 ## 0.06D
 call method to hide all when main text was reset before
 decide how to choose between different images, scroll to end
