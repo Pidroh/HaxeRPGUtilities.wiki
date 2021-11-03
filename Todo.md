@@ -1,12 +1,13 @@
 # TODO
 ```
-
-## 0.06D
-
-
-
-get other tasks from wiki
-## 0.07
+- Expand battle area system to have area selector menu to the left (click to select)
+- have array for enemy generation
+- Create typedef for enemy generation sheet
+- Create method to feed enemy generation sheets
+- if area does not have generation sheet, do default generation
+- if has sheet, generate 10 to 10 levels of that enemy
+- create one sheet and test it
+## 0.07A
 
 	
 

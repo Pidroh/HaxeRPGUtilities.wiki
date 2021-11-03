@@ -82,17 +82,36 @@ ___________________________________________________________
 # 0.06C
 
 Face graphics for conversations
-# 0.06D
+# 0.06D - 21/11/03
 
+
+- Expand battle area system to have area selector menu to the left (click to select)
+- have array for enemy generation
 - Create typedef for enemy generation sheet
 - Create method to feed enemy generation sheets
+- if area does not have generation sheet, do default generation
+- if has sheet, generate 10 to 10 levels of that enemy
+- create one sheet and test it
+## 0.07A
+
+- replan these guys names
 - Goblin
 - Wolf (fast and weak)
 - Tonberry (slow, no defense, but strong)
 - Turtle (Slow, defense, a bit strong)
 - Cactuar (average but has piercing attack)
-- Generate enemy based on battlearea in a periodic way (could possibly be a different mode from the previous one...?!)
-## 0.07
+- Generate enemy based on battlearea in a periodic way, different mode
+## 0.07B
+
+- Make equip tab full window or larger
+- make left padding across tabs consistent
+- incorporate some of Chris changes
+## 0.07C
+
+Rarity system
+item types like dagger, sword, great sword
+Item suffixes and prefix
+## 0.08
 
 ## 0.0X IDEA
 Enemies drop swords they have which are random?!
@@ -111,13 +130,15 @@ After accumulating enough XP, level up and gain a fixed bonus to every stat.
 ### Equipment System
 Enemies drop equipment. Can equip stuff. Starts with only swords and armors.
 #### Raw bonuses to stat
-+2 attack
++2 attack, -5 speed
 #### Percent-based bonuses to stat
 +3% to attack
 #### Percent-based bonuses to battle formulas
 +3% to damage dealt, +5% damage received
 #### Change damage formula 
 Ignore defense, add speed to attack, add magic to attack, add magic to defense, add defense to magic defense
+#### Critical Hit Mechanic
++3% to critical chance, +3% to critical damage, +3 to critical damage, +speed to critical 
 
 ### Battle system
 There are areas. Areas have different enemy types (enemies usually get at least a little bit stronger but they are also of different types, like high defense low hp, high attack and high speed but low HP and defense. Some areas give more money, others more XP. Areas are procedurally generated.
