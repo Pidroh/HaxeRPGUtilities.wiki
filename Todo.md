@@ -1,7 +1,7 @@
 # TODO
 ```
-- have region action for callback when changing region
-- method to feed how many regions
+
+- method to feed how many regions and their texts
 - create one sheet and test it
 - Expand battle area system to have area selector menu to the left (click to select)
 ## 0.07A

@@ -1,5 +1,6 @@
 # TODO
 ```
+- have region action for callback when changing region
 - create drop down for region
 - if area does not have generation sheet, do default generation
 - implement special level stat
