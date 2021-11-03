@@ -1,5 +1,6 @@
 # TODO
 ```
+call method to hide all when main text was reset before
 decide how to choose between different images, scroll to end
 - investigate how to do images in haxe ui
 

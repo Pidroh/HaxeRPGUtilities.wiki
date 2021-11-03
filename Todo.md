@@ -1,7 +1,5 @@
 # TODO
 ```
-method to hide all message views
-call method to hide all when main text was reset before
 
 ## 0.06D
 
