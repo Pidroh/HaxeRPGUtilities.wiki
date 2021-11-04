@@ -1,11 +1,8 @@
 # TODO
 ```
-- has to change the way you save information
-- stable enemy sheets, enemy regions, story reset (commit)
-- change current area and max area when changing regions to latest saved
-- method to feed how many regions and their texts
-- create one sheet and test it
-- Expand battle area system to have area selector menu to the left (click to select)
+- feed model with region requirements
+- method to feed how many regions and their texts, along side the enemy name
+- write tasks on how to rebalance bosses and equip drops to some degree
 ## 0.07A
 
 	

@@ -1,5 +1,6 @@
 # TODO
 ```
+- recalculate enemy killed necessary when changing regions
 - reset also reset story
 - enemies killed number divided by region too
 - fix bugs when summoning using sheet
