@@ -1,6 +1,5 @@
 # TODO
 ```
-- fix weird bug of enemy having wrong HP on respawn
 - write tasks on how to rebalance bosses and equip drops to some degree
 ## 0.07A
 

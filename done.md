@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix weird bug of enemy having wrong HP on respawn
 - if region above 1, increase area clear XP bonus
 - fix reset make it stable
 - fix cutscene name bad
