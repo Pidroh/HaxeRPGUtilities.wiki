@@ -1,8 +1,5 @@
 # TODO
 ```
-- make drop be based on level, not attack power
-- if region above 1, increase drop quality a little bit
-- if region above 1, increase area clear XP bonus
 - fix weird bug of enemy having wrong HP on respawn
 - write tasks on how to rebalance bosses and equip drops to some degree
 ## 0.07A

@@ -1,5 +1,6 @@
 # TODO
 ```
+- if region above 1, increase area clear XP bonus
 - fix reset make it stable
 - fix cutscene name bad
 - recalculate enemy killed necessary when changing regions
