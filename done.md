@@ -1,5 +1,10 @@
 # TODO
 ```
+- reset also reset story
+- enemies killed number divided by region too
+- fix bugs when summoning using sheet
+- initialize region progress data
+- make legacy data into a mirror of the data
 - write code to load old world versions by making use of legacy old area max area
 - update world version
 - put legacy comments on old area and max area 

@@ -1,7 +1,7 @@
 # TODO
 ```
-- adapt to code to stop using legacy data and use new data
-- fix bugs when summoning using sheet
+- has to change the way you save information
+- stable enemy sheets, enemy regions, story reset (commit)
 - change current area and max area when changing regions to latest saved
 - method to feed how many regions and their texts
 - create one sheet and test it
