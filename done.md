@@ -1,5 +1,10 @@
 # TODO
 ```
+- c: prize events and stronger bosses, better sleep
+- buff up wolf speed on level up
+- buff up toberry attack further
+- buff up tonberry speed on level up
+- buff up sleep
 - buff up bosses to have arithmetic progression style levels
 - event for attribute prize
 - enforce attribute prize if has it, in recalculate stats

@@ -1,7 +1,5 @@
 # TODO
 ```
-- test out attribute prize event
-- c: prize events and stronger bosses
 - design the prestige system (increase MAX level, increase XP rate, keep staht bonuses from the boss regions, need to be at five levels below max level to trigger a prestige, lose all equipment except for amulet, get a new amulet)
 - brainstorm prizes to give for defeating boss area for the first time
  - crafting materials
