@@ -1,6 +1,5 @@
 # TODO
 ```
-- level up button disappearing not so good
 - typedef for attribute prizes for clearing boss areas, also bool for no XP
 - enforce attribute prize if has it
 - event for attribute prize

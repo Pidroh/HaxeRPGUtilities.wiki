@@ -1,5 +1,6 @@
 # TODO
 ```
+- level up button disappearing not so good
 - retreat is not a good term (because it causes confusion, 'go to area')
 - fix errors on test
 - event for region unlock
