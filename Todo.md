@@ -1,7 +1,6 @@
 # TODO
 ```
-- typedef for attribute prizes for clearing boss areas, also bool for no XP
-- enforce attribute prize if has it
+- enforce attribute prize if has it, in recalculate stats
 - event for attribute prize
 - design the prestige system (increase MAX level, increase XP rate, keep stat bonuses from the boss regions, need to be at five levels below max level to trigger a prestige, lose all equipment except for amulet, get a new amulet)
 - brainstorm prizes to give for defeating boss area for the first time

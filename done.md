@@ -1,5 +1,7 @@
 # TODO
 ```
+- feed attribute prize
+- typedef for attribute prizes for clearing boss areas, also bool for no XP
 - level up button disappearing not so good
 - retreat is not a good term (because it causes confusion, 'go to area')
 - fix errors on test
