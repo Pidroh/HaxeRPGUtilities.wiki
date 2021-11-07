@@ -1,5 +1,7 @@
 # TODO
 ```
+- retreat is not a good term (because it causes confusion, 'go to area')
+- fix errors on test
 - event for region unlock
 - fix weird bug of enemy having wrong HP on respawn
 - if region above 1, increase area clear XP bonus

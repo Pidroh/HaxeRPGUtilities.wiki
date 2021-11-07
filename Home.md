@@ -92,15 +92,12 @@ Face graphics for conversations
 - if area does not have generation sheet, do default generation
 - if has sheet, generate 10 to 10 levels of that enemy
 - create one sheet and test it
+- add all sheets
+- add balanceable reward to area completition
 ## 0.07A
 
-- replan these guys names
-- Goblin
-- Wolf (fast and weak)
-- Tonberry (slow, no defense, but strong)
-- Turtle (Slow, defense, a bit strong)
-- Cactuar (average but has piercing attack)
-- Generate enemy based on battlearea in a periodic way, different mode
+- design the prestige system (increase MAX level, increase XP rate, keep stat bonuses from the boss regions, need to be at five levels below max level to trigger a prestige, lose all equipment except for amulet, get a new amulet)
+Add prestige mechanics
 ## 0.07B
 
 - Make equip tab full window or larger

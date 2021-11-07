@@ -1,28 +1,38 @@
 # TODO
 ```
-- write tasks on how to rebalance bosses and equip drops to some degree
+- level up button disappearing not so good
+- typedef for attribute prizes for clearing boss areas, also bool for no XP
+- enforce attribute prize if has it
+- event for attribute prize
+- design the prestige system (increase MAX level, increase XP rate, keep stat bonuses from the boss regions, need to be at five levels below max level to trigger a prestige, lose all equipment except for amulet, get a new amulet)
+- brainstorm prizes to give for defeating boss area for the first time
+ - crafting materials
+ - money
+ - Nice equipment
+ - Permanent attribute bonus
+ - a level up
+ - XP
+
+- give permanent stat bonus for defeating bosses?
+- new issue for 0.07A release
+- test and release
+- change analytics to dev version after release
 ## 0.07A
 
 
-DISCUSSION:
-Removed goals thing because low priority
-Water effects like this game
-https://www.gematsu.com/2021/10/open-world-action-rpg-honor-of-kings-world-announced
-0.07: story scene for choosing between two pieces of equipment. which will explain the difference between them
-Change item generation to be based on enemy level instead of attack
-Generate enemy based on battlearea in a periodic way
-- add some kinda of player state on player battle view to show player is recovering (or healthy?)
-- retreat is not a good term (because it )
-- level up button disappearing not so good
-- log hard to follow
+
+```
+
+# DISCUSSION:
+
+## AUTO
+Error message when building, same way as testing
+
+# CHRIS FEEDBACK
+- log hard to follow (fade in new stuff?)
 - equipment tab know how many new items
 - have the equipment tab go all the way to the bottom
 - find a way to reduce clutter 
 - add some small spell - skill system to the game that could be used in Brave Ball but then have to decide what you want to do to some degree
-- stats in the actual game
-- overlay on mdef for 
-- "Leave house" => sounds like the player is in the house, and leaving would be an action
-- show which stats go up when you level up
-STORY SPECIFICATION:
-Interacting with a cutscene WILL ALWAYS "advance the story" or the world. If you skip the cutscene or if you watch later, if you complete the cutscene normally, everything will advance the story. However, if you skip, then there will be no notification in memory. If you watch later, there will be a notification to watch later.
-```
+- stats like what will be in brave ball
+------------
