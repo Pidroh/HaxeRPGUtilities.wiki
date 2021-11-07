@@ -1,5 +1,6 @@
 # TODO
 ```
+- enforce attribute prize if has it, in recalculate stats
 - feed attribute prize
 - typedef for attribute prizes for clearing boss areas, also bool for no XP
 - level up button disappearing not so good
