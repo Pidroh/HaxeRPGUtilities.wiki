@@ -1,5 +1,6 @@
 # TODO
 ```
+- buff up bosses to have arithmetic progression style levels
 - event for attribute prize
 - enforce attribute prize if has it, in recalculate stats
 - feed attribute prize
