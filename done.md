@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix max area bonus stat calculation
 - c: prize events and stronger bosses, better sleep
 - buff up wolf speed on level up
 - buff up toberry attack further

@@ -1,5 +1,9 @@
 # TODO
 ```
+- new issue for 0.07A release
+- test and release
+- change analytics to dev version after release
+- rewrite a bit the Home.md
 - design the prestige system (increase MAX level, increase XP rate, keep staht bonuses from the boss regions, need to be at five levels below max level to trigger a prestige, lose all equipment except for amulet, get a new amulet)
 - brainstorm prizes to give for defeating boss area for the first time
  - crafting materials
@@ -9,10 +13,6 @@
  - a level up
  - XP
 
-- give permanent stat bonus for defeating bosses?
-- new issue for 0.07A release
-- test and release
-- change analytics to dev version after release
 ## 0.07A
 
 
