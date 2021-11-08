@@ -1,5 +1,8 @@
 # TODO
 ```
+- change analytics to dev version after release
+- test and release
+- new issue for 0.07A release
 - fix max area bonus stat calculation
 - c: prize events and stronger bosses, better sleep
 - buff up wolf speed on level up

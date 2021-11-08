@@ -94,7 +94,8 @@ Face graphics for conversations
 - create one sheet and test it
 - add all sheets
 - add balanceable reward to area completition
-## 0.07A
+- Permanent stat upgrades to new areas
+## 0.07A - 2021/11/08
 
 - design the prestige system (increase MAX level, increase XP rate, keep stat bonuses from the boss regions, need to be at five levels below max level to trigger a prestige, lose all equipment except for amulet, get a new amulet)
 Add prestige mechanics
