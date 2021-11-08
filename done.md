@@ -1,5 +1,14 @@
 # TODO
 ```
+- add action for prestige
+- change the way you calculate region bonuses to use max area record
+- update max area record of region
+- enforce max level but only stop awarding of XP, do not actually reset the level
+- add region max area record to wdata
+- add XP multiplier on award XP method based on prestige times
+- add prestige times to wdata
+- Add max level to wdata
+- rewrite a bit the Home.md
 - change analytics to dev version after release
 - test and release
 - new issue for 0.07A release

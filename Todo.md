@@ -1,6 +1,14 @@
 # TODO
 ```
-- rewrite a bit the Home.md
+- get image for prestige master dude
+- add prestige intro story (maybe two scenes?)
+- make prestige action have level requirement > (level max - 5)
+- make sure you can set globals through story scripts, add that if not
+- make prestige action also have story cleared requirement, using globals? Set the global in the beginning of the prestige unlock scene
+- make sure prestige button shows up
+
+
+- research a bit on prestige mechanics
 - design the prestige system (increase MAX level, increase XP rate, keep staht bonuses from the boss regions, need to be at five levels below max level to trigger a prestige, lose all equipment except for amulet, get a new amulet)
 - brainstorm prizes to give for defeating boss area for the first time
  - crafting materials
@@ -10,16 +18,28 @@
  - a level up
  - XP
 
-## 0.07A
+## 0.07B
 
 
 
 ```
 
+# CURRENT PRESTIGE SYSTEM
+- Has max hero level
+- Prestiging is allowed when hero is five levels below max level
+- Prestige adds an amulet to the hero
+- Prestige removes all items except for equipped items
+- Prestige halfs the strength of equipped items
+- Prestige does not lose permanent stat upgrades 
+
+# PRESTIGE SYSTEM SHOP
+
 # DISCUSSION:
 
+Add game analytics event to know if players are changing location (unlock location is attempt, change location is complete)
+
 ## AUTO
-Error message when building, same way as testing
+Error message safe handling when building, same way as testing
 
 # CHRIS FEEDBACK
 - log hard to follow (fade in new stuff?)
