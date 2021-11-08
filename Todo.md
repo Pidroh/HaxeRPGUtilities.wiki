@@ -1,7 +1,6 @@
 # TODO
 ```
-- get image for prestige master dude
-- add prestige intro story (maybe two scenes?)
+- bind prestige man to his image
 - make prestige action have level requirement > (level max - 5)
 - make sure you can set globals through story scripts, add that if not
 - make prestige action also have story cleared requirement, using globals? Set the global in the beginning of the prestige unlock scene

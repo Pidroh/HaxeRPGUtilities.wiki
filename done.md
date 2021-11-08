@@ -1,5 +1,7 @@
 # TODO
 ```
+- add prestige intro story
+- get image for prestige master dude
 - add action for prestige
 - change the way you calculate region bonuses to use max area record
 - update max area record of region

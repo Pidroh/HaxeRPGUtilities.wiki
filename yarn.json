@@ -1,0 +1,32 @@
+[
+	{
+		"title": "This kid...",
+		"tags": "",
+		"body": "<<HBUTTONLABELWake up>>\nMom: Where are you going?\nYou: Kill some monsters, mom\nMom: This kid...",
+		"position": {
+			"x": -900,
+			"y": -244
+		},
+		"colorID": 0
+	},
+	{
+		"title": "Time for dinner",
+		"tags": "",
+		"body": "<HCONDITION return global[\"maxarea\"] > 2; H>\nYou: I'm back\nMom: Good, it's time for dinner.\nYou: Hey mom...\nMom: What is wrong, dear?\nYou: I'm leaving town\nMom: Hahahahaa, oh You...\nMom: And I'm Mboi, God of Waterways!\nYou: ...\nMom: C'mon, eat up.",
+		"position": {
+			"x": -692,
+			"y": -246
+		},
+		"colorID": 0
+	},
+	{
+		"title": "Cid's scroll",
+		"tags": "",
+		"body": "<HCONDITION return global[\"maxarea\"] > 8; H>\nYou: I feel like it becomes harder and harder to become stronger...\nA red-haired man approaches you.\nMan: Hey kid.\nYou: Who are you?\nMan: Name's Cid. \nYou: I feel like I've seen that name before...\nCid: You wanna become stronger? Heh.\nCid: Sometimes you gotta lose it all to reach a new height.\nCid: Anyways, take this. It teaches you how to Soul Crush.\nHe hands you an old scroll.\nYou: I shouldn't really take things from strangers...\nYou: But oh well. I'll take a shot. Hope it doesn't get me killed.\nCid: You may not be able to do it now, but you should be able to do it someday. Good luck, kid.",
+		"position": {
+			"x": -426,
+			"y": -243
+		},
+		"colorID": 0
+	}
+]
