@@ -1,20 +1,8 @@
 # TODO
 ```
-- make sure prestige button shows up
 - hover on prestige action show requirements
-- when loading old saves, make sure max level is being updated if old save
-
-
-- research a bit on prestige mechanics
-- design the prestige system (increase MAX level, increase XP rate, keep staht bonuses from the boss regions, need to be at five levels below max level to trigger a prestige, lose all equipment except for amulet, get a new amulet)
-- brainstorm prizes to give for defeating boss area for the first time
- - crafting materials
- - money
- - Nice equipment
- - Permanent attribute bonus
- - a level up
- - XP
-
+- fix story window size stuff on Cid scene
+- take a look at play report to fix some stuff there (log and maybe something else)
 ## 0.07B
 
 

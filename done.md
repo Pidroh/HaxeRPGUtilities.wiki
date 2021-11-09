@@ -1,5 +1,9 @@
 # TODO
 ```
+- fix cid cutscene name bug
+- make sure prestige button shows up
+- when loading old saves, make sure max level is being updated if old save
+- when loading old saves, make sure max level is being updated if old save
 - make prestige action also have story cleared requirement
 - do processing on scripts and add them to processed message runtime data
 - make prestige action have level requirement > (level max - 10)
