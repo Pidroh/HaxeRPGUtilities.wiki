@@ -1,5 +1,7 @@
 # TODO
 ```
+- fix story window size stuff on Cid scene
+- reset region on prestige
 - investigate no bonuses coming up on permanent stat thing
 - remove max level of wdata and dynamically calculate it
 - recalculate stats

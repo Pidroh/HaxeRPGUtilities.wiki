@@ -1,9 +1,9 @@
 # TODO
 ```
-- hover on prestige action show requirements
-- fix story window size stuff on Cid scene
 - take a look at play report to fix some stuff there (log and maybe something else)
 - create test of closed region verification, unlock region verification, prestige, close veritifaction, unlock region verification (all in one test)
+- hover on prestige action show requirements
+
 ## 0.07B
 
 
