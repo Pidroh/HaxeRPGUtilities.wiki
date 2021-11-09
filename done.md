@@ -1,5 +1,11 @@
 # TODO
 ```
+- investigate no bonuses coming up on permanent stat thing
+- remove max level of wdata and dynamically calculate it
+- recalculate stats
+- recalculate XP
+- reset area and max area
+- reset all region progress
 - fix cid cutscene name bug
 - make sure prestige button shows up
 - when loading old saves, make sure max level is being updated if old save
