@@ -1,9 +1,11 @@
 # TODO
 ```
-- test: closed region verification, unlock region verification, prestige, close veritifaction, unlock region verification (all in one test)
 - test: unlock stat bonus, prestige, check if stat is still bonused, unlock stat bonus again, check if stat is still bonused, get one higher bonus, check if stat is still bonused)
 
-
+- test 0.07B
+- issue for 0.07B
+- release
+- revert version in analytics back to dev
 ## 0.07B
 
 
@@ -21,7 +23,7 @@
 # PRESTIGE SYSTEM SHOP
 
 # DISCUSSION:
-
+fater you reach level 10 or so, unlock a development tab that has instructions on how to suggest new features and help development
 Add game analytics event to know if players are changing location (unlock location is attempt, change location is complete)
 the damage log is so useless (separate logs)
 

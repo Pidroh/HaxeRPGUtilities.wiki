@@ -1,5 +1,6 @@
 # TODO
 ```
+- test: closed region verification, unlock region verification, prestige, close veritifaction, unlock region verification (all in one test)
 - change the way region bonuses are granted to use records from ALL runs, including current
 - record the max record each time you prestige
 - make Main send region back to view so it doesn't show wrong region on drop down on prestige
