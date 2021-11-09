@@ -1,5 +1,6 @@
 # TODO
 ```
+- change the way region bonuses are granted to use records from ALL runs, including current
 - record the max record each time you prestige
 - make Main send region back to view so it doesn't show wrong region on drop down on prestige
 - change check on max region record in update to check ALL regions and update stats accordingly
