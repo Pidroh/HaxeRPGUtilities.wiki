@@ -1,8 +1,10 @@
 # TODO
 ```
-- take a look at play report to fix some stuff there (log and maybe something else)
+- make Main send region back to view so it doesn't show wrong region on drop down on prestige
+- record the max record each time you prestige
+- change the way region bonuses are granted to use records from ALL runs, including current
 - create test of closed region verification, unlock region verification, prestige, close veritifaction, unlock region verification (all in one test)
-- hover on prestige action show requirements
+
 
 ## 0.07B
 
@@ -23,6 +25,8 @@
 # DISCUSSION:
 
 Add game analytics event to know if players are changing location (unlock location is attempt, change location is complete)
+the damage log is so useless (separate logs)
+
 
 ## AUTO
 Error message safe handling when building, same way as testing

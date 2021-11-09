@@ -1,5 +1,7 @@
 # TODO
 ```
+- change check on max region record in update to check ALL regions and update stats accordingly
+- if Soul Crush is unabled, change soul crush to "Level ?? to unlock"
 - fix story window size stuff on Cid scene
 - reset region on prestige
 - investigate no bonuses coming up on permanent stat thing
