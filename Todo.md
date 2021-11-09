@@ -1,10 +1,10 @@
 # TODO
 ```
-- bind prestige man to his image
-- make prestige action have level requirement > (level max - 5)
-- make sure you can set globals through story scripts, add that if not
-- make prestige action also have story cleared requirement, using globals? Set the global in the beginning of the prestige unlock scene
+- make sure you can run haxe scripts through story cutscenes
+- add one more integration story to the variable that is permanent and save in wdata (similar to global but permanent)
+- make prestige action also have story cleared requirement, using permanent new integration data? Set the data in the beginning of the prestige unlock scene
 - make sure prestige button shows up
+- hover on prestige action show requirements
 
 
 - research a bit on prestige mechanics

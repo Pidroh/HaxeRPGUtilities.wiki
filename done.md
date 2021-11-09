@@ -1,5 +1,7 @@
 # TODO
 ```
+- make prestige action have level requirement > (level max - 10)
+- bind prestige man to his image
 - add prestige intro story
 - get image for prestige master dude
 - add action for prestige
