@@ -1,6 +1,5 @@
 # TODO
 ```
-- record the max record each time you prestige
 - change the way region bonuses are granted to use records from ALL runs, including current
 - create test of closed region verification, unlock region verification, prestige, close veritifaction, unlock region verification (all in one test)
 
