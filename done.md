@@ -1,5 +1,6 @@
 # TODO
 ```
+- test: unlock stat bonus, prestige, check if stat is still bonused, unlock stat bonus again, check if stat is still bonused, get one higher bonus, check if stat is still bonused)
 - test: closed region verification, unlock region verification, prestige, close veritifaction, unlock region verification (all in one test)
 - change the way region bonuses are granted to use records from ALL runs, including current
 - record the max record each time you prestige

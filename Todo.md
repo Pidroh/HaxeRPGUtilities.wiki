@@ -1,6 +1,5 @@
 # TODO
 ```
-- test: unlock stat bonus, prestige, check if stat is still bonused, unlock stat bonus again, check if stat is still bonused, get one higher bonus, check if stat is still bonused)
 
 - test 0.07B
 - issue for 0.07B
