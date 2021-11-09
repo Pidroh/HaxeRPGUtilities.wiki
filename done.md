@@ -1,5 +1,6 @@
 # TODO
 ```
+- make Main send region back to view so it doesn't show wrong region on drop down on prestige
 - change check on max region record in update to check ALL regions and update stats accordingly
 - if Soul Crush is unabled, change soul crush to "Level ?? to unlock"
 - fix story window size stuff on Cid scene
