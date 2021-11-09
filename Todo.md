@@ -1,8 +1,5 @@
 # TODO
 ```
-- make sure you can run haxe scripts through story cutscenes
-- add one more integration story to the variable that is permanent and save in wdata (similar to global but permanent)
-- make prestige action also have story cleared requirement, using permanent new integration data? Set the data in the beginning of the prestige unlock scene
 - make sure prestige button shows up
 - hover on prestige action show requirements
 - when loading old saves, make sure max level is being updated if old save
