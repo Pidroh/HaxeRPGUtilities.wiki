@@ -5,6 +5,7 @@
 - make prestige action also have story cleared requirement, using permanent new integration data? Set the data in the beginning of the prestige unlock scene
 - make sure prestige button shows up
 - hover on prestige action show requirements
+- when loading old saves, make sure max level is being updated if old save
 
 
 - research a bit on prestige mechanics

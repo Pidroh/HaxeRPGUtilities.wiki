@@ -1,5 +1,6 @@
 # TODO
 ```
+- do processing on scripts and add them to processed message runtime data
 - make prestige action have level requirement > (level max - 10)
 - bind prestige man to his image
 - add prestige intro story
