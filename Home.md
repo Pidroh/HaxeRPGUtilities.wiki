@@ -99,7 +99,7 @@ Face graphics for conversations
 
 - design the prestige system (increase MAX level, increase XP rate, keep stat bonuses from the boss regions, need to be at five levels below max level to trigger a prestige, lose all equipment except for amulet, get a new amulet)
 Add prestige mechanics
-## 0.07B
+## 0.07B - 2021/11/10
 
 - Make equip tab full window or larger
 - make left padding across tabs consistent
@@ -107,8 +107,10 @@ Add prestige mechanics
 ## 0.07C
 
 Rarity system
-item types like dagger, sword, great sword
-Item suffixes and prefix
+Figure out all builds and features for brave ball
+update Home.md and readme.md in repository to reflect ALL features you plan to include in the equipment system to support Brave Ball
+POSSIBILITY: Item suffixes and prefix
+POSSIBILITY: item types like dagger, sword, great sword
 ## 0.08
 
 ## 0.0X IDEA

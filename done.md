@@ -1,5 +1,6 @@
 # TODO
 ```
+- Make equip tab full window or larger
 ## 0.07B
 - revert version in analytics back to dev
 - release
