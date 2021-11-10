@@ -1,8 +1,5 @@
 # TODO
 ```
-- test 0.07B
-- issue for 0.07B
-- release
 - revert version in analytics back to dev
 ## 0.07B
 
