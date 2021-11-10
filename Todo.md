@@ -1,7 +1,5 @@
 # TODO
 ```
-- revert version in analytics back to dev
-## 0.07B
 
 
 

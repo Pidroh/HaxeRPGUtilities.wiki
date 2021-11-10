@@ -1,5 +1,7 @@
 # TODO
 ```
+## 0.07B
+- revert version in analytics back to dev
 - release
 - support for prestige button to not be with reset
 - warning on prestige with benefits and non-benefits
