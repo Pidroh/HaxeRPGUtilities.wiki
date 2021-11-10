@@ -1,5 +1,6 @@
 # TODO
 ```
+- support for prestige button to not be with reset
 - warning on prestige with benefits and non-benefits
 - test: unlock stat bonus, prestige, check if stat is still bonused, unlock stat bonus again, check if stat is still bonused, get one higher bonus, check if stat is still bonused)
 - test: closed region verification, unlock region verification, prestige, close veritifaction, unlock region verification (all in one test)
