@@ -1,5 +1,6 @@
 # TODO
 ```
+- equipment tab know if have new items
 - make left padding across tabs consistent
 - Make equip tab full window or larger
 ## 0.07B

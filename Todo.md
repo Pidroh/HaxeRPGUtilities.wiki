@@ -1,12 +1,16 @@
 # TODO
 ```
-- incorporate some of Chris changes if they exist
+- separate tabs for different equipment types
+- color the equipped stuff with a different color
+- separate battle log from other logs? Maybe limited to 10 lines with scrolling
+- log hard to follow (fade in new stuff? really add that in? Lots of games don't have it lol maybe separating the logs will be enough - and more important for now)
 
-- log hard to follow (fade in new stuff?)
-- equipment tab know how many new items
-- find a way to reduce clutter 
-- add some small spell - skill system to the game that could be used in Brave Ball but then have to decide what you want to do to some degree
-- stats like what will be in brave ball
+- BRAVE BALL DECISIONS
+  - HEAL SYSTEM
+  - WHAT SKILLS TO HAVE VERY SPECIFICALLY
+  - WHAT BUILDS TO ALLOW
+  - WHAT EQUIPMENT PASSIVES TO HAVE
+
 
 ## 0.07C
 
@@ -34,6 +38,7 @@
 fater you reach level 10 or so, unlock a development tab that has instructions on how to suggest new features and help development
 Add game analytics event to know if players are changing location (unlock location is attempt, change location is complete)
 the damage log is so useless (separate logs)
+BIG submission (deadline on February 28th)
 
 
 ## AUTO
@@ -42,9 +47,9 @@ Error message safe handling when building, same way as testing
 # CHRIS FEEDBACK (21/October)
 - log hard to follow (fade in new stuff?)
 - equipment tab know how many new items
-- find a way to reduce clutter
+- find a way to reduce clutter (make the UI like final fantasy IX?)
 - add some small spell - skill system to the game that could be used in Brave Ball but then have to decide what you want to do to some degree
-- stats like what will be in brave ball
-
+- stats like what will be in brave ball - what will be in Brave Ball? 
+    (I'm thinking HP, max HP, Attack, Defense, Magic Attack, Magic Defense, Max MP), with Magic affecting only elemental attacks? Maybe I need to decide what SKILLs to have (low scope or high scope!? Low scope is better for now I think, then expand later... There are just too many unknowns I still haven't faced to have a complex system at this point of the game. So have a core set of abilities that are unchanged just sounds better.)
 - *cleared:* have the equipment tab go all the way to the bottom
 ------------
