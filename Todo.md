@@ -1,6 +1,6 @@
 # TODO
 ```
-
+- support for prestige button to not be with reset
 - test 0.07B
 - issue for 0.07B
 - release
