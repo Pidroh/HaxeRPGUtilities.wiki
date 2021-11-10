@@ -1,5 +1,9 @@
 # TODO
 ```
+- cm: separate tabs for different equipment types
+- bind tab bar view to the equipment to show choice
+- add tab bar view for equipment types
+- have an INT for which equipment type to display in main and enforce when showing equipment
 - equipment tab know if have new items
 - make left padding across tabs consistent
 - Make equip tab full window or larger
