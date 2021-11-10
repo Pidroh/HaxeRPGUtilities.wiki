@@ -1,6 +1,5 @@
 # TODO
 ```
-- make left padding across tabs consistent
 - incorporate some of Chris changes if they exist
 
 - log hard to follow (fade in new stuff?)
