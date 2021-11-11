@@ -1,5 +1,9 @@
 # TODO
 ```
+- support for Alert (!) things in tab bars
+- fix tests
+- update seen based on whether the equipment is visible or not to the player
+- change the way to do seen - unseen by adding a 'seen' bool to equipment
 - cm: separate tabs for different equipment types
 - bind tab bar view to the equipment to show choice
 - add tab bar view for equipment types

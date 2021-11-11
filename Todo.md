@@ -1,10 +1,8 @@
 # TODO
 ```
+- cm: have the alert tab thing separated by equipment type by looking at 'seen'
 
-- change the way to do seen - unseen by adding a 'seen' bool to equipment
-- update seen based on whether the equipment is visible or not to the player
-- support for Alert (!) things in tab bars
-- have the alert tab thing separated by equipment type by looking at 'seen'
+- go do marketing
 
 - color the equipped stuff with a different color
 - separate battle log from other logs? Maybe limited to 10 lines with scrolling
@@ -46,10 +44,10 @@ the damage log is so useless (separate logs)
 BIG submission (deadline on February 28th)
 BRAVE: summon through balls?! - use Aekashics pixelated or just aekashics and pixelate them through Unity
 BRAVE: summons are not hard, fit both inazuma fans and JRPG fans
-
-
 ## AUTO
 Error message safe handling when building, same way as testing
+build test command somehow, to build only test because good lord (test is much faster because no haxe ui)
+if p_s was last worklog command, put some warning when showing tasks until you p_w? or just not show tasks
 
 # CHRIS FEEDBACK (21/October)
 - log hard to follow (fade in new stuff?)
