@@ -1,10 +1,5 @@
 # TODO
 ```
-- cm: have the alert tab thing separated by equipment type by looking at 'seen'
-
-- go do marketing
-
-- color the equipped stuff with a different color
 - separate battle log from other logs? Maybe limited to 10 lines with scrolling
 - log hard to follow (fade in new stuff? really add that in? Lots of games don't have it lol maybe separating the logs will be enough - and more important for now)
 

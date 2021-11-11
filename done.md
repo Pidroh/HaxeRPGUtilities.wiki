@@ -1,5 +1,7 @@
 # TODO
 ```
+- color the equipped stuff with a different color
+- cm: have the alert tab thing separated by equipment type by looking at 'seen'
 - support for Alert (!) things in tab bars
 - fix tests
 - update seen based on whether the equipment is visible or not to the player
