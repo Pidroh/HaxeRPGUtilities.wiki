@@ -1,5 +1,7 @@
 # TODO
 ```
+- change region selection to be tab bar instead of drop down
+- separated battle log from important log
 - color the equipped stuff with a different color
 - cm: have the alert tab thing separated by equipment type by looking at 'seen'
 - support for Alert (!) things in tab bars

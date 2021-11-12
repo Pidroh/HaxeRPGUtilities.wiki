@@ -1,7 +1,8 @@
 # TODO
 ```
-- separate battle log from other logs? Maybe limited to 10 lines with scrolling
-- log hard to follow (fade in new stuff? really add that in? Lots of games don't have it lol maybe separating the logs will be enough - and more important for now)
+- add pierce support (change how it works to be from 0 to 100)
+change battle thing to be a grid (I think it's the name)
+- add pierce equipment
 
 - BRAVE BALL DECISIONS
   - HEAL SYSTEM
