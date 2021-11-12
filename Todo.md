@@ -1,6 +1,5 @@
 # TODO
 ```
-- add pierce equipment
 
 - BRAVE BALL DECISIONS
   - HEAL SYSTEM
