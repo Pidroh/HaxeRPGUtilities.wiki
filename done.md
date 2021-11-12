@@ -1,5 +1,6 @@
 # TODO
 ```
+- add pierce support (change how it works to be from 0 to 100)
 - change region selection to be tab bar instead of drop down
 - separated battle log from important log
 - color the equipped stuff with a different color

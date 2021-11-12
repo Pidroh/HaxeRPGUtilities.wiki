@@ -1,7 +1,5 @@
 # TODO
 ```
-- add pierce support (change how it works to be from 0 to 100)
-change battle thing to be a grid (I think it's the name)
 - add pierce equipment
 
 - BRAVE BALL DECISIONS
