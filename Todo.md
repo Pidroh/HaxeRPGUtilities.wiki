@@ -1,21 +1,15 @@
 # TODO
 ```
-
-- BRAVE BALL DECISIONS
-  - HEAL SYSTEM
-  - WHAT SKILLS TO HAVE VERY SPECIFICALLY
-  - WHAT BUILDS TO ALLOW
-  - WHAT EQUIPMENT PASSIVES TO HAVE
-
-
-## 0.07C
+- change equip drop event to have item name
+- fix Soul Crush (I think it's bugs when you soul crush without equipment)
+0.08A
 
 
 ```
 
 # BUILDS
 - Blood-Darkness / HP Low passive build (reduces HP)
-- Constant attacking builds (skills where the ball automatically goes back to you n times)
+- Constant attacking builds? (skills where the ball automatically goes back to you n times?)
 - high delay / big damage builds
 - balanced builds - healing - full HP damage boost
 - High overdrive use builds
@@ -31,16 +25,7 @@
 # PRESTIGE SYSTEM SHOP
 
 # DISCUSSION:
-when you reach level 10 or so, unlock a development tab that has instructions on how to suggest new features and help development
-Add game analytics event to know if players are changing location (unlock location is attempt, change location is complete)
-the damage log is so useless (separate logs)
-BIG submission (deadline on February 28th)
-BRAVE: summon through balls?! - use Aekashics pixelated or just aekashics and pixelate them through Unity
-BRAVE: summons are not hard, fit both inazuma fans and JRPG fans
-## AUTO
-Error message safe handling when building, same way as testing
-build test command somehow, to build only test because good lord (test is much faster because no haxe ui)
-if p_s was last worklog command, put some warning when showing tasks until you p_w? or just not show tasks
+
 
 # CHRIS FEEDBACK (21/October)
 - log hard to follow (fade in new stuff?)

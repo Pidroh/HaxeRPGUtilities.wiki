@@ -1,5 +1,17 @@
 # TODO
 ```
+- show equip name in the view
+- update tests to have item base system
+- enemies drop armor of one of the types
+- three different armor types
+- generate drop item from itembase
+- manually create item drop database
+- define data structure for item generation
+- finish up AddItem method
+## 0.07C
+- add the links for develotab
+- when you reach level 10 or so, unlock a development tab that has instructions on how to suggest new features and help development
+- piercing equipment not working
 - add pierce equipment
 - add pierce support (change how it works to be from 0 to 100)
 - change region selection to be tab bar instead of drop down

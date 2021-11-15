@@ -103,8 +103,26 @@ Add prestige mechanics
 
 - Make equip tab full window or larger
 - make left padding across tabs consistent
-- incorporate some of Chris changes
-## 0.07C
+- separate logs
+- help development tab
+- analytics for regions as necessary
+## 0.07C - 2011/11/14
+
+- fix Soul Crush (I think it's bugs when you soul crush without equipment)
+- define data structure for item generation
+- manually create item drop database
+- three different armor types and the normal sword
+- enemies drop armor of one of the types
+## 0.08A
+
+- Power attribute and enforced
+- Attribute percent support in equipment
+- Great Sword (Speed -%, higher power)
+## 0.08B
+
+- Knife thing for extra hit
+- Knife added
+## 0.08C
 
 Rarity system
 Figure out all builds and features for brave ball
