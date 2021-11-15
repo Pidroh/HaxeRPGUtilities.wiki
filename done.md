@@ -1,5 +1,7 @@
 # TODO
 ```
+- fix Soul Crush (I think it's bugs when you soul crush without equipment)
+- change equip drop event to have item name
 - show equip name in the view
 - update tests to have item base system
 - enemies drop armor of one of the types

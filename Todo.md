@@ -1,7 +1,5 @@
 # TODO
 ```
-- change equip drop event to have item name
-- fix Soul Crush (I think it's bugs when you soul crush without equipment)
 0.08A
 
 
