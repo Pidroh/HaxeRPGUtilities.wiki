@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix multipliers to be mod 5
 - make multipliers apply after adds when calculating
 - Mod system
 - fix tests
