@@ -1,5 +1,7 @@
 # TODO
 ```
+- add knife and make it highest DPS
+- debuff all attack buffing equipment, but add pierce in exchange
 - item different color if has mod
 - fix multipliers to be mod 5
 - make multipliers apply after adds when calculating

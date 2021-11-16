@@ -1,7 +1,5 @@
 # TODO
 ```
-- debuff all attack buffing equipment, but add pierce in exchange
-- add knife and make it highest DPS
 ## 0.08C
 ```
 
