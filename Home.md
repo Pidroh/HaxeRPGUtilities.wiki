@@ -106,7 +106,7 @@ Add prestige mechanics
 - separate logs
 - help development tab
 - analytics for regions as necessary
-## 0.07C - 2011/11/14
+## 0.07C - 2021/11/14
 
 - fix Soul Crush (I think it's bugs when you soul crush without equipment)
 - define data structure for item generation
@@ -118,10 +118,11 @@ Add prestige mechanics
 - Power attribute and enforced
 - Attribute percent support in equipment
 - Great Sword (Speed -%, higher power)
-## 0.08B
+## 0.08B 2021/11/16
 
-- Knife thing for extra hit
-- Knife added
+- Mod system
+- Rarity System
+- Preffix view system
 ## 0.08C
 
 Rarity system

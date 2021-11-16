@@ -1,6 +1,10 @@
 # TODO
 ```
-## 0.08B
+- make multipliers apply after adds when calculating
+- fix multipliers to be mod 5
+- Rarity System
+- Preffix view system
+## 0.08C
 ```
 
 # BUILDS
