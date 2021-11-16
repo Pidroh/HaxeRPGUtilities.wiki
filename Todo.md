@@ -1,8 +1,7 @@
 # TODO
 ```
-- make multipliers apply after adds when calculating
 - fix multipliers to be mod 5
-- Rarity System
+- item different color if has mod
 - Preffix view system
 ## 0.08C
 ```

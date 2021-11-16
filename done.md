@@ -1,5 +1,6 @@
 # TODO
 ```
+- make multipliers apply after adds when calculating
 - Mod system
 - fix tests
 ## 0.08B
