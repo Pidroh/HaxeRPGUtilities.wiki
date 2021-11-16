@@ -1,9 +1,6 @@
 # TODO
 ```
-- Discard worse equipment take into account multipliers
-- do not discard equipped items
 ## 0.08B
-
 ```
 
 # BUILDS

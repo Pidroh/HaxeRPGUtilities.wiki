@@ -1,5 +1,9 @@
 # TODO
 ```
+if multiplier is worse than 100 and the other does not have the multiplier check
+test for null in multipliers on discard worse
+- do not discard equipped items
+- Discard worse equipment take into account multipliers
 - draw attributes percent in View
 - Great Sword (Speed -%, higher power)
 - Attribute percent support in equipment
