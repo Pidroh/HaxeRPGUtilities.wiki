@@ -1,5 +1,6 @@
 # TODO
 ```
+- item different color if has mod
 - fix multipliers to be mod 5
 - make multipliers apply after adds when calculating
 - Mod system

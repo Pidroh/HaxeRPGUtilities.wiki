@@ -1,6 +1,7 @@
 # TODO
 ```
-- item different color if has mod
+- debuff all attack buffing equipment, but add pierce in exchange
+- add knife and make it highest DPS
 ## 0.08C
 ```
 
