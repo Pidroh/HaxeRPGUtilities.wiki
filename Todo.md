@@ -1,7 +1,8 @@
 # TODO
 ```
-0.08A
-
+- Discard worse equipment take into account multipliers
+- do not discard equipped items
+## 0.08B
 
 ```
 

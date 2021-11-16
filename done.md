@@ -1,5 +1,10 @@
 # TODO
 ```
+- draw attributes percent in View
+- Great Sword (Speed -%, higher power)
+- Attribute percent support in equipment
+- generate attribute percent on drop
+0.08A
 - fix Soul Crush (I think it's bugs when you soul crush without equipment)
 - change equip drop event to have item name
 - show equip name in the view
