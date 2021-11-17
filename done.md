@@ -1,5 +1,9 @@
 # TODO
 ```
+- generic Action data
+## 0.08C
+create TODO task to make analytics dev build after release
+- test saves
 - add knife and make it highest DPS
 - debuff all attack buffing equipment, but add pierce in exchange
 - item different color if has mod

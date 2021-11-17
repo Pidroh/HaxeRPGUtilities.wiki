@@ -115,15 +115,21 @@ Add prestige mechanics
 - enemies drop armor of one of the types
 ## 0.08A
 
-- Power attribute and enforced
 - Attribute percent support in equipment
-- Great Sword (Speed -%, higher power)
+- Great Sword (Speed -%, higher attack)
 ## 0.08B 2021/11/16
 
 - Mod system
 - Rarity System
 - Preffix view system
-## 0.08C
+- rebalance
+## 0.08C 2021/11/17
+
+- Data for cure spell
+- forcefully add cure spell to hero
+- cure spell execution
+- button for cure spell
+## 0.08D
 
 Rarity system
 Figure out all builds and features for brave ball

@@ -1,6 +1,12 @@
 # TODO
 ```
-## 0.08C
+- Data for regen spell
+- forcefully add regen spell to hero
+- regen spell add buff (dynamically generate buff, no reason to have some kind of id)
+- 
+- button for cure spell
+- Soul Crush requires one level higher than it claims to require
+## 0.08D
 ```
 
 # BUILDS
@@ -21,7 +27,8 @@
 # PRESTIGE SYSTEM SHOP
 
 # DISCUSSION:
-
+https://soundcloud.com/search/sounds?q=japanese&filter.license=to_modify_commercially&filter.genre_or_tag=rock
+https://soundcloud.com/aswar_rustam/j-rocks-hanya-aku
 
 # CHRIS FEEDBACK (21/October)
 - log hard to follow (fade in new stuff?)
