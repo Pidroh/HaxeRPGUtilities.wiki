@@ -1,5 +1,6 @@
 # TODO
 ```
+- regen spell add buff logic (dynamically generate buff, no reason to have some kind of id)
 - feed battle manager with spell base data
 - forcefully add regen spell to hero
 - Data for regen spell
