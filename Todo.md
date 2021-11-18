@@ -1,6 +1,5 @@
 # TODO
 ```
-- Data for regen spell
 - forcefully add regen spell to hero
 - regen spell add buff (dynamically generate buff, no reason to have some kind of id)
 - 

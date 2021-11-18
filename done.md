@@ -1,5 +1,6 @@
 # TODO
 ```
+- Data for regen spell
 - generic Action data
 ## 0.08C
 create TODO task to make analytics dev build after release
