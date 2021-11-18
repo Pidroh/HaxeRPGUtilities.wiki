@@ -1,5 +1,6 @@
 # TODO
 ```
+- feed battle manager with spell base data
 - forcefully add regen spell to hero
 - Data for regen spell
 - generic Action data
