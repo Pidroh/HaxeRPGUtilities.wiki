@@ -1,8 +1,7 @@
 # TODO
 ```
-- forcefully add regen spell to hero
-- regen spell add buff (dynamically generate buff, no reason to have some kind of id)
-- 
+- feed battle manager with spell base data
+- regen spell add buff logic (dynamically generate buff, no reason to have some kind of id)
 - button for cure spell
 - Soul Crush requires one level higher than it claims to require
 ## 0.08D

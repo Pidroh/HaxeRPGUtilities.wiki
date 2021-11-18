@@ -1,5 +1,6 @@
 # TODO
 ```
+- forcefully add regen spell to hero
 - Data for regen spell
 - generic Action data
 ## 0.08C
