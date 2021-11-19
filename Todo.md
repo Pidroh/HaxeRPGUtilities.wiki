@@ -1,9 +1,11 @@
 # TODO
 ```
-- add skill buttons to view bound to the actions
-- button for regen spell
+- healing not go over max hp
+- put the non-combat log on top
+- protection against buffs of the same name (refresh turns if same or higher strength)
 - bugfix: Soul Crush requires one level higher than it claims to require
 - bugfix: max level goes one level higher than it should
+- fix equipment null logic
 ## 0.08D
 
 - functional enchant fire with magic attack change

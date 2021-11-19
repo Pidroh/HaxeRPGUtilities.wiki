@@ -1,5 +1,8 @@
 # TODO
 ```
+- buff run out logic
+- button for regen spell
+- add skill buttons to view bound to the actions
 - create actions for 7 battle actions in model
 - enforce regen buff
 - enforce regen attribute
