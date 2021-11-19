@@ -1,6 +1,5 @@
 # TODO
 ```
-- fix equipment null logic
 ## 0.08D
 
 - functional enchant fire with magic attack change
