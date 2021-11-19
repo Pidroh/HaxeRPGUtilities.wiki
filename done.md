@@ -1,5 +1,8 @@
 # TODO
 ```
+- create actions for 7 battle actions in model
+- enforce regen buff
+- enforce regen attribute
 - regen spell add buff logic (dynamically generate buff, no reason to have some kind of id)
 - feed battle manager with spell base data
 - forcefully add regen spell to hero

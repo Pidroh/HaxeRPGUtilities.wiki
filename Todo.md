@@ -1,9 +1,16 @@
 # TODO
 ```
-- 
-- button for cure spell
-- Soul Crush requires one level higher than it claims to require
+- add skill buttons to view bound to the actions
+- button for regen spell
+- bugfix: Soul Crush requires one level higher than it claims to require
+- bugfix: max level goes one level higher than it should
 ## 0.08D
+
+- functional enchant fire with magic attack change
+## 0.08E
+
+- mp system like kingdom hearts
+## 0.08F
 ```
 
 # BUILDS
