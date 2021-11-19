@@ -1,5 +1,6 @@
 # TODO
 ```
+- put the non-combat log on top
 - healing not go over max hp
 - buff run out logic
 - button for regen spell

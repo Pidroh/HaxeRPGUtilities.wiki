@@ -1,6 +1,5 @@
 # TODO
 ```
-- put the non-combat log on top
 - protection against buffs of the same name (refresh turns if same or higher strength)
 - bugfix: Soul Crush requires one level higher than it claims to require
 - bugfix: max level goes one level higher than it should
