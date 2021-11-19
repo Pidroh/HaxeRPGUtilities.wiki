@@ -1,5 +1,6 @@
 # TODO
 ```
+- bugfix: max level goes one level higher than it should
 - bugfix: Soul Crush requires one level higher than it claims to require
 - put the non-combat log on top
 - healing not go over max hp

@@ -1,6 +1,5 @@
 # TODO
 ```
-- bugfix: max level goes one level higher than it should
 - fix equipment null logic
 ## 0.08D
 
