@@ -1,5 +1,6 @@
 # TODO
 ```
+- healing not go over max hp
 - buff run out logic
 - button for regen spell
 - add skill buttons to view bound to the actions
