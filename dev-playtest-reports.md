@@ -15,3 +15,11 @@
 - I want the multiple equipment profile thing
 - the XP balance on bosses is broken and I can defeat the next boss way too fast. Very hard to balance XP stuff
 - Tonberries start way too weak. And the scale is bad. 
+
+2021/11/21
+- restart button at beginning of game does nothing and feels weird, maybe change it to restart area and do not enable it if area is initial. 
+- Skill buttons are like 'wtf' and are appearing at reset screen
+- getting items is fun
+- Enchant fire is a bit over powered but not so bad
+- the strong enchant fire makes the game feel interesting!
+  - this really makes me want to add a mechanic where the job levels up the more you use it :(

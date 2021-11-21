@@ -1,12 +1,19 @@
 # TODO
 ```
-## 0.08D
-
-- functional enchant fire with magic attack change
-## 0.08E
+- debug fire enchant
+## 0.08E - fire enchant functional
 
 - mp system like kingdom hearts
+- show mp bar
+- show skill name in button
+- events for skills
+- make skills slots only unlockable after you get to a certain level
+- polish (buttons, events)
 ## 0.08F
+
+- polish
+- 
+## 0.09
 ```
 
 # BUILDS
@@ -27,8 +34,9 @@
 # PRESTIGE SYSTEM SHOP
 
 # DISCUSSION:
-https://soundcloud.com/search/sounds?q=japanese&filter.license=to_modify_commercially&filter.genre_or_tag=rock
-https://soundcloud.com/aswar_rustam/j-rocks-hanya-aku
+Brave Ball: change game angle so you can aim for some cool shit like this: https://imgur.com/gallery/o1FaKpm#Cjx73Z4
+  - should make the game more similar to FF7 (target game) and not Hades. If you are worried about out of screen shit, just look at that god of war talk on managing that, should help a lot
+- Write down idea for Dragon game with city simulation elements (or just a pure dragon visual novel RPG with dungeons? Sounds like a bad idea without sandbox cities). Drasona (without procedural social links, just improved social links. The gameplay systems go on though, with rich post game content)
 
 # CHRIS FEEDBACK (21/October)
 - log hard to follow (fade in new stuff?)

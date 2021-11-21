@@ -1,5 +1,12 @@
 # TODO
 ```
+- fix bugs in equipment, old stat buffs getting shown in UI reuse (hide if not being used)
+- add fire enchant buttons
+- add magic attack to hero
+- if is magic attack, use magic attack and magic defense to calculate damage
+- if has enchant fire, turn on magic attack bool
+- magic attack stat in hero
+## 0.08D
 - fix equipment null logic
 - bugfix: max level goes one level higher than it should
 - bugfix: Soul Crush requires one level higher than it claims to require
