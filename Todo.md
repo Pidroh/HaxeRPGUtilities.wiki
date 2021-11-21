@@ -1,7 +1,5 @@
 # TODO
 ```
-- debug fire enchant
-## 0.08E - fire enchant functional
 
 - mp system like kingdom hearts
 - show mp bar

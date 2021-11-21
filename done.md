@@ -1,5 +1,6 @@
 # TODO
 ```
+## 0.08E - fire enchant functional
 - fix bugs in equipment, old stat buffs getting shown in UI reuse (hide if not being used)
 - add fire enchant buttons
 - add magic attack to hero
