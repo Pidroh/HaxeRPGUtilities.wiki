@@ -1,11 +1,14 @@
 # TODO
 ```
-
-- mp system like kingdom hearts
 - show mp bar
 - show skill name in button
-- events for skills
+- events for skill use
+- event for running out of MP
+- change name of MP bar to CHARGE when run out
+- draw MP charge instead of bar when charging
+- change color of mp bar when charging
 - make skills slots only unlockable after you get to a certain level
+- draw buffs and their duration
 - polish (buttons, events)
 ## 0.08F
 

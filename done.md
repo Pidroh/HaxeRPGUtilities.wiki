@@ -1,5 +1,19 @@
 # TODO
 ```
+- mp system like kingdom hearts
+- enforce volatile
+- have list of volatile attributes for recalculation survival
+- put HP, speed count, MP, MPchargecount in volatile
+- have list of volatile attributes
+- MP charge restore while resting - napping
+- MP restore while napping
+- MP restore while resting
+- level up restore MP
+- zero-ing MP causes mp recharge
+- reduce mp when using skill
+- disable skill button if mp is recharging
+- mp recharge stat
+- mp and max mp stats
 ## 0.08E - fire enchant functional
 - fix bugs in equipment, old stat buffs getting shown in UI reuse (hide if not being used)
 - add fire enchant buttons
