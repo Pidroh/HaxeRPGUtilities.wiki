@@ -131,18 +131,35 @@ Add prestige mechanics
 - button for cure spell
 ## 0.08D
 
-- Data for cure spell
 - Data for fire enchant
 - Functional spells
 - Functional MP system
-## 0.09A
+## 0.09A - 11/23
 
-Rarity system
-Figure out all builds and features for brave ball
-update Home.md and readme.md in repository to reflect ALL features you plan to include in the equipment system to support Brave Ball
-POSSIBILITY: Item suffixes and prefix
-POSSIBILITY: item types like dagger, sword, great sword
-## 0.08
+- Add slash with 10 MP cost and a flat damage bonus of 5, but attack influence of 50%
+- Add heal with 15 MP cost, flat heal of 15
+- make slash and heal the initial spells
+- find out why 'unlocks at bla' message not showing for items
+## 0.09B
+
+- Add haste spell to database
+- Add shield spell to database
+- add them to game as late level slot unlocks for now
+## 0.09C
+
+- Add piercer spell
+- Add equipable jobs with randomly generated skill slots
+## 0.09D
+
+- Add debuff attack and debuff defense spell
+- Add boss that can remove buffs from player
+- Add boss that can remove debuffs from self
+## 0.09E
+
+- add boss that can buff self
+- add skill that can remove boss buffs
+## 0.09F
+
 
 ## 0.0X IDEA
 Enemies drop swords they have which are random?!

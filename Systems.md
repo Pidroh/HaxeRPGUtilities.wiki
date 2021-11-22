@@ -8,7 +8,15 @@ NAME
 # Event System
 Events generally kept in Battle Manager and not persistent
     Some events will be persistent, such as unlocking an area, entering an area, levelling up. This is so you can show them in the log window later?
-    
+
+
+# CURRENT PRESTIGE SYSTEM
+- Has max hero level
+- Prestiging is allowed when hero is five levels below max level
+- Prestige adds an amulet to the hero
+- Prestige removes all items except for equipped items
+- Prestige halfs the strength of equipped items
+- Prestige does not lose permanent stat upgrades 
 
 # Story System
 STORY SPECIFICATION:

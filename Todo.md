@@ -1,32 +1,23 @@
 # TODO
 ```
-
-- polish
-- 
-## 0.09
+## 0.09B
+- Add haste spell to database
+- Add shield spell to database
+- add them to game as late level slot unlocks for now
+## 0.09C
+- Add piercer spell
+- Add equipable jobs with randomly generated skill slots
+## 0.09D
 ```
 
-# BUILDS
-- Blood-Darkness / HP Low passive build (reduces HP)
-- Constant attacking builds? (skills where the ball automatically goes back to you n times?)
-- high delay / big damage builds
-- balanced builds - healing - full HP damage boost
-- High overdrive use builds
-
-# CURRENT PRESTIGE SYSTEM
-- Has max hero level
-- Prestiging is allowed when hero is five levels below max level
-- Prestige adds an amulet to the hero
-- Prestige removes all items except for equipped items
-- Prestige halfs the strength of equipped items
-- Prestige does not lose permanent stat upgrades 
-
-# PRESTIGE SYSTEM SHOP
+# PRESTIGE SYSTEM SHOP?
 
 # DISCUSSION:
 Brave Ball: change game angle so you can aim for some cool shit like this: https://imgur.com/gallery/o1FaKpm#Cjx73Z4
   - should make the game more similar to FF7 (target game) and not Hades. If you are worried about out of screen shit, just look at that god of war talk on managing that, should help a lot
 - Write down idea for Dragon game with city simulation elements (or just a pure dragon visual novel RPG with dungeons? Sounds like a bad idea without sandbox cities). Drasona (without procedural social links, just improved social links. The gameplay systems go on though, with rich post game content)
+- Another option instead of free camera angle is a 2D light system on top of the isometric game view
+  - https://gamejolt.com/@SistersJourney 
 
 # CHRIS FEEDBACK (21/October)
 - log hard to follow (fade in new stuff?)

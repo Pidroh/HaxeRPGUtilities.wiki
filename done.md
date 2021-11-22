@@ -1,5 +1,9 @@
 # TODO
 ```
+- find out why 'unlocks at bla' message not showing for items
+- make slash and heal the initial spells
+- Add heal with 15 MP cost, flat heal of 15 with 10% of max life
+- Add slash with 10 MP cost and a flat damage bonus of 5, but attack influence of 50%
 ## 0.09A - functional spells, MP
 - Def player bug
 - investigate regen not available
