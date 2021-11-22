@@ -1,14 +1,5 @@
 # TODO
 ```
-- events for skill use
-- event for running out of MP
-- change name of MP bar to CHARGE when run out
-- draw MP charge instead of bar when charging
-- change color of mp bar when charging
-- make skills slots only unlockable after you get to a certain level
-- allow nap if low on MP
-- polish (buttons, events)
-## 0.08F
 
 - polish
 - 

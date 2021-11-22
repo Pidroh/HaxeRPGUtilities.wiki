@@ -131,6 +131,12 @@ Add prestige mechanics
 - button for cure spell
 ## 0.08D
 
+- Data for cure spell
+- Data for fire enchant
+- Functional spells
+- Functional MP system
+## 0.09A
+
 Rarity system
 Figure out all builds and features for brave ball
 update Home.md and readme.md in repository to reflect ALL features you plan to include in the equipment system to support Brave Ball

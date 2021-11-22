@@ -1,5 +1,18 @@
 # TODO
 ```
+## 0.09A - functional spells, MP
+- Def player bug
+- investigate regen not available
+- event show on view use skill
+- event show on view mp run out
+- tone down normal color of MP bar
+- event for running out of MP
+- events for skill use
+- make locked skills have a message with unlock level
+- make skills slots only unlockable after you get to a certain level
+- stop rest and MP
+- change name of MP bar to CHARGE when run out
+- draw MP charge instead of bar when charging
 - show skill name in button
 - bug: enchant-fire should not be so good because it should use magic attack, check that out
 - draw buff icons
