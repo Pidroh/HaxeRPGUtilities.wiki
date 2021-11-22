@@ -1,5 +1,7 @@
 # TODO
 ```
+- show skill name in button
+- bug: enchant-fire should not be so good because it should use magic attack, check that out
 - draw buff icons
 - create a way to change buff id to icon
 - debug MP not reducing

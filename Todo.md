@@ -1,7 +1,5 @@
 # TODO
 ```
-- bug: enchant-fire should not be so good because it should use magic attack, check that out
-- show skill name in button
 - events for skill use
 - event for running out of MP
 - change name of MP bar to CHARGE when run out
