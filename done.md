@@ -1,5 +1,9 @@
 # TODO
 ```
+- draw buff icons
+- create a way to change buff id to icon
+- debug MP not reducing
+- show mp bar
 - mp system like kingdom hearts
 - enforce volatile
 - have list of volatile attributes for recalculation survival

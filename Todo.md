@@ -1,6 +1,6 @@
 # TODO
 ```
-- show mp bar
+- bug: enchant-fire should not be so good because it should use magic attack, check that out
 - show skill name in button
 - events for skill use
 - event for running out of MP
@@ -8,7 +8,7 @@
 - draw MP charge instead of bar when charging
 - change color of mp bar when charging
 - make skills slots only unlockable after you get to a certain level
-- draw buffs and their duration
+- allow nap if low on MP
 - polish (buttons, events)
 ## 0.08F
 
