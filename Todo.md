@@ -1,9 +1,5 @@
 # TODO
 ```
-## 0.09B
-- Add haste spell to database
-- Add shield spell to database
-- add them to game as late level slot unlocks for now
 ## 0.09C
 - Add piercer spell
 - Add equipable jobs with randomly generated skill slots

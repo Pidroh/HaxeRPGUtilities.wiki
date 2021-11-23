@@ -1,5 +1,8 @@
 # TODO
 ```
+- add them to game as late level slot unlocks for now
+- Add shield spell to database
+- Add haste spell to database
 - find out why 'unlocks at bla' message not showing for items
 - make slash and heal the initial spells
 - Add heal with 15 MP cost, flat heal of 15 with 10% of max life
