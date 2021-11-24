@@ -1,5 +1,24 @@
 # TODO
 ```
+## 0.09D Add equipable jobs with randomly generated skill slots
+- hide skill names that are not unlocked
+- take a look at slash damage calculation
+- remove enchant fire
+- have default buff icon if no icon
+- add icons for new buffs
+- remove discard worse in skill set tab
+- do not delete items with skill sets
+- fix tests
+- try to fix discard all by eye
+- make it so that type 2 items cannot be unequiped
+- change skill usable based on skillset
+- add default skill set at main
+- draw skill acquired by equipment
+- create skill set equip name based on skill set
+- make equip drop be a function you can call so you can test drop sets
+- handle equip delete to also delete from skill set
+- do a separate probability for dropping skill set equipment, while still doing prefix and suffix generation check for rare
+- create data for skill sets
 - add them to game as late level slot unlocks for now
 - Add shield spell to database
 - Add haste spell to database

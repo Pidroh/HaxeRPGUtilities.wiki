@@ -145,12 +145,15 @@ Add prestige mechanics
 - Add haste spell to database
 - Add shield spell to database
 - add them to game as late level slot unlocks for now
-## 0.09C
+## 0.09C - 11/23
 
-- Add piercer spell
-- Add equipable jobs with randomly generated skill slots
+- Add equipable jobs with randomly generated skill slots that do not repeat
 ## 0.09D
 
+-Add levels to skill slots, with max level of 3, and level 3 only dropping after enemy level 30
+## 0.09E
+
+- Add piercer spell
 - Add debuff attack and debuff defense spell
 - Add boss that can remove buffs from player
 - Add boss that can remove debuffs from self

@@ -1,9 +1,5 @@
 # TODO
 ```
-## 0.09C
-- Add piercer spell
-- Add equipable jobs with randomly generated skill slots
-## 0.09D
 ```
 
 # PRESTIGE SYSTEM SHOP?
@@ -14,6 +10,7 @@ Brave Ball: change game angle so you can aim for some cool shit like this: https
 - Write down idea for Dragon game with city simulation elements (or just a pure dragon visual novel RPG with dungeons? Sounds like a bad idea without sandbox cities). Drasona (without procedural social links, just improved social links. The gameplay systems go on though, with rich post game content)
 - Another option instead of free camera angle is a 2D light system on top of the isometric game view
   - https://gamejolt.com/@SistersJourney 
+COMPARE HADES CAMERA VS DARK SOULS CAMERA BY SETTING UP A MOCKUP SITE THAT HAS OPTION TO SUBSCRIBE TO CHANNEL
 
 # CHRIS FEEDBACK (21/October)
 - log hard to follow (fade in new stuff?)
