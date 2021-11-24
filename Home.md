@@ -148,7 +148,12 @@ Add prestige mechanics
 ## 0.09C - 11/23
 
 - Add equipable jobs with randomly generated skill slots that do not repeat
-## 0.09D
+## 0.09D 
+
+## 0.09D2 polish and release
+
+- new crystal cannon boss (low HP, high attack, high speed)
+## 0.09EA
 
 -Add levels to skill slots, with max level of 3, and level 3 only dropping after enemy level 30
 ## 0.09E

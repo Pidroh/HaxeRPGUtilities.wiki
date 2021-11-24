@@ -1,5 +1,18 @@
 # TODO
 ```
+## 0.09D2 polish and release
+- create TODO task to make analytics dev build after release
+- test game for a bit
+- perform legacy save files test
+- disable equip screen if single equip
+- levelling up increase max MP
+- increase duration of buffs
+- remove multiple buffing stacking
+- disable MP bar if no skills usable
+- do not allow attack skill if no target to attack
+- leveling up heals MP bypassing charging
+- changing equipment zeros your MP and removes all buffs
+- instead of unlock on level etc, in skill sets, put in ???
 ## 0.09D Add equipable jobs with randomly generated skill slots
 - hide skill names that are not unlocked
 - take a look at slash damage calculation

@@ -1,10 +1,14 @@
 # TODO
 ```
-```
+
+-Add levels to skill slots, with max level of 3, and level 3 only dropping after enemy level 30
+## 0.09E
+``` 
 
 # PRESTIGE SYSTEM SHOP?
 
 # DISCUSSION:
+- What to do with currency in Brave Ball? Have to decide
 Brave Ball: change game angle so you can aim for some cool shit like this: https://imgur.com/gallery/o1FaKpm#Cjx73Z4
   - should make the game more similar to FF7 (target game) and not Hades. If you are worried about out of screen shit, just look at that god of war talk on managing that, should help a lot
 - Write down idea for Dragon game with city simulation elements (or just a pure dragon visual novel RPG with dungeons? Sounds like a bad idea without sandbox cities). Drasona (without procedural social links, just improved social links. The gameplay systems go on though, with rich post game content)
