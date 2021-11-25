@@ -1,5 +1,7 @@
 # TODO
 ```
+## 0.10C piercer, debuff spells, buff remover, debuff immunity
+- Add boss that is immune to debuffs from self
 - add event for buff removal and enforce it
 - enforce buff removal
 - Add boss that can remove buffs from player

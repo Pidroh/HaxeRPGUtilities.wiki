@@ -1,7 +1,5 @@
 # TODO
 ```
-- Add boss that can remove debuffs from self
-## 0.10C
 
 - add boss that can buff self
 - add skill that can remove boss buffs
