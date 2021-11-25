@@ -1,5 +1,9 @@
 # TODO
 ```
+## 0.10D buffing boss, dispel spell
+- add skill that can remove boss buffs
+- add boss that can buff self
+- add buff to enemy specie thing
 ## 0.10C piercer, debuff spells, buff remover, debuff immunity
 - Add boss that is immune to debuffs from self
 - add event for buff removal and enforce it

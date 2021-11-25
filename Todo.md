@@ -1,15 +1,20 @@
 # TODO
 ```
 
-- add boss that can buff self
-- add skill that can remove boss buffs
-## 0.10D
+- add skill level to skill set
+- test all 0.10 features by hand
+- solve things as necessary
+## 0.10E - release 
 ``` 
 
 # PRESTIGE SYSTEM SHOP?
 
 # DISCUSSION:
-- 
+- SHOULD I MONETIZE GENERIC RPG? Rethink Two Paths in Life Thoughts, and also in the Brave Ball Roadmap.
+  - New experience -> monetize on web
+  - by having revenue goals I can aim for a better game with better retention
+    - be careful not to include negative retention mechanics or retention mechanics do not transfer well into Brave Ball
+  - Should I fix up the UI and add more graphics? Not sure if good or bad... (maybe have a metric to decide that, like forcing you to get X revenue with a bad UI before remaking the UI. At the same time, a better equipment UI is something that translates to Brave Ball, even just the know how. This is because it is the same equipment system)
 - What to do with currency in Brave Ball? Have to decide
 Brave Ball: change game angle so you can aim for some cool shit like this: https://imgur.com/gallery/o1FaKpm#Cjx73Z4
   - should make the game more similar to FF7 (target game) and not Hades. If you are worried about out of screen shit, just look at that god of war talk on managing that, should help a lot
