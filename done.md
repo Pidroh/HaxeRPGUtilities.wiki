@@ -1,5 +1,13 @@
 # TODO
 ```
+- add event for buff removal and enforce it
+- enforce buff removal
+- Add boss that can remove buffs from player
+- add buff removal attribute
+- Add debuff attack and debuff defense spell
+- Add piercer spell
+-Add levels to skill slots, with max level of 3, and level 3 only dropping after enemy level 30
+- new crystal cannon boss (low HP, high attack, high speed)
 ## 0.09D2 polish and release
 - create TODO task to make analytics dev build after release
 - test game for a bit

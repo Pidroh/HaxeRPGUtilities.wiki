@@ -153,20 +153,32 @@ Add prestige mechanics
 ## 0.09D2 polish and release
 
 - new crystal cannon boss (low HP, high attack, high speed)
-## 0.09EA
+## 0.10A
 
 -Add levels to skill slots, with max level of 3, and level 3 only dropping after enemy level 30
-## 0.09E
+## 0.10B
 
 - Add piercer spell
 - Add debuff attack and debuff defense spell
 - Add boss that can remove buffs from player
 - Add boss that can remove debuffs from self
-## 0.09E
+## 0.10C
 
 - add boss that can buff self
 - add skill that can remove boss buffs
-## 0.09F
+## 0.10D
+
+- test all 0.10 features by hand
+## 0.10E - release 
+
+- attack spells
+- elemental weakness X2.5 damage
+## 0.11 - elements and intelligence
+
+
+## 0.12 - Blood and Noble
+
+## 0.13 - currency
 
 
 ## 0.0X IDEA

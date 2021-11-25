@@ -1,13 +1,17 @@
 # TODO
 ```
+- Add boss that can remove debuffs from self
+## 0.10C
 
--Add levels to skill slots, with max level of 3, and level 3 only dropping after enemy level 30
-## 0.09E
+- add boss that can buff self
+- add skill that can remove boss buffs
+## 0.10D
 ``` 
 
 # PRESTIGE SYSTEM SHOP?
 
 # DISCUSSION:
+- 
 - What to do with currency in Brave Ball? Have to decide
 Brave Ball: change game angle so you can aim for some cool shit like this: https://imgur.com/gallery/o1FaKpm#Cjx73Z4
   - should make the game more similar to FF7 (target game) and not Hades. If you are worried about out of screen shit, just look at that god of war talk on managing that, should help a lot
@@ -15,6 +19,10 @@ Brave Ball: change game angle so you can aim for some cool shit like this: https
 - Another option instead of free camera angle is a 2D light system on top of the isometric game view
   - https://gamejolt.com/@SistersJourney 
 COMPARE HADES CAMERA VS DARK SOULS CAMERA BY SETTING UP A MOCKUP SITE THAT HAS OPTION TO SUBSCRIBE TO CHANNEL
+- When you have more skills and shit create 3 variations of the same game with:
+  - FFV Job System
+  - Sphere Grid System => this should be the winner, somehow fuse with jobsystem in a cool way
+  - Arcanum Skill - Job System
 
 # CHRIS FEEDBACK (21/October)
 - log hard to follow (fade in new stuff?)
