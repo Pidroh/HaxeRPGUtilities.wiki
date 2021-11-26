@@ -1,5 +1,7 @@
 # TODO
 ```
+- fix buff text to be easier to see (bold or higher)
+- make name and buff text separate things
 - fix pierce problems
 - write pierce test
 - make skill reset counter of next advance and see if game is improved, revert if necessary

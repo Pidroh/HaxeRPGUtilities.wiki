@@ -1,12 +1,19 @@
 # TODO
 ```
-- put NEW in new equipment gotten
 - put cost of MP in skill
 - soul crush on high area with enemy alive or close to dead bugs...
 - keyboard short cuts for battle skills
 - check condition for region unlock, don't see to aaccess the data under enemy sheet 
+- find a way to keep track of three states 
+    - instead of seen/unseen, you want unseen/fresh/seen, so instead of seen:Bool, maybe have a seen:Int
+- add NEW to right up portion of equip view
+- logic to show and show the 'new'
+- put NEW in new equipment gotten
+
 - test all 0.10 features by hand, take a look at done log to see
 - solve things as necessary
+- from 19:00 Manager tasks
+- Equipment tab not getting the exclamation mark because of your change to how items are added (you cannot rely on length anymore buddy)
 - DECISION: quality of life upgrades as buyable or as something you always had?! If it is buyable, such as enemy dead respawn on skill, have to make enemy view not visible when life is zero, so it becomes clear there is no target to attack
 - saturday continue hospi9tal shit or friday night
 ## 0.10E - release 
@@ -15,6 +22,7 @@
 # PRESTIGE SYSTEM SHOP?
 
 # DISCUSSION:
+- consider making UI system integrated with inkscape
 - make all buttons in same section have same look
 - Announce new versions on Discord, while also doing a survey on what to add next
 - SHOULD I MONETIZE GENERIC RPG? Rethink Two Paths in Life Thoughts, and also in the Brave Ball Roadmap.
