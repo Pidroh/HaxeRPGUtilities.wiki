@@ -1,5 +1,12 @@
 # TODO
 ```
+- Force spawn the next enemy before using skill that targets next enemy
+
+- Allow use of skill if enemy is dead if there is a next enemy
+- show next area as locked
+- make sure there is enough area names for areas
+- make sure there is enough level requirements for areas
+- add skill level to skill set view
 ## 0.10D buffing boss, dispel spell
 - add skill that can remove boss buffs
 - add boss that can buff self

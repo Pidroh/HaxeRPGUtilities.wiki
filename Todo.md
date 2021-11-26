@@ -1,15 +1,18 @@
 # TODO
 ```
-
-- add skill level to skill set
+- make skill reset counter of next advance
 - test all 0.10 features by hand
 - solve things as necessary
+- DECISION: quality of life upgrades as buyable or as something you always had?! If it is buyable, such as enemy dead respawn on skill, have to make enemy view not visible when life is zero, so it becomes clear there is no target to attack
+- from 9 do hospital document shit part I
 ## 0.10E - release 
 ``` 
 
 # PRESTIGE SYSTEM SHOP?
 
 # DISCUSSION:
+- make all buttons in same section have same look
+- Announce new versions on Discord, while also doing a survey on what to add next
 - SHOULD I MONETIZE GENERIC RPG? Rethink Two Paths in Life Thoughts, and also in the Brave Ball Roadmap.
   - New experience -> monetize on web
   - by having revenue goals I can aim for a better game with better retention
