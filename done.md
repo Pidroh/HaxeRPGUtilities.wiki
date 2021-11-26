@@ -1,5 +1,8 @@
 # TODO
 ```
+- fix pierce problems
+- write pierce test
+- make skill reset counter of next advance and see if game is improved, revert if necessary
 - Force spawn the next enemy before using skill that targets next enemy
 
 - Allow use of skill if enemy is dead if there is a next enemy
