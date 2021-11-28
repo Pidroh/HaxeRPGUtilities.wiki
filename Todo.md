@@ -1,14 +1,13 @@
 # TODO
 ```
-- check condition for region unlock, don't see to aaccess the data under enemy sheet 
-- find a way to keep track of three states 
-    - instead of seen/unseen, you want unseen/fresh/seen, so instead of seen:Bool, maybe have a seen:Int
-- add NEW to right up portion of equip view
-- logic to show and show the 'new'
-- put NEW in new equipment gotten
 - unify Width and height of buttons
 - space between battle buttons and others
-
+- fix the slow loading problem of equipments once and for all
+  - pages?
+  - Way to remove nulls while fixing equipment slot positions
+- if equip has skill, put space between skill and equip, while putting skill first
+- bind key press to button instead of to action (try to see if you can get it to artificially press or at least call the press animation)
+    - wait for answer on how to animate OR write custom animation system yourself
 - test all 0.10 features by hand, take a look at done log to see
 - solve things as necessary
 - Equipment tab not getting the exclamation mark because of your change to how items are added (you cannot rely on length anymore buddy)

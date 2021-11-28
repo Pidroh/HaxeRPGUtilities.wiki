@@ -1,5 +1,11 @@
 # TODO
 ```
+- put NEW in new equipment gotten
+- logic to show and show the 'new'
+- add NEW to right up portion of equip view
+    - instead of seen/unseen, you want unseen/fresh/seen, so instead of seen:Bool, maybe have a seen:Int
+- find a way to keep track of three states 
+- how to trigger condition for seen from 0 to 1...?
 - keyboard short cuts for battle skills
 - soul crush on high area with enemy alive or close to dead bugs...
 - put cost of MP in skill button
