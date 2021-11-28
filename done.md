@@ -1,5 +1,7 @@
 # TODO
 ```
+- fix tests
+- unify Width and height of buttons
 - put NEW in new equipment gotten
 - logic to show and show the 'new'
 - add NEW to right up portion of equip view

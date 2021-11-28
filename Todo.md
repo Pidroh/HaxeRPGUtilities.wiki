@@ -1,10 +1,10 @@
 # TODO
 ```
-- unify Width and height of buttons
-- space between battle buttons and others
+- create some sanity tests for deleting equipments and slots changing (item pointed by a slot should never change when deleting items)
 - fix the slow loading problem of equipments once and for all
   - pages?
   - Way to remove nulls while fixing equipment slot positions
+
 - if equip has skill, put space between skill and equip, while putting skill first
 - bind key press to button instead of to action (try to see if you can get it to artificially press or at least call the press animation)
     - wait for answer on how to animate OR write custom animation system yourself
