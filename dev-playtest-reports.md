@@ -23,3 +23,13 @@
 - Enchant fire is a bit over powered but not so bad
 - the strong enchant fire makes the game feel interesting!
   - this really makes me want to add a mechanic where the job levels up the more you use it :(
+
+2021/11/27
+- UI looks like shit when starting out, wtf are those empty squares 
+- Left useless bug white square to left of action buttons
+- Log empty windows also weird looking, wtf is that? no titles on those boxes and all
+- reset is bugged which also sucks
+- Story box is okay but the "entry form" looks very unprofessional
+- Buttons having different widths looks bad
+- sharpen spell appears but now idea on what it does, doesn't raise attack or anything
+- game has bugs so I can't really play the "real experience"

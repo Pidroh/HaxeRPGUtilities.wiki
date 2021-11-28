@@ -1,5 +1,8 @@
 # TODO
 ```
+- keyboard short cuts for battle skills
+- soul crush on high area with enemy alive or close to dead bugs...
+- put cost of MP in skill button
 - fix buff text to be easier to see (bold or higher)
 - make name and buff text separate things
 - fix pierce problems

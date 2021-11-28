@@ -1,46 +1,36 @@
 # TODO
 ```
-- put cost of MP in skill
-- soul crush on high area with enemy alive or close to dead bugs...
-- keyboard short cuts for battle skills
 - check condition for region unlock, don't see to aaccess the data under enemy sheet 
 - find a way to keep track of three states 
     - instead of seen/unseen, you want unseen/fresh/seen, so instead of seen:Bool, maybe have a seen:Int
 - add NEW to right up portion of equip view
 - logic to show and show the 'new'
 - put NEW in new equipment gotten
+- unify Width and height of buttons
+- space between battle buttons and others
 
 - test all 0.10 features by hand, take a look at done log to see
 - solve things as necessary
-- from 19:00 Manager tasks
 - Equipment tab not getting the exclamation mark because of your change to how items are added (you cannot rely on length anymore buddy)
 - DECISION: quality of life upgrades as buyable or as something you always had?! If it is buyable, such as enemy dead respawn on skill, have to make enemy view not visible when life is zero, so it becomes clear there is no target to attack
 - saturday continue hospi9tal shit or friday night
-## 0.10E - release 
+## 0.10E QOL and bug fixes
+
+
+## 0.10F Temporary Ending - release
 ``` 
+
+# CURRENT THOUGHTS ON END GAME
+Have periodical amount of enemies that get stronger culminating in a boss fight for Lagrima. Enemy amount doesn't have to scale beyond a certain amount even though some scaling for lower levels would be nice, but later on quantities should stabilize. Enemies after a boss should be weaker. One possible idea is:
+1, 2, 3, 4, 8, with '4' having most enemies. Then 2 4 6 8 12. Not necessarily like that but similar. I mean, not necessarily the boss having 4 levels higher but maybe having higher stat multiplers in a balance way? Has to figure it out and be careful balancing. 
+Have advanced items which only drops in higher areas, at a lower probability (best DPS katanas which are much stronger than daggers but a bit slower, Gigas Blade which is the slowest weapon but has better DPS than normal items including daggers, worse than katanas though. And Hyperknife, which has the best DPS of all those. Furthermore, those items take more resources to upgrade AND the chance of one of them dropping as a magical item is also reduced)
+READ THIS WHILE DESIGNING: https://gamebalanceconcepts.wordpress.com/2010/07/07/level-1-intro-to-game-balance/
 
 # PRESTIGE SYSTEM SHOP?
 
 # DISCUSSION:
-- consider making UI system integrated with inkscape
-- make all buttons in same section have same look
-- Announce new versions on Discord, while also doing a survey on what to add next
-- SHOULD I MONETIZE GENERIC RPG? Rethink Two Paths in Life Thoughts, and also in the Brave Ball Roadmap.
-  - New experience -> monetize on web
-  - by having revenue goals I can aim for a better game with better retention
-    - be careful not to include negative retention mechanics or retention mechanics do not transfer well into Brave Ball
-  - Should I fix up the UI and add more graphics? Not sure if good or bad... (maybe have a metric to decide that, like forcing you to get X revenue with a bad UI before remaking the UI. At the same time, a better equipment UI is something that translates to Brave Ball, even just the know how. This is because it is the same equipment system)
-- What to do with currency in Brave Ball? Have to decide
-Brave Ball: change game angle so you can aim for some cool shit like this: https://imgur.com/gallery/o1FaKpm#Cjx73Z4
-  - should make the game more similar to FF7 (target game) and not Hades. If you are worried about out of screen shit, just look at that god of war talk on managing that, should help a lot
-- Write down idea for Dragon game with city simulation elements (or just a pure dragon visual novel RPG with dungeons? Sounds like a bad idea without sandbox cities). Drasona (without procedural social links, just improved social links. The gameplay systems go on though, with rich post game content)
-- Another option instead of free camera angle is a 2D light system on top of the isometric game view
-  - https://gamejolt.com/@SistersJourney 
-COMPARE HADES CAMERA VS DARK SOULS CAMERA BY SETTING UP A MOCKUP SITE THAT HAS OPTION TO SUBSCRIBE TO CHANNEL
-- When you have more skills and shit create 3 variations of the same game with:
-  - FFV Job System
-  - Sphere Grid System => this should be the winner, somehow fuse with jobsystem in a cool way
-  - Arcanum Skill - Job System
+- A story event could trigger if you bring a piercing weapon to an enemy without defense
+- like wise, a story event could trigger if you use sharpen during a fight with a zero defense enemy
 
 # CHRIS FEEDBACK (21/October)
 - log hard to follow (fade in new stuff?)
