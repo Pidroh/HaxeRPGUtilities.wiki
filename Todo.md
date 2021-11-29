@@ -1,10 +1,7 @@
 # TODO
 ```
-- bind key press to button instead of to action (try to see if you can get it to artificially press or at least call the press animation)
-    - wait for answer on how to animate OR write custom animation system yourself
 - test all 0.10 features by hand, take a look at done log to see
 - solve things as necessary
-- Equipment tab not getting the exclamation mark because of your change to how items are added (you cannot rely on length anymore buddy)
 - DECISION: quality of life upgrades as buyable or as something you always had?! If it is buyable, such as enemy dead respawn on skill, have to make enemy view not visible when life is zero, so it becomes clear there is no target to attack
 - saturday continue hospi9tal shit or friday night
 - weird bug still here, I think
