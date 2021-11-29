@@ -1,6 +1,5 @@
 # TODO
 ```
-- create some sanity tests for deleting equipments and slots changing (item pointed by a slot should never change when deleting items)
 - fix the slow loading problem of equipments once and for all
   - pages?
   - Way to remove nulls while fixing equipment slot positions
@@ -13,6 +12,11 @@
 - Equipment tab not getting the exclamation mark because of your change to how items are added (you cannot rely on length anymore buddy)
 - DECISION: quality of life upgrades as buyable or as something you always had?! If it is buyable, such as enemy dead respawn on skill, have to make enemy view not visible when life is zero, so it becomes clear there is no target to attack
 - saturday continue hospi9tal shit or friday night
+- weird bug still here, I think
+- OPTION 1
+ - Fix current equip window to use no layouts, just a box with manual positioning
+ - change equipment to a Hview single line for equip, then add equipment information box
+
 ## 0.10E QOL and bug fixes
 
 

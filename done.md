@@ -1,5 +1,9 @@
 # TODO
 ```
+- discard remove null while fixing slots
+- tests failing I think for discard all
+- Change restart to restat area
+- create some sanity tests for deleting equipments and slots changing (item pointed by a slot should never change when deleting items)
 - fix tests
 - unify Width and height of buttons
 - put NEW in new equipment gotten
