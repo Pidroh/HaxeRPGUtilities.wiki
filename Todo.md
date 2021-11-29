@@ -1,10 +1,5 @@
 # TODO
 ```
-- fix the slow loading problem of equipments once and for all
-  - pages?
-  - Way to remove nulls while fixing equipment slot positions
-
-- if equip has skill, put space between skill and equip, while putting skill first
 - bind key press to button instead of to action (try to see if you can get it to artificially press or at least call the press animation)
     - wait for answer on how to animate OR write custom animation system yourself
 - test all 0.10 features by hand, take a look at done log to see

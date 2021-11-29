@@ -1,5 +1,6 @@
 # TODO
 ```
+- if equip has skill, put space between skill and equip, while putting skill first
 - discard remove null while fixing slots
 - tests failing I think for discard all
 - Change restart to restat area
