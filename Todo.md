@@ -1,6 +1,5 @@
 # TODO
 ```
-- boss type enemies do not drop equipment
 - dev version only: toggle game speed up with keyboard
 - test new bosses
 - test all 0.10 features by hand, take a look at done log to see

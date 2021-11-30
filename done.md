@@ -1,5 +1,6 @@
 # TODO
 ```
+- boss type enemies do not drop equipment
 - Equipment tab not getting the exclamation mark because of your change to how items are added (you cannot rely on length anymore buddy)
 - if equip has skill, put space between skill and equip, while putting skill first
 - discard remove null while fixing slots
