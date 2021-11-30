@@ -1,14 +1,10 @@
 # TODO
 ```
+- test new bosses
 - test all 0.10 features by hand, take a look at done log to see
 - solve things as necessary
-- DECISION: quality of life upgrades as buyable or as something you always had?! If it is buyable, such as enemy dead respawn on skill, have to make enemy view not visible when life is zero, so it becomes clear there is no target to attack
-- saturday continue hospi9tal shit or friday night
 - weird bug still here, I think
-- OPTION 1
- - Fix current equip window to use no layouts, just a box with manual positioning
- - change equipment to a Hview single line for equip, then add equipment information box
-
+- boss type enemies do not drop equipment
 ## 0.10E QOL and bug fixes
 
 
