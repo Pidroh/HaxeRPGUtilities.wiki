@@ -1,9 +1,17 @@
 # TODO
 ```
+
+- have a skill dodge rate stat
+- if skill dodge rate and use attack skills like slash, check for dodging
+- show dodge event if dodging
+- add skill dodge rate to tartarus boss
+
 - figure out how you want to fix area selection - possibly quick write UI on interface and implement it as a different tab altogether?
+- attack break is breaking self
 - dev version only: toggle game speed up with keyboard
 - test new bosses
  - tartarus boss is functional
+- test save creator which has all regions unlocked and a skill set with each skill
 - test all 0.10 features by hand, take a look at done log to see
 - solve things as necessary
 - weird bug still here, I think
@@ -12,6 +20,9 @@
 
 ## 0.10F Temporary Ending - release
 ``` 
+
+# NEW REGION TAB
+
 
 # CURRENT THOUGHTS ON END GAME
 Have periodical amount of enemies that get stronger culminating in a boss fight for Lagrima. Enemy amount doesn't have to scale beyond a certain amount even though some scaling for lower levels would be nice, but later on quantities should stabilize. Enemies after a boss should be weaker. One possible idea is:
