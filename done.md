@@ -1,5 +1,8 @@
 # TODO
 ```
+- if sleeping put icon of sleep
+- if dead put icon of death
+- nerf further equip on prestige
 - boss type enemies do not drop equipment
 - Equipment tab not getting the exclamation mark because of your change to how items are added (you cannot rely on length anymore buddy)
 - if equip has skill, put space between skill and equip, while putting skill first

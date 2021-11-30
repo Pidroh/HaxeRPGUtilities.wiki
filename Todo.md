@@ -1,7 +1,9 @@
 # TODO
 ```
+- figure out how you want to fix area selection - possibly quick write UI on interface and implement it as a different tab altogether?
 - dev version only: toggle game speed up with keyboard
 - test new bosses
+ - tartarus boss is functional
 - test all 0.10 features by hand, take a look at done log to see
 - solve things as necessary
 - weird bug still here, I think
