@@ -1,5 +1,6 @@
 # TODO
 ```
+- create mechanism for storing attack
 - make region / area / progress in battle view be horizontal instead of vertical
 - the button of the region will stay selected
 - if sleeping put icon of sleep

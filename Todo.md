@@ -1,16 +1,26 @@
 # TODO
 ```
+- fix slash situation... - bosses becoming irrelevant
+  - maybe just make it so it doesn't attack right away but on the next turn
+  - then just rebalance that
+  - Also keep the current system but nerf it by a lot
 
+- if change skill set, reset skill to use too
+
+- POSSIBLY UNNEEDED
 - have a skill dodge rate stat
 - if skill dodge rate and use attack skills like slash, check for dodging
 - show dodge event if dodging
 - add skill dodge rate to tartarus boss
 
-- figure out how you want to fix area selection - possibly quick write UI on interface and implement it as a different tab altogether?
+- fix battle log with battle skill shown after effect
+
 - attack break is breaking self
 - dev version only: toggle game speed up with keyboard
 - test new bosses
  - tartarus boss is functional
+ - witchhunter boss does not seem to take out buff
+ - highsalem boss is broken
 - test save creator which has all regions unlocked and a skill set with each skill
 - test all 0.10 features by hand, take a look at done log to see
 - solve things as necessary
