@@ -1,5 +1,12 @@
 # TODO
 ```
+- test slash
+- make slash into a turn recharge skill
+- attacking normally reduces turn recharge of skill
+- skills with turn recharge cannot be used
+- using skill increases turn recharge of skill if has it
+- turn recharge int on skill
+- move slash back to non-active skill
 - create mechanism for storing attack
 - make region / area / progress in battle view be horizontal instead of vertical
 - the button of the region will stay selected

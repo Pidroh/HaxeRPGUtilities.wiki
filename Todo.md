@@ -1,26 +1,7 @@
 # TODO
 ```
-- move slash back to non-active skill
-- turn recharge int on skill
-- using skill increases turn recharge of skill if has it
-- skills with turn recharge cannot be used
-- attacking normally reduces turn recharge of skill
-- make slash into a turn recharge skill
-- test slash
-
-- fix slash situation... - bosses becoming irrelevant
-  - maybe just make it so it doesn't attack right away but on the next turn
-  - then just rebalance that
-  - Also keep the current system but nerf it by a lot
-
-- if change skill set, reset skill to use too
-
-- POSSIBLY UNNEEDED
-- have a skill dodge rate stat
-- if skill dodge rate and use attack skills like slash, check for dodging
-- show dodge event if dodging
-- add skill dodge rate to tartarus boss
-
+- make other slashes also turn recharge
+- skill level what is happening?
 - fix battle log with battle skill shown after effect
 
 - attack break is breaking self
