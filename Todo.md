@@ -1,7 +1,5 @@
 # TODO
 ```
-- make other slashes also turn recharge
-- skill level what is happening?
 - fix battle log with battle skill shown after effect
 
 - attack break is breaking self

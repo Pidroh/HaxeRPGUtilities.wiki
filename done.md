@@ -1,5 +1,6 @@
 # TODO
 ```
+- make other slashes also turn recharge
 - test slash
 - make slash into a turn recharge skill
 - attacking normally reduces turn recharge of skill
