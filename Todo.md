@@ -1,5 +1,13 @@
 # TODO
 ```
+- move slash back to non-active skill
+- turn recharge int on skill
+- using skill increases turn recharge of skill if has it
+- skills with turn recharge cannot be used
+- attacking normally reduces turn recharge of skill
+- make slash into a turn recharge skill
+- test slash
+
 - fix slash situation... - bosses becoming irrelevant
   - maybe just make it so it doesn't attack right away but on the next turn
   - then just rebalance that
