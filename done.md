@@ -1,5 +1,7 @@
 # TODO
 ```
+- attack break is breaking self
+- fix battle log with battle skill shown after effect
 - make other slashes also turn recharge
 - test slash
 - make slash into a turn recharge skill

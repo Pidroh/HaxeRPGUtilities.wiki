@@ -1,8 +1,5 @@
 # TODO
 ```
-- fix battle log with battle skill shown after effect
-
-- attack break is breaking self
 - dev version only: toggle game speed up with keyboard
 - test new bosses
  - tartarus boss is functional
