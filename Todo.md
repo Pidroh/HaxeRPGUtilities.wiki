@@ -1,11 +1,14 @@
 # TODO
 ```
+- witchhunter boss does not seem to take out buff
+- highsalem boss is broken
 - dev version only: toggle game speed up with keyboard
 - test new bosses
  - tartarus boss is functional
- - witchhunter boss does not seem to take out buff
- - highsalem boss is broken
+ 
+ 
 - test save creator which has all regions unlocked and a skill set with each skill
+- dev version only: toggle game speed up with keyboard
 - test all 0.10 features by hand, take a look at done log to see
 - solve things as necessary
 - weird bug still here, I think
