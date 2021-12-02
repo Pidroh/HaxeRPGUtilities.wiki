@@ -1,7 +1,6 @@
 # TODO
 ```
-- witchhunter boss does not seem to take out buff
-- highsalem boss is broken
+- can't find other new boss
 - dev version only: toggle game speed up with keyboard
 - test new bosses
  - tartarus boss is functional
