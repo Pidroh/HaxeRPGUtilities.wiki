@@ -1,5 +1,6 @@
 # TODO
 ```
+- avoid debuff boss not functional avoid debuff
 - attack break is breaking self
 - fix battle log with battle skill shown after effect
 - make other slashes also turn recharge

@@ -1,7 +1,6 @@
 # TODO
 ```
-- can't find other new boss - why no PROBLEM message firing off?
-
+- debuff symbol not downward arrow
 - dev version only: toggle game speed up with keyboard
 - test new bosses
  - tartarus boss is functional
