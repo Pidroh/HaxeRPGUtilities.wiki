@@ -1,5 +1,8 @@
 # TODO
 ```
+- reset turns when enemy respawn
+- rebalance EXP and test game (less exponentiality to the formula...)
+- using debuff on normal enemy in lagrima makes all enemies debuffed
 - debuff symbol not downward arrow
 - avoid debuff boss not functional avoid debuff
 - attack break is breaking self

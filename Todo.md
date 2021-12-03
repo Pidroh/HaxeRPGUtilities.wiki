@@ -1,19 +1,8 @@
 # TODO
 ```
-- dev version only: toggle game speed up with keyboard
-- test new bosses
- - tartarus boss is functional
- 
- 
-- test save creator which has all regions unlocked and a skill set with each skill
-- dev version only: toggle game speed up with keyboard
-- test all 0.10 features by hand, take a look at done log to see
-- solve things as necessary
-- weird bug still here, I think
+- release issue
+- itch io release
 ## 0.10E QOL and bug fixes
-
-
-## 0.10F Temporary Ending - release
 ``` 
 
 # NEW REGION TAB
@@ -28,6 +17,13 @@ READ THIS WHILE DESIGNING: https://gamebalanceconcepts.wordpress.com/2010/07/07/
 # PRESTIGE SYSTEM SHOP?
 
 # DISCUSSION:
+- Chris feedback into tasks
+- polish initial screen with all the place holder UI elements...
+- a way to communicate player is at max level and that he should find a way to break his max level
+- dialog for stat gain when defeating boss
+- player screen with all stats AND best RECORDS for each area
+- dev version only: toggle game speed up with keyboard
+- test save creator which has all regions unlocked and a skill set with each skill
 - A story event could trigger if you bring a piercing weapon to an enemy without defense
 - like wise, a story event could trigger if you use sharpen during a fight with a zero defense enemy
 
