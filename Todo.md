@@ -1,7 +1,28 @@
-# TODO
+# GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-- release issue
+- Or have initial log "You are home" and "You are sleeping"
+- clean up empty squares in beginning of game
+- think of some information to hide after first cutscene
+- possibly move some information to equip screen
+- make text empty in story button after cutscene
+- consider making next area and restart area empty buttons when disabled too
+- have an option for attention in action API for player
+- make next area button have attention after area is unlocked, but take out attention as soon as you change areas. Put attention back whenever you enter a area where the next area has not been cleared yet.
+- enforce attention in button view
+- [ ] play test game to find problems and fix them
+- [ ] Manually test old save (will automate later I guess)
+- [ ] Run tests
+- [ ] Update version name on View.hx
+- [ ] Update world version on WorldData
+- [ ] Update version name on analytics
+- [ ] Go to currently running version and export a valid save file to the node "saves" folder
+- [ ] create TODO task to make analytics dev build after release
+- release
+- put gendo stuff in envelope with address
+- send gendo task
+- create system to mark itch-io as separate version in analytics
 - itch io release
+
 ## 0.10E QOL and bug fixes
 ``` 
 
@@ -17,15 +38,7 @@ READ THIS WHILE DESIGNING: https://gamebalanceconcepts.wordpress.com/2010/07/07/
 # PRESTIGE SYSTEM SHOP?
 
 # DISCUSSION:
-- Chris feedback into tasks
-- polish initial screen with all the place holder UI elements...
-- a way to communicate player is at max level and that he should find a way to break his max level
-- dialog for stat gain when defeating boss
-- player screen with all stats AND best RECORDS for each area
-- dev version only: toggle game speed up with keyboard
-- test save creator which has all regions unlocked and a skill set with each skill
-- A story event could trigger if you bring a piercing weapon to an enemy without defense
-- like wise, a story event could trigger if you use sharpen during a fight with a zero defense enemy
+
 
 # CHRIS FEEDBACK (21/October)
 - log hard to follow (fade in new stuff?)

@@ -33,3 +33,11 @@
 - Buttons having different widths looks bad
 - sharpen spell appears but now idea on what it does, doesn't raise attack or anything
 - game has bugs so I can't really play the "real experience"
+
+2021/12/04
+- UI looks like shit when starting out, wtf are those empty squares 
+- entry form
+- first cutscene is very silly hard to know what is going on (like, where? 5Ws are gone) but it's short which is nice
+- Get bombarded with information as soon as the first cutscene is cleared, like really a lot of stuff opens up
+- Story button disabled but showing cutscene name is kinda annoying
+- hard to know when a button that was disabled becomes enabled (like, clear a area, 'next area' becomes active but it's hard to notice the change so you get stuck 'floating')

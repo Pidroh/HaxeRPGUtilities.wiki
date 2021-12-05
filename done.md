@@ -1,5 +1,7 @@
 # TODO
 ```
+- "Entry Sheet" on the window looks awful lol when am I gonna fix that
+- null thing on story dialog
 - reset turns when enemy respawn
 - rebalance EXP and test game (less exponentiality to the formula...)
 - using debuff on normal enemy in lagrima makes all enemies debuffed

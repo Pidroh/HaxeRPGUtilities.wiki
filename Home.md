@@ -169,10 +169,17 @@ Add prestige mechanics
 ## 0.10D
 
 - test all 0.10 features by hand
-## 0.10E QOL and problems
-
-- Ending and balancing
-## 0.10F release
+- clean up empty squares in beginning of game
+- entry form fix
+- Consider rewriting first cutscene to have more information while keeping dialog amount (what, who, where, why, )
+- think of some information to hide after first cutscene
+- possibly move some information to equip screen
+- make text empty in story button after cutscene
+- consider making next area and restart area empty buttons when disabled too
+- have an option for attention in action API for player
+- make next area button have attention after area is unlocked, but take out attention as soon as you change areas. Put attention back whenever you enter a area where the next area has not been cleared yet.
+- enforce attention in button view
+## 0.10E QOL and problems - release
 
 - attack spells
 - elemental weakness X2.5 damage
@@ -186,8 +193,9 @@ Add prestige mechanics
 ## 0.14 Polish and extras
 
 - sorting
-- auto advancing
+- auto advancing? (not sure on this one)
 - equipment sets
+- Enemy stat preview with possible unlocking of information with money?
 ## 0.xx Features that can enter in any version
 
 
