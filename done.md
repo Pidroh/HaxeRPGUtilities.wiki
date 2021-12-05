@@ -1,5 +1,9 @@
 # TODO
 ```
+- Bloodlust buff: doubles damage bonus of bloodthirst 
+- Every time you attack, increase full attack power by 5x percent of bloodthirst
+- Every time you attack, decrease life by max life percent of bloodthirst
+- Blood mod which increases bloodthirst by 1 to 5
 ## 0.10E QOL and bug fixes
 - itch io release
 - create system to mark itch-io as separate version in analytics

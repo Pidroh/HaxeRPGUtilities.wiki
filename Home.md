@@ -181,12 +181,12 @@ Add prestige mechanics
 - enforce attention in button view
 ## 0.10E QOL and problems - 21/12/05
 
+
+## 0.11 - Blood and Noble
+
 - attack spells
 - elemental weakness X2.5 damage
-## 0.11 - elements and intelligence
-
-
-## 0.12 - Blood and Noble
+## 0.12 - elements and intelligence
 
 ## 0.13 - currency / upgrade system
 

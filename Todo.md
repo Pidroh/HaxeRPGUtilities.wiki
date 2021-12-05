@@ -1,8 +1,18 @@
+
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
+
 ```
+- Noblesse stat: increases damage by N% but zeroes as soon as you take more than 1 of damage
+- Noblesse skill buff
+- Bloodlust skill 
+
+## 0.11 - Blood and Noble
 ``` 
 
-# NEW REGION TAB
+# ELEMENTS
+Attack Spells deal damage scaling on magic attack. If weak, damage is doubled. If resistant, damage is halved.
+
+
 
 
 # CURRENT THOUGHTS ON END GAME
@@ -14,7 +24,7 @@ READ THIS WHILE DESIGNING: https://gamebalanceconcepts.wordpress.com/2010/07/07/
 # PRESTIGE SYSTEM SHOP?
 
 # DISCUSSION:
-
+In-game survey
 
 # CHRIS FEEDBACK (21/October)
 - log hard to follow (fade in new stuff?)
