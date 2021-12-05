@@ -1,5 +1,11 @@
 # TODO
 ```
+## 0.10E QOL and bug fixes
+- itch io release
+- create system to mark itch-io as separate version in analytics
+- fix tests
+- release
+- make text empty in story button after cutscene
 - refix random (have separate random objects, one immaculate and another called fixedRandom)
 - "Entry Sheet" on the window looks awful lol when am I gonna fix that
 - null thing on story dialog

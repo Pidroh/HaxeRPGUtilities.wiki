@@ -179,7 +179,7 @@ Add prestige mechanics
 - have an option for attention in action API for player
 - make next area button have attention after area is unlocked, but take out attention as soon as you change areas. Put attention back whenever you enter a area where the next area has not been cleared yet.
 - enforce attention in button view
-## 0.10E QOL and problems - release
+## 0.10E QOL and problems - 21/12/05
 
 - attack spells
 - elemental weakness X2.5 damage

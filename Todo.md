@@ -1,25 +1,5 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-- make text empty in story button after cutscene
-- consider making next area and restart area empty buttons when disabled too
-- have an option for attention in action API for player
-- make next area button have attention after area is unlocked, but take out attention as soon as you change areas. Put attention back whenever you enter a area where the next area has not been cleared yet.
-- enforce attention in button view
-- [ ] play test game to find problems and fix them
-- [ ] Manually test old save (will automate later I guess)
-- [ ] Run tests
-- [ ] Update version name on View.hx
-- [ ] Update world version on WorldData
-- [ ] Update version name on analytics
-- [ ] Go to currently running version and export a valid save file to the node "saves" folder
-- [ ] create TODO task to make analytics dev build after release
-- release
-- put gendo stuff in envelope with address
-- send gendo task
-- create system to mark itch-io as separate version in analytics
-- itch io release
-
-## 0.10E QOL and bug fixes
 ``` 
 
 # NEW REGION TAB
