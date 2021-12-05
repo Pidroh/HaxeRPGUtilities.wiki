@@ -2,9 +2,6 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 
 ```
-- Noblesse stat: increases damage by N% but zeroes as soon as you take more than 1 of damage
-- Noblesse skill buff
-- Bloodlust skill 
 
 ## 0.11 - Blood and Noble
 ``` 

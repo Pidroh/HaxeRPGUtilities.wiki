@@ -1,5 +1,8 @@
 # TODO
 ```
+- Bloodlust skill 
+- Noblesse skill buff
+- Noblesse stat: increases damage by N% but zeroes as soon as you take more than 1 of damage
 - Bloodlust buff: doubles damage bonus of bloodthirst 
 - Every time you attack, increase full attack power by 5x percent of bloodthirst
 - Every time you attack, decrease life by max life percent of bloodthirst
