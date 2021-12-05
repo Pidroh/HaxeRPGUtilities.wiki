@@ -1,9 +1,5 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-- Or have initial log "You are home" and "You are sleeping"
-- clean up empty squares in beginning of game
-- think of some information to hide after first cutscene
-- possibly move some information to equip screen
 - make text empty in story button after cutscene
 - consider making next area and restart area empty buttons when disabled too
 - have an option for attention in action API for player

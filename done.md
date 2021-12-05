@@ -1,5 +1,6 @@
 # TODO
 ```
+- refix random (have separate random objects, one immaculate and another called fixedRandom)
 - "Entry Sheet" on the window looks awful lol when am I gonna fix that
 - null thing on story dialog
 - reset turns when enemy respawn
