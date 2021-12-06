@@ -1,5 +1,6 @@
 # TODO
 ```
+- Data structure for player currencies
 - Upgrade method
 - can upgrade method for equip only
 - add level - limit level on Reinit if is null

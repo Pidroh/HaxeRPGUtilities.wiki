@@ -2,7 +2,6 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 
 ```
-- Data structure for player currencies
 - can upgrade method with currency check
 - Upgrade cost currency
 - Reaching limit rewards with limit stone x n, maybe make n be level divided by 5
