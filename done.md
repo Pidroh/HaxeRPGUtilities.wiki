@@ -1,5 +1,6 @@
 # TODO
 ```
+- add level - limit level on Reinit if is null
 - Add level and limit level on DropItem method
 - delete level position when item is deleted
 - get position of latest level position

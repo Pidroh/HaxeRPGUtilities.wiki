@@ -2,7 +2,6 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 
 ```
-- add level - limit level on Reinit if is null
 - Upgrade method
 - Data structure for player currencies
 - Upgrade cost currency
@@ -10,7 +9,10 @@
 - need limit stone x n x 3 to limit break
 - Limit increase max level by 3
 
+
 ## 0.12 - currency / upgrade system
+
+## 0.12B - Defeat boss message window
 ``` 
 
 
@@ -43,6 +45,7 @@ READ THIS WHILE DESIGNING: https://gamebalanceconcepts.wordpress.com/2010/07/07/
 
 # DISCUSSION:
 In-game survey
+festival list by Zu! https://howtomarketagame.com/2021/12/06/how-to-find-and-apply-for-game-festivals-in-2022/
 
 # CHRIS FEEDBACK (21/October)
 - log hard to follow (fade in new stuff?)
