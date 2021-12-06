@@ -2,10 +2,10 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 
 ```
-- Upgrade method
 - Data structure for player currencies
+- can upgrade method with currency check
 - Upgrade cost currency
-- Reaching limit rewards with limit stone x n
+- Reaching limit rewards with limit stone x n, maybe make n be level divided by 5
 - need limit stone x n x 3 to limit break
 - Limit increase max level by 3
 
