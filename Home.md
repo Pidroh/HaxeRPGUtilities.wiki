@@ -182,13 +182,14 @@ Add prestige mechanics
 ## 0.10E QOL and problems - 21/12/05
 
 
-## 0.11 - Blood and Noble
+## 0.11 - Blood and Noble 21/12/06
+
+
+## 0.12 - currency / upgrade system
 
 - attack spells
 - elemental weakness X2.5 damage
-## 0.12 - elements and intelligence
-
-## 0.13 - currency / upgrade system
+## 0.13 - elements and intelligence
 
 ## 0.14 Polish and extras
 
@@ -196,6 +197,7 @@ Add prestige mechanics
 - auto advancing? (not sure on this one)
 - equipment sets
 - Enemy stat preview with possible unlocking of information with money?
+- player screen with stats on bosses defeated
 ## 0.xx Features that can enter in any version
 
 

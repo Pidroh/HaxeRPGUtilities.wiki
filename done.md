@@ -1,5 +1,11 @@
 # TODO
 ```
+- Add level and limit level on DropItem method
+- delete level position when item is deleted
+- get position of latest level position
+- add to level positions
+- create array for level positions
+- Level and Limit level on item as outside system
 - Bloodlust skill 
 - Noblesse skill buff
 - Noblesse stat: increases damage by N% but zeroes as soon as you take more than 1 of damage

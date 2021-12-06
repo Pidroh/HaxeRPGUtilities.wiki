@@ -2,9 +2,30 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 
 ```
+- add level - limit level on Reinit if is null
+- Upgrade method
+- Data structure for player currencies
+- Upgrade cost currency
+- Reaching limit rewards with limit stone x n
+- need limit stone x n x 3 to limit break
+- Limit increase max level by 3
 
-## 0.11 - Blood and Noble
+## 0.12 - currency / upgrade system
 ``` 
+
+
+# ITEM UPGRADE SYSTEM
+- Upgrading item costs money
+- Each upgrade increases attack by 1
+- Max upgrade level is 3
+- Reaching limit rewards with limit stone x n
+- need limit stone x n x 3 to limit break, which increases max level by 3
+- max limit level is 3
+- when at level 9 limit level 3, can do Ascension with a Crystal
+- unlock upgrades after soul crush level 1
+- unlock limit break after reach level 25 (soul crush level 1)
+- unlock ascension after level 45 (soul crush level 3, enable at soul crush level 2)
+
 
 # ELEMENTS
 Attack Spells deal damage scaling on magic attack. If weak, damage is doubled. If resistant, damage is halved.
