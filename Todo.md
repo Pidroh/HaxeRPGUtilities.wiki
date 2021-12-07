@@ -2,12 +2,12 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 
 ```
-- Reaching limit rewards with limit stone x n, maybe make n be level divided by 5
-- need limit stone x n x 3 to limit break
-- Limit increase max level by 3
+- change upgrade to break limit when necessary
+- hide button when max level
+- disable break limit until enabled (player action api accessed by main in equip stuff?)
+- RETHINK IF WILL HAVE SHOPPING AND CURRENCY LIMITS OR NOT
 
-
-## 0.12 - currency / upgrade system
+## 0.12 - currency / upgrade system (no ascension)
 
 ## 0.12B - Defeat boss message window
 ``` 

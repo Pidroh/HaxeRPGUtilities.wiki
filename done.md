@@ -1,5 +1,10 @@
 # TODO
 ```
+- disable upgrade button if cannot upgrade
+- upgrade button functional
+- reward money when selling
+- need limit stone x n x 3 to limit break (can limit break with currency method)
+- Reaching limit rewards with limit stone x n, maybe make n be level divided by 5
 - Upgrade cost currency
 - getcost method
 - can upgrade method with currency check
