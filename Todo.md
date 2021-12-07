@@ -2,10 +2,6 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 
 ```
-- if max level, do not show upgrade button at all
-- show upgrade level in equipment somewhere (+++, XXX, YYY, ZZZ? After item name)
-- RETHINK IF WILL HAVE SHOPPING AND CURRENCY LIMITS OR NOT
-
 ## 0.12 - currency / upgrade system (no ascension)
 
 ## 0.12B - Defeat boss message window
@@ -44,6 +40,7 @@ READ THIS WHILE DESIGNING: https://gamebalanceconcepts.wordpress.com/2010/07/07/
 # PRESTIGE SYSTEM SHOP?
 
 # DISCUSSION:
+- RETHINK IF WILL HAVE SHOPPING AND CURRENCY LIMITS OR NOT
 In-game survey
 festival list by Zu! https://howtomarketagame.com/2021/12/06/how-to-find-and-apply-for-game-festivals-in-2022/
 

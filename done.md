@@ -1,5 +1,7 @@
 # TODO
 ```
+- show upgrade level in equipment somewhere (+++, XXX, YYY, ZZZ? After item name)
+- if max level, do not show upgrade button at all
 - show money in equip screen, above life, but with a space between resources and life
 - manage currency view from main (adding lagrima and lagrima stone)
 - add currency view when adding attack view and etc
