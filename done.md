@@ -1,5 +1,8 @@
 # TODO
 ```
+- Upgrade cost currency
+- getcost method
+- can upgrade method with currency check
 - Data structure for player currencies
 - Upgrade method
 - can upgrade method for equip only
