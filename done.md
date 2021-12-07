@@ -1,5 +1,10 @@
 # TODO
 ```
+- show money in equip screen, above life, but with a space between resources and life
+- manage currency view from main (adding lagrima and lagrima stone)
+- add currency view when adding attack view and etc
+- create array of currency view
+- figure out how to show cost and gain on button
 - disable upgrade button if cannot upgrade
 - upgrade button functional
 - reward money when selling

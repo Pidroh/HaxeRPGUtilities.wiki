@@ -2,14 +2,17 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 
 ```
-- change upgrade to break limit when necessary
-- hide button when max level
-- disable break limit until enabled (player action api accessed by main in equip stuff?)
+- if max level, do not show upgrade button at all
+- show upgrade level in equipment somewhere (+++, XXX, YYY, ZZZ? After item name)
 - RETHINK IF WILL HAVE SHOPPING AND CURRENCY LIMITS OR NOT
 
 ## 0.12 - currency / upgrade system (no ascension)
 
 ## 0.12B - Defeat boss message window
+
+- change upgrade to break limit when necessary
+- disable break limit until enabled (player action api accessed by main in equip stuff? But should unlock later or have from the get go?)
+## 0.12C - Limit break functional
 ``` 
 
 
