@@ -1,5 +1,10 @@
 # TODO
 ```
+## 0.12B - Defeat boss message window
+- test boss defeat window
+- reallocate the permanent upgrade stats to a boss defeat window
+- find code that calls warning (add button?) and reuse for defeat boss event
+## 0.12 - currency / upgrade system (no ascension)
 - Discard all be sell all
 - show upgrade level in equipment somewhere (+++, XXX, YYY, ZZZ? After item name)
 - if max level, do not show upgrade button at all
