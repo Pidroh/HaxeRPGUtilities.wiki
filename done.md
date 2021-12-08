@@ -1,5 +1,6 @@
 # TODO
 ```
+- Discard all be sell all
 - show upgrade level in equipment somewhere (+++, XXX, YYY, ZZZ? After item name)
 - if max level, do not show upgrade button at all
 - show money in equip screen, above life, but with a space between resources and life
