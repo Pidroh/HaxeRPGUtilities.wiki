@@ -1,5 +1,7 @@
 # TODO
 ```
+- test noble
+- create save data with all skills
 - debug blood
 ## 0.12B - Defeat boss message window
 - test boss defeat window
