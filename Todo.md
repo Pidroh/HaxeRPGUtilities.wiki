@@ -1,6 +1,7 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-- enforce level max for real
+- create release issue
+- release
 ## 0.12C - test blood, noble, upgrading, release
 
 - change upgrade to break limit when necessary

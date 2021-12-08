@@ -1,5 +1,8 @@
 # TODO
 ```
+- enforce level max for real
+- hide XP bar and label if at max level
+- disable level up if at max level
 - test noble
 - create save data with all skills
 - debug blood
