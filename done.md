@@ -1,5 +1,6 @@
 # TODO
 ```
+- debug blood
 ## 0.12B - Defeat boss message window
 - test boss defeat window
 - reallocate the permanent upgrade stats to a boss defeat window
