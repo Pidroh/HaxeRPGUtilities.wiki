@@ -1,5 +1,9 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
+## 0.12E 
+
+Think up design of enemy stat preview window you want to have in Brave Ball
+## 0.12F
 ``` 
 
 

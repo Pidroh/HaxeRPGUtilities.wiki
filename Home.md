@@ -194,10 +194,11 @@ Add prestige mechanics
 ## 0.14 Polish and extras
 
 - sorting
-- auto advancing? (not sure on this one)
 - equipment sets
 - Enemy stat preview with possible unlocking of information with money?
 - player screen with stats on bosses defeated
+
+- auto advancing? (not sure on this one)
 ## 0.xx Features that can enter in any version
 
 

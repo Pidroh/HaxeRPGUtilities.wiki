@@ -1,5 +1,9 @@
 # TODO
 ```
+inform player they have obtained soul stone when reaching item limit (warning you can disable?)
+show warning message upon reaching limit
+event when reach limit of item
+- fix sell receiving less money
 ## 0.12D - Limit break functional
 - change upgrade to break limit when necessary
 - logic to enforce button disable if not enough limit break resources
