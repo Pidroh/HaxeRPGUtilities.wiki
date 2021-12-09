@@ -1,5 +1,10 @@
 # TODO
 ```
+## 0.12D - Limit break functional
+- change upgrade to break limit when necessary
+- logic to enforce button disable if not enough limit break resources
+- if should be limit break instead of upgrade, change label
+## 0.12C - test blood, noble, upgrading
 - enforce level max for real
 - hide XP bar and label if at max level
 - disable level up if at max level
