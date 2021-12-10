@@ -1,5 +1,8 @@
 # TODO
 ```
+- feed attack life defense etc in new equipHeroStats
+- remove legacy attack, life, defense, etc views
+- add new data structure to view as equipHeroStats
 - create chara view structure with array of value view
 ## 0.12E lagrima stone message 
 inform player they have obtained soul stone when reaching item limit (warning you can disable?)
