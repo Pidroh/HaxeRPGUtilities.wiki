@@ -1,10 +1,24 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-## 0.12E 
+- refactor existing stat code to show all stats 
+- filter out some of the stats
+- figure out how to do overlays
+- create another copy of that data structure to put in the overlay
+- 
+
 
 Think up design of enemy stat preview window you want to have in Brave Ball
+QUESTION: DO YOU WANT TO CREATE A SHOP TO ALLOW PLAYER TO BUY BOOKS AND EXTRA THINGS OR NOT? ANSWER IS NO
+
 ## 0.12F
 ``` 
+
+# IDEAS FOR ENEMY SCANNING IN BRAVE BALL
+- FF7 System (spell to scan)
+- Book 1 (buy individual enemy information / group enemy information)
+- Book 2 (buy stat information, can see that stat for every enemy)
+- book 3 (buy region information - get access to all stats of all enemies of a region)
+
 
 
 # ITEM UPGRADE SYSTEM

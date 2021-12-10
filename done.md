@@ -1,5 +1,7 @@
 # TODO
 ```
+- create chara view structure with array of value view
+## 0.12E lagrima stone message 
 inform player they have obtained soul stone when reaching item limit (warning you can disable?)
 show warning message upon reaching limit
 event when reach limit of item
