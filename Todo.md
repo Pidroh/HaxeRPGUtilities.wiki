@@ -1,6 +1,6 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-- add equipHeroStats to equip tab
+- print out all stats
 - filter out some of the stats
 - figure out how to do overlays
 - create another copy of that data structure to put in the overlay
