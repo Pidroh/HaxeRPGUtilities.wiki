@@ -41,3 +41,7 @@
 - Get bombarded with information as soon as the first cutscene is cleared, like really a lot of stuff opens up
 - Story button disabled but showing cutscene name is kinda annoying
 - hard to know when a button that was disabled becomes enabled (like, clear a area, 'next area' becomes active but it's hard to notice the change so you get stuck 'floating')
+
+2021/12/12
+- Weird TEST button
+- feelings: there is little story and little lore, but it's an okay game I guess. Maybe need a bit more of a 'goal'

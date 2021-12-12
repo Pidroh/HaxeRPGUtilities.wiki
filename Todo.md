@@ -1,9 +1,11 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-- print out all stats
-- filter out some of the stats
-- figure out how to do overlays
-- create another copy of that data structure to put in the overlay
+- position overlay in a way that tries to be to the right and above overlayed object with a view method
+- add hover callback to enemy actor view to swap which actor view to show
+- hide overlay after it leaves hero actor view
+- soul stone get message showing as xnull
+- add night mode
+
 - 
 
 
@@ -49,9 +51,7 @@ READ THIS WHILE DESIGNING: https://gamebalanceconcepts.wordpress.com/2010/07/07/
 # PRESTIGE SYSTEM SHOP?
 
 # DISCUSSION:
-- RETHINK IF WILL HAVE SHOPPING AND CURRENCY LIMITS OR NOT
-In-game survey
-festival list by Zu! https://howtomarketagame.com/2021/12/06/how-to-find-and-apply-for-game-festivals-in-2022/
+
 
 # CHRIS FEEDBACK (21/October)
 - log hard to follow (fade in new stuff?)

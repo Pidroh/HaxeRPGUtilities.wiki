@@ -1,5 +1,12 @@
 # TODO
 ```
+- while hero actor view is on hover, feed hero information to overlayActorFullView
+- add hover callback to hero actor view
+- figure how to get a callback or boolean to know if overlay is showing
+- create overlay object in view that is an vbox for now
+- figure out how to do overlays
+- filter out some of the stats
+- print out all stats
 - feed attack life defense etc in new equipHeroStats
 - remove legacy attack, life, defense, etc views
 - add new data structure to view as equipHeroStats
