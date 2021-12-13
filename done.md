@@ -1,5 +1,9 @@
 # TODO
 ```
+- add night mode
+- fix background of menu upper part but maybe mendoukusai
+- fix overlay bg color
+- fix skill button 
 - soul stone get message showing as xnull
 - position overlay in a way that tries to be to the right and above overlayed object with a view method
 - border in overlay
