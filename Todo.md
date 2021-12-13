@@ -1,11 +1,7 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-- position overlay in a way that tries to be to the right and above overlayed object with a view method
-- add hover callback to enemy actor view to swap which actor view to show
-- hide overlay after it leaves hero actor view
-- soul stone get message showing as xnull
 - add night mode
-
+- remove random text from the actor overlay
 - 
 
 

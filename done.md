@@ -1,5 +1,11 @@
 # TODO
 ```
+- soul stone get message showing as xnull
+- position overlay in a way that tries to be to the right and above overlayed object with a view method
+- border in overlay
+- white backgroudn in overlay
+- hide overlay after it leaves hero actor view
+- add hover callback to enemy actor view to swap which actor view to show
 - while hero actor view is on hover, feed hero information to overlayActorFullView
 - add hover callback to hero actor view
 - figure how to get a callback or boolean to know if overlay is showing
