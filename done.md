@@ -1,5 +1,6 @@
 # TODO
 ```
+- create mechanism for updating the actor in real time
 - remove random text from the actor overlay
 - add night mode
 - fix background of menu upper part but maybe mendoukusai

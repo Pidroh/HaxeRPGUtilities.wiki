@@ -1,12 +1,11 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-- 
-
-
-Think up design of enemy stat preview window you want to have in Brave Ball
-QUESTION: DO YOU WANT TO CREATE A SHOP TO ALLOW PLAYER TO BUY BOOKS AND EXTRA THINGS OR NOT? ANSWER IS NO
-
+- do manager tasks
 ## 0.12F
+
+- release issue
+- itch release
+## 0.12G
 ``` 
 
 # IDEAS FOR ENEMY SCANNING IN BRAVE BALL
