@@ -1,5 +1,7 @@
 # TODO
 ```
+- NEW red label darker if dark
+## 0.12F
 - create mechanism for updating the actor in real time
 - remove random text from the actor overlay
 - add night mode

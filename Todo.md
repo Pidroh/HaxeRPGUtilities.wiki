@@ -1,8 +1,14 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-- do manager tasks
-## 0.12F
-
+- [ ] play test game to find problems and fix them
+- [ ] Manually test old save (will automate later I guess)
+- [ ] Run tests
+- [ ] Update version name on View.hx
+- [ ] Update world version on WorldData
+- [ ] Update version name on analytics
+- [ ] Go to currently running version and export a valid save file to the node "saves" folder
+- [ ] update HTML cache in Javascript
+- [ ] create TODO task to make analytics dev build after release
 - release issue
 - itch release
 ## 0.12G
