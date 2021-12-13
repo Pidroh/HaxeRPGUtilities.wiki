@@ -1,5 +1,6 @@
 # TODO
 ```
+- remove random text from the actor overlay
 - add night mode
 - fix background of menu upper part but maybe mendoukusai
 - fix overlay bg color
