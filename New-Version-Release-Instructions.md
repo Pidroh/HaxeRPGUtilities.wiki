@@ -7,4 +7,3 @@
 - [ ] Update version name on analytics
 - [ ] Go to currently running version and export a valid save file to the node "saves" folder
 - [ ] update HTML cache in Javascript
-- [ ] create TODO task to make analytics dev build after release

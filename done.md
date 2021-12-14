@@ -1,5 +1,7 @@
 # TODO
 ```
+## 0.12G
+- itch release
 - NEW red label darker if dark
 ## 0.12F
 - create mechanism for updating the actor in real time
