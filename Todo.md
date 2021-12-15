@@ -1,6 +1,5 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ``` 
-- call the method from main
 - setup equipment set selector in battle too
 ## 0.13 - equipment sets
 
