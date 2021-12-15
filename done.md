@@ -1,5 +1,7 @@
 # TODO
 ```
+- show stats of equipment set in overlay
+- react to equipmentAction_SetPreview callback in main
 - equipmentAction_SetPreview callback called from view
 - setup equipment set selector in battle too
 - call the method from main

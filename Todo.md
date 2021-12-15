@@ -1,7 +1,6 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ``` 
-- react to equipmentAction_SetPreview callback in main
-- show stats of equipment set in overlay
+- 
 ## 0.13 - equipment sets
 
 # EQUIPMENT SET SYSTEM
