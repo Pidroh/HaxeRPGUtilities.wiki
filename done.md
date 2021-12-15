@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix tests
 - call methods to generate the procedural units with repetition, with 4 types of areas (goblin, dog, turtle, Liece)
 - created methods and data structure to generate procedural unit with repetition
 - take a quick look at the legacy code you were developing for this task way back
