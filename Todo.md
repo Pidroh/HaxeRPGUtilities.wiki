@@ -1,6 +1,5 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ``` 
-- 
 ## 0.13 - equipment sets
 
 # EQUIPMENT SET SYSTEM

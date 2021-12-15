@@ -1,5 +1,6 @@
 # TODO
 ```
+- recalculate equipment slots for all sets when deleting items
 - show stats of equipment set in overlay
 - react to equipmentAction_SetPreview callback in main
 - equipmentAction_SetPreview callback called from view
