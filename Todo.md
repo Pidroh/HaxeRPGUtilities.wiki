@@ -1,6 +1,5 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-- call 
 - generate enemy based on the base elements, area number and the low hierarchy repetition count
 - generate area name based on base elements and repetition counts
 ## 0.14B area generation with enemy type only
