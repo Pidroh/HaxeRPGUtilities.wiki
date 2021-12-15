@@ -1,5 +1,6 @@
 # TODO
 ```
+- setup equipment set selector in battle too
 - call the method from main
 - method: feed amount of equipment sets and current set equipped, to all components
 - method: feed amount of equipment sets and current set equipped, to a particular component
