@@ -1,10 +1,19 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
-```
 ``` 
+- old save loading?
+- write out what you want from the system
+- create tasks to implement the system
+## 0.13 - equipment sets
+
+# EQUIPMENT SET SYSTEM
+- Clicking on an equipment set will automatically switch to that set
+- Currently selected equipment set will be like region selection
+- can also change sets from the battle view
+- 
 
 # IDEAS FOR ENEMY SCANNING IN BRAVE BALL
 - FF7 System (spell to scan)
-- Book 1 (buy individual enemy information / group enemy information)
+- Book 1 (buy individual enemy information)
 - Book 2 (buy stat information, can see that stat for every enemy)
 - book 3 (buy region information - get access to all stats of all enemies of a region)
 

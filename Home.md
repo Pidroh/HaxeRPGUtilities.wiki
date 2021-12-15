@@ -187,15 +187,15 @@ Add prestige mechanics
 
 ## 0.12 - currency / upgrade system
 
+## 0.13 - equipment sets
+
 - attack spells
 - elemental weakness X2.5 damage
-## 0.13 - elements and intelligence
+## 0.14 - elements and intelligence
 
-## 0.14 Polish and extras
+## 0.15 Polish and extras
 
-- sorting
 - equipment sets
-- Enemy stat preview with possible unlocking of information with money?
 - player screen with stats on bosses defeated
   - player screen with all stats AND best RECORDS for each area
 - auto advancing? (not sure on this one)

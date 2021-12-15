@@ -1,5 +1,7 @@
 # TODO
 ```
+- method to change equipment set
+- adapt data structure to have equipment sets
 ## 0.12G
 - itch release
 - NEW red label darker if dark
