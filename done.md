@@ -1,5 +1,7 @@
 # TODO
 ```
+- method: feed amount of equipment sets and current set equipped, to all components
+- method: feed amount of equipment sets and current set equipped, to a particular component
 - method to change equipment set
 - adapt data structure to have equipment sets
 ## 0.12G

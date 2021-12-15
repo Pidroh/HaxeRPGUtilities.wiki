@@ -1,8 +1,7 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ``` 
-- old save loading?
-- write out what you want from the system
-- create tasks to implement the system
+- call the method from main
+- setup equipment set selector in battle too
 ## 0.13 - equipment sets
 
 # EQUIPMENT SET SYSTEM
