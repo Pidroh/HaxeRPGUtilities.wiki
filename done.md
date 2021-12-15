@@ -1,5 +1,6 @@
 # TODO
 ```
+- equipmentAction_SetPreview callback called from view
 - setup equipment set selector in battle too
 - call the method from main
 - method: feed amount of equipment sets and current set equipped, to all components
