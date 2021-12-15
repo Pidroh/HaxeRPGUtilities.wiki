@@ -1,5 +1,7 @@
 # TODO
 ```
+- created methods and data structure to generate procedural unit with repetition
+- take a quick look at the legacy code you were developing for this task way back
 ## 0.14A skill actions to keyboard functional
 - fix keyboard input skill
 - write about area generation

@@ -1,6 +1,8 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-
+- call 
+- generate enemy based on the base elements, area number and the low hierarchy repetition count
+- generate area name based on base elements and repetition counts
 ## 0.14B area generation with enemy type only
 
 ## 0.14C attack spells
@@ -15,11 +17,14 @@
  - Different elemental weakness on enemies
  - Different characteristics on enemies (high defense, high speed, high attack, high mdef)
  - Bosses in Lagrima Continent
-
 - AREA EXAMPLE:
  - Fire Cavern 1, 2, 3: all enemies are fire elemental, enemy characteristics are random
  - Dog Fields: enemies elements are varied, enemy characteristics are of dog type (high speed)
 - same type of area does not repeat more than once (Fire Cavern & Fire Cavern II)
+- procedurally generate the base data with a random seed 
+ - two base elements (can be represented as one if you want by using %?)
+ - have a repetition count for how many times the base elements were generated in high hierarchy (fire cavern VS fire cavern II)
+ - have a repetition count for how many times the base elements were generate in a low hierarchy (fire cavern II 1, fire cavern II 2, etc), and how many low hierarchy elements there are in general (fire cavern II 2 of 4)
 
 
 # EQUIPMENT SET SYSTEM
