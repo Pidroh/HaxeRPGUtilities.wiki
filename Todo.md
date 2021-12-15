@@ -1,6 +1,5 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-- enforce nEnemies in Lagrima Continent
 - generate area name based on base elements and repetition counts (based on the PUR basically)
 ## 0.14B area generation with enemy type only
 

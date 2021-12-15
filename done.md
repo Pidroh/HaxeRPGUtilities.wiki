@@ -1,5 +1,6 @@
 # TODO
 ```
+- enforce nEnemies in Lagrima Continent
 - create mechanism to repeat areas if beyond the maximum amount
 - fix tests
 - call methods to generate the procedural units with repetition, with 4 types of areas (goblin, dog, turtle, Liece)
