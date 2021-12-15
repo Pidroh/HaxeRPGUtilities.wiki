@@ -1,5 +1,26 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
-``` 
+```
+
+## 0.14B area generation with enemy type only
+
+## 0.14C attack spells
+
+- elemental weakness X2.5 damage
+## 0.14D elemental weakness
+
+## 0.14E area generation with elements too
+
+# AREA GENERATION
+- GOALS: 
+ - Different elemental weakness on enemies
+ - Different characteristics on enemies (high defense, high speed, high attack, high mdef)
+ - Bosses in Lagrima Continent
+
+- AREA EXAMPLE:
+ - Fire Cavern 1, 2, 3: all enemies are fire elemental, enemy characteristics are random
+ - Dog Fields: enemies elements are varied, enemy characteristics are of dog type (high speed)
+- same type of area does not repeat more than once (Fire Cavern & Fire Cavern II)
+
 
 # EQUIPMENT SET SYSTEM
 - Clicking on an equipment set will automatically switch to that set
