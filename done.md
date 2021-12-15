@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix position of overlay so that it doesn't go below the screen
 - recalculate equipment slots for all sets when deleting items
 - show stats of equipment set in overlay
 - react to equipmentAction_SetPreview callback in main
