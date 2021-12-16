@@ -193,7 +193,17 @@ Add prestige mechanics
 - elemental weakness X2.5 damage
 ## 0.14 - elements and intelligence
 
-## 0.15 Polish and extras
+## 0.15 - UI and graphical revamp
+
+## 0.15B - Steam page
+
+## 0.16 - New equipment for magic and mods for elemental damage buffs, magic damage buff, etc
+
+## 0.17 - New boss related to magic defense
+
+## 0.18 - 
+
+## 0.16 Polish and extras
 
 - equipment sets
 - player screen with stats on bosses defeated

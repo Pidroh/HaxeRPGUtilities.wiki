@@ -1,5 +1,10 @@
 # TODO
 ```
+- enemy names in different regions
+- add an A, B, C, depending on the battle area
+- if only has one element in the array, always make it that element
+- adapt lagrima enemy thingy to be an array of arrays
+## 0.14G enemy names
 - Boss enemy name
 - enemy names with element
 - basic enemy names
