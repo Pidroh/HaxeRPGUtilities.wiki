@@ -1,5 +1,6 @@
 # TODO
 ```
+- create the three basic attack spells
 - wrote about how to implement elemental attacks
 ## 0.14B area generation with enemy type only
 - fix forest repetition not happening in order

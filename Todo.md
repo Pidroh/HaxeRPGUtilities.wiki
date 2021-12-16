@@ -1,13 +1,18 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-## 0.14C attack spells
+- make the first area be home and offset the area access by 1
+## 0.14C attack spells and home area offset
+
+## 0.14D area generation with elements too
 
 - elemental weakness X2.5 damage
-## 0.14D elemental weakness
-
-## 0.14E area generation with elements too
+## 0.14E elemental weakness
 
 ## 0.14F mix procedural with by hand levels if necessary after a play through
+
+## 0.15G enemy names
+
+## 0.15H replay and refine
 
 
 # ELEMENTS
