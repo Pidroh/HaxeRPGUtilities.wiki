@@ -1,5 +1,6 @@
 # TODO
 ```
+- Change actor view to have variable size, while also changing view sizes
 - Change value view to have variable size, controlling both full size and bar size
 ## 0.14E elemental weakness
 - enforce element damage to create elemental weakness
