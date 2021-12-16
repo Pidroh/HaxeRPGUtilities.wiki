@@ -1,5 +1,7 @@
 # TODO
 ```
+- change element damage to be centered around 0 (so fire-dmg 150 would be +150%, while fire-dmg -30 would be -30% of damage )
+## 0.14D area generation with elements too
 - add equipment to enemy if has the equipment in area
 - make the unit select from things including the 4 enemy sheet null dungeons
 - if area has no enemy sheet for generation, randomly pick an enemy sheet to return DURING the repetition generation step => use the predictable seed (will have to adapt the code to have an option to overwrite the enemy sheet)
