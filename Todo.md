@@ -1,6 +1,5 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-- enemy names with element
 - Boss enemies
 ## 0.14G enemy names
 

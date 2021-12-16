@@ -1,5 +1,6 @@
 # TODO
 ```
+- enemy names with element
 - basic enemy names
 ## 0.14F mix procedural with by hand levels if necessary after a play through
 - decide how to do the mix of procedural and hand made (manually create the first level of procedural unit?)
