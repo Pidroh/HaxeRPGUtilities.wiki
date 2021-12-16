@@ -1,6 +1,5 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-## 0.14E2 change value view to fit more stuff (either by increasing width or by adding support to multiline)
 
 ## 0.14F mix procedural with by hand levels if necessary after a play through
 
