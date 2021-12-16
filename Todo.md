@@ -1,6 +1,5 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-- 'Fight the Boss' button if next area is a boss area
 ## 0.14H enemy names II
 
 - greatly debuff weak enemies to be as weak as goblin to increase game speed
