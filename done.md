@@ -1,5 +1,6 @@
 # TODO
 ```
+- wrote about how to implement elemental attacks
 ## 0.14B area generation with enemy type only
 - fix forest repetition not happening in order
 - generate area name based on base elements and repetition counts (based on the PUR basically)

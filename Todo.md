@@ -1,7 +1,5 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-
-
 ## 0.14C attack spells
 
 - elemental weakness X2.5 damage
@@ -10,6 +8,14 @@
 ## 0.14E area generation with elements too
 
 ## 0.14F mix procedural with by hand levels if necessary after a play through
+
+
+# ELEMENTS
+Attack Spells deal damage scaling on magic attack. If weak, damage is doubled. If resistant, damage is halved.
+Actors can have multiple weaknesses
+how to implement element of attacks? (LEANING TOWARDS STRING FOR SIMPLER ACCESS AND FLEXIBILITY)
+    1) use an int (will need to have information for elements that is both number and not number oriented, for elemental attack boosts and elemental defense stats, but then it will be simple to handle weakness and what else)
+    2) use an string (simpler access)
 
 # AREA GENERATION
 - GOALS: 
@@ -51,12 +57,6 @@
 - unlock upgrades after soul crush level 1
 - unlock limit break after reach level 25 (soul crush level 1)
 - unlock ascension after level 45 (soul crush level 3, enable at soul crush level 2)
-
-
-# ELEMENTS
-Attack Spells deal damage scaling on magic attack. If weak, damage is doubled. If resistant, damage is halved.
-
-
 
 
 # CURRENT THOUGHTS ON END GAME
