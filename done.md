@@ -1,5 +1,8 @@
 # TODO
 ```
+## 0.14F mix procedural with by hand levels if necessary after a play through
+- decide how to do the mix of procedural and hand made (manually create the first level of procedural unit?)
+- reset progress and play through game
 ## 0.14E2 change value view to fit more stuff (either by increasing width or by adding support to multiline)
 - change elemental damage calculation for new values
 - make area label have higher bar size and readjust elemental damages

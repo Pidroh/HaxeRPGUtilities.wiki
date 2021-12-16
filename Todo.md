@@ -1,11 +1,10 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
 
-## 0.14F mix procedural with by hand levels if necessary after a play through
 
-## 0.15G enemy names
+## 0.14G enemy names
 
-## 0.15H replay and refine
+## 0.14H replay and refine
 
 
 # ELEMENTS
