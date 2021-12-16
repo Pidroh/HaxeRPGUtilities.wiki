@@ -1,6 +1,5 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-- fix forest repetition not happening in order
 ## 0.14B area generation with enemy type only
 
 ## 0.14C attack spells

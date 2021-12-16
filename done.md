@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix forest repetition not happening in order
 - generate area name based on base elements and repetition counts (based on the PUR basically)
 - enforce nEnemies in Lagrima Continent
 - create mechanism to repeat areas if beyond the maximum amount
