@@ -1,5 +1,6 @@
 # TODO
 ```
+- make the first area be home and offset the area access by 1
 - create the three basic attack spells
 - wrote about how to implement elemental attacks
 ## 0.14B area generation with enemy type only
