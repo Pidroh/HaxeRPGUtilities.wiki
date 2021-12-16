@@ -1,5 +1,6 @@
 # TODO
 ```
+- make the unit select from things including the 4 enemy sheet null dungeons
 - if area has no enemy sheet for generation, randomly pick an enemy sheet to return DURING the repetition generation step => use the predictable seed (will have to adapt the code to have an option to overwrite the enemy sheet)
 - adapt generation algorithm to have null sheet?
 - add a map int to equipment in the enemy generator

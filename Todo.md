@@ -1,6 +1,5 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-
 - add equipment to enemy if has the equipment in area
 ## 0.14D area generation with elements too
 
