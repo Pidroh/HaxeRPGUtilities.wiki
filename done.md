@@ -1,5 +1,6 @@
 # TODO
 ```
+- make area label have higher bar size and readjust elemental damages
 - Change actor view to have variable size, while also changing view sizes
 - Change value view to have variable size, controlling both full size and bar size
 ## 0.14E elemental weakness
