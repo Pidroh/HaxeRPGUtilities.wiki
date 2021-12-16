@@ -1,5 +1,6 @@
 # TODO
 ```
+## 0.14C attack spells and home area offset
 - make the first area be home and offset the area access by 1
 - create the three basic attack spells
 - wrote about how to implement elemental attacks

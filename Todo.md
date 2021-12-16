@@ -1,6 +1,5 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-## 0.14C attack spells and home area offset
 
 ## 0.14D area generation with elements too
 
