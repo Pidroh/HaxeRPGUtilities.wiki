@@ -1,6 +1,5 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-- enforce element damage to create elemental weakness
 ## 0.14E elemental weakness
 
 ## 0.14E2 change value view to fit more stuff (either by increasing width or by adding support to multiline)

@@ -1,5 +1,6 @@
 # TODO
 ```
+- enforce element damage to create elemental weakness
 - change element damage to be centered around 0 (so fire-dmg 150 would be +150%, while fire-dmg -30 would be -30% of damage )
 ## 0.14D area generation with elements too
 - add equipment to enemy if has the equipment in area
