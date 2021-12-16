@@ -1,6 +1,8 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-
+- add a map int to equipment in the enemy generator
+- if area has no enemy sheet for generation, randomly pick an enemy sheet to return DURING the repetition generation step => use the predictable seed (will have to adapt the code to have an option to overwrite the enemy sheet)
+- add equipment to enemy if has the equipment in area
 ## 0.14D area generation with elements too
 
 - elemental weakness X2.5 damage
