@@ -1,6 +1,6 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-## 0.14B area generation with enemy type only
+
 
 ## 0.14C attack spells
 
@@ -8,6 +8,8 @@
 ## 0.14D elemental weakness
 
 ## 0.14E area generation with elements too
+
+## 0.14F mix procedural with by hand levels if necessary after a play through
 
 # AREA GENERATION
 - GOALS: 
