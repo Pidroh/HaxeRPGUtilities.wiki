@@ -1,5 +1,6 @@
 # TODO
 ```
+- Boss enemy name
 - enemy names with element
 - basic enemy names
 ## 0.14F mix procedural with by hand levels if necessary after a play through
