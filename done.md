@@ -1,5 +1,7 @@
 # TODO
 ```
+- greatly debuff weak enemies to be as weak as goblin to increase game speed
+## 0.14H enemy names II
 - hero UI is broken
 - 'Fight the Boss' button if next area is a boss area
 - enemy names in different regions
