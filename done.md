@@ -1,5 +1,8 @@
 # TODO
 ```
+- if area has no enemy sheet for generation, randomly pick an enemy sheet to return DURING the repetition generation step => use the predictable seed (will have to adapt the code to have an option to overwrite the enemy sheet)
+- adapt generation algorithm to have null sheet?
+- add a map int to equipment in the enemy generator
 ## 0.14C attack spells and home area offset
 - make the first area be home and offset the area access by 1
 - create the three basic attack spells
