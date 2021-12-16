@@ -1,5 +1,6 @@
 # TODO
 ```
+- hero UI is broken
 - 'Fight the Boss' button if next area is a boss area
 - enemy names in different regions
 - add an A, B, C, depending on the battle area
