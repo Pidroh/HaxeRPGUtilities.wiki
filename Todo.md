@@ -1,7 +1,19 @@
 # GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
 ```
-## 0.14I rebalance
-
+- see if you can find rivals in Steam
+ - https://store.steampowered.com/app/758190/Dragon_Cliff/ 
+ - https://games-stats.com/steam/game/swords-souls-neverseen/
+ - https://games-stats.com/steam/game/melvor-idle/
+ - https://games-stats.com/steam/game/swag-and-sorcery/
+ - https://games-stats.com/steam/game/clicker-heroes-2/
+ - https://games-stats.com/steam/game/weapon-shop-fantasy/
+- Game UI 
+- research UI Snes
+- research UI idle game 
+- research UI star ocean
+- research UI text-based RPGs
+- research UI things
+## 0.15 - UI and graphical revamp
 
 
 
@@ -57,7 +69,7 @@ how to implement element of attacks? (LEANING TOWARDS STRING FOR SIMPLER ACCESS 
 # CURRENT THOUGHTS ON END GAME
 Have periodical amount of enemies that get stronger culminating in a boss fight for Lagrima. Enemy amount doesn't have to scale beyond a certain amount even though some scaling for lower levels would be nice, but later on quantities should stabilize. Enemies after a boss should be weaker. One possible idea is:
 1, 2, 3, 4, 8, with '4' having most enemies. Then 2 4 6 8 12. Not necessarily like that but similar. I mean, not necessarily the boss having 4 levels higher but maybe having higher stat multiplers in a balance way? Has to figure it out and be careful balancing. 
-Have advanced items which only drops in higher areas, at a lower probability (best DPS katanas which are much stronger than daggers but a bit slower, Gigas Blade which is the slowest weapon but has better DPS than normal items including daggers, worse than katanas though. And Hyperknife, which has the best DPS of all those. Furthermore, those items take more resources to upgrade AND the chance of one of them dropping as a magical item is also reduced)
+Have advanced items which only drops in higher areas, at a lower probability (high DPS katanas which are much stronger than daggers but a bit slower, while also having some pierce damage, Gigas Blade which is the slowest weapon but has better DPS than normal items including daggers, worse than katanas though. And Hyperknife, which has the best DPS of all those. Furthermore, those items take more resources to upgrade AND the chance of one of them dropping as a magical item is also reduced)
 READ THIS WHILE DESIGNING: https://gamebalanceconcepts.wordpress.com/2010/07/07/level-1-intro-to-game-balance/
 
 # PRESTIGE SYSTEM SHOP?
@@ -65,6 +77,8 @@ READ THIS WHILE DESIGNING: https://gamebalanceconcepts.wordpress.com/2010/07/07/
 # DISCUSSION:
 - AUTO: create code to copy and paste all HTML from single source
 - AUTO: create code to automatically upload to Itch.IO
+- Offline gains system somehow?
+- Prestige discussion in Discord: What to do?
 
 # CHRIS FEEDBACK (21/October)
 - log hard to follow (fade in new stuff?)
