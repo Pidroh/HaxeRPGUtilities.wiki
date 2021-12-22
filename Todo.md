@@ -1,19 +1,15 @@
-# GOAL: Setup all RPG mechanics of Brave Ball and polish them into a nice, balanced idle game experience
+# GOAL: Release the game on Steam in the current format
 ```
-- see if you can find rivals in Steam
- - https://store.steampowered.com/app/758190/Dragon_Cliff/ 
- - https://games-stats.com/steam/game/swords-souls-neverseen/
- - https://games-stats.com/steam/game/melvor-idle/
- - https://games-stats.com/steam/game/swag-and-sorcery/
- - https://games-stats.com/steam/game/clicker-heroes-2/
- - https://games-stats.com/steam/game/weapon-shop-fantasy/
-- Game UI 
-- research UI Snes
-- research UI idle game 
-- research UI star ocean
-- research UI text-based RPGs
-- research UI things
-## 0.15 - UI and graphical revamp
+- MP punishment when changing equipment really sucks
+Check discord for the problem
+Is the "Blood" on weapon supposte to drop to 0 after soul crush? I limit broke the weapon a couple of times before soul crush and blood didnt go a single point up, doesnt that mean that that weapon is now basically useless and i have to find a new one?
+  - don't make soul crush affect blood in equipment
+- Create release issue
+## 0.15A - Fix prestige problems & release
+
+- take 5 screenshots of the game
+- Setup steam page images
+## 0.15B - Setup Steam page
 
 
 
@@ -38,6 +34,9 @@ how to implement element of attacks? (LEANING TOWARDS STRING FOR SIMPLER ACCESS 
  - have a repetition count for how many times the base elements were generated in high hierarchy (fire cavern VS fire cavern II)
  - have a repetition count for how many times the base elements were generate in a low hierarchy (fire cavern II 1, fire cavern II 2, etc), and how many low hierarchy elements there are in general (fire cavern II 2 of 4)
 
+
+# SUBGOALS
+Get new experience with releasing a HAXE game on Steam. Having a game on Steam that you can use in various ways. Experience with upgrading the capsule image. Seeing how updating the screenshots changes the view of Steam users. Experience with integrating the Steam API in Haxe. Experience with getting wishlists through web game. 
 
 # EQUIPMENT SET SYSTEM
 - Clicking on an equipment set will automatically switch to that set
@@ -75,10 +74,8 @@ READ THIS WHILE DESIGNING: https://gamebalanceconcepts.wordpress.com/2010/07/07/
 # PRESTIGE SYSTEM SHOP?
 
 # DISCUSSION:
-- AUTO: create code to copy and paste all HTML from single source
-- AUTO: create code to automatically upload to Itch.IO
-- Offline gains system somehow?
-- Prestige discussion in Discord: What to do?
+Skoll Lorc Delapouite reviews
+
 
 # CHRIS FEEDBACK (21/October)
 - log hard to follow (fade in new stuff?)

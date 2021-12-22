@@ -1,5 +1,12 @@
 # TODO
 ```
+- Variety feels nice, a bit hard to notice next battle is a boss (maybe 'next area (boss)' wouuld be best, with red text on 'boss')
+- First boss is too strong
+- research icons for tabs
+- build UI mock up with organized information for battle
+- isolated revamped tabs based on the other variation of LOL tabs which are frameless
+- equipment mockup with pixel art icons
+- first version of battle mockup
 - greatly debuff weak enemies to be as weak as goblin to increase game speed
 ## 0.14H enemy names II
 - hero UI is broken

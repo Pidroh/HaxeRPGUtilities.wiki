@@ -45,3 +45,8 @@
 2021/12/12
 - Weird TEST button
 - feelings: there is little story and little lore, but it's an okay game I guess. Maybe need a bit more of a 'goal'
+
+2021/12/18
+- First boss is too strong
+- Variety feels nice, a bit hard to notice next battle is a boss (maybe 'next area (boss)' wouuld be best)
+- MP punishment when changing equipment really sucks

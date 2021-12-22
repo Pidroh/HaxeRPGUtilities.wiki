@@ -181,9 +181,7 @@ Add prestige mechanics
 - enforce attention in button view
 ## 0.10E QOL and problems - 21/12/05
 
-
 ## 0.11 - Blood and Noble 21/12/06
-
 
 ## 0.12 - currency / upgrade system
 
@@ -193,9 +191,20 @@ Add prestige mechanics
 - elemental weakness X2.5 damage
 ## 0.14 - elements and intelligence
 
-## 0.15 - UI and graphical revamp
 
-## 0.15B - Steam page
+- First boss is too strong
+- Variety feels nice, a bit hard to notice next battle is a boss (maybe 'next area (boss)' wouuld be best)
+- MP punishment when changing equipment really sucks
+Check discord for the problem
+Is the "Blood" on weapon supposte to drop to 0 after soul crush? I limit broke the weapon a couple of times before soul crush and blood didnt go a single point up, doesnt that mean that that weapon is now basically useless and i have to find a new one?
+  - don't make soul crush affect blood in equipment
+## 0.15A - Fix prestige problems & release
+
+- take 5 screenshots of the game
+- Setup steam page images
+## 0.15B - Setup Steam page
+
+## 0.15C - Link to Steam page
 
 ## 0.16 - New equipment for magic and mods for elemental damage buffs, magic damage buff, etc
 
@@ -209,6 +218,7 @@ Add prestige mechanics
 - player screen with stats on bosses defeated
   - player screen with all stats AND best RECORDS for each area
 - auto advancing? (not sure on this one)
+- tooltips on stats (blood & pierce specially) and skills (explanation on what they do)
 ## 0.xx Features that can enter in any version
 
 
@@ -239,3 +249,4 @@ There are areas. Areas have different enemy types (enemies usually get at least 
   Priotize XP
   Priotize getting to the next area
   Prioritize money
+
