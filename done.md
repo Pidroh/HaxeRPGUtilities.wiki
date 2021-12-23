@@ -1,5 +1,6 @@
 # TODO
 ```
+- MP punishment when changing equipment removal
 - Variety feels nice, a bit hard to notice next battle is a boss (maybe 'next area (boss)' wouuld be best, with red text on 'boss')
 - First boss is too strong
 - research icons for tabs
