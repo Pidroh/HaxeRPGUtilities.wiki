@@ -1,6 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
-- write new soul crush specification (reset equipment to it's item type if there is an item type, if no item type give up on item types and just do the previous system but only scaling some stats like attack life max defense etc and reset upgrade levels - also keep items for all sets)
 Check discord for the problem
 Is the "Blood" on weapon supposte to drop to 0 after soul crush? I limit broke the weapon a couple of times before soul crush and blood didnt go a single point up, doesnt that mean that that weapon is now basically useless and i have to find a new one?
   - don't make soul crush affect blood in equipment
@@ -33,6 +32,9 @@ how to implement element of attacks? (LEANING TOWARDS STRING FOR SIMPLER ACCESS 
  - two base elements (can be represented as one if you want by using %?)
  - have a repetition count for how many times the base elements were generated in high hierarchy (fire cavern VS fire cavern II)
  - have a repetition count for how many times the base elements were generate in a low hierarchy (fire cavern II 1, fire cavern II 2, etc), and how many low hierarchy elements there are in general (fire cavern II 2 of 4)
+
+ # SOUL CRUSH EQUIP 
+ - write new soul crush specification (reset equipment to it's item type if there is an item type, if no item type give up on item types and just do the previous system but only scaling some stats like attack life max defense etc and reset upgrade levels - also keep items for all sets)
 
 
 # SUBGOALS
