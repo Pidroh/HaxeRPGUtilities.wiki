@@ -1,5 +1,8 @@
 # TODO
 ```
+- stop decaying of items which don't have base items
+- disable selling of equipment equipped in other sets
+ play test game to find problems and fix them
 - nerf the base enemies because they are a pain in the ass
 - check for all sets when doing soul crush
 - change soul crush to instead of gimping equip, change equipment to base item level 1, generation level 1, and reset upgrade levels

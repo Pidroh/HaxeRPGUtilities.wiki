@@ -212,9 +212,8 @@ Is the "Blood" on weapon supposte to drop to 0 after soul crush? I limit broke t
 
 ## 0.18 - 
 
-## 0.16 Polish and extras
+## 0. Polish and extras
 
-- equipment sets
 - player screen with stats on bosses defeated
   - player screen with all stats AND best RECORDS for each area
 - auto advancing? (not sure on this one)
