@@ -1,5 +1,7 @@
 # TODO
 ```
+- change soul crush to instead of gimping equip, change equipment to base item level 1, generation level 1, and reset upgrade levels
+- create method regenerate equip to a certain level which only changes attributes included in the abse item
 - MP punishment when changing equipment removal
 - Variety feels nice, a bit hard to notice next battle is a boss (maybe 'next area (boss)' wouuld be best, with red text on 'boss')
 - First boss is too strong
