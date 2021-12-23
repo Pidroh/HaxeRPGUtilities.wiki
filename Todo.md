@@ -1,8 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
-Check discord for the problem
-Is the "Blood" on weapon supposte to drop to 0 after soul crush? I limit broke the weapon a couple of times before soul crush and blood didnt go a single point up, doesnt that mean that that weapon is now basically useless and i have to find a new one?
-  - don't make soul crush affect blood in equipment
 - Create release issue
 ## 0.15A - Fix prestige problems & release
 
