@@ -1,5 +1,6 @@
 # GOAL: Release the game on Steam in the current format
 ```
+ investigate weird bug of region progress containing null problem
  Manually test old save (will automate later I guess)
  Run tests
  Update version name on View.hx
