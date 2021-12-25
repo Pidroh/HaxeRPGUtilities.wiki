@@ -1,11 +1,27 @@
 # GOAL: Release the game on Steam in the current format
 ```
+create refreshAreaNames(region, maxArea, areaNames) method
+feed area name from areaNames 
+use area names to feed buttons in region tab
+make that into a scroll region
+create scroll view with the region buttons
+Region menu
+Bosses HP bonus
+Change graphics
+## 0.16
 
-- take 5 screenshots of the game
-- Setup steam page images
-## 0.15B - Setup Steam page
+
+Player menu
+## 0.17
 
 
+```
+
+# REGION MENU
+- has scroll menu with regions, showing max area
+- has scroll menu with areas
+- has enemy data with Fight button
+- unlock region puts red thing on the tab
 
 # ELEMENTS
 Attack Spells deal damage scaling on magic attack. If weak, damage is doubled. If resistant, damage is halved.
@@ -70,8 +86,7 @@ READ THIS WHILE DESIGNING: https://gamebalanceconcepts.wordpress.com/2010/07/07/
 
 # PRESTIGE SYSTEM SHOP?
 
-# DISCUSSION:
-Skoll Lorc Delapouite reviews
+
 
 
 # CHRIS FEEDBACK (21/October)

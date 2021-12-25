@@ -198,27 +198,56 @@ Add prestige mechanics
 Check discord for the problem
 Is the "Blood" on weapon supposte to drop to 0 after soul crush? I limit broke the weapon a couple of times before soul crush and blood didnt go a single point up, doesnt that mean that that weapon is now basically useless and i have to find a new one?
   - don't make soul crush affect blood in equipment
-## 0.15A - Fix prestige problems & release
+## 0.15A - Fix prestige problems & release - 12/25/2021
+
+Region menu
+Bosses HP bonus
+Change graphics
+## 0.16
+
+
+Player menu
+## 0.17
+
+NB VERSION
+Revamp buff system to have hover
+Hover on skills
+Hover on stats
+
+NN VERSION
+- Very hard to notice you unlocked Wolf fields - attention button mode
+- Wish there was an appear animation for buttons when they first appear
+- Wish there was a graphic change on the hovered element
+- add which equips you have to the set
+- only show equipment set buttons in battle when you have multiple sets with equipments in them
+- story should just play itself
+
+NNN version
+- turn count visualization
+- Battle scene revamp
 
 - take 5 screenshots of the game
 - Setup steam page images
-## 0.15B - Setup Steam page
+## 0. - Setup Steam page
 
-## 0.15C - Link to Steam page
+## 0 - Link to Steam page
 
-## 0.16 - New equipment for magic and mods for elemental damage buffs, magic damage buff, etc
+## 0. - New equipment for magic and mods for elemental damage buffs, magic damage buff, etc
 
-## 0.17 - New boss related to magic defense
-
-## 0.18 - 
+## 0. - New boss related to magic defense
 
 ## 0. Polish and extras
 
+- # DISCUSSION: Skoll Lorc Delapouite credits if add icon
 - player screen with stats on bosses defeated
   - player screen with all stats AND best RECORDS for each area
 - auto advancing? (not sure on this one)
 - tooltips on stats (blood & pierce specially) and skills (explanation on what they do)
 ## 0.xx Features that can enter in any version
+
+
+
+
 
 
 

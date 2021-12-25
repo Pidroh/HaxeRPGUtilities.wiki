@@ -50,3 +50,20 @@
 - First boss is too strong
 - Variety feels nice, a bit hard to notice next battle is a boss (maybe 'next area (boss)' wouuld be best)
 - MP punishment when changing equipment really sucks
+
+2021/12/25
+- Story UI looks bad
+- Empty button to trigger story feels weird
+- Wish there was an appear animation for buttons when they first appear
+- Wish there was a graphic change on the hovered element
+- Initial battle scene has way too much info and hard to know what is most relevant (3 reads)
+- Hard to know what sets do
+- Wish there was explanation on what zZz is 
+- no equipment names on equip sets
+- lots of unrelated buttons in Main portion
+- Very hard to notice you unlocked Wolf fields
+- story should just play itself
+- cannot see turn count
+- bosses die too fast (difficulty is ok, but time is OMOSHIROKUNAI like this)
+- What do skills do?
+- What is blood?
