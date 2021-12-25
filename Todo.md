@@ -1,6 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
-create refreshAreaNames(region, maxArea, areaNames) method
 feed area name from areaNames 
 use area names to feed buttons in region tab
 make that into a scroll region

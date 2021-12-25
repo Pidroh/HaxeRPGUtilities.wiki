@@ -1,5 +1,6 @@
 # TODO
 ```
+create refreshAreaNames(region, maxArea, areaNames) method
 create tab for region
 - EMERGENCY: create test for region change weird bug testing
 ## 0.15A - Fix prestige problems & release
