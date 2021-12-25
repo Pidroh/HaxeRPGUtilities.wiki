@@ -1,5 +1,14 @@
 # TODO
 ```
+## 0.15A - Fix prestige problems & release
+- post in FF
+- release 
+- push to github
+- create itch io upload system
+- create itch.sh
+- generate builds and check if commons is being copied
+ Manually test old save (will automate later I guess)
+ investigate weird bug of region progress containing null problem
 - stop decaying of items which don't have base items
 - disable selling of equipment equipped in other sets
  play test game to find problems and fix them

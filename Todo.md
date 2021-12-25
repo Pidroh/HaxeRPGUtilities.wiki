@@ -1,15 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
- investigate weird bug of region progress containing null problem
- Manually test old save (will automate later I guess)
- Run tests
- Update version name on View.hx
- Update world version on WorldData
- Update version name on analytics
- Go to currently running version and export a valid save file to the node "saves" folder
- update HTML cache in Javascript
-- Create release issue
-## 0.15A - Fix prestige problems & release
 
 - take 5 screenshots of the game
 - Setup steam page images
