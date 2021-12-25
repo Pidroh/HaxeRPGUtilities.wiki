@@ -1,7 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
-feed area name from areaNames 
-use area names to feed buttons in region tab
 make that into a scroll region
 create scroll view with the region buttons
 Region menu

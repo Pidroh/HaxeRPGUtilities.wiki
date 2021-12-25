@@ -1,5 +1,7 @@
 # TODO
 ```
+use area names to feed buttons in region tab
+feed area name from areaNames 
 create refreshAreaNames(region, maxArea, areaNames) method
 create tab for region
 - EMERGENCY: create test for region change weird bug testing
