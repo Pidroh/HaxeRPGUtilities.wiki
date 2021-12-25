@@ -1,5 +1,6 @@
 # TODO
 ```
+correct method in area button region tab
 area into scroll with hbox
 area into scroll 
 use area names to feed buttons in region tab

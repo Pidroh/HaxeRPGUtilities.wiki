@@ -1,6 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
-correct method in area button region tab
 show enemy stats on hover in battle area
 create scroll view with the region buttons
 Region menu
