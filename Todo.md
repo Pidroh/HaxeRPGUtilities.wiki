@@ -1,6 +1,7 @@
 # GOAL: Release the game on Steam in the current format
 ```
-make that into a scroll region
+correct method in area button region tab
+show enemy stats on hover in battle area
 create scroll view with the region buttons
 Region menu
 Bosses HP bonus
