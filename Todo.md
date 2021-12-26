@@ -1,8 +1,14 @@
 # GOAL: Release the game on Steam in the current format
 ```
+create method to get enemy data of enemy in region - area IF it is showing a different id - region
+create areaButtonHover in main and feed enemy stats there
 show enemy stats on hover in battle area
 create scroll view with the region buttons
+- fix area name wrong bug
+
 Region menu
+- delete old UI elements for area and region
+- delete old code with TODO in createAreaEnemy
 Bosses HP bonus
 Change graphics
 ## 0.16

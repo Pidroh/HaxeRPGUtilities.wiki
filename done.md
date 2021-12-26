@@ -1,5 +1,6 @@
 # TODO
 ```
+fix bug of enemy not being correct
 correct method in area button region tab
 area into scroll with hbox
 area into scroll 
