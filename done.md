@@ -1,5 +1,7 @@
 # TODO
 ```
+create scroll view with the region buttons
+- create areaButtonHover in main and feed enemy stats there
 - handle null enemy case in enemy preview
 - create method to get enemy data of enemy in region - area IF it is showing a different id - region
 fix bug of enemy not being correct

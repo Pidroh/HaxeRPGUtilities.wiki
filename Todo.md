@@ -1,7 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
-- create areaButtonHover in main and feed enemy stats there
-create scroll view with the region buttons
 - fix area name wrong bug
 
 Region menu
