@@ -1,5 +1,6 @@
 # TODO
 ```
+- only show region tab if max tab region larger than 1
 - change order of equipment and battle area
 create scroll view with the region buttons
 - create areaButtonHover in main and feed enemy stats there
