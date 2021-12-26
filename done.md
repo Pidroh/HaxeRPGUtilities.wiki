@@ -1,5 +1,6 @@
 # TODO
 ```
+- handle null enemy case in enemy preview
 - create method to get enemy data of enemy in region - area IF it is showing a different id - region
 fix bug of enemy not being correct
 correct method in area button region tab

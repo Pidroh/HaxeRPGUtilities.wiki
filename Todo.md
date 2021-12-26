@@ -1,9 +1,6 @@
 # GOAL: Release the game on Steam in the current format
 ```
-- handle null enemy case in enemy preview
-
-create areaButtonHover in main and feed enemy stats there
-show enemy stats on hover in battle area
+- create areaButtonHover in main and feed enemy stats there
 create scroll view with the region buttons
 - fix area name wrong bug
 
