@@ -1,6 +1,7 @@
 # GOAL: Release the game on Steam in the current format
 ```
-create method to get enemy data of enemy in region - area IF it is showing a different id - region
+- handle null enemy case in enemy preview
+
 create areaButtonHover in main and feed enemy stats there
 show enemy stats on hover in battle area
 create scroll view with the region buttons
