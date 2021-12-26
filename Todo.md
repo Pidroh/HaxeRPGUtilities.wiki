@@ -1,6 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
-Bosses HP bonus
 Change graphics
 ## 0.16
 
