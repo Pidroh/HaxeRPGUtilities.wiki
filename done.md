@@ -1,5 +1,6 @@
 # TODO
 ```
+- change order of equipment and battle area
 create scroll view with the region buttons
 - create areaButtonHover in main and feed enemy stats there
 - handle null enemy case in enemy preview

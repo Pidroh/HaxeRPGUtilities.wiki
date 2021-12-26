@@ -1,6 +1,6 @@
 # GOAL: Release the game on Steam in the current format
 ```
-- fix area name wrong bug
+- 
 
 Region menu
 - delete old UI elements for area and region
