@@ -1,5 +1,7 @@
 # TODO
 ```
+- delete old code with TODO in createAreaEnemy
+- delete old UI elements for area and region
 - only show region tab if max tab region larger than 1
 - change order of equipment and battle area
 create scroll view with the region buttons

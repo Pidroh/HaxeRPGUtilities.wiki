@@ -1,9 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
-
-Region menu
-- delete old UI elements for area and region
-- delete old code with TODO in createAreaEnemy
 Bosses HP bonus
 Change graphics
 ## 0.16
