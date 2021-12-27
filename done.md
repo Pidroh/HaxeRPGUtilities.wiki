@@ -1,5 +1,15 @@
 # TODO
 ```
+- feedAreaBonus (index, name, level)
+- area bonus parent as a field
+- create typedef for area bonus
+- update stats columns in main
+- create column with equip stats in view
+- create column with base stats in view
+- create tab with player
+- create method to recalculate stats without equipment
+## 0.16
+Change graphics
 Bosses HP bonus
 - delete old code with TODO in createAreaEnemy
 - delete old UI elements for area and region

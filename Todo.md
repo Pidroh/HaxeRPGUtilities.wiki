@@ -1,14 +1,37 @@
 # GOAL: Release the game on Steam in the current format
 ```
-Change graphics
-## 0.16
+- create action for hovering on area bonus
+- investigate lagrima stone bug
+- clicking on battle area button make it go to battle tab
 
 
-Player menu
-## 0.17
+## 0.17 Player menu
+
+Rethink graphics
+ - REASON FOR REALISTIC AI: Already in the game I want to get this game out fast
+ - REASON FOR ANIME: I want to make games for people who like JRPGs, such as Chrono Trigger and Shin Megami Tensei.
+ - REASON FOR FF: FF is also an JRPG...
+
+## 0.17B
 
 
 ```
+
+# PLAYER MENU
+3 fields:
+ 1) Base Stats
+ 2) Stats with equip
+ 3) Area information
+Area
+ - FIRST VIEW: Cumulative level
+ - SECOND VIEW: total stat increases, Level increased this round
+
+# TO DISCUSS
+- Rethink why you haven't released the game yet (by looking at the goal)
+        - Rethink why you need to add a story (developer characteristic?)
+        - Rethink why you are fixing up the UI (minimum level of quality?)
+        - Make a new goal which includes the two things above
+- Warning in Reddit that game is not optimized for mobile because hover
 
 # REGION MENU
 - has scroll menu with regions, showing max area
