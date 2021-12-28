@@ -1,8 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
-- create method "FinishFeedBuffInfo(actorView, buffPos)"
-- separate buffs into their own label in a box
-- hover action for buffs
 Hover on skills
 Hover on stats
 ## 0.18 - Hover system overhaul

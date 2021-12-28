@@ -1,5 +1,9 @@
 # TODO
 ```
+- hover action for buffs
+- hover component with text only
+- separate buffs into their own label in a box
+- create method "FinishFeedBuffInfo(actorView, buffPos)"
 - feed buff text from main
 - finish up instantiate in feedbuffview
 - feed buffs in main
