@@ -1,5 +1,7 @@
 # TODO
 ```
+- feed buff text from main
+- finish up instantiate in feedbuffview
 - feed buffs in main
 - buff parent in actor view
 - create method "FeedBuffview(actorView, buffPos, text)"
