@@ -1,5 +1,7 @@
 # GOAL: Release the game on Steam in the current format
 ```
+- finish up instantiate in feedbuffview
+- create method "FinishFeedBuffInfo(actorView, buffPos)"
 - separate buffs into their own label in a box
 - hover action for buffs
 Revamp buff system to have hover

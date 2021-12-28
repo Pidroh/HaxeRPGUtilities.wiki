@@ -1,5 +1,8 @@
 # TODO
 ```
+- feed buffs in main
+- buff parent in actor view
+- create method "FeedBuffview(actorView, buffPos, text)"
 - data for buff explanation in same place where you have a buff id to text thing
 ## 0.17 Player menu
 
