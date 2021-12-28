@@ -1,8 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
-- create action for hovering on area bonus
-- investigate lagrima stone bug
-- clicking on battle area button make it go to battle tab
 
 
 ## 0.17 Player menu

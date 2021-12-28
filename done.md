@@ -1,5 +1,9 @@
 # TODO
 ```
+- clicking on battle area button make it go to battle tab
+- investigate lagrima stone bug
+- spacing between each view in character
+- headers to explain each view in character
 - feedAreaBonus (index, name, level)
 - area bonus parent as a field
 - create typedef for area bonus

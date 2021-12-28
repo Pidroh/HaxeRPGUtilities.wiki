@@ -207,7 +207,7 @@ Change graphics
 
 
 Player menu
-## 0.17
+## 0.17 - 12/28/2021
 
 NB VERSION
 Revamp buff system to have hover
