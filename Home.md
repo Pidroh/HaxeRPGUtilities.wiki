@@ -209,10 +209,10 @@ Change graphics
 Player menu
 ## 0.17 - 12/28/2021
 
-NB VERSION
 Revamp buff system to have hover
 Hover on skills
 Hover on stats
+## 0.18 - Hover system overhaul
 
 NN VERSION
 - Very hard to notice you unlocked Wolf fields - attention button mode

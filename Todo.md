@@ -1,15 +1,18 @@
 # GOAL: Release the game on Steam in the current format
 ```
-
-
-## 0.17 Player menu
+- separate buffs into their own label in a box
+- hover action for buffs
+Revamp buff system to have hover
+Hover on skills
+Hover on stats
+## 0.18 - Hover system overhaul
 
 Rethink graphics
  - REASON FOR REALISTIC AI: Already in the game I want to get this game out fast
  - REASON FOR ANIME: I want to make games for people who like JRPGs, such as Chrono Trigger and Shin Megami Tensei.
  - REASON FOR FF: FF is also an JRPG...
 
-## 0.17B
+## 0.???
 
 
 ```

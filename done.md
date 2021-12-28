@@ -1,5 +1,8 @@
 # TODO
 ```
+- data for buff explanation in same place where you have a buff id to text thing
+## 0.17 Player menu
+
 - clicking on battle area button make it go to battle tab
 - investigate lagrima stone bug
 - spacing between each view in character
