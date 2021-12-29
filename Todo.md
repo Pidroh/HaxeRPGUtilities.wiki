@@ -1,7 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
-Hover on stats
-## 0.18 - Hover system overhaul
 
 Rethink graphics
  - REASON FOR REALISTIC AI: Already in the game I want to get this game out fast

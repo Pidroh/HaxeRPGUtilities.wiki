@@ -1,5 +1,7 @@
 # TODO
 ```
+## 0.18 - Hover system overhaul
+Hover on stats
 Hover on skills
 - hover on battle button
 - add defaultHoverSupport to the battle buttons
