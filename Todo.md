@@ -1,5 +1,13 @@
 # GOAL: Release the game on Steam in the current format
 ```
+- control number of visible sets depending on action
+
+- header on region permanent upgrades
+- add which equips you have to the set
+- only show equipment set buttons in battle when you have multiple sets with equipments in them
+
+- hover on actor view complete stats
+0.18B small improvements
 
 Rethink graphics
  - REASON FOR REALISTIC AI: Already in the game I want to get this game out fast
@@ -10,6 +18,10 @@ Rethink graphics
 
 
 ```
+
+# STORY CANDIDATES
+1) Player wants to meet their father, who is an illegal immigrant
+2) Player finds out they love killing monsters and goes on a journey to defeat a powerful monster, while getting stronger (very strong synergy with the gameplay)
 
 # PLAYER MENU
 3 fields:
@@ -22,10 +34,12 @@ Area
 
 # TO DISCUSS
 - Rethink why you haven't released the game yet (by looking at the goal)
-        - Rethink why you need to add a story (developer characteristic?)
+        - Rethink why you need to add a story (developer characteristic? Artistic meaning?)
         - Rethink why you are fixing up the UI (minimum level of quality?)
         - Make a new goal which includes the two things above
 - Warning in Reddit that game is not optimized for mobile because hover
+- lower drop rate but have fixed drops 
+- equipment load time problem: divide by pages?  limit amount? 
 
 # REGION MENU
 - has scroll menu with regions, showing max area

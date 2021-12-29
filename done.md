@@ -1,5 +1,10 @@
 # TODO
 ```
+- enable - disable character tab and region tab based on actions
+- enable - disable equipment set parent depending on actions
+- visible manag for set parent both
+- visible management for character tab and region tab on actions
+- create battle action for character tab, region tab and equipment sets battle - menu
 ## 0.18 - Hover system overhaul
 Hover on stats
 Hover on skills

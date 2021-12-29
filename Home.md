@@ -205,22 +205,26 @@ Bosses HP bonus
 Change graphics
 ## 0.16
 
-
 Player menu
 ## 0.17 - 12/28/2021
-
 
 Revamp buff system to have hover
 Hover on skills
 Hover on stats
-## 0.18 - Hover system overhaul
+## 0.18 - Hover system overhaul 12/29/2021
 
-NN VERSION
-- Very hard to notice you unlocked Wolf fields - attention button mode
-- Wish there was an appear animation for buttons when they first appear
-- Wish there was a graphic change on the hovered element
+- unlock condition for character tab
+- unlock condition for region tab
+- header on region permanent upgrades
 - add which equips you have to the set
 - only show equipment set buttons in battle when you have multiple sets with equipments in them
+0.18B small improvements
+
+- Popup when you unlock an region 
+0.18C
+
+- Wish there was an appear animation for buttons when they first appear
+- Wish there was a graphic change on the hovered element
 - story should just play itself
 
 NNN version
