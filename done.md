@@ -1,5 +1,9 @@
 # TODO
 ```
+- hover on battle button
+- add defaultHoverSupport to the battle buttons
+- create addDefaultHoverSupport method to the view to add listeners
+- create a subsystem with automatic hovering, using a map between component and text
 - hover action for buffs
 - hover component with text only
 - separate buffs into their own label in a box
