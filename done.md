@@ -1,5 +1,6 @@
 # TODO
 ```
+Hover on skills
 - hover on battle button
 - add defaultHoverSupport to the battle buttons
 - create addDefaultHoverSupport method to the view to add listeners

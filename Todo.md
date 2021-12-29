@@ -1,6 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
-Hover on skills
 Hover on stats
 ## 0.18 - Hover system overhaul
 
