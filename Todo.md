@@ -1,6 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
-- recalculate turn order at end of every action
 - create turn order view with a bunch of images
 - special view place for the acting actor
 - small animation when acting
