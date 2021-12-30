@@ -1,11 +1,6 @@
 # GOAL: Release the game on Steam in the current format
 ```
 
-- control number of visible sets depending on action 
-- only show equipment set buttons in battle when you have multiple sets with equipments in them
-
-0.18B small improvements
-
 Rethink graphics
  - REASON FOR REALISTIC AI: Already in the game I want to get this game out fast
  - REASON FOR ANIME: I want to make games for people who like JRPGs, such as Chrono Trigger and Shin Megami Tensei.

@@ -1,5 +1,6 @@
 # TODO
 ```
+0.18B small improvements
 - hover on actor view complete stats
 - simple hover text with 'equipment set 1'
 - add which equips you have to the set
