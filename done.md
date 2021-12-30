@@ -1,5 +1,6 @@
 # TODO
 ```
+- investigate fadein thing in battle buttons
 ## 0.18E - story auto play & animation
 - investigate appear animation for first buttons
 - try to add long fade in to when button first gets unlocked

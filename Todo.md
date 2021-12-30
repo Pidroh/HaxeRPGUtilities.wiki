@@ -1,5 +1,8 @@
 # GOAL: Release the game on Steam in the current format
 ```
+- how to do turn order? Best way would be to have icons and bring it closer to your image
+
+## 0.19A turn order visualization
 
 Rethink graphics
  - REASON FOR REALISTIC AI: Already in the game I want to get this game out fast

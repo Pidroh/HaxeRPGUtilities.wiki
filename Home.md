@@ -229,11 +229,14 @@ Hover on stats
 - investigate appear animation for first buttons
 ## 0.18E - story auto play & animation 12/30/2021
 
+## 0.19A battle scene revamp
 
 
 NNN version
 - turn count visualization
 - Battle scene revamp
+
+## 0.19C - release
 
 - take 5 screenshots of the game
 - Setup steam page images
