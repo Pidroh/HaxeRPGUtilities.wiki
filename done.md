@@ -1,5 +1,9 @@
 # TODO
 ```
+- hover on actor view complete stats
+- simple hover text with 'equipment set 1'
+- add which equips you have to the set
+- header on region permanent upgrades
 - enable - disable character tab and region tab based on actions
 - enable - disable equipment set parent depending on actions
 - visible manag for set parent both

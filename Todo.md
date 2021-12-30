@@ -1,12 +1,9 @@
 # GOAL: Release the game on Steam in the current format
 ```
-- control number of visible sets depending on action
 
-- header on region permanent upgrades
-- add which equips you have to the set
+- control number of visible sets depending on action 
 - only show equipment set buttons in battle when you have multiple sets with equipments in them
 
-- hover on actor view complete stats
 0.18B small improvements
 
 Rethink graphics
@@ -40,6 +37,7 @@ Area
 - Warning in Reddit that game is not optimized for mobile because hover
 - lower drop rate but have fixed drops 
 - equipment load time problem: divide by pages?  limit amount? 
+- don't want to release a game with boring repetition => automatic area progress 
 
 # REGION MENU
 - has scroll menu with regions, showing max area
