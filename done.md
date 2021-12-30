@@ -1,5 +1,6 @@
 # TODO
 ```
+- investigate how to set fade in animation time in haxe ui through styles or something
 - story should just play itself
 ## 0.18D - graphic change on hovered elements
 investigate gradient as hover background

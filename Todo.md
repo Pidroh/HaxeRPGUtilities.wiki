@@ -1,5 +1,6 @@
 # GOAL: Release the game on Steam in the current format
 ```
+- try to add long fade in to when button first gets unlocked
 - investigate appear animation for first buttons
 ## 0.18E - story auto play & animation
 
