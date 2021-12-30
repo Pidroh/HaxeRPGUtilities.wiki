@@ -217,15 +217,23 @@ Hover on stats
 - unlock condition for region tab
 - header on region permanent upgrades
 - add which equips you have to the set
-- only show equipment set buttons in battle when you have multiple sets with equipments in them
-0.18B small improvements
+## 0.18B small improvements 12/30/2021
 
-- Popup when you unlock an region 
-0.18C
+## 0.18C Popup when you unlock an region 12/30/2021
 
-- Wish there was an appear animation for buttons when they first appear
-- Wish there was a graphic change on the hovered element
+- investigate graphical change on player normal view
+- see if you can do it through styles
+## 0.18D - Wish there was a graphic change on the hovered element
+
 - story should just play itself
+- investigate appear animation for first buttons
+## 0.18E - story auto play & animation
+
+
+
+
+
+
 
 NNN version
 - turn count visualization

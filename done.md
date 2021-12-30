@@ -1,5 +1,8 @@
 # TODO
 ```
+- investigate graphical change on player normal view
+- create css with HTML on javascript apge thing
+- Popup when you unlock an region 
 0.18B small improvements
 - hover on actor view complete stats
 - simple hover text with 'equipment set 1'

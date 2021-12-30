@@ -1,12 +1,15 @@
 # GOAL: Release the game on Steam in the current format
 ```
 
+## 0.18D - Wish there was a graphic change on the hovered element
+
 Rethink graphics
  - REASON FOR REALISTIC AI: Already in the game I want to get this game out fast
  - REASON FOR ANIME: I want to make games for people who like JRPGs, such as Chrono Trigger and Shin Megami Tensei.
  - REASON FOR FF: FF is also an JRPG...
 
 ## 0.???
+
 
 
 ```
