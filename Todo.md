@@ -1,7 +1,7 @@
 # GOAL: Release the game on Steam in the current format
 ```
-
-## 0.18D - Wish there was a graphic change on the hovered element
+- investigate appear animation for first buttons
+## 0.18E - story auto play & animation
 
 Rethink graphics
  - REASON FOR REALISTIC AI: Already in the game I want to get this game out fast

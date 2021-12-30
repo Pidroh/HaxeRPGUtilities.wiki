@@ -223,15 +223,11 @@ Hover on stats
 
 - investigate graphical change on player normal view
 - see if you can do it through styles
-## 0.18D - Wish there was a graphic change on the hovered element
+## 0.18D - graphic change on hovered elements 12/30/2021
 
 - story should just play itself
 - investigate appear animation for first buttons
 ## 0.18E - story auto play & animation
-
-
-
-
 
 
 

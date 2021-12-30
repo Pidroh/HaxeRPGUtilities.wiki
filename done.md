@@ -1,5 +1,11 @@
 # TODO
 ```
+- story should just play itself
+## 0.18D - graphic change on hovered elements
+investigate gradient as hover background
+investigate gradient in javascript
+add hover class to valueview bar
+investigate a bit on how haxe ui generates gradient
 - investigate graphical change on player normal view
 - create css with HTML on javascript apge thing
 - Popup when you unlock an region 
