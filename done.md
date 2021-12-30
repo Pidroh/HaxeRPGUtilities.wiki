@@ -1,5 +1,14 @@
 # TODO
 ```
+- method to calculate turn order
+- continue implementation of RefreshCalculatedTurnOrder
+- data array of turn orders
+- data for last acting actor in bm
+- actor to view feed image depending on hero or enemy
+- add image to actor view typedef
+- add icon to normal actor view
+- export both icons to the game
+- take a small look at dungeon square enix
 - investigate fadein thing in battle buttons
 ## 0.18E - story auto play & animation
 - investigate appear animation for first buttons
