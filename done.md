@@ -1,5 +1,8 @@
 # TODO
 ```
+## 0.18E - story auto play & animation
+- investigate appear animation for first buttons
+- try to add long fade in to when button first gets unlocked
 - investigate how to set fade in animation time in haxe ui through styles or something
 - story should just play itself
 ## 0.18D - graphic change on hovered elements

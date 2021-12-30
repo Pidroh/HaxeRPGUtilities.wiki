@@ -227,7 +227,7 @@ Hover on stats
 
 - story should just play itself
 - investigate appear animation for first buttons
-## 0.18E - story auto play & animation
+## 0.18E - story auto play & animation 12/30/2021
 
 
 
