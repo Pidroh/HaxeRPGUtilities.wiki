@@ -1,10 +1,13 @@
 # GOAL: Release the game on Steam in the current format
 ```
-- organized turn order inside another container
-- method to feed turn order with turn order array, image source array, current acting actor
-- take a look at dungeon encoutners battle footage?
+
+- remove useless container from area - progress
+- try to add attack animation to attacker
+- take a look at dungeon encoutners battle footage to think about animations?
+ - shake when take damage
+ - go a bit back and then go forward
 - decide if need small animation when acting or maybe tilting acting actor towards enemy when acting
-## 0.19A turn order visualization
+## 0.19B battle screen reorganize
 
 Rethink graphics
  - REASON FOR REALISTIC AI: Already in the game I want to get this game out fast
