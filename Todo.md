@@ -1,11 +1,10 @@
 # GOAL: Release the game on Steam in the current format
 ```
-- create turn order view with a bunch of images
-- special view place for the acting actor
-- small animation when acting
-- create turn order 
-- how to do turn order? Best way would be to have icons and bring it closer to your image
-
+- clear turn order if enemy life is zero
+- organized turn order inside another container
+- method to feed turn order with turn order array, image source array, current acting actor
+- take a look at dungeon encoutners battle footage?
+- decide if need small animation when acting or maybe tilting acting actor towards enemy when acting
 ## 0.19A turn order visualization
 
 Rethink graphics

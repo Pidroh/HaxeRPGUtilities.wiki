@@ -1,5 +1,7 @@
 # TODO
 ```
+- center vertically turn images
+- create array of images for the turn images
 - method to calculate turn order
 - continue implementation of RefreshCalculatedTurnOrder
 - data array of turn orders
