@@ -1,7 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
-
-- remove useless container from area - progress
 - try to add attack animation to attacker
 - take a look at dungeon encoutners battle footage to think about animations?
  - shake when take damage

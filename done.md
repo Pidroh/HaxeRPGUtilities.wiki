@@ -1,5 +1,6 @@
 # TODO
 ```
+- remove useless container from area - progress
 ## 0.19A turn order visualization
 - make hbox that contains turn order into a container
 - clear turn order if enemy life is zero
