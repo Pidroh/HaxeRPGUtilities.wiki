@@ -1,6 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
-- clear turn order if enemy life is zero
 - organized turn order inside another container
 - method to feed turn order with turn order array, image source array, current acting actor
 - take a look at dungeon encoutners battle footage?

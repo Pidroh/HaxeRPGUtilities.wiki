@@ -1,5 +1,6 @@
 # TODO
 ```
+- clear turn order if enemy life is zero
 - center vertically turn images
 - create array of images for the turn images
 - method to calculate turn order
