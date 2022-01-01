@@ -1,7 +1,5 @@
 # GOAL: Release the game on Steam in the current format
 ```
-
-- 
 - create a class that 
 - create your own 
 - try to add attack animation to attacker
