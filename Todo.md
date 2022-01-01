@@ -1,11 +1,20 @@
 # GOAL: Release the game on Steam in the current format
 ```
+
+- 
+- create a class that 
+- create your own 
 - try to add attack animation to attacker
 - take a look at dungeon encoutners battle footage to think about animations?
  - shake when take damage
  - go a bit back and then go forward
 - decide if need small animation when acting or maybe tilting acting actor towards enemy when acting
-## 0.19B battle screen reorganize
+- investigate if tabs aren't getting refreshed every frame and that is causing tab bug
+## 0.19B battle screen animations?
+
+## 0.19C game tab
+
+## 0.19? Scren polish?
 
 Rethink graphics
  - REASON FOR REALISTIC AI: Already in the game I want to get this game out fast

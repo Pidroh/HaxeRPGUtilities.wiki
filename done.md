@@ -1,5 +1,7 @@
 # TODO
 ```
+- create class with empty api calls to be called by main
+- write down API calls that will be seen by main
 - remove useless container from area - progress
 ## 0.19A turn order visualization
 - make hbox that contains turn order into a container
