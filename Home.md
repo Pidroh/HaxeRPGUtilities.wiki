@@ -229,20 +229,28 @@ Hover on stats
 - investigate appear animation for first buttons
 ## 0.18E - story auto play & animation 12/30/2021
 
-## 0.19A battle scene revamp
+## 0.19A turn order 12/31/2021
 
-
-NNN version
-- turn count visualization
-- Battle scene revamp
-
-## 0.19C - release
+## 0.19 Battle Screen animations and organization
 
 - take 5 screenshots of the game
 - Setup steam page images
 ## 0. - Setup Steam page
 
 ## 0 - Link to Steam page
+
+- do a quick clean up on the cutscenes (adding the shortest possible paragraph situating the scene)
+- Cid described as red haired man
+## 0.20 - fix up and release
+
+- equipment load time problem: divide by pages?  limit amount? 
+  - lower drop rate but have fixed drops once you complete a stage?
+## 0. - fix equipment with pages 
+
+## 0. - first soul crush unlock game speed up until death option
+
+- gets blood too early
+## 0. - make some magic item mods only come later in the game
 
 ## 0. - New equipment for magic and mods for elemental damage buffs, magic damage buff, etc
 

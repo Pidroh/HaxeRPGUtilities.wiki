@@ -1,33 +1,37 @@
-# GOAL: Release the game on Steam in the current format
+# GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- create a class that 
-- create your own 
+- make attack differentiate between enemy and hero
+- damage animation too (tint color instead of shake?)
 - try to add attack animation to attacker
-- take a look at dungeon encoutners battle footage to think about animations?
+- Dungeon Encounters animations:
  - shake when take damage
  - go a bit back and then go forward
-- decide if need small animation when acting or maybe tilting acting actor towards enemy when acting
 - investigate if tabs aren't getting refreshed every frame and that is causing tab bug
+
+- would appreciate a new line between Gained access and "Accessed by using the region tab" (also fix to tab instead of tabs)
+- equipment set overlay in battle appearing out of screen
+- make border of turn order have fixed size
+- lower alpha transparency of turn order images or darken them so they are less distracting
+- make cutscene titleless in window
+
+
 ## 0.19B battle screen animations?
 
+- discord button in game tab in first read
+- other links like roadmap
 ## 0.19C game tab
 
+- move level up, soul crush to character tab
+- move reset game to game tab
+
 ## 0.19? Scren polish?
-
-Rethink graphics
- - REASON FOR REALISTIC AI: Already in the game I want to get this game out fast
- - REASON FOR ANIME: I want to make games for people who like JRPGs, such as Chrono Trigger and Shin Megami Tensei.
- - REASON FOR FF: FF is also an JRPG...
-
-## 0.???
-
 
 
 ```
 
 # STORY CANDIDATES
 1) Player wants to meet their father, who is an illegal immigrant
-2) Player finds out they love killing monsters and goes on a journey to defeat a powerful monster, while getting stronger (very strong synergy with the gameplay)
+2) Player finds out they love killing monsters and goes on a journey to defeat a powerful monster, while getting stronger (very strong synergy with the gameplay). 
 
 # PLAYER MENU
 3 fields:
@@ -39,14 +43,7 @@ Area
  - SECOND VIEW: total stat increases, Level increased this round
 
 # TO DISCUSS
-- Rethink why you haven't released the game yet (by looking at the goal)
-        - Rethink why you need to add a story (developer characteristic? Artistic meaning?)
-        - Rethink why you are fixing up the UI (minimum level of quality?)
-        - Make a new goal which includes the two things above
-- Warning in Reddit that game is not optimized for mobile because hover
-- lower drop rate but have fixed drops 
-- equipment load time problem: divide by pages?  limit amount? 
-- don't want to release a game with boring repetition => automatic area progress 
+- a wat
 
 # REGION MENU
 - has scroll menu with regions, showing max area

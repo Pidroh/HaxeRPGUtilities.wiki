@@ -67,3 +67,13 @@
 - bosses die too fast (difficulty is ok, but time is OMOSHIROKUNAI like this)
 - What do skills do?
 - What is blood?
+
+2021/01/02
+- First cutscene comes out of nowhere
+- 'Story scene' kinda breaks the world
+- turn order appearing and disappearing when enemy is defeated is a bit distracting, making battle seem busy
+- gets blood too early
+- equipment set overlay in battle appearing out of screen
+- Cid described as red haired man
+- would appreciate a new line between Gained access and "Accessed by using the region tab" (also fix to tab instead of tabs)
+- I wish I could just smash the slash button and be able to kill a bunch of enemies

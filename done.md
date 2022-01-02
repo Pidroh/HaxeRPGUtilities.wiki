@@ -1,5 +1,7 @@
 # TODO
 ```
+- test
+- API calls in main for animations
 - add position code in update component code
 - create class with empty api calls to be called by main
 - write down API calls that will be seen by main
