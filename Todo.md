@@ -1,9 +1,5 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- lower alpha transparency of turn order images or darken them so they are less distracting
-- make cutscene titleless in window
-
-
 ## 0.19B battle screen animations?
 
 - discord button in game tab in first read

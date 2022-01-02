@@ -1,5 +1,7 @@
 # TODO
 ```
+- make cutscene titleless in window
+- lower alpha transparency of turn order images or darken them so they are less distracting
 - make border of turn order have fixed size
 - equipment set overlay in battle appearing out of screen
 - would appreciate a new line between Gained access and "Accessed by using the region tab" (also fix to tab instead of tabs)
