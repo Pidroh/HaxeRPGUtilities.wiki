@@ -1,6 +1,5 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- make border of turn order have fixed size
 - lower alpha transparency of turn order images or darken them so they are less distracting
 - make cutscene titleless in window
 

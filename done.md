@@ -1,5 +1,6 @@
 # TODO
 ```
+- make border of turn order have fixed size
 - equipment set overlay in battle appearing out of screen
 - would appreciate a new line between Gained access and "Accessed by using the region tab" (also fix to tab instead of tabs)
 - investigate if tabs aren't getting refreshed every frame and that is causing tab bug
