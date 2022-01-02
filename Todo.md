@@ -1,13 +1,5 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- damage animation too (tint color instead of shake?)
-- Dungeon Encounters animations:
- - shake when take damage
- - go a bit back and then go forward
-- investigate if tabs aren't getting refreshed every frame and that is causing tab bug
-
-- would appreciate a new line between Gained access and "Accessed by using the region tab" (also fix to tab instead of tabs)
-- equipment set overlay in battle appearing out of screen
 - make border of turn order have fixed size
 - lower alpha transparency of turn order images or darken them so they are less distracting
 - make cutscene titleless in window
