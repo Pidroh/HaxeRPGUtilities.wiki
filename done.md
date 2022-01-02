@@ -1,5 +1,6 @@
 # TODO
 ```
+- make attack differentiate between enemy and hero
 - test
 - API calls in main for animations
 - add position code in update component code

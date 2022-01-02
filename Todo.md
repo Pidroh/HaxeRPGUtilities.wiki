@@ -1,8 +1,6 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- make attack differentiate between enemy and hero
 - damage animation too (tint color instead of shake?)
-- try to add attack animation to attacker
 - Dungeon Encounters animations:
  - shake when take damage
  - go a bit back and then go forward
