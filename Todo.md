@@ -1,6 +1,5 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- remove upper menu from the game
 - change menu style so that the container is not the button holder, and has height 100%
 - make the save stuff menu have vertical align bottom
 

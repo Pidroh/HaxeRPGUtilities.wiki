@@ -1,5 +1,6 @@
 # TODO
 ```
+- remove upper menu from the game, leaving only version name
 - add game logo
 - import save support before game starts
 - hide away export save data if no save data
