@@ -1,6 +1,5 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- hide away export save data if no save data
 - import save support before game starts
 
 
