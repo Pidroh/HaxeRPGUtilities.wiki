@@ -1,7 +1,6 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- import save menu
-- fix css of links 
+- fix css of link 
 - other links like roadmap
 - 
 ## 0.19C game tab
