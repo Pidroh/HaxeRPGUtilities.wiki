@@ -1,5 +1,6 @@
 # TODO
 ```
+- make start game button into a field
 - make start game button add additional stuff
 - write flow of new game
 - fix css of link 

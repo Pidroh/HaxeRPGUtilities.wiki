@@ -1,6 +1,5 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- make start game button into a field
 - hide start game button after start
 - change name of start game button to continue game if has save data
 - make region tab be after title tab
