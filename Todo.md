@@ -1,12 +1,13 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
 - clicking on continue or new game change tab to battle tab
-- seal away
+- hide away export save data if no save data
+- seal away export & import buttons before continue game? Or do an inbetween update? Divide into multiple haxe files?
 - make region tab be after title tab
-- 
+
 ## 0.19C game tab
 
-- move level up, soul crush to character tab
+- move le vel up, soul crush to character tab
 - move level and XP to character tab
 - move reset game to game tab
 - show max level in character tab
