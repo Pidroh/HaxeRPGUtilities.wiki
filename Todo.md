@@ -1,16 +1,26 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- other links like roadmap
+- make start game button into a field
+- hide start game button after start
+- change name of start game button to continue game if has save data
+- make region tab be after title tab
 - 
 ## 0.19C game tab
 
 - move level up, soul crush to character tab
+- move level and XP to character tab
 - move reset game to game tab
+- show max level in character tab
 
-## 0.19? Scren polish?
+## 0.19D Screen polish
 
 
 ```
+
+# NEW GAME FLOW
+- Show privacy policy alongside logo
+- after clicking on privacy, show game buttons
+- When player presses Start Game
 
 # STORY CANDIDATES
 1) Player wants to meet their father, who is an illegal immigrant
@@ -23,7 +33,7 @@
  3) Area information
 Area
  - FIRST VIEW: Cumulative level
- - SECOND VIEW: total stat increases, Level increased this round
+ - SECOND VIEW: total stat increases, Level increased this round?
 
 # TO DISCUSS
 - a wat

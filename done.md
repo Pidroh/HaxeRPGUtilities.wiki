@@ -1,5 +1,7 @@
 # TODO
 ```
+- make start game button add additional stuff
+- write flow of new game
 - fix css of link 
 - import save menu
 - export save data button
