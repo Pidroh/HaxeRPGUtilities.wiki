@@ -1,5 +1,6 @@
 # TODO
 ```
+- open URL in another tab
 - discord button in game tab in first read
 - create new logo
 ## 0.19B battle screen animations?
