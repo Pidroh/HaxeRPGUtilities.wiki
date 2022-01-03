@@ -1,10 +1,6 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- add level and XP to left menu 
-- add button menu to charatab left menu
-- add base stats to left menu
 - move le vel up, soul crush to character tab
-- move level and XP to character tab
 - move reset game to game tab
 - show max level in character tab
 - attempt battle buttons as vertical menu

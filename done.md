@@ -1,5 +1,8 @@
 # TODO
 ```
+- add button menu to charatab left menu
+- add base stats to left menu
+- add level and XP to left menu 
 - add left container to character tab similar to title
 ## 0.19C game tab
 
