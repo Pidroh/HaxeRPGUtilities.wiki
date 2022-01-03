@@ -1,5 +1,6 @@
 # TODO
 ```
+- hide start game button after start
 - make start game button into a field
 - make start game button add additional stuff
 - write flow of new game
