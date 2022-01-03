@@ -1,13 +1,13 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-## 0.19B battle screen animations?
-
-- discord button in game tab in first read
 - other links like roadmap
+- 
 ## 0.19C game tab
 
 - move level up, soul crush to character tab
 - move reset game to game tab
+
+https://tabelog.com/tokyo/A1305/A130501/13201497/
 
 ## 0.19? Scren polish?
 

@@ -1,5 +1,8 @@
 # TODO
 ```
+- discord button in game tab in first read
+- create new logo
+## 0.19B battle screen animations?
 - make cutscene titleless in window
 - lower alpha transparency of turn order images or darken them so they are less distracting
 - make border of turn order have fixed size
