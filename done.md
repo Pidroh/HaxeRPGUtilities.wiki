@@ -1,5 +1,6 @@
 # TODO
 ```
+- import save support before game starts
 - hide away export save data if no save data
 - make region tab be after title tab
 - clicking on continue or new game change tab to battle tab
