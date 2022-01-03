@@ -1,5 +1,7 @@
 # TODO
 ```
+- make the save stuff menu have vertical align bottom
+- change menu style so that the container is not the button holder, and has height 100%
 - remove upper menu from the game, leaving only version name
 - add game logo
 - import save support before game starts
