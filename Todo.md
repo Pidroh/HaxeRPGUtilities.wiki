@@ -1,6 +1,8 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-
+- remove upper menu from the game
+- change menu style so that the container is not the button holder, and has height 100%
+- make the save stuff menu have vertical align bottom
 
 ## 0.19C game tab
 
@@ -9,7 +11,14 @@
 - move reset game to game tab
 - show max level in character tab
 
-## 0.19D Screen polish
+## 0.19D battle screen reorganization
+
+- replay game and find points which you feel like should REALLY change (small stuff should be ignored)
+## 0.19E
+
+- take 5 screenshots of the game
+- Setup steam page images
+## 0. - Setup Steam page
 
 
 ```
