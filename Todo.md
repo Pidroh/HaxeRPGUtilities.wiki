@@ -1,6 +1,5 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- road map button
 - export save data button
 - import save menu
 - 
