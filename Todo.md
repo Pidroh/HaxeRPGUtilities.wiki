@@ -1,6 +1,7 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- change name of start game button to continue game if has save data
+- clicking on continue or new game change tab to battle tab
+- seal away
 - make region tab be after title tab
 - 
 ## 0.19C game tab
