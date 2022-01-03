@@ -1,9 +1,8 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- clicking on continue or new game change tab to battle tab
 - hide away export save data if no save data
-- seal away export & import buttons before continue game? Or do an inbetween update? Divide into multiple haxe files?
-- make region tab be after title tab
+- import save support before game starts
+
 
 ## 0.19C game tab
 
