@@ -1,5 +1,8 @@
 # TODO
 ```
+- add left container to character tab similar to title
+## 0.19C game tab
+
 - make the save stuff menu have vertical align bottom
 - change menu style so that the container is not the button holder, and has height 100%
 - remove upper menu from the game, leaving only version name

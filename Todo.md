@@ -1,12 +1,13 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-
-## 0.19C game tab
-
+- add level and XP to left menu 
+- add button menu to charatab left menu
+- add base stats to left menu
 - move le vel up, soul crush to character tab
 - move level and XP to character tab
 - move reset game to game tab
 - show max level in character tab
+- attempt battle buttons as vertical menu
 
 ## 0.19D battle screen reorganization
 
@@ -19,6 +20,11 @@
 
 
 ```
+
+# TO DISCUSS
+- boss images
+- hide enemy image on death
+- nerf blood
 
 # NEW GAME FLOW
 - Show privacy policy alongside logo
@@ -38,8 +44,7 @@ Area
  - FIRST VIEW: Cumulative level
  - SECOND VIEW: total stat increases, Level increased this round?
 
-# TO DISCUSS
-- a wat
+
 
 # REGION MENU
 - has scroll menu with regions, showing max area
