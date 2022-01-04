@@ -1,9 +1,10 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- attempt battle buttons as horizontal menu
 
 ## 0.19D battle screen reorganization
 
+- make the 3 value views on character tab have larger widths
+- fix up paddings
 - replay game and find points which you feel like should REALLY change (small stuff should be ignored)
 ## 0.19E
 

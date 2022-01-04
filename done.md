@@ -1,5 +1,6 @@
 # TODO
 ```
+- attempt battle buttons as horizontal menu above set buttons
 - show max level in character tab
 - fix character tab layout problems
 - move reset game to game tab
