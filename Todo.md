@@ -1,6 +1,5 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-
 ## 0.19D battle screen reorganization
 
 - make the 3 value views on character tab have larger widths
@@ -19,6 +18,8 @@
 - boss images
 - hide enemy image on death
 - nerf blood
+- remove soul crush
+- without soul crush, equipment number will explode?
 
 # NEW GAME FLOW
 - Show privacy policy alongside logo

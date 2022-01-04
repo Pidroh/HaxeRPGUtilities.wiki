@@ -1,5 +1,6 @@
 # TODO
 ```
+- redo battle screen like the paint mockup (mainly a bunch of centering)
 - attempt battle buttons as horizontal menu above set buttons
 - show max level in character tab
 - fix character tab layout problems
