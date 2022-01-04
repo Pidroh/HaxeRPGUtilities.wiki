@@ -1,5 +1,6 @@
 # TODO
 ```
+- show max level in character tab
 - fix character tab layout problems
 - move reset game to game tab
 - move le vel up, soul crush to character tab
