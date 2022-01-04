@@ -1,9 +1,7 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- fix character tab layout problems
-
 - show max level in character tab
-- attempt battle buttons as vertical menu
+- attempt battle buttons as horizontal menu
 
 ## 0.19D battle screen reorganization
 

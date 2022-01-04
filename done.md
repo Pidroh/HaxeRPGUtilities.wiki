@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix character tab layout problems
 - move reset game to game tab
 - move le vel up, soul crush to character tab
 - add button menu to charatab left menu
