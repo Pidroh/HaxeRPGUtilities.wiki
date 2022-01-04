@@ -1,7 +1,7 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- move le vel up, soul crush to character tab
-- move reset game to game tab
+- fix character tab layout problems
+
 - show max level in character tab
 - attempt battle buttons as vertical menu
 

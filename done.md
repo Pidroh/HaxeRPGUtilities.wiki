@@ -1,5 +1,7 @@
 # TODO
 ```
+- move reset game to game tab
+- move le vel up, soul crush to character tab
 - add button menu to charatab left menu
 - add base stats to left menu
 - add level and XP to left menu 
