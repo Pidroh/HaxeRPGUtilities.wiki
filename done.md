@@ -1,5 +1,8 @@
 # TODO
 ```
+- background color in story 'containers'
+- fix padding & others title
+- change style of tab buttons (make them bigger and more similar to inkscape mockup if possible)
 - fix padding regions
 - fix padding character tab
 - make the 3 value views on character tab have larger widths

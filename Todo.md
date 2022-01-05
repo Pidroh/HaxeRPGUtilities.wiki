@@ -1,8 +1,5 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- change style of tab buttons (make them bigger and more similar to inkscape mockup if possible)
-- background color in story 'containers'
-- fix padding & others title
 - replay game and find points which you feel like should REALLY change (small stuff should be ignored)
 - change github repository to a different private repository
 ## 0.19E
