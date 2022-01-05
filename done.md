@@ -1,5 +1,8 @@
 # TODO
 ```
+- fix padding character tab
+- make the 3 value views on character tab have larger widths
+## 0.19D battle screen reorganization
 - redo battle screen like the paint mockup (mainly a bunch of centering)
 - attempt battle buttons as horizontal menu above set buttons
 - show max level in character tab

@@ -1,9 +1,9 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-## 0.19D battle screen reorganization
-
-- make the 3 value views on character tab have larger widths
-- fix up paddings
+- fix padding regions
+- fix padding & others title
+- background color in story 'containers'
+- change style of tab buttons (make them bigger and more similar to inkscape mockup if possible)
 - replay game and find points which you feel like should REALLY change (small stuff should be ignored)
 ## 0.19E
 
@@ -14,12 +14,15 @@
 
 ```
 
+
+
 # TO DISCUSS
 - boss images
 - hide enemy image on death
 - nerf blood
 - remove soul crush
 - without soul crush, equipment number will explode?
+- put level up button back into main screen
 
 # NEW GAME FLOW
 - Show privacy policy alongside logo
@@ -29,6 +32,7 @@
 # STORY CANDIDATES
 1) Player wants to meet their father, who is an illegal immigrant
 2) Player finds out they love killing monsters and goes on a journey to defeat a powerful monster, while getting stronger (very strong synergy with the gameplay). 
+3) Player is hired to save the princess, but the kidnapping, the princess, the king, are not what they seem
 
 # PLAYER MENU
 3 fields:
