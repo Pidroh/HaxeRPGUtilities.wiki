@@ -1,5 +1,6 @@
 # TODO
 ```
+- change github repository to a different private repository
 - background color in story 'containers'
 - fix padding & others title
 - change style of tab buttons (make them bigger and more similar to inkscape mockup if possible)
