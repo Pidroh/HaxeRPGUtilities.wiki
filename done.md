@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix padding regions
 - fix padding character tab
 - make the 3 value views on character tab have larger widths
 ## 0.19D battle screen reorganization

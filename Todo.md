@@ -1,6 +1,5 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- fix padding regions
 - fix padding & others title
 - background color in story 'containers'
 - change style of tab buttons (make them bigger and more similar to inkscape mockup if possible)
