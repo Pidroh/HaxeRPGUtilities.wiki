@@ -1,5 +1,8 @@
 # TODO
 ```
+- Setup steam library images
+- take 5 screenshots of the game on a good screen
+- find a way to take good screenshots on mac (changing mac itself to 1980x1080?)
 - change github repository to a different private repository
 - background color in story 'containers'
 - fix padding & others title

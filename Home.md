@@ -1,5 +1,6 @@
 Welcome to the HaxeRPGUtilities wiki!
 
+# GENERIC RPG IDLE ROADMAP
 
 ## Prototype 0.01 (21/08/25)
 - Advances on keyboard
@@ -231,7 +232,8 @@ Hover on stats
 
 ## 0.19A turn order 12/31/2021
 
-## 0.19 Battle Screen animations and organization
+## 0.19 Battle Screen animations, overall UI look
+
 
 - take 5 screenshots of the game
 - Setup steam page images

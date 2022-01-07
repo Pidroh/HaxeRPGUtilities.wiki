@@ -1,10 +1,11 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- replay game and find points which you feel like should REALLY change (small stuff should be ignored)
-## 0.19E
 
-- take 5 screenshots of the game
-- Setup steam page images
+- do a quick clean up on the cutscenes (adding the shortest possible paragraph situating the scene)
+- Cid described as red haired man
+## 0.20 - fix up and release
+
+- find person to make the trailer
 ## 0. - Setup Steam page
 
 
