@@ -1,6 +1,5 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- fix set -> skill -> overlay bug
 - make sure weird level button not working bug fixed
 - nerf soul crush
 - First cutscene beginning is better, but ending is a bit bad
