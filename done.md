@@ -1,5 +1,7 @@
 # TODO
 ```
+- nerf soul crush
+- make sure weird level button not working bug fixed
 - fix set -> skill -> overlay bug
 - put level up button back into main screen
 - nerf blood
