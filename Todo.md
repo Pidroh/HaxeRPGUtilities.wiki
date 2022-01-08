@@ -1,6 +1,5 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- nerf blood
 - put level up button back into main screen
 - fix set -> skill -> overlay bug
 - make sure weird level button not working bug fixed

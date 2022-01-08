@@ -1,5 +1,6 @@
 # TODO
 ```
+- nerf blood
 - hide enemy image on death
 - Cid described as red haired man
 - do a quick clean up on the cutscenes (adding the shortest possible paragraph situating the scene)
