@@ -1,5 +1,8 @@
 # TODO
 ```
+- hide enemy image on death
+- Cid described as red haired man
+- do a quick clean up on the cutscenes (adding the shortest possible paragraph situating the scene)
 - Setup steam library images
 - take 5 screenshots of the game on a good screen
 - find a way to take good screenshots on mac (changing mac itself to 1980x1080?)

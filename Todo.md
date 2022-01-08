@@ -1,11 +1,15 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-
-- do a quick clean up on the cutscenes (adding the shortest possible paragraph situating the scene)
-- Cid described as red haired man
+- nerf blood
+- put level up button back into main screen
+- fix set -> skill -> overlay bug
+- make sure weird level button not working bug fixed
+- nerf soul crush
+- First cutscene beginning is better, but ending is a bit bad
+- move privacy to logo screen
 ## 0.20 - fix up and release
 
-- find person to make the trailer
+- put link to Steam page in game
 ## 0. - Setup Steam page
 
 
@@ -14,12 +18,9 @@
 
 
 # TO DISCUSS
-- boss images
-- hide enemy image on death
-- nerf blood
-- remove soul crush
-- without soul crush, equipment number will explode?
-- put level up button back into main screen
+remove XP bar, put XP bar inside level up button
+speed up game button last for 30 seconds, have 10 second cooldown? While also keeping speed up system on soul crush for repeated areas? Not necessary?
+Adding areas for idle grinding? very long areas? With low drop ratios...?
 
 # NEW GAME FLOW
 - Show privacy policy alongside logo

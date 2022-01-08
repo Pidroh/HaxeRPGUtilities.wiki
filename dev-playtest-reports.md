@@ -77,3 +77,8 @@
 - Cid described as red haired man
 - would appreciate a new line between Gained access and "Accessed by using the region tab" (also fix to tab instead of tabs)
 - I wish I could just smash the slash button and be able to kill a bunch of enemies, but the problem is that it would make bosses too easy and great swords too powerful 
+
+2021/01/08
+- First cutscene beginning is better, but ending is a bit bad
+- enemy image not disappearing on death is bad
+- not being able to level up in battle screen sucks
