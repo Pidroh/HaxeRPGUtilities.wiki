@@ -1,5 +1,6 @@
 # TODO
 ```
+- put level up button back into main screen
 - nerf blood
 - hide enemy image on death
 - Cid described as red haired man
