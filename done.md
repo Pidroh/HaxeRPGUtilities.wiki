@@ -1,5 +1,8 @@
 # TODO
 ```
+- fix up position of the privacy
+- call that initial view step during the privacy showing
+- break down view creation title thing into a step which only loads the tab and logo, without the menu
 - nerf soul crush
 - make sure weird level button not working bug fixed
 - fix set -> skill -> overlay bug

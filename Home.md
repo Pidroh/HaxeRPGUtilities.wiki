@@ -246,17 +246,16 @@ Hover on stats
 ## 0.20 - fix up and release
 
 - boss images
+## 0. - Boss images
+
 - fix equipment screen to have pages
-
-
 - equipment load time problem: divide by pages?  limit amount? 
   - lower drop rate but have fixed drops once you complete a stage?
 ## 0. - fix equipment with pages 
 
 - remove soul crush OR revamp soul crush (XP+2 bonus instead of multiplier, slightly higher bonus on area change though)
   - without soul crush, equipment number will explode
-## 0. - revamp or remove soul crush?
-
+## 0. - revamp or remove soul crush? MAYBE ALREADY DONE? REVIEW IF NECESSARY
 
 ## 0. - first soul crush unlock game speed up until death option
 

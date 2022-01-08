@@ -1,7 +1,7 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- First cutscene beginning is better, but ending is a bit bad
-- move privacy to logo screen
+
+- release issue
 ## 0.20 - fix up and release
 
 - put link to Steam page in game
