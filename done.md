@@ -1,5 +1,8 @@
 # TODO
 ```
+- After you get an equipment, do a check, if at limit, add anyways but fire event B
+- when you get an equipment, do a check. If at limit, do not add and fire Event A
+- final var for max n of equipments per type (100 weapons, 100 armors, etc)
 - explanation that soul crush is in character tab
 - if above level 1, always allow character tab because you need to soul crush
 ## 0.21 - fix equipment with pages 
