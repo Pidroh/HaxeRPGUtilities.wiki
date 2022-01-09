@@ -1,8 +1,18 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
+## 0.20 - fix up
 
-- release issue
-## 0.20 - fix up and release
+- add index to equipment view and make it report using that
+- int for max number of equip views per page (25 or 50 or 75?)
+- int in view for current page
+
+- fix equipment screen to have pages
+- equipment load time problem: divide by pages?  limit amount? 
+  - lower drop rate but have fixed drops once you complete a stage?
+## 0. - fix equipment with pages 
+
+
+
 
 - put link to Steam page in game
 ## 0. - Setup Steam page

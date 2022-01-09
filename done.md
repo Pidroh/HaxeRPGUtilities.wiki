@@ -1,5 +1,8 @@
 # TODO
 ```
+- boss images
+## 0.20 - fix up
+- boss images
 - fix up position of the privacy
 - call that initial view step during the privacy showing
 - break down view creation title thing into a step which only loads the tab and logo, without the menu

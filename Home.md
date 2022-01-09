@@ -234,6 +234,15 @@ Hover on stats
 
 ## 0.19 Battle Screen animations, overall UI look
 
+- do a quick clean up on the cutscenes (adding the shortest possible paragraph situating the scene)
+- Cid described as red haired man
+- boss images
+## 0.20 - fix up 2022/09/01
+
+- fix equipment screen to have pages
+- equipment load time problem: divide by pages?  limit amount? 
+  - lower drop rate but have fixed drops once you complete a stage?
+## 0. - fix equipment with pages 
 
 - take 5 screenshots of the game
 - Setup steam page images
@@ -241,17 +250,6 @@ Hover on stats
 
 ## 0 - Link to Steam page
 
-- do a quick clean up on the cutscenes (adding the shortest possible paragraph situating the scene)
-- Cid described as red haired man
-## 0.20 - fix up and release
-
-- boss images
-## 0. - Boss images
-
-- fix equipment screen to have pages
-- equipment load time problem: divide by pages?  limit amount? 
-  - lower drop rate but have fixed drops once you complete a stage?
-## 0. - fix equipment with pages 
 
 - remove soul crush OR revamp soul crush (XP+2 bonus instead of multiplier, slightly higher bonus on area change though)
   - without soul crush, equipment number will explode
