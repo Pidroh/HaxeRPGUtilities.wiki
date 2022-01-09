@@ -1,6 +1,5 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- make pages be above 0
 - fix equipment screen to have pages
 - equipment load time problem: divide by pages?  limit amount? 
   - lower drop rate but have fixed drops once you complete a stage?

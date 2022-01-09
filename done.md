@@ -1,5 +1,7 @@
 # TODO
 ```
+- hide pages if page is only 1
+- make pages be above 0
 - make page numbers reset when below 
 - change main so that it only updates viewPos when attempt to draw (not necessarily a success)
 - in main, make the view id only update values if try to do feed base succeeds
