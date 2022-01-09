@@ -1,6 +1,6 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- explanation that soul crush is in character tab
+
 
 - final var for max n of equipments per type (100 weapons, 100 armors, etc)
 - when you are in the battle tab, do not summon enemy if at max equipment
