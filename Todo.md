@@ -1,14 +1,9 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- fix equipment screen to have pages
-- equipment load time problem: divide by pages?  limit amount? 
-  - lower drop rate but have fixed drops once you complete a stage?
-## 0.21 - fix equipment with pages 
 
 - final var for max n of equipments per type (50 weapons, 50 armors, etc)
 - when you are in the battle tab, do not summon enemy if at max equipment
 - summon a full screen hover similar to dialogs, but without a dialog, with a single message "You have too many weapons. Discard some of your weapons in the equipment tab"
-
 ## 0.22 - max number of equipments per equipment type
 
 

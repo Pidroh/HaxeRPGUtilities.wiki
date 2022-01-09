@@ -1,5 +1,8 @@
 # TODO
 ```
+## 0.21 - fix equipment with pages 
+- equipment load time problem: divide by pages?  limit amount? 
+- fix equipment screen to have pages
 - hide pages if page is only 1
 - make pages be above 0
 - make page numbers reset when below 
