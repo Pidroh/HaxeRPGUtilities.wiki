@@ -1,5 +1,6 @@
 # TODO
 ```
+- if above level 1, always allow character tab because you need to soul crush
 ## 0.21 - fix equipment with pages 
 - equipment load time problem: divide by pages?  limit amount? 
 - fix equipment screen to have pages
