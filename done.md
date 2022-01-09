@@ -1,5 +1,6 @@
 # TODO
 ```
+- show dialogs for both event A and B
 - After you get an equipment, do a check, if at limit, add anyways but fire event B
 - when you get an equipment, do a check. If at limit, do not add and fire Event A
 - final var for max n of equipments per type (100 weapons, 100 armors, etc)

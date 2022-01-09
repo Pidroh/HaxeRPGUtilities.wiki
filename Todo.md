@@ -1,7 +1,7 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- show dialogs for both event A and B
 - update story so the message about soul crush goes in
+- test full equipments
 ## 0.22 - max number of equipments per equipment type
 
 
