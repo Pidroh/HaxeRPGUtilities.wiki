@@ -1,5 +1,8 @@
 # TODO
 ```
+- in view, change feed base method to take into account page and return false if not inside page
+- finish up method to feed page view holder
+- make the page view holder into a field
 - create page view changer widget
 - int in view for current page
 - int for max number of equip views per page (25 or 50 or 75?)
