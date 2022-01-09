@@ -1,5 +1,7 @@
 # TODO
 ```
+- int in view for current page
+- int for max number of equip views per page (25 or 50 or 75?)
 - add index to equipment view and make it report using that
 ## 0.20 - fix up
 - boss images

@@ -1,7 +1,5 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- int for max number of equip views per page (25 or 50 or 75?)
-- int in view for current page
 
 - fix equipment screen to have pages
 - equipment load time problem: divide by pages?  limit amount? 
