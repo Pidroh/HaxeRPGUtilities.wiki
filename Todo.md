@@ -1,8 +1,5 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-## 0.20 - fix up
-
-- add index to equipment view and make it report using that
 - int for max number of equip views per page (25 or 50 or 75?)
 - int in view for current page
 

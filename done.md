@@ -1,5 +1,7 @@
 # TODO
 ```
+- add index to equipment view and make it report using that
+## 0.20 - fix up
 - boss images
 ## 0.20 - fix up
 - boss images
