@@ -1,5 +1,8 @@
 # TODO
 ```
+- make page numbers reset when below 
+- change main so that it only updates viewPos when attempt to draw (not necessarily a success)
+- in main, make the view id only update values if try to do feed base succeeds
 - fix feed base method
 - in view, change feed base method to take into account page and return false if not inside page
 - finish up method to feed page view holder
