@@ -1,6 +1,5 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- fix feed base method
 - in main, make the view id only update values if try to do feed base succeeds
 - fix equipment screen to have pages
 - equipment load time problem: divide by pages?  limit amount? 

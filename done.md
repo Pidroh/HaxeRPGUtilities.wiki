@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix feed base method
 - in view, change feed base method to take into account page and return false if not inside page
 - finish up method to feed page view holder
 - make the page view holder into a field
