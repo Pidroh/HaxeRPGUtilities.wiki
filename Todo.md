@@ -1,8 +1,15 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- update story so the message about soul crush goes in
-- test full equipments
+
 ## 0.22 - max number of equipments per equipment type
+
+## prepare release and stop development
+
+## write story structure
+
+
+I think I'll just do normal battles? Like 3 sets of bosses that are harder AND that you have to clear in one run
+## write out how you want to do the boss battles
 
 
 
@@ -18,7 +25,8 @@
 # TO DISCUSS
 remove XP bar, put XP bar inside level up button
 speed up game button last for 30 seconds, have 10 second cooldown? While also keeping speed up system on soul crush for repeated areas? Not necessary?
-Adding areas for idle grinding? very long areas? With low drop ratios...?
+Adding areas for idle grinding? very long areas? With low drop ratios...? Necessary...?
+automatize story regeneration
 
 # NEW GAME FLOW
 - Show privacy policy alongside logo

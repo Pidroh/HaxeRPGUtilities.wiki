@@ -1,5 +1,7 @@
 # TODO
 ```
+- update story so the message about soul crush goes in
+- test full equipment messages and no bugs
 - show dialogs for both event A and B
 - After you get an equipment, do a check, if at limit, add anyways but fire event B
 - when you get an equipment, do a check. If at limit, do not add and fire Event A
