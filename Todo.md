@@ -1,17 +1,7 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
 
-## 0.22 - max number of equipments per equipment type
-
 ## prepare release and stop development
-
-## write story structure
-
-
-I think I'll just do normal battles? Like 3 sets of bosses that are harder AND that you have to clear in one run
-## write out how you want to do the boss battles
-
-
 
 
 - put link to Steam page in game
@@ -20,13 +10,55 @@ I think I'll just do normal battles? Like 3 sets of bosses that are harder AND t
 
 ```
 
-
-
 # TO DISCUSS
 remove XP bar, put XP bar inside level up button
 speed up game button last for 30 seconds, have 10 second cooldown? While also keeping speed up system on soul crush for repeated areas? Not necessary?
 Adding areas for idle grinding? very long areas? With low drop ratios...? Necessary...?
 automatize story regeneration
+put somewhere in the description that you want to code the UI in kha and export that to Unity
+
+# STORY STRUCTURE
+
+
+- character wakes up and goes off to battle
+- Character thinks about chancellor and if he is doing a job - scene cuts off to chancellor telling the king he knows just the one to save the princess
+- he meets chancellor who says he the preparations are ready and the king is waiting for him
+- The king is impressed that the one to kill is MC. He explains everything to him. The caretaker of the princess says she will tag along.
+- MC and caretaker talk on the way, making their bad relationship clear.
+- Flashback with why caretaker is tagging along
+- Stronger monster is guarding the area, defeat the monster
+- princess says that man is dangerous and runs away with the caretaker
+- MC realizes princess can use magic and is puzzled
+- MC reaches the princess and asks why she is running away and why she can use magic, princess says she knows MC is the capturer. He says that he has no choice but to kill them. Princess tells him to make a deal. MC refuses and says he would rather fight her. Caretaker warns to kill herself if he doesn't comply.
+- The 3 of them go back to the castle, princess tells him that the plan is to kill the king. She doesn't reveal her past though.
+- The king thanks them. MC decides to train a bit more before continuing fighting.
+- The 3 of them get together to explain the plan, that the princess wants MC to get the sword of immortality that can kill the king. The chancellor disagrees, trully concerned about MC. Princess says MC should decide and leaves.
+- Princess and King talk, princess convinces King to let MC go after the crystal. Princess is pretending to want to help the king control the world.
+- King calls a secret conference to give MC the mission of getting the crystal in the name of justice and to avoid a war, (King just wants to take over the world). MC then suggests that instead of ilfitration, they should go under pretense of a friendly dinner, a mission of peace. MC suggests someone important from the castle go to. King suggests the princess go. 
+- The 3 of them get together, chancellor is angry at the princess (who wanted to create a situation which forced MC to get the sword), princess is at angry at MC for dragging her into this since she knows MC wants to kill her. Princess explains they are going to go get the crystal, that they don't have to get the sword too, only if MC wants. Chancellor asks to talk to MC alone(or vice-versa). MC says it's fine, that he is going to kill the princess. Chancellor says that the whole thing is too dangerous and that he should refuse. MC disagrees and leaves with the princess.
+- before they leave, the caretaker is a bit worried
+- They travel to the country and thank the hospitality.
+- MC mocks the princess for being angry, asking if she thinks MC will kill her. MC tell her he is not sure if she kill her or not. Princess hints at the strength of the crystal.
+- MC and princess meet up the nearby lord of the monsters defeated by MC, princess uses her power to talk to him, telling that he can take over the castle and the whole city after they kill the king (maybe the princess will the monster lord the plan before the screen cuts off)
+- It is the last day, they thank the hospitality once again and at night, MC kills the king, everybody in the castle  and steals the crystal, monsters come and they run away, the caretaker is confused but the princess explains to her what is going on
+- They head off to the cavern of the Mortality Sword, the princess is worried the monster may be too strong. Then they share their first kiss
+- MC gets the sword and they decide to head back.
+- Caretaker says she found a document some time ago about the parents of MC and she wants him to read it. He says he will do it later.
+- MC and the chancellor meet before giving the crystal to the king. MC explains that he plans to reset the world using the crystals. Chancellor is against it, MC asks for time to think.
+- MC goes deliver stuff to the king, then goes read the document. It does not show what is inside the document.
+- caretaker asks MC if he is okay after reading the document, MC says he is fine and asks for the caretaker's pendant
+- MC, a bit shaken,  goes meet up the chancellor, gives him the pendant, explaining it explodes after 30 minutes, that he should activate it inside the army of the king
+- MC kills the king, which releases a phoenix
+- after the battle, princess asks him what they are going to do about the king's death. MC explains that he has given the chancellor the pendant to kill the army, saying he made up a lie about it taking 30 minutes. Princess says that the chancellor will die if he does that. MC stays silent and an explosion happens. They go check.
+- The chancellor is alive, MC tells him he knows about the fact that the chancellor was the one who convinced the king to kill his parents. The chancellor laments that his life as a human is over, and now he must live as a dragon. Yet he will not give up on making Lagrima a better place and leaves to get the third crystal
+- MC meets up with princess, says that she knew, that she was the one who made him find the document, to manipulate him. She agrees. She asks him if MC is angry at her. MC says she doesn't have any strength to be angry and just cries at her lap. MC says that she will recreate the world, no matter what happens. The princess just stays silent. MC thanks the princess and says she loves her. The princess says she loves her too.
+- They are heading for the third crystal but the princess seems to have something on her mind
+- MC gets ready to fight the chancellor, they have one last warm talk
+- princess begs MC to not reset the world, to make it into a better place. MC says that she wish she could. But that she had come far, and commited many sins for the plan. That she has to finish the plan. They fight. MC tells her not to worry. That the princess will be there inside his world, just without the suffering. The princess says that suffering is part of being alive and that she is glad MC gave her that will to live. And that she doesn't want to be in MC's new world. She respects her wish, and the princess walks as MC walks into the light to remake the world.
+- MC remakes the world
+
+# MAIN QUEST SYSTEM
+my current idea is to have lagrima continent as it is, free progression, and have the story area be a single region called main quest where you have a bunch of areas. And have the main quest reset whenever you lose (state this somewhere). The main quest is procedurally generated but mainly from hand inputted data. 
 
 # NEW GAME FLOW
 - Show privacy policy alongside logo

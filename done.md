@@ -1,5 +1,7 @@
 # TODO
 ```
+- fix enemy image not disappearing on death bug
+## 0.22 - max number of equipments per equipment type
 - update story so the message about soul crush goes in
 - test full equipment messages and no bugs
 - show dialogs for both event A and B
