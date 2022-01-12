@@ -1,11 +1,15 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
 
+- think about how to proceed
+  - pure haxe game with render targets (JS, Unity)
+  - Or...? Remake game in Armory? (no way)
+- export kha to unity and look at what is happening (KHA TO UNITY IS DEPRECATED AND UNSTRUSTABLE)
+##  go play with kha and export something to Unity
+
 ## prepare release and stop development
 
 
-- put link to Steam page in game
-## 0. - Setup Steam page
 
 
 ```
@@ -16,9 +20,14 @@ speed up game button last for 30 seconds, have 10 second cooldown? While also ke
 Adding areas for idle grinding? very long areas? With low drop ratios...? Necessary...?
 automatize story regeneration
 put somewhere in the description that you want to code the UI in kha and export that to Unity
+make story involve Brazilian mysticism, Dom Pedro is the King, the race of the MC is Sahi (means moon)
+cleaning issues
+KHA directions?
+
+# MAIN QUEST SYSTEM
+my current idea is to have lagrima continent as it is, free progression, and have the story area be a single region called main quest where you have a bunch of areas. And have the main quest reset whenever you lose (state this somewhere). The main quest is procedurally generated but mainly from hand inputted data. The story will trigger whenever you clear an area. There will be areas without enemies.
 
 # STORY STRUCTURE
-
 
 - character wakes up and goes off to battle
 - Character thinks about chancellor and if he is doing a job - scene cuts off to chancellor telling the king he knows just the one to save the princess
@@ -57,8 +66,7 @@ put somewhere in the description that you want to code the UI in kha and export 
 - princess begs MC to not reset the world, to make it into a better place. MC says that she wish she could. But that she had come far, and commited many sins for the plan. That she has to finish the plan. They fight. MC tells her not to worry. That the princess will be there inside his world, just without the suffering. The princess says that suffering is part of being alive and that she is glad MC gave her that will to live. And that she doesn't want to be in MC's new world. She respects her wish, and the princess walks as MC walks into the light to remake the world.
 - MC remakes the world
 
-# MAIN QUEST SYSTEM
-my current idea is to have lagrima continent as it is, free progression, and have the story area be a single region called main quest where you have a bunch of areas. And have the main quest reset whenever you lose (state this somewhere). The main quest is procedurally generated but mainly from hand inputted data. 
+
 
 # NEW GAME FLOW
 - Show privacy policy alongside logo

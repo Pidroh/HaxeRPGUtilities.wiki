@@ -1,5 +1,8 @@
 # TODO
 ```
+## 0. - Setup Steam page
+- put link to Steam page in game
+- make kha render one image
 - fix enemy image not disappearing on death bug
 ## 0.22 - max number of equipments per equipment type
 - update story so the message about soul crush goes in
