@@ -1,5 +1,6 @@
 # TODO
 ```
+- soul crush isn't resetting the buttons in lagrima continent
 - fix skill get extra kill on dead enemy
 - fix region tab unlock unclick bug 
 ## 0. - Setup Steam page

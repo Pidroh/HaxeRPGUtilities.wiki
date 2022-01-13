@@ -1,5 +1,6 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
+- region progress bug if close game after soul crush
 - release
 
 
