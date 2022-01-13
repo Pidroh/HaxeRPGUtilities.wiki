@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix region tab unlock unclick bug 
 ## 0. - Setup Steam page
 - put link to Steam page in game
 - make kha render one image

@@ -1,13 +1,18 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
+- fix skill get extra kill on dead enemy
+- release
 
+
+
+
+
+- STUFF ABOUT OTHER PROJECT
 - think about how to proceed
   - pure haxe game with render targets (JS, Unity)
   - Or...? Remake game in Armory? (no way)
 - export kha to unity and look at what is happening (KHA TO UNITY IS DEPRECATED AND UNSTRUSTABLE)
 ##  go play with kha and export something to Unity
-
-## prepare release and stop development
 
 
 
