@@ -1,5 +1,6 @@
 # TODO
 ```
+- region progress bug if close game after soul crush
 - soul crush isn't resetting the buttons in lagrima continent
 - fix skill get extra kill on dead enemy
 - fix region tab unlock unclick bug 
