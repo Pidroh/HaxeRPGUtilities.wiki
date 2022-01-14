@@ -1,7 +1,13 @@
 # GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
 ```
-- release
+- make local storage code cross target
+- remove keyboard support if not JS
+- remove Javascript dependencies from code
+- try to build windows build with heaps
 
+- check viability of native builds without electron
+- How to integrate the Steam API?
+  - options: Electron, Native?
 
 
 
@@ -25,8 +31,15 @@ Adding areas for idle grinding? very long areas? With low drop ratios...? Necess
 automatize story regeneration
 put somewhere in the description that you want to code the UI in kha and export that to Unity
 make story involve Brazilian mysticism, Dom Pedro is the King, the race of the MC is Sahi (means moon)
-cleaning issues
+cleaning issues with the hosue
+more hover stuff (like level up and soul crush)
+level up button hover show XP? Or have a bar somewhere?
 KHA directions?
+achievements
+priority list
+different item types (headgear, leg gear, accessory OR NOT just release lol but I want this)
+fix piercing on weapons
+
 
 # MAIN QUEST SYSTEM
 my current idea is to have lagrima continent as it is, free progression, and have the story area be a single region called main quest where you have a bunch of areas. And have the main quest reset whenever you lose (state this somewhere). The main quest is procedurally generated but mainly from hand inputted data. The story will trigger whenever you clear an area. There will be areas without enemies.

@@ -239,38 +239,28 @@ Hover on stats
 - boss images
 ## 0.20 - fix up 2022/09/01
 
+- take 5 screenshots of the game
+- Setup steam page images
+##  - Setup Steam page 2022/01/13
+
 - fix equipment screen to have pages
 - equipment load time problem: divide by pages?  limit amount? 
   - lower drop rate but have fixed drops once you complete a stage?
-## 0. - fix equipment with pages 
+## 0.21 - fix equipment with pages 
 
-- take 5 screenshots of the game
-- Setup steam page images
-## 0. - Setup Steam page
-
-## 0 - Link to Steam page
-
-
-- remove soul crush OR revamp soul crush (XP+2 bonus instead of multiplier, slightly higher bonus on area change though)
-  - without soul crush, equipment number will explode
-## 0. - revamp or remove soul crush? MAYBE ALREADY DONE? REVIEW IF NECESSARY
-
-## 0. - first soul crush unlock game speed up until death option
+## 0.22 - max number of equipments per equipment type 2022/01/13
 
 - gets blood too early
-## 0. - make some magic item mods only come later in the game
+## 0.23 - make some magic item mods only come later in the game
 
-## 0. - New equipment for magic and mods for elemental damage buffs, magic damage buff, etc
+## 0.24 - New equipment for magic and mods for elemental damage buffs, magic damage buff, etc
 
-## 0. - New boss related to magic defense
+## 0.25 - New boss related to magic defense
 
 ## 0. Polish and extras
 
 - # DISCUSSION: Skoll Lorc Delapouite credits if add icon
-- player screen with stats on bosses defeated
-  - player screen with all stats AND best RECORDS for each area
 - auto advancing? (not sure on this one)
-- tooltips on stats (blood & pierce specially) and skills (explanation on what they do)
 ## 0.xx Features that can enter in any version
 
 

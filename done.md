@@ -1,5 +1,7 @@
 # TODO
 ```
+- move local storage code to CrossTarget class
+- announce on Discord in the morning
 - region progress bug if close game after soul crush
 - soul crush isn't resetting the buttons in lagrima continent
 - fix skill get extra kill on dead enemy
