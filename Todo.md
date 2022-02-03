@@ -1,44 +1,45 @@
-# GOAL: Develop the game to have a complete storyline with pain-free gameplay, release on Steam
+# GOAL: remake game on new engine
 ```
-- make local storage code cross target
-- remove keyboard support if not JS
-- remove Javascript dependencies from code
-- try to build windows build with heaps
+- test soul crush 
+  - create level 19 with 9999xp save and see if story gets unlocked
+  - create level 24 with 9999xp save and see if soul crush gets unlocked
+- soul crush requirement 
+- specification for soul crush
+  - no max level system
+  - higher level requirements
+  - instructions for it not being obligatory and increasing stat bonuses before doing soul crush
 
-- check viability of native builds without electron
-- How to integrate the Steam API?
-  - options: Electron, Native?
+- fix soul crush on original game and say you can try the new interface on the discord channel
+- mp charge visualization
+- region button tab
+- go do marketing thursday tasks ()
+- upload new ui build and share on discord
+- decide what to include for build
+- attempt to greatly increase max number of equipment view in page (no more page, really)
+- make equipment shown be current set one
+- revise story UI?
 
 
 
+- you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority?
 
-- STUFF ABOUT OTHER PROJECT
-- think about how to proceed
-  - pure haxe game with render targets (JS, Unity)
-  - Or...? Remake game in Armory? (no way)
-- export kha to unity and look at what is happening (KHA TO UNITY IS DEPRECATED AND UNSTRUSTABLE)
-##  go play with kha and export something to Unity
-
+- will likely do achievements later
 
 
 
 ```
+
+
 
 # TO DISCUSS
-remove XP bar, put XP bar inside level up button
-speed up game button last for 30 seconds, have 10 second cooldown? While also keeping speed up system on soul crush for repeated areas? Not necessary?
-Adding areas for idle grinding? very long areas? With low drop ratios...? Necessary...?
-automatize story regeneration
-put somewhere in the description that you want to code the UI in kha and export that to Unity
-make story involve Brazilian mysticism, Dom Pedro is the King, the race of the MC is Sahi (means moon)
-cleaning issues with the hosue
-more hover stuff (like level up and soul crush)
-level up button hover show XP? Or have a bar somewhere?
-KHA directions?
-achievements
-priority list
-different item types (headgear, leg gear, accessory OR NOT just release lol but I want this)
-fix piercing on weapons
+- talk to him before marking your next game https://calendly.com/tha_rami/pitch-practice?back=1&month=2022-01 and also possibly to Chris
+- https://docs.google.com/forms/d/e/1FAIpQLSd7VzMLmxqzrkLXQsVKb0qflAm0p_yvWHBpA9DnpmB3TAWXNQ/viewform
+
+# UI investigation
+Inkscape will be the UI making tool for now... Or not since you want to programatically enforce a lot of things. Maybe will just have a tool for visualizing the UI? Or not? Sounds faster to just draw from inkscape?
+
+# KHA investigation
+Could draw the font using font size 11, bitmap font also nicely generated. KHA takes a long time to compile and is a bit unstable with many things not implemented
 
 
 # MAIN QUEST SYSTEM

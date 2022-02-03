@@ -82,3 +82,10 @@
 - First cutscene beginning is better, but ending is a bit bad
 - enemy image not disappearing on death is bad
 - not being able to level up in battle screen sucks
+
+2021/01/29
+- Bunch of bla and placeholder graphic thingies
+- You - font is too small for hero
+- Enemy name not shown
+- starting the game without skills?
+- button overlay not good

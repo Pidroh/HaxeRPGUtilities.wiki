@@ -1,5 +1,144 @@
 # TODO
 ```
+- revamped soul crush with removal of currency, removed max level system
+- soul crush description
+- feeding enemy names
+- feeding mp values
+- mp bar being blue
+- remove red stuff
+- stop clicks beyond the mask (how? calculate intersection at every frame? or just check if the mask is also getting clicked...?)
+- add min width - min height check to rect drawing if not there
+- text getting bugged up beyond the mask
+- do the TO DO in drawScaledSubimage 
+- rect getting rendered beyond the mask
+- scroll on equipment view
+- think about how to do scroll and layout at the same time
+  - is the scroll offset being ignored?
+  - is the scroll getting recalculated every frame?
+  - is input being processed?
+- see why scroll is not taking input
+- when you recalculate the layout of something which has a scroll, reset scroll and recalculate the scroll size
+- have an option on scroll to not update the scroll
+- hide equipment views not used
+- update currently equipped name
+- clicking on equipment equips it
+- change equipments displayed according to which equipment you choose in the left
+- add current equipment buttons
+- create method from equip control to feed equip type names, also creates the equipment buttons
+- create layout for current equipments
+- divide information in tabs
+- create layout for tabs
+- change button size for equipment view
+- call equip view update method and see what hapepns
+- feed equipment information method
+- fixed layout overflow code
+- create equipment view class
+- create mechanism for setting tags inside tab
+- create ui layout for equipment buttons
+- change dialog header text to be special
+- support for different font names in ui element
+- fix font centering
+- prepare new bitmap fonts
+- hide enemy view if no enemy
+- HP bar like mockup
+- feed actor view from control
+- add actor and enemy battle view in view, using layoutless positions for now
+- create method to draw sprite name
+- create battle actor view structure 
+- create bar view structure
+- fix text height when adding
+- fix positioning of buttons
+- create draw hog in ui
+- create logic for showing and hiding the dialog when cliking soul crush
+- implement layout
+- write down layout tasks necessary to make this happen
+- add title to the dialog layout
+- add text to the dialog layout
+- create method to make text height fit content
+- implement screen pivot
+- data for screen pivot
+- multi line text support
+- create line information which has startIndex, endIndex and width
+- tag input blocking system
+- tag visibility system
+- add tag system to elements
+- sleep / wake up changing - text for prestige
+- verify if buttons should be disappearing or not
+- hide images in every frame
+- implementing disabled buttons
+- phaser rect drawing issue
+- use white texture to draw rects in phaser
+- create white texture
+- make sure image tinting is working
+- setup mouse
+- fix rendering issues
+- add phaser support to the renderer class
+- add method to render image
+- create image manager
+- fix scaling issue
+- organize project in new JS folder
+- decide if will move over to JS canvas or not with the previous experiments results
+- CONCERN 2: moving game to pure JS canvas?
+- try to render text and rectangles on JS canvas
+- create javascript only system to manage images
+- move over jsut the rendering classes from kha graphic, xtext, and the font files
+- draw the button 9 thingy on JS canvas
+- CONCERN 1: can you compile core game to C# and read it?
+- open CS sources in Unity
+- create CS sources
+- implement saving
+- implement loading
+- battle buttons visibility and enability
+- battle buttons
+- implement look of disabled buttons in game
+- draw disabled style when necessary
+- disabled style in uielement
+- draw border with color
+- add border color to uielement
+- add border to uielement
+- create design of disabled buttons in inkscape
+- make not enabled buttons unclickable
+- make invisible buttons not be drawn
+- control visibility - enability of all buttons
+- prestige button
+- figure out how to make the game adapt resolution
+- take out black out of text
+button labels
+render text in center of the UI
+add text to UI element
+render text centered
+sleep button
+rest button 
+level up button
+create system to bind events with buttons
+- debug new button not hovering
+- clean up main and take out rendering in gricontrol
+- enforce adding in buttons through genlayout
+read json in gri
+haxexui export json
+move UI code to gricontrol
+draw hero and enemy HP in kha
+draw text support in renderer with mask
+debug text rendering
+figure out how to make main code accessible from kha
+migrate to visual studio code
+- scroll the 10 buttons successfully
+- implement scroll on multiple objects
+- implement mask
+- rewrite rendering code to further separate from kha
+- implement mask for rects
+- have an array of UI elements in UI scroll and reposition then with scroll
+- calculate scroll offset
+- send mouse delta with scroll to UIScrollLogic
+- calculate mouse delta
+- create 10 buttons
+write method to draw 9patch
+get a clickable button working
+- render sprite and text rendering in kha
+- got game working on electron
+- reverted haxe ui version
+- remove keyboard support if not JS
+- make local storage code cross target
 - move local storage code to CrossTarget class
 - announce on Discord in the morning
 - region progress bug if close game after soul crush
