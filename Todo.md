@@ -1,15 +1,7 @@
 # GOAL: remake game on new engine
 ```
-- test soul crush 
-  - create level 19 with 9999xp save and see if story gets unlocked
-  - create level 24 with 9999xp save and see if soul crush gets unlocked
-- soul crush requirement 
-- specification for soul crush
-  - no max level system
-  - higher level requirements
-  - instructions for it not being obligatory and increasing stat bonuses before doing soul crush
+- release issue
 
-- fix soul crush on original game and say you can try the new interface on the discord channel
 - mp charge visualization
 - region button tab
 - go do marketing thursday tasks ()

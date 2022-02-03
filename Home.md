@@ -250,6 +250,8 @@ Hover on stats
 
 ## 0.22 - max number of equipments per equipment type 2022/01/13
 
+## 0.23 - revamp soul crush 2022/02/04
+
 - gets blood too early
 ## 0.23 - make some magic item mods only come later in the game
 
