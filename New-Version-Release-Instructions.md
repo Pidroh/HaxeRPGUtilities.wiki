@@ -1,7 +1,9 @@
 # Title: v0.n
+- [ ] add a save from the in-dev version to the save list
+- [ ] Run tests
 - [ ] play test game to find problems and fix them
 - [ ] Manually test old save (will automate later I guess)
-- [ ] Run tests
+- [ ] Run tests 2
 - [ ] Update version name on View.hx
 - [ ] Update world version on WorldData
 - [ ] Update version name on analytics
