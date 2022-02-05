@@ -1,5 +1,11 @@
 # TODO
 ```
+ - play Bravely Default for a while
+- write out options for logging loot
+- equipment tab show condition
+- mp charge show
+- upload new ui build and share on discord
+- release issue
 - revamped soul crush with removal of currency, removed max level system
 - soul crush description
 - feeding enemy names

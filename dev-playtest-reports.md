@@ -89,3 +89,14 @@
 - Enemy name not shown
 - starting the game without skills?
 - button overlay not good
+
+2021/02/05
+- bars look good
+- mp starting at zero?
+- equipment tab showing but has no equipment
+- mp appeared all of a sudden?
+- no idea if gotten equipment, equipment drops etc
+- no idea on difference between equipments
+- no idea what sharpen does (does nothing now)
+- no idea on my current level
+- no idea on area progress

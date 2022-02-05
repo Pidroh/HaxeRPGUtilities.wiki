@@ -1,31 +1,41 @@
 # GOAL: remake game on new engine
 ```
-- release issue
 
-- mp charge visualization
+- create mockup of battle result
+- 
+- equipment stat visualization / player stat visualization
+ - play bravely default for a while
+- skill hover information
+- revamp initial screen to include level information?
+- show area progress 
 - region button tab
-- go do marketing thursday tasks ()
-- upload new ui build and share on discord
 - decide what to include for build
 - attempt to greatly increase max number of equipment view in page (no more page, really)
 - make equipment shown be current set one
 - revise story UI?
 
+- mp charge different color
 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority?
 
 - will likely do achievements later
 
-
-
 ```
 
 
 
 # TO DISCUSS
-- talk to him before marking your next game https://calendly.com/tha_rami/pitch-practice?back=1&month=2022-01 and also possibly to Chris
-- https://docs.google.com/forms/d/e/1FAIpQLSd7VzMLmxqzrkLXQsVKb0qflAm0p_yvWHBpA9DnpmB3TAWXNQ/viewform
+
+# UI system design
+
+### UI elements
+Can have text, sprites, 9patches.
+
+### Offset 
+
+### Layout
+Supports both horizontal, vertical, overflow
 
 # UI investigation
 Inkscape will be the UI making tool for now... Or not since you want to programatically enforce a lot of things. Maybe will just have a tool for visualizing the UI? Or not? Sounds faster to just draw from inkscape?
@@ -36,6 +46,29 @@ Could draw the font using font size 11, bitmap font also nicely generated. KHA t
 
 # MAIN QUEST SYSTEM
 my current idea is to have lagrima continent as it is, free progression, and have the story area be a single region called main quest where you have a bunch of areas. And have the main quest reset whenever you lose (state this somewhere). The main quest is procedurally generated but mainly from hand inputted data. The story will trigger whenever you clear an area. There will be areas without enemies.
+
+
+# LOOT VISUALIZATION DISCUSSION
+### Options
+WINNER: Battle Result button
+- put all battle results in a window that appears after you click it (Battle Results button)
+ - potential for cool animations
+ - closest to traditional RPG result screens (GOOD) 
+- popup with all items gotten (accumulates as you get them)
+ - nice, no super drawbacks, used in Arcanum
+
+### Bad choice
+- put them in a log with other things
+  - already did in previous game
+  - not good because it gets mixed up with a lot of other information
+  - you want to lose log
+- just show when you get it and then disappear
+  - bad because hard to know what you get when idling  
+
+- requirements
+ - player to know that an item dropped the moment it dropped (which item is not important)
+ - player to know that he has new items he hasn't checked
+ - player to know what dropped while he was idle
 
 # STORY STRUCTURE
 
