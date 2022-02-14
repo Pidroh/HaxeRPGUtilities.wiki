@@ -1,31 +1,27 @@
 # GOAL: remake game on new engine
 ```
-
-- create mockup of battle result
-- 
-- equipment stat visualization / player stat visualization
- - play bravely default for a while
-- skill hover information
-- revamp initial screen to include level information?
-- show area progress 
+- create new class to manage an UI layout that contains multiple lists of things
+ - like the region buttons that have STANDARD and DANGER regions
 - region button tab
-- decide what to include for build
+- do monday tasks
 - attempt to greatly increase max number of equipment view in page (no more page, really)
-- make equipment shown be current set one
+- show buffs
 - revise story UI?
-
 - mp charge different color
+- move level up, soul crush, sleep to small buttons and whatever else
+  - change sleep to peace button? or pause button?
+  - 
 
+- you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
-- you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority?
-
-- will likely do achievements later
+- will likely do achievements later after UI port is done
 
 ```
 
 
 
 # TO DISCUSS
+- does devlogging have a point?
 
 # UI system design
 

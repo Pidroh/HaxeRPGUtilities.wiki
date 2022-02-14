@@ -100,3 +100,16 @@
 - no idea what sharpen does (does nothing now)
 - no idea on my current level
 - no idea on area progress
+
+2021/02/13
+- no idea what is happening but equip UI who is fugly is apeparing with other UI at game beginning
+- can click equip button even though cannot see it
+- clicking equip tag is hiding the player stat thing
+- there should be no 'other' tab in equipment
+- there should be something saying you have 'no weapons' when you have no weapns lol
+- something should say it is 'equipment slots' for the equipped things
+- can see turn charge (speed count)
+- game is completely unplayable at this state
+- tab button overlaping with battle area hyouji
+- the currently equipped button has no sort of indication it is equipped
+- maybe have type of slot above slot?

@@ -1,5 +1,61 @@
 # TODO
 ```
+- revise region tab
+- show area progress
+- advance, retreat, area will all be offsets of the layout background
+- show area label
+- make advance and retreat be smaller buttons
+- create support for small button
+- unify part of button creation between text and image
+- create advance button inside griview and offset it to new layout
+- two modes for layout: background fit children, backgroudn fit element
+- method: add image button 
+- add images in code
+- create 2 necessary layouts (advance, retreat, area) & (rewind, soul)
+- export 3 button images
+- revamp area progress to have other buttons too
+- revamp initial screen mockup to include level information?
+- skills in equipment show
+- investigate skills gotten not showing in equip
+- hide equip hover when not in use
+- reposition generic hover
+- hide skill hover when not in use
+- feed skill info to generic hover
+- uimanager inform hover manager of hovered element
+- uimanager have reference to hover manager
+- hover manager have code to resize text height and resize layout
+- hover data for uielement in hover file
+- create hover file
+- generic hover widget with header and description
+- archetype to static final 
+- equipment stat visualization
+- for the hover maybe you need to create a movable layout
+- feed basic attributes to equipment hover
+- feed layout equipment name to header
+- array of texts for equipment hover
+- reposition equip stat hover layout as necessary
+- create layer system
+- add background to equip stat hover layout
+   - basically layout integ has reference to BG element, if it is BG it will make it fit the entire layout. There is also optional margins
+- create system for having a background element to an layout
+- add Header to stat hover
+- create a layout for equip stat hover
+- player stat visualization
+- change color of after stat based on increase or decrease
+- show after stat ONLY if it is different
+- write code to calculate stat after equipping
+- expand ActorViewLogic feed to have an optional after stats field
+- have a method for battle control to equip, feed aux, revert equip and return aux
+- have a method for battle control to feed copy stats to an aux
+- get current equip pos hovered
+- feed stat current value
+- feed stat header
+- fix weird layout
+- create example with dummy data of a stat
+- create offset system
+- feed equipment name in event log
+- array of elements for event log
+- create layout for event log
  - play Bravely Default for a while
 - write out options for logging loot
 - equipment tab show condition
