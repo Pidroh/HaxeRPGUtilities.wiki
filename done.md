@@ -1,5 +1,107 @@
 # TODO
 ```
+- play a bit before releasing
+- stat hide if too many, actor full view
+- hide battle icon when actor is null or has HP zero
+- put something to signalize current acting actor in turn order once you get home
+- just offset a rect to the first turn image
+- draw actor images
+- change actor image to correct sprite
+- position actor image and add it
+- how to solve current situation involving?
+- add conditions from old version of the game to showing the turn order
+- move enemy actor battle view up
+- draw turn order
+- add actor images them on playscene
+- get actor images 
+- show logo on title
+- add color transfer on button icons
+- optionally transfer color when doing offsets
+- export Steam and Discord logos in inskcape and see if you can get good lowres images
+- skill sets always equipped support
+- move save import to title screen
+- when you enter equip screen, have it reset back to equipping
+- fix piercing in heavy swords bastard
+- stop increasing lagrima & lagrima stones
+- if game has started, hide continue button
+- Initial skill support
+- hide speed count
+- hide all stats which are zero
+- continue button and change the way the game flows to have to press 'Continue'
+- break down Gricontrol to have title loading separated from other loadings
+- show currencies in equip
+- feed icons to currency view
+- add optional icon to stat view
+- make sure currency view is visible, then tweak layout
+- feed currency view through method
+- currency view in equip view
+- create code to instantiate stat views as necessary
+- create CurrencyView.hx file
+- currency UI mockup
+- Reset button
+- Steam button functionality
+- add text and image to steam button
+- create empty steam button view
+- Discord button functionality
+- setupUI method in titleview that creates discord button view
+- create titlecontrol.hx & titleview.hx
+- steam and discord pngs loaded
+- layout for title buttons
+- titletab button & tag
+- save export functional and presentable
+- save import functional and presentable
+- create a way to hide and show import element, only on battle
+- reposition import to be inside canvas somehow (free position?)
+- make import functional even if ugly
+- create HTML element save stuff on FileAccess.hx
+- make sure SOUL CRUSH doesn't trigger when you close unrelated dialog
+- upgrade with dialogs for telling when you get currency for completing
+- scroll on battle areas
+- hover on buffs
+- hover on stats equip screen
+- mp charge different color
+- attempt to greatly increase max number of equipment view in page (no more page, really)
+- show buffs
+- buff debuff colors on image and text
+- debuff image
+- change position of buff text depending on the buff position
+- feed buff image while centering it at the text center
+- create a map of buff id to buff image
+- instantiate as necessary
+- array of buff view in actor view
+- equipment also have selected state
+- add blue button frame as selected style 9 thing
+- add blue button frame image
+- select equipped based on selected equip type
+- export blue button frame
+- tab button have selected state
+- support for UI element selected
+- sell worse button
+- upgrade button functional and understandable
+- sell button functional and understandable
+- do update of sellable and upgradable in update instead of when changing modes
+- disable buttons which cannot be upgraded in upgrade mode
+- disable buttons which cannot be sold in sell mode
+- in sell mode, clicking sells instead of equipping
+- show price in upgrade mode
+- show money in sell mode
+- increase scroll leeway
+- put special equipment stuff in scroll
+- create sell/upgrade label in each button
+- create layout for below buttons in equip
+- remove test text stuff from drop slot
+- fix position of stat text of actor
+- fix tag problems when doing actor stat of equip
+- fix tag problems when doing equip overlay stats
+- change tab button to new design
+- change area and go to battle tab when clicking area button
+- do a proxy length to stop areas overload from showing
+- show area buttons when pressing region button
+- region button tab
+- feed region buttons
+- take a look at original region feed code and create new data format for region feeding
+- create generic class for feeding UI, with multiple lists containing headers and options for visibility
+- create 3 new layouts
 - revise region tab
 - show area progress
 - advance, retreat, area will all be offsets of the layout background

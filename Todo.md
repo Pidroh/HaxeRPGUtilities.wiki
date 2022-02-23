@@ -1,27 +1,30 @@
-# GOAL: remake game on new engine
+ # GOAL: remake game on new engine
 ```
-- create new class to manage an UI layout that contains multiple lists of things
- - like the region buttons that have STANDARD and DANGER regions
-- region button tab
-- do monday tasks
-- attempt to greatly increase max number of equipment view in page (no more page, really)
-- show buffs
-- revise story UI?
-- mp charge different color
+
+- release on new URL
+
 - move level up, soul crush, sleep to small buttons and whatever else
-  - change sleep to peace button? or pause button?
-  - 
+  - change sleep to peace button? or pause button? or just really make it usable whenever you want
+    - if it is usable when dead, make it so dead recovery overwrites resting recovery? 
+- revise story UI
+- show skills on equip screen left portion
+- hover on skills in equip screen
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
-- will likely do achievements later after UI port is done
+- will likely do achievements later after UI port is done, but Steam porting should also be starting around here. Probably only what to add achievements to Steam port?
 
 ```
 
 
 
 # TO DISCUSS
-- does devlogging have a point?
+- create "game beginning" modifiers, which add a flat bonus to defense, flat bonus to attack while reducing speed, etc. Those would be easier to understand, allow for easy tutorialization, they scale well. So instead of a dagger (which would be an item which only unlocks at later levels?)
+- don't forget latest feedback on Discord
+- maybe create some game longevity goals? based on your stats on Generic RPG Idle. Also start thinking about scheduling your goals based on Steam Next Fest, Early Access and getting the game on Switch. Also try to write something related to not focusing on kickstarter and making money, because creating a long game with the mechanics you want should be priority, like, creating games which can be played for dozens of hours. And also making a game which has nice ratings on Steam. Maybe add an in-game review system.
+- Lion King X Persona
+- lagrima continent being boring
+  - and how to solve this while having in mind what kind of game you want to build next
 
 # UI system design
 

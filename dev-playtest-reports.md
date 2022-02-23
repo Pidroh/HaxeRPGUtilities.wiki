@@ -113,3 +113,15 @@
 - tab button overlaping with battle area hyouji
 - the currently equipped button has no sort of indication it is equipped
 - maybe have type of slot above slot?
+
+2021/02/19
+- I can see a repeat icon with no button and it looks weird
+- I'm at home 0/0, wtf does 0/0 means
+- I'm fighting a monster than text "bastard sword" comes up but no idea on what that is an no equip tab
+- I also have no skills and the combat is just waiting
+- equipment tab comes up but it's a bit easy to miss
+- other option does not get clicked when clicked and wth is it
+- can see speed count
+- way too many stats and things to think about
+- first weapon I got was a bastard sword which has 4 stats, which is confusing
+- no idea on how to beat the first boss lol
