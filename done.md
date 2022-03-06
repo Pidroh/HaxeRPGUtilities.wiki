@@ -1,5 +1,8 @@
 # TODO
 ```
+- cap out area XP at 50.000 + area * 100
+- cap out level XP at 200.000, increasing at 200.000 + level * 1000
+- cap out area XP at some point
 - fix 1000 speed bug
 - make every battle start with player turn if player has higher speed. If not, count is zero for both.
 - rethink disabled color in buttons
