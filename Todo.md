@@ -1,5 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
+- fix XP breaking stuff...?
+ - this one is a hard one hahahaha
+ - I think I'll just have an earlier level cap AND make area XP gains start to phase out after some time by introducing some system like that (investigate things with actual numbers x-x)
 - First 5 achievements based on globals system
 ### VERSION RE0.03
 
