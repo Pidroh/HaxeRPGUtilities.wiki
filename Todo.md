@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- make every battle start with player turn if player has higher speed. If not, count is zero for both.
 - First 5 achievements based on globals system
 ### VERSION RE0.03
 
