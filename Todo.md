@@ -1,14 +1,15 @@
- # GOAL: remake game on new engine
+ # GOAL: Steam beta with test achievements
 ```
+- make every battle start with player turn if player has higher speed. If not, count is zero for both.
+- First 5 achievements based on globals system
+### VERSION RE0.03
 
-- release on new URL
-
+# polish / optional
+- show skills on equip screen left portion
+- hover on skills in equip screen
 - move level up, soul crush, sleep to small buttons and whatever else
   - change sleep to peace button? or pause button? or just really make it usable whenever you want
     - if it is usable when dead, make it so dead recovery overwrites resting recovery? 
-- revise story UI
-- show skills on equip screen left portion
-- hover on skills in equip screen
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
@@ -19,12 +20,7 @@
 
 
 # TO DISCUSS
-- create "game beginning" modifiers, which add a flat bonus to defense, flat bonus to attack while reducing speed, etc. Those would be easier to understand, allow for easy tutorialization, they scale well. So instead of a dagger (which would be an item which only unlocks at later levels?)
-- don't forget latest feedback on Discord
-- maybe create some game longevity goals? based on your stats on Generic RPG Idle. Also start thinking about scheduling your goals based on Steam Next Fest, Early Access and getting the game on Switch. Also try to write something related to not focusing on kickstarter and making money, because creating a long game with the mechanics you want should be priority, like, creating games which can be played for dozens of hours. And also making a game which has nice ratings on Steam. Maybe add an in-game review system.
-- Lion King X Persona
-- lagrima continent being boring
-  - and how to solve this while having in mind what kind of game you want to build next
+- offline progress
 
 # UI system design
 

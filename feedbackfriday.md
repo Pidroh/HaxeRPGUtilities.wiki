@@ -28,5 +28,12 @@ https://www.reddit.com/r/gamedev/comments/sk5riz/comment/hvmqsph/?utm_source=red
 ## Others
 https://www.reddit.com/r/gamedev/comments/sk5riz/comment/hvpu9ii/?utm_source=reddit&utm_medium=web2x&context=3
 
+--------------------------------------------------------------------------------------------------------
+https://www.reddit.com/r/incremental_games/comments/t6b3kv/comment/hzbp9li/?utm_source=reddit&utm_medium=web2x&context=3
+- The action bar confused me for a moment, as i believed the highlighted area would be to action to be issues next, but instead it is already completed as soon as it appears in the highlighted frame. Nothing major, i would have considered doing it differently.
+
+An option to be sorting equipment would be rather nice, maybe locking equipment too? im not sure if the autosell button would possibly sell something i have equipped in another set, probably not i assume?
+
+Soul Crush not having auto advance area being a pain in the ass
 
 --------------------------------------------------------------------------------------------------------

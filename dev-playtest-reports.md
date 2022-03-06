@@ -125,3 +125,14 @@
 - way too many stats and things to think about
 - first weapon I got was a bastard sword which has 4 stats, which is confusing
 - no idea on how to beat the first boss lol
+
+2021/02/26
+- button icons image white even when disabled 
+  - (and also, they are white lol should be like the mockup)
+- buttons on title screen are all fighting for attention
+- I'm happy with the game
+
+2021/03/05
+- Story feels too easy to ignore, just go to another tab, no idea on what is going on
+- what is up with the 999 in enemy stats
+- clicking on wolf fields bugs up the game (bug - stop playing the game)

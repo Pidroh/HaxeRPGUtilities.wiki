@@ -1,5 +1,107 @@
 # TODO
 ```
+- rethink disabled color in buttons
+- version name visible
+- reorganize home.md
+  - no reason to replace the older version repository
+  - maybe just add testing to gri_canvas project, along side making it a manager.py project
+- make GRI phaser official GRI
+- report day 1, day 2, day 3, day 7, day 30, day 60, day 90 rolling retention
+- if day is ever negative or goes back in time, report that
+- if hasn't reported, but is within the day range, report normal retention
+- calculate day range between now and start date
+- keep track of latest day retention reported
+- send game start event through analytics
+- throw event on battle control during game start
+- save starting version of game
+- save start date
+- see how to keep track of current time
+- add playtime class in wdata
+- create playtime data class
+- start integrating all events
+- bring analytics js and integrate with html
+- Story feels too easy to ignore, just go to another tab, no idea on what is going on
+- what is up with the 999 in enemy stats
+- clicking on wolf fields bugs up the game (bug - stop playing the game)
+- make accept button accept the terms persistently and change mode
+- make link button open privacy URL
+- persistence check to see if user has answered privacy policy, changing mode accordingly
+- hide all normal title buttons if analytics mode
+- create analytics accept mode in title control
+- fix region skip bug
+- port over story
+- story saving
+- input processing on memory tab
+- fix weird scaling on story icons
+- add character icons to story
+- expand viewport (how, maybe stop the layout thing from automatic width)
+- scroll up when restarting story
+- auto scroll when advancing messages
+- reset messages when you restart the cutscene
+- when adding with offset also make it share the mask
+- add scroll to story
+- debug scroll in story
+- if no cutscene, go to back to memory tab
+- test button logic and make sure it works
+- button logic functionality
+- add story buttons
+- on start story, change tab if necessary
+- when creating story messages, should use story message tags
+- initialize message text in messageview
+- invert scroll direction gri
+- call update of story control in gricontrol
+- initialize story control in GRIControl
+- feed story buttons from story control    
+- fix story control errors
+- add story control file to gricontrol for errors
+- create layout for story buttons
+- continue griviewmemorytab with feedStoryButtons style methods
+- create memory tab
+- add buttons to story mockup
+- fix story view compilation errors and continue implementation
+- add story view file to GRIControl just to get compilation errors
+- copy over latestmessageupdate method to story view
+- storyview have two lists (message left, message right)
+- create message view class
+- create story view file
+- create story layout
+- scrollwhell button
+- you need to make tooltips NOT go off the screen. every 3rd piece of equipment is unreadable.
+- hide hovers of things which are not visible
+- wrong currencies getting updated
+- fix upgrading skill sets (make it impossible)
+- feed save on title screen
+- export save is broken
+- revise story UI
+- enemy battle stats in region menu
+- feed actor information as appropriate
+- create actor view in region menu, on region_enemy_stat layout
+- create layout for battle stats in region menu
+- show stats on hover in battle, hero and enemy
+- background to actor view
+- also make layout visible for enemies
+- feed hero view stats
+- make layout visible only when hovering hero view
+- create actor stat view on layout id
+- create layout id and export it
+- do a test build for a beta demo on Steam 
+- follow guide to export Unity game to Steam
+- do a sanity build for Unity
+- keep doing the Unity build, make the game functional
+- use local phaser js
+- dialog when defeat strong enemy and get permanent stat bonus
+- death thing as a buff, with less alpha in player character
+- ZzZ sleep thing as a buff, with less alpha in player character
+- I'm at home 0/0, wtf does 0/0 means
+- I can see a repeat icon with no button and it looks weird
+- touch support for phaser
+- remove other thing in equip tab
+- release on URL
+- when changing regions, reset the scroll in areas
+- fix soul crush by importing old code
+- show level and XP bar
+- create new create bar method
+- release on new URL
 - play a bit before releasing
 - stat hide if too many, actor full view
 - hide battle icon when actor is null or has HP zero

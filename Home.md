@@ -2,37 +2,52 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # GENERIC RPG IDLE ROADMAP
 
-## CURRENT VERSION: NONE
+## CURRENT VERSION: RE0.02
+- story mode and bug fixes
 
-## NEXT VERSION RE0.01
-- Battle, equipment, region, title tabs functional
+## COMING FEATURES
+
+- version name visible
+- rethink disabled color in buttons
+- make every battle start with player turn if player has higher speed. If not, count is zero for both.
+- First 5 achievements based on globals system
+### VERSION RE0.03
+
+
+
+- button icons image white even when disabled 
+  - (and also, they are white lol should be like the mockup)
+- reorganize button priority in title screen
+- enemy name on region menu
+- Steam beta
+### VERSION RE0.04
 
 ## BACKLOG
 - version name
 - achievements
-- backlog from unreleased versions below
+- add headers on region menu
+- make buttons selected in region menu
+- character tab
+- number information for skills
+- popup at region unlock
 
 ## PAST VERSIONS
 
+RE0.02
+- story functional
+
+RE0.01
+- Battle, equipment, region, title tabs functional
+
 ## UNORGANIZED FEEDBACK
-- I can see a repeat icon with no button and it looks weird
-- I'm at home 0/0, wtf does 0/0 means
-- I'm fighting a monster than text "bastard sword" comes up but no idea on what that is an no equip tab
-- I also have no skills and the combat is just waiting
-- equipment tab comes up but it's a bit easy to miss
-- other option does not get clicked when clicked and wth is it
-- can see speed count
-- way too many stats and things to think about
-- first weapon I got was a bastard sword which has 4 stats, which is confusing
-- no idea on how to beat the first boss lol
+
 - there should be something saying you have 'Empty' when you have no weapns lol
 - hard to understand what the equipped buttons are
   - something should say it is 'equipment slots' for the equipped things
   - maybe have type of slot above slot?
-- can see turn charge (speed count)
-- there should be no 'other' tab in equipment
-
-
+- equipment tab comes up but it's a bit easy to miss
+- way too many stats and things to think about
+- first weapon I got was a bastard sword which has 4 stats, which is confusing
 
 # -------------------------
 
