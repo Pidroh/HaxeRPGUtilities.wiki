@@ -1,7 +1,19 @@
  # GOAL: Steam beta with test achievements
 ```
-- investigate how to do achievement graphics
-- First 5 achievements based on globals system
+- commit the changes, using a message like "fixed tests, achievement view code"
+- change alpha of achievement based on persistence state
+- create achievementcontrol
+
+- create code to check achievements every frame
+- First achievements based on globals system
+
+- defeat Wolf 5
+ - defeat Toberry 5
+ - defeat Adamanstoise 5
+ - clear first area
+ - defeat first boss
+ - clear 20 areas
+
 ### VERSION RE0.03
 
 # polish / optional
@@ -21,6 +33,8 @@
 
 # TO DISCUSS
 - offline progress
+- change way to load images, to automatically generate image loading code using a script x-x
+- procedurally generate achievement images (unity? python? javascript? node? python seems good if usable. Or C#)
 
 # UI system design
 

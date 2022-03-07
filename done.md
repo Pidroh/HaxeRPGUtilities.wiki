@@ -1,5 +1,19 @@
 # TODO
 ```
+- fix build test and run tests
+- create method to feed the views
+- create method to allocate the views
+- create logic class
+- create achievementview.hx
+- create mockup of achievement screen
+- create achievement class
+- create Achievement.hx
+- write code to check condition
+- create condition.hx 
+ - might be better to write another system which can be rendered to the player
+- create condition system for achievements while also checking the yarn system
+- decide content of the 6 achievements
+- investigate how to do achievement graphics
 - cap out area XP at 50.000 + area * 100
 - cap out level XP at 200.000, increasing at 200.000 + level * 1000
 - cap out area XP at some point
