@@ -1,8 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- achievement model in battle manager
-- call achievement model update in battle manager
-- create achievement model update
 - move general game persistence data to battle manager
 - save achievement data
 - load achievement data
@@ -49,6 +46,7 @@ ControlCharacter interacts with battlemanager and with ViewCharacter to feed UI
 - offline progress
 - change way to load images, to automatically generate image loading code using a script x-x
 - procedurally generate achievement images (unity? python? javascript? node? python seems good if usable. Or C#)
+- should I do marketing on the side?
 
 # UI system design
 
