@@ -1,5 +1,10 @@
 # TODO
 ```
+- move global data to battle manager
+- create CharacterTabView.hx
+- create CharacterTabControl.hx
+- change alpha of achievement based on persistence state
+- commit the changes, using a message like "fixed tests, achievement view code"
 - fix build test and run tests
 - create method to feed the views
 - create method to allocate the views

@@ -1,9 +1,23 @@
  # GOAL: Steam beta with test achievements
 ```
-- commit the changes, using a message like "fixed tests, achievement view code"
-- change alpha of achievement based on persistence state
-- create achievementcontrol
+- achievement model in battle manager
+- call achievement model update in battle manager
+- create achievement model update
+- move general game persistence data to battle manager
+- save achievement data
+- load achievement data
+- achievement control to gricontrol
+- 
 
+
+BattleManager maintains global data and achievement model
+BattleManager calls achievement model methods
+  Achievement model calls reusable achievement methods
+BattleManager interacts with generalData save, handles saving and loading
+
+ControlCharacter interacts with battlemanager and with ViewCharacter to feed UI
+
+- add achievement data  
 - create code to check achievements every frame
 - First achievements based on globals system
 

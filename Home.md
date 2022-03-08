@@ -19,7 +19,7 @@ Welcome to the HaxeRPGUtilities wiki!
   - (and also, they are white lol should be like the mockup)
 - reorganize button priority in title screen
 - enemy name on region menu
-- Steam beta
+- Steam beta build
 ### VERSION RE0.04
 
 ## BACKLOG
