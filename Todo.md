@@ -1,17 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- character tab commit
-- call relevant achievement contorl methods in gricontrol
-
-BattleManager maintains global data and achievement model
-BattleManager calls achievement model methods
-  Achievement model calls reusable achievement methods
-BattleManager interacts with generalData save, handles saving and loading
-
-ControlCharacter interacts with battlemanager and with ViewCharacter to feed UI
-
-- add achievement data  
-- create code to check achievements every frame
+- create actual achievements
 - First achievements based on globals system
 
 - defeat Wolf 5
@@ -20,6 +9,12 @@ ControlCharacter interacts with battlemanager and with ViewCharacter to feed UI
  - clear first area
  - defeat first boss
  - clear 20 areas
+
+ BattleManager maintains global data and achievement model
+BattleManager calls achievement model methods
+  Achievement model calls reusable achievement methods
+BattleManager interacts with generalData save, handles saving and loading
+ControlCharacter interacts with battlemanager and with ViewCharacter to feed UI
 
 ### VERSION RE0.03
 
@@ -43,6 +38,7 @@ ControlCharacter interacts with battlemanager and with ViewCharacter to feed UI
 - change way to load images, to automatically generate image loading code using a script x-x
 - procedurally generate achievement images (unity? python? javascript? node? python seems good if usable. Or C#)
 - should I do marketing on the side?
+- renew pidroh.com ?
 
 # UI system design
 
