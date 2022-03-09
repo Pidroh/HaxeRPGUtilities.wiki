@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- manually added images to playscene
-
 - First achievements based on globals system
 
 - defeat Wolf 5

@@ -1,5 +1,8 @@
 # TODO
 ```
+- fix achievement layout
+- correctly tag achievement images
+- manually added images to playscene
 - create actual achievements
 - mechanism to feed area progress into globals
 - call relevant achievement contorl methods in gricontrol
