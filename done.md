@@ -1,5 +1,10 @@
 # TODO
 ```
+- character tab
+- achievement control to gricontrol
+- load achievement data
+- save achievement data
+- move general game persistence data to battle manager
 - create achievement model update
 - call achievement model update in battle manager
 - achievement model in battle manager

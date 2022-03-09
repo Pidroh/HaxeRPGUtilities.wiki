@@ -1,11 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- move general game persistence data to battle manager
-- save achievement data
-- load achievement data
-- achievement control to gricontrol
-- 
-
+- call relevant achievement contorl methods in gricontrol
 
 BattleManager maintains global data and achievement model
 BattleManager calls achievement model methods
