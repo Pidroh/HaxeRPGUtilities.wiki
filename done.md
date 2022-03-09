@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix testing
 - character tab
 - achievement control to gricontrol
 - load achievement data

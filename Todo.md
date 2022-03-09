@@ -1,5 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
+- cancel commit if building test fails
+- character tab commit
 - call relevant achievement contorl methods in gricontrol
 
 BattleManager maintains global data and achievement model
