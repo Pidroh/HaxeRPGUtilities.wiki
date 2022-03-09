@@ -1,5 +1,6 @@
 # TODO
 ```
+- cancel commit if building test fails
 - fix testing
 - character tab
 - achievement control to gricontrol
