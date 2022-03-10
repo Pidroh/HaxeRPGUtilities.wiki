@@ -1,5 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
+- keep playing on annonymous tab
+- keep going through version requirements
 
 
 ### VERSION RE0.03
@@ -20,6 +22,9 @@
 
 
 # TO DISCUSS
+- show item level in item name? - I think it's important for quickly gasping the functions of an item. Maybe also removing the variance in item stats per level
+- broad sword increase defense
+- heavy sword increase Slash damage
 - maybe I should now slowly add achievements while working on Steam beta? Or just focusing everything on Steam beta?
 - offline progress
 - change way to load images, to automatically generate image loading code using a script x-x

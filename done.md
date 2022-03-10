@@ -1,5 +1,6 @@
 # TODO
 ```
+- speed seems to be bugged somehow
 - hover on achievement
 - First achievements based on globals system
 - check achievements not unlocking code
