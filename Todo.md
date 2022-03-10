@@ -1,5 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
+- check achievements not unlocking code
 - First achievements based on globals system
 
 - defeat Wolf 5
