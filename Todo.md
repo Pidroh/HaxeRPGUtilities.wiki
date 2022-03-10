@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-  - (and also, they are white lol should be like the mockup)
+-
 - reorganize button priority in title screen
 - enemy name on region menu
 - Steam beta build

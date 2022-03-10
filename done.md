@@ -1,5 +1,6 @@
 # TODO
 ```
+- text color in style
 - button icons image white even when disabled 
 ### VERSION RE0.03
 - release new version on unstable phaser
