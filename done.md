@@ -1,5 +1,6 @@
 # TODO
 ```
+- button text default color
 - text color in style
 - button icons image white even when disabled 
 ### VERSION RE0.03
