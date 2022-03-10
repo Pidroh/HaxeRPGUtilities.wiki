@@ -1,19 +1,17 @@
 Welcome to the HaxeRPGUtilities wiki!
 
-# GENERIC RPG IDLE ROADMAP
+# GENERIC RPG IDLE - VERSIONS AND ROADMAP
 
-## CURRENT VERSION: RE0.02
-- story mode and bug fixes
-
-## COMING FEATURES
-
+# CURRENT
 - version name visible
 - rethink disabled color in buttons
 - make every battle start with player turn if player has higher speed. If not, count is zero for both.
-- First 5 achievements based on globals system
+- First achievements based on globals system
 ### VERSION RE0.03
 
+# IDLE ROADMAP
 
+## NEXT VERSIONS
 
 - button icons image white even when disabled 
   - (and also, they are white lol should be like the mockup)
@@ -39,7 +37,10 @@ RE0.02
 RE0.01
 - Battle, equipment, region, title tabs functional
 
+
+
 ## UNORGANIZED FEEDBACK
+
 
 - there should be something saying you have 'Empty' when you have no weapns lol
 - hard to understand what the equipped buttons are
@@ -48,6 +49,14 @@ RE0.01
 - equipment tab comes up but it's a bit easy to miss
 - way too many stats and things to think about
 - first weapon I got was a bastard sword which has 4 stats, which is confusing
+
+### polish / optional
+- show skills on equip screen left portion
+- hover on skills in equip screen
+- move level up, soul crush, sleep to small buttons and whatever else
+  - change sleep to peace button? or pause button? or just really make it usable whenever you want
+    - if it is usable when dead, make it so dead recovery overwrites resting recovery?
+- Show player equipment when hovering during battle
 
 # -------------------------
 

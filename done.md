@@ -1,5 +1,10 @@
 # TODO
 ```
+- button icons image white even when disabled 
+### VERSION RE0.03
+- release new version on unstable phaser
+- release script
+- keep going through version requirements
 - speed seems to be bugged somehow
 - hover on achievement
 - First achievements based on globals system

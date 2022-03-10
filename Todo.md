@@ -1,17 +1,12 @@
  # GOAL: Steam beta with test achievements
 ```
-- keep playing on annonymous tab
-- keep going through version requirements
+  - (and also, they are white lol should be like the mockup)
+- reorganize button priority in title screen
+- enemy name on region menu
+- Steam beta build
+### VERSION RE0.04
 
-
-### VERSION RE0.03
-
-# polish / optional
-- show skills on equip screen left portion
-- hover on skills in equip screen
-- move level up, soul crush, sleep to small buttons and whatever else
-  - change sleep to peace button? or pause button? or just really make it usable whenever you want
-    - if it is usable when dead, make it so dead recovery overwrites resting recovery? 
+ 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
@@ -22,7 +17,12 @@
 
 
 # TO DISCUSS
-- show item level in item name? - I think it's important for quickly gasping the functions of an item. Maybe also removing the variance in item stats per level
+- gamedev pack on humble
+- What are the minimum requirements for launching on Early Access?
+  - players will be able to review the game, so you should get every covered
+  - I think Zul had something about that in his blog
+- make itch.io an redirection thing? Can even redirect to an URL which contains itch in the platform to separate users
+- show item level in item name? - I think it's important for quickly gasping the functions of an item. Maybe also removing the variance in item stats per level - add this to 0.04 please
 - broad sword increase defense
 - heavy sword increase Slash damage
 - maybe I should now slowly add achievements while working on Steam beta? Or just focusing everything on Steam beta?
