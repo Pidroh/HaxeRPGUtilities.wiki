@@ -1,5 +1,8 @@
 # TODO
 ```
+- hover on achievement
+- First achievements based on globals system
+- check achievements not unlocking code
 - fix achievement layout
 - correctly tag achievement images
 - manually added images to playscene
