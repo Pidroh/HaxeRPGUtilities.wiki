@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix enemy buff running out bug
 - Steam beta build
 ### VERSION RE0.04
 

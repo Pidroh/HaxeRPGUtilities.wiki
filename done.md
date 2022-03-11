@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix enemy buff running out bug
 - fix enemy stats showing up when they shouldn~t
 - enemy name on region menu
 - way to get region name
