@@ -1,7 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- reorganize button priority in title screen
-- enemy name on region menu
+- fix enemy buff running out bug
 - Steam beta build
 ### VERSION RE0.04
 

@@ -1,5 +1,9 @@
 # TODO
 ```
+- fix enemy stats showing up when they shouldn~t
+- enemy name on region menu
+- way to get region name
+- reorganize button priority in title screen
 - button text default color
 - text color in style
 - button icons image white even when disabled 
