@@ -1,5 +1,8 @@
 # TODO
 ```
+- Fix unity get local resource issue & story integration issue
+- put them into Unity
+- automate copying to unity
 - move unity project and add unity ignore
 - regenerate csharp sources
 - investigate soul crush level 50 problem

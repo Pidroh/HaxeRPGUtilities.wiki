@@ -1,9 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- automate copying to unity
-- put them into Unity
 - local save working in Unity (no save importing for now)
-
 - Steam beta local save
 - Steam achievement integration
 - Itch integration with redirection 
@@ -17,7 +14,8 @@
 
 
 # TO DISCUSS
-
+- Automate copying to unity assets
+ - recreate commons folder from original gri
 
 # UI investigation
 Inkscape will be the UI making tool for now... Or not since you want to programatically enforce a lot of things. Maybe will just have a tool for visualizing the UI? Or not? Sounds faster to just draw from inkscape?
