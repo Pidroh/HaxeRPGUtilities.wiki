@@ -1,53 +1,33 @@
  # GOAL: Steam beta with test achievements
 ```
-- Steam beta build
+- automate copying to unity
+- put them into Unity
+- local save working in Unity (no save importing for now)
+
+- Steam beta local save
+- Steam achievement integration
+- Itch integration with redirection 
+
 ### VERSION RE0.04
 
- 
-
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
-
-- will likely do achievements later after UI port is done, but Steam porting should also be starting around here. Probably only what to add achievements to Steam port?
 
 ```
 
 
 
 # TO DISCUSS
-- gamedev pack on humble
-- What are the minimum requirements for launching on Early Access?
-  - players will be able to review the game, so you should get every covered
-  - I think Zul had something about that in his blog
-- make itch.io an redirection thing? Can even redirect to an URL which contains itch in the platform to separate users
-- show item level in item name? - I think it's important for quickly gasping the functions of an item. Maybe also removing the variance in item stats per level - add this to 0.04 please
-- broad sword increase defense
-- heavy sword increase Slash damage
-- maybe I should now slowly add achievements while working on Steam beta? Or just focusing everything on Steam beta?
-- offline progress
-- change way to load images, to automatically generate image loading code using a script x-x
-- procedurally generate achievement images (unity? python? javascript? node? python seems good if usable. Or C#)
-- should I do marketing on the side?
-- renew pidroh.com ?
 
-# UI system design
-
-### UI elements
-Can have text, sprites, 9patches.
-
-### Offset 
-
-### Layout
-Supports both horizontal, vertical, overflow
 
 # UI investigation
 Inkscape will be the UI making tool for now... Or not since you want to programatically enforce a lot of things. Maybe will just have a tool for visualizing the UI? Or not? Sounds faster to just draw from inkscape?
 
 # KHA investigation
-Could draw the font using font size 11, bitmap font also nicely generated. KHA takes a long time to compile and is a bit unstable with many things not implemented
+Could draw the font using font size 11, bitmap font also nicely generated. KHA takes a long time to compile and is a bit unstable with many things not implemented. KHA is not so good for me.
 
 
 # MAIN QUEST SYSTEM
-my current idea is to have lagrima continent as it is, free progression, and have the story area be a single region called main quest where you have a bunch of areas. And have the main quest reset whenever you lose (state this somewhere). The main quest is procedurally generated but mainly from hand inputted data. The story will trigger whenever you clear an area. There will be areas without enemies.
+my current idea is to have lagrima continent as it is, free progression, and have the story area be a single region called main quest where you have a bunch of areas. And have the main quest reset whenever you lose (state this somewhere). The main quest is procedurally generated but mainly from hand inputted data. The story will trigger whenever you clear an area. There will be areas without enemies(what does this mean? Like travelling between regions?).
 
 
 # LOOT VISUALIZATION DISCUSSION
@@ -112,12 +92,6 @@ WINNER: Battle Result button
 - MC remakes the world
 
 
-
-# NEW GAME FLOW
-- Show privacy policy alongside logo
-- after clicking on privacy, show game buttons
-- When player presses Start Game
-
 # STORY CANDIDATES
 1) Player wants to meet their father, who is an illegal immigrant
 2) Player finds out they love killing monsters and goes on a journey to defeat a powerful monster, while getting stronger (very strong synergy with the gameplay). 
@@ -131,14 +105,6 @@ WINNER: Battle Result button
 Area
  - FIRST VIEW: Cumulative level
  - SECOND VIEW: total stat increases, Level increased this round?
-
-
-
-# REGION MENU
-- has scroll menu with regions, showing max area
-- has scroll menu with areas
-- has enemy data with Fight button
-- unlock region puts red thing on the tab
 
 # ELEMENTS
 Attack Spells deal damage scaling on magic attack. If weak, damage is doubled. If resistant, damage is halved.
@@ -161,26 +127,15 @@ how to implement element of attacks? (LEANING TOWARDS STRING FOR SIMPLER ACCESS 
  - have a repetition count for how many times the base elements were generated in high hierarchy (fire cavern VS fire cavern II)
  - have a repetition count for how many times the base elements were generate in a low hierarchy (fire cavern II 1, fire cavern II 2, etc), and how many low hierarchy elements there are in general (fire cavern II 2 of 4)
 
- # SOUL CRUSH EQUIP 
- - write new soul crush specification (reset equipment to it's item type if there is an item type, if no item type give up on item types and just do the previous system but only scaling some stats like attack life max defense etc and reset upgrade levels - also keep items for all sets)
-
 
 # SUBGOALS
 Get new experience with releasing a HAXE game on Steam. Having a game on Steam that you can use in various ways. Experience with upgrading the capsule image. Seeing how updating the screenshots changes the view of Steam users. Experience with integrating the Steam API in Haxe. Experience with getting wishlists through web game. 
-
-# EQUIPMENT SET SYSTEM
-- Clicking on an equipment set will automatically switch to that set
-- Currently selected equipment set will be like region selection
-- can also change sets from the battle view
-- 
 
 # IDEAS FOR ENEMY SCANNING IN BRAVE BALL
 - FF7 System (spell to scan)
 - Book 1 (buy individual enemy information)
 - Book 2 (buy stat information, can see that stat for every enemy)
 - book 3 (buy region information - get access to all stats of all enemies of a region)
-
-
 
 # ITEM UPGRADE SYSTEM
 - Upgrading item costs money
@@ -200,18 +155,3 @@ Have periodical amount of enemies that get stronger culminating in a boss fight 
 1, 2, 3, 4, 8, with '4' having most enemies. Then 2 4 6 8 12. Not necessarily like that but similar. I mean, not necessarily the boss having 4 levels higher but maybe having higher stat multiplers in a balance way? Has to figure it out and be careful balancing. 
 Have advanced items which only drops in higher areas, at a lower probability (high DPS katanas which are much stronger than daggers but a bit slower, while also having some pierce damage, Gigas Blade which is the slowest weapon but has better DPS than normal items including daggers, worse than katanas though. And Hyperknife, which has the best DPS of all those. Furthermore, those items take more resources to upgrade AND the chance of one of them dropping as a magical item is also reduced)
 READ THIS WHILE DESIGNING: https://gamebalanceconcepts.wordpress.com/2010/07/07/level-1-intro-to-game-balance/
-
-# PRESTIGE SYSTEM SHOP?
-
-
-
-
-# CHRIS FEEDBACK (21/October)
-- log hard to follow (fade in new stuff?)
-- equipment tab know how many new items
-- find a way to reduce clutter (make the UI like final fantasy IX?)
-- add some small spell - skill system to the game that could be used in Brave Ball but then have to decide what you want to do to some degree
-- stats like what will be in brave ball - what will be in Brave Ball? 
-    (I'm thinking HP, max HP, Attack, Defense, Magic Attack, Magic Defense, Max MP), with Magic affecting only elemental attacks? Maybe I need to decide what SKILLs to have (low scope or high scope!? Low scope is better for now I think, then expand later... There are just too many unknowns I still haven't faced to have a complex system at this point of the game. So have a core set of abilities that are unchanged just sounds better.)
-- *cleared:* have the equipment tab go all the way to the bottom
-------------

@@ -2,12 +2,12 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # GENERIC RPG IDLE - VERSIONS AND ROADMAP
 
-# CURRENT
+# CURRENT    2022 / 03 / 10
 - version name visible
 - rethink disabled color in buttons
 - make every battle start with player turn if player has higher speed. If not, count is zero for both.
 - First achievements based on globals system
-### VERSION RE0.03
+--- VERSION RE0.03 release
 
 # IDLE ROADMAP
 
@@ -17,17 +17,75 @@ Welcome to the HaxeRPGUtilities wiki!
   - (and also, they are white lol should be like the mockup)
 - reorganize button priority in title screen
 - enemy name on region menu
-- Steam beta build
-### VERSION RE0.04
+- item level in 0.04 - remove item variance
 
-## BACKLOG
-- version name
-- achievements
+SIDE
+- Steam beta local save
+- Steam achievement integration
+- Itch integration with redirection 
+
+--- VERSION RE0.04 release
+
+- broad sword increase defense
+- heavy sword increase Slash damage
+- automation button for region advance
+- set support
+
+SIDE
+- setup steam beta & send invites on reddit
+- Steam cloud save
+- Newgrounds release after Steam beta is setup
+
+--- VERSION RE0.05 release
+
+- character tab
+- popup at region unlock
+- keyboard controls
+
+SIDE 
+- achievement images generation (procedurally on Python)
+- new image management system
+  - change way to load images, to automatically generate image loading code using a script
+
+--- VERSION RE0.06 release
+
+- New official achievements for danger areas & normal areas
+- Achievement bonus damage (as an irremovable invisible buff) or just add it as a stat in recalculate stats
+
+--- VERSION RE0.07 release
+
+- remapable keyboard controls
+- offline progress
+ - super time speed up when launching from previous save
+  - Either automatically calculate it for the player or let the player use up that time freely
+   - if automatically calculate it, always default to main area
+
+SIDE
+- multiple resolution support
+
+--- VERSION RE0.08 release
+
+-  A) Steam early access OR create goals to launch on Steam early access (wishlist goal?)
+
+--- VERSION RE0.09
+
+## BACKLOG (STEAM EARLY ACCESS MINIMUM)
+- Everything include up to version 0.08
+- Animations
+- Damage numbers
+- red thing on HP bar
+- effect when taking damage
+- battle speed up on damage zero
+- battle speed up on successive turns
+- Read bad reviews on Mevius and hero idle thingie
+- Other requirements for Early Access (players can leave reviews)
+  - https://howtomarketagame.com/2021/09/28/implement-these-features-to-avoid-bad-reviews/
+  - Ask in r/gamedev for extra things
+
+POLISH
 - add headers on region menu
 - make buttons selected in region menu
-- character tab
 - number information for skills
-- popup at region unlock
 
 ## PAST VERSIONS
 

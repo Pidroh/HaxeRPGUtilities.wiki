@@ -1,5 +1,8 @@
 # TODO
 ```
+- move unity project and add unity ignore
+- regenerate csharp sources
+- investigate soul crush level 50 problem
 - fix enemy buff running out bug
 - fix enemy stats showing up when they shouldn~t
 - enemy name on region menu

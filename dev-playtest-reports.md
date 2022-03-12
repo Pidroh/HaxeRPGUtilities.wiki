@@ -136,3 +136,12 @@
 - Story feels too easy to ignore, just go to another tab, no idea on what is going on
 - what is up with the 999 in enemy stats
 - clicking on wolf fields bugs up the game (bug - stop playing the game)
+
+2021/03/12
+- No animations
+- no damage numbers
+- No effect when taking damage
+- Fighting toberries takes so long even though you can predict the result of the battle
+- repeated turns are boring and take a long time
+- even worse when you are dealing 0 damage 
+- no red bar thing on HP bar
