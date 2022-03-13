@@ -1,5 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
+- if higher, keep using normal json
 - test another json library
 - reexport csharpcode
 - local save working in Unity (no save importing for now)
