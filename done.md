@@ -1,5 +1,10 @@
 # TODO
 ```
+- Steam beta local save
+- local save working in Unity (no save importing for now)
+- reexport csharpcode
+- test another json library
+- port cutscene generation to new json
 - port storypersistence to new json
 - port general data to new json - commit this
 - if wdata is smaller or equal to 3003, use legacy json load in wdata
