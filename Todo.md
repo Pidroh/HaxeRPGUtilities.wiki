@@ -1,6 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- if higher, keep using normal json
+- port storypersistence to new json
+- port cutscene generation to new json
 - test another json library
 - reexport csharpcode
 - local save working in Unity (no save importing for now)
