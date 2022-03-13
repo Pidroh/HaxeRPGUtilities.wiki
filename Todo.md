@@ -1,5 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
+- test another json library
+- reexport csharpcode
 - local save working in Unity (no save importing for now)
 - Steam beta local save
 - Steam achievement integration

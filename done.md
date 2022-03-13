@@ -1,5 +1,7 @@
 # TODO
 ```
+- commit everything before implementing new json library D: for reals
+- write some tests on new json library to see if it is safe
 - Fix unity get local resource issue & story integration issue
 - put them into Unity
 - automate copying to unity
