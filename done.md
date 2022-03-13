@@ -1,5 +1,6 @@
 # TODO
 ```
+- port storypersistence to new json
 - port general data to new json - commit this
 - if wdata is smaller or equal to 3003, use legacy json load in wdata
 - commit everything before implementing new json library D: for reals

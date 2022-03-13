@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- port storypersistence to new json
 - port cutscene generation to new json
 - test another json library
 - reexport csharpcode
