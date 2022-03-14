@@ -1,7 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- Steam achievement integration
+
 - Itch integration with redirection 
+- equipment level visualization
+- remove equipment variance
 
 ### VERSION RE0.04
 
@@ -12,6 +14,7 @@
 
 
 # TO DISCUSS
+- should do resolution support earlier because that sounds problematic
 - Automate copying to unity assets
  - recreate commons folder from original gri
 
@@ -87,6 +90,11 @@ WINNER: Battle Result button
 - princess begs MC to not reset the world, to make it into a better place. MC says that she wish she could. But that she had come far, and commited many sins for the plan. That she has to finish the plan. They fight. MC tells her not to worry. That the princess will be there inside his world, just without the suffering. The princess says that suffering is part of being alive and that she is glad MC gave her that will to live. And that she doesn't want to be in MC's new world. She respects her wish, and the princess walks as MC walks into the light to remake the world.
 - MC remakes the world
 
+
+# STEAM achievement in unity
+ - https://steamworks.github.io/gettingstarted/
+ - https://github.com/rlabrecque/Steamworks.NET-Example/blob/e12f3a6d050adb0601685bca4694884eba4ced5f/Assets/Scripts/SteamStatsAndAchievements.cs
+ - SteamUserStat.setAchievement();
 
 # STORY CANDIDATES
 1) Player wants to meet their father, who is an illegal immigrant

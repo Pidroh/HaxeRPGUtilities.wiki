@@ -1,5 +1,11 @@
 # TODO
 ```
+- Steam achievement integration
+- test if achievement unlocks on fixed build
+- upload new build to steam
+- code to report achievement
+- gett app id thing
+- create achievement in Steam 
 - Steam beta local save
 - local save working in Unity (no save importing for now)
 - reexport csharpcode
