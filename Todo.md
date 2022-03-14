@@ -1,9 +1,15 @@
  # GOAL: Steam beta with test achievements
 ```
+- add the other 5 achievements to steam build
+- fix up image problems in Steam build
+ - story images
+ - discord image
+- reupload steam build and check if things are fine
 
+- release (or move this task and belows to 0.05? Or get some tasks from 0.05 to 0.04)
 - Itch integration with redirection 
-- equipment level visualization
-- remove equipment variance
+
+
 
 ### VERSION RE0.04
 
@@ -14,6 +20,7 @@
 
 
 # TO DISCUSS
+- post Steam page in r/incremental before posting requests for Steam beta (maybe ask for Steam betas on feedback friday instead, on next weeks)
 - should do resolution support earlier because that sounds problematic
 - Automate copying to unity assets
  - recreate commons folder from original gri

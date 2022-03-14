@@ -1,5 +1,8 @@
 # TODO
 ```
+- fix hover thing not disappearing when the object disappears (tag visibility should also check)
+- remove equipment variance
+- equipment level visualization
 - Steam achievement integration
 - test if achievement unlocks on fixed build
 - upload new build to steam

@@ -1,5 +1,7 @@
 Welcome to the HaxeRPGUtilities wiki!
 
+
+
 # GENERIC RPG IDLE - VERSIONS AND ROADMAP
 
 # CURRENT    2022 / 03 / 10
@@ -29,11 +31,15 @@ SIDE
 - broad sword increase defense
 - heavy sword increase Slash damage
 - automation button for region advance
+  - if doing this, should maybe also add
+   A) something to reduce drop rate?
+   B) way to reduce clutter?
 - set support
 
 SIDE
-- setup steam beta & send invites on reddit
-- Steam cloud save
+- setup steam beta & 
+- Steam invites on reddit (post on reddit incremental?)
+- multiple resolution support (brought up because it is a critical point)
 - Newgrounds release after Steam beta is setup
 
 --- VERSION RE0.05 release
@@ -43,6 +49,7 @@ SIDE
 - keyboard controls
 
 SIDE 
+- Steam cloud save
 - achievement images generation (procedurally on Python)
 - new image management system
   - change way to load images, to automatically generate image loading code using a script
@@ -59,9 +66,6 @@ SIDE
  - super time speed up when launching from previous save
   - Either automatically calculate it for the player or let the player use up that time freely
    - if automatically calculate it, always default to main area
-
-SIDE
-- multiple resolution support
 
 --- VERSION RE0.08 release
 
