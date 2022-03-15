@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- add new button to game and make it change the auto-progress setting in battle manager
 - add action that only unlocks at level 20 
 - make auto-progress button only unlock at level 20
 - add XP cap?

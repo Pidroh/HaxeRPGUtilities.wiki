@@ -1,5 +1,6 @@
 # TODO
 ```
+- add new button to game and make it change the auto-progress setting in battle manager
 - add image on playscene
 - fix tests
 - create image and export it
