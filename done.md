@@ -1,5 +1,7 @@
 # TODO
 ```
+- tooltip to autorepeat
+- add different hover data support for enabled and disabled 
 - if XP is capped, change XP to text to 'max'
 - if XP is capped, don't award XP
 - method to check if XP is on cap or above cap

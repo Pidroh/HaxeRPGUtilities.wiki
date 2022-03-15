@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-
 - add the other 5 achievements to steam build
 - fix up image problems in Steam build
  - story images
