@@ -1,5 +1,8 @@
 # TODO
 ```
+- add image on playscene
+- fix tests
+- create image and export it
 - fix hover thing not disappearing when the object disappears (tag visibility should also check)
 - remove equipment variance
 - equipment level visualization
