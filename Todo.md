@@ -1,6 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- add XP cap?
+- if XP is capped, change XP to text to 'max'
+
 
 - add the other 5 achievements to steam build
 - fix up image problems in Steam build

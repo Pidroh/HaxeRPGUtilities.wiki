@@ -20,25 +20,23 @@ Welcome to the HaxeRPGUtilities wiki!
 - reorganize button priority in title screen
 - enemy name on region menu
 - item level in 0.04 - remove item variance
+- automation button for area advance
 
 SIDE
 - Steam beta local save
 - Steam achievement integration
 - Itch integration with redirection 
+- post Steam page in post on reddit incremental
 
 --- VERSION RE0.04 release
 
 - broad sword increase defense
 - heavy sword increase Slash damage
-- automation button for region advance
-  - if doing this, should maybe also add
-   A) something to reduce drop rate?
-   B) way to reduce clutter?
 - set support
 
 SIDE
-- setup steam beta & 
-- Steam invites on reddit (post on reddit incremental?)
+- setup steam beta
+- Steam invites on reddit (post on reddit incremental after some time?)
 - multiple resolution support (brought up because it is a critical point)
 - Newgrounds release after Steam beta is setup
 
