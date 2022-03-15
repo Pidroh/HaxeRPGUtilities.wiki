@@ -1,10 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- add action that only unlocks at level 20 
-- make auto-progress button only unlock at level 20
 - add XP cap?
-- prioritize auto-progress? or prioritize screen resolution?
- - I'm leaning towards auto-progress PLUS posting the game on r/incremental
+
 - add the other 5 achievements to steam build
 - fix up image problems in Steam build
  - story images
