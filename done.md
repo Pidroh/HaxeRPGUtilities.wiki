@@ -1,5 +1,7 @@
 # TODO
 ```
+- recreate commons mechanism
+- Resolution investigation
 - tooltip to autorepeat
 - add different hover data support for enabled and disabled 
 - if XP is capped, change XP to text to 'max'

@@ -1,7 +1,5 @@
 Welcome to the HaxeRPGUtilities wiki!
 
-
-
 # GENERIC RPG IDLE - VERSIONS AND ROADMAP
 
 # CURRENT    2022 / 03 / 10
@@ -30,9 +28,9 @@ SIDE
 
 --- VERSION RE0.04 release
 
+- set support
 - broad sword increase defense
 - heavy sword increase Slash damage
-- set support
 
 SIDE
 - setup steam beta

@@ -1,6 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
+- recreate commons mechanism
+- tweak discord
 - add the other 5 achievements to steam build
+- focus on Steam for now because the next version already has too much stuff lol
+- but from tomorrow should start release preparations
+
 - fix up image problems in Steam build
  - story images
  - discord image
