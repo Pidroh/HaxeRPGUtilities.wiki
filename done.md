@@ -1,5 +1,6 @@
 # TODO
 ```
+- tweak discord image problems
 - recreate commons mechanism
 - Resolution investigation
 - tooltip to autorepeat
