@@ -1,5 +1,7 @@
 # TODO
 ```
+- 0.4r issue
+- fuse two images on python as a test
 - tweak discord image problems
 - recreate commons mechanism
 - Resolution investigation

@@ -1,12 +1,22 @@
  # GOAL: Steam beta with test achievements
 ```
-- add the other 5 achievements to steam build
+- commit 0.4r in unstable_phaser folder
+- write post for posting steam page
+- develop 0.5r OR focus on keyboard since that seems to be a hard point
+
+ORGANIZE THIS TODO LIST IT LOOKS LIKE CRAP X_X JUST GET READY TO RELEASE 0.4r damn it
+  
+- achievements in the game and achievements in Steam should not be the same
+ - achievements in game should not use fixed images because that is not productive
+ - achievements outside of the game
+
+- I think you should advance achievements in game and then decide on Steam later
+
+- after you complete release requirements update unity version
+
 - focus on Steam for now because the next version already has too much stuff lol
 - but from tomorrow should start release preparations
 
-- fix up image problems in Steam build
- - story images
- - discord image
 - reupload steam build and check if things are fine
 
 - release (or move this task and belows to 0.05? Or get some tasks from 0.05 to 0.04)

@@ -34,8 +34,6 @@ SIDE
 
 SIDE
 - setup steam beta
-- Steam invites on reddit (post on reddit incremental after some time?)
-- multiple resolution support (brought up because it is a critical point)
 - Newgrounds release after Steam beta is setup
 
 --- VERSION RE0.05 release
