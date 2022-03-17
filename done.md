@@ -1,5 +1,7 @@
 # TODO
 ```
+- write post for posting steam page
+- commit 0.4r in unstable_phaser folder
 - 0.4r issue
 - fuse two images on python as a test
 - tweak discord image problems

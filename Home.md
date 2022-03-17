@@ -2,16 +2,7 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # GENERIC RPG IDLE - VERSIONS AND ROADMAP
 
-# CURRENT    2022 / 03 / 10
-- version name visible
-- rethink disabled color in buttons
-- make every battle start with player turn if player has higher speed. If not, count is zero for both.
-- First achievements based on globals system
---- VERSION RE0.03 release
-
-# IDLE ROADMAP
-
-## NEXT VERSIONS
+# CURRENT    2022 / 03 / 18
 
 - button icons image white even when disabled 
   - (and also, they are white lol should be like the mockup)
@@ -27,6 +18,11 @@ SIDE
 - post Steam page in post on reddit incremental
 
 --- VERSION RE0.04 release
+
+# IDLE ROADMAP
+
+## NEXT VERSIONS
+
 
 - set support
 - broad sword increase defense
@@ -86,6 +82,13 @@ POLISH
 - number information for skills
 
 ## PAST VERSIONS
+
+- version name visible
+- rethink disabled color in buttons
+- make every battle start with player turn if player has higher speed. If not, count is zero for both.
+- First achievements based on globals system
+--- VERSION RE0.03 release
+
 
 RE0.02
 - story functional

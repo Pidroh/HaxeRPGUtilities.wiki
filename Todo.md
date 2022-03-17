@@ -1,7 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- commit 0.4r in unstable_phaser folder
-- write post for posting steam page
+- investigate tartarus 60 problem
+- do marketing tasks
+- post on reddit
+- write down how you plan to handle keyboard
 - develop 0.5r OR focus on keyboard since that seems to be a hard point
 
 ORGANIZE THIS TODO LIST IT LOOKS LIKE CRAP X_X JUST GET READY TO RELEASE 0.4r damn it
@@ -33,6 +35,8 @@ ORGANIZE THIS TODO LIST IT LOOKS LIKE CRAP X_X JUST GET READY TO RELEASE 0.4r da
 
 
 # TO DISCUSS
+- move away from idle games? Or think further on how you can do idle games...
+- do the whole release pipeline automation (not have to manually commit on git)
 - post Steam page in r/incremental before posting requests for Steam beta (maybe ask for Steam betas on feedback friday instead, on next weeks)
 - should do resolution support earlier because that sounds problematic
 - Automate copying to unity assets
