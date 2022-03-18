@@ -1,5 +1,7 @@
 # TODO
 ```
+- JS mapper to keyboard final keys
+- keyboard final keys with correct numbers
 - create Keyboard final keys 
 - create default binding file
 - create button binding file
