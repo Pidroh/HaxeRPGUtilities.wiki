@@ -1,5 +1,7 @@
 # TODO
 ```
+- create Keyboard final keys 
+- create default binding file
 - create button binding file
 - create keyboard group class
 - investigate tartarus 60 problem
