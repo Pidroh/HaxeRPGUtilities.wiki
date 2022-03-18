@@ -1,5 +1,8 @@
 # TODO
 ```
+- create button binding file
+- create keyboard group class
+- investigate tartarus 60 problem
 - write post for posting steam page
 - commit 0.4r in unstable_phaser folder
 - 0.4r issue

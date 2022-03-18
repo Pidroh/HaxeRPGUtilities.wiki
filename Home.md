@@ -11,18 +11,11 @@ Welcome to the HaxeRPGUtilities wiki!
 - item level in 0.04 - remove item variance
 - automation button for area advance
 
-SIDE
-- Steam beta local save
-- Steam achievement integration
-- Itch integration with redirection 
-- post Steam page in post on reddit incremental
-
 --- VERSION RE0.04 release
 
 # IDLE ROADMAP
 
 ## NEXT VERSIONS
-
 
 - set support
 - broad sword increase defense
@@ -30,9 +23,10 @@ SIDE
 
 SIDE
 - setup steam beta
+- Itch io with redirection?
 - Newgrounds release after Steam beta is setup
 
---- VERSION RE0.05 release
+--- VERSION RE0.0 release
 
 - character tab
 - popup at region unlock
@@ -44,12 +38,12 @@ SIDE
 - new image management system
   - change way to load images, to automatically generate image loading code using a script
 
---- VERSION RE0.06 release
+--- VERSION RE0.0 release
 
 - New official achievements for danger areas & normal areas
 - Achievement bonus damage (as an irremovable invisible buff) or just add it as a stat in recalculate stats
 
---- VERSION RE0.07 release
+--- VERSION RE0.0 release
 
 - remapable keyboard controls
 - offline progress
@@ -57,11 +51,11 @@ SIDE
   - Either automatically calculate it for the player or let the player use up that time freely
    - if automatically calculate it, always default to main area
 
---- VERSION RE0.08 release
+--- VERSION RE0.0 release
 
 -  A) Steam early access OR create goals to launch on Steam early access (wishlist goal?)
 
---- VERSION RE0.09
+--- VERSION RE0.0 release
 
 ## BACKLOG (STEAM EARLY ACCESS MINIMUM)
 - Everything include up to version 0.08

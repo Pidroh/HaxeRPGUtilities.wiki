@@ -8,3 +8,4 @@
 - [ ] Update world version on WorldData
 - [ ] Update version name on analytics
 - [ ] Go to currently running version and export a valid save file to the node "saves" folder
+- [ ] update Home.md
