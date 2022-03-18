@@ -1,5 +1,6 @@
 # TODO
 ```
+- finish default UI binding class which initializes a default UI binding group
 - JS mapper to keyboard final keys
 - keyboard final keys with correct numbers
 - create Keyboard final keys 

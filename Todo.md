@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- finish default UI binding class which initializes a default UI binding group
+- create class that translates keyboard input to button input
 - have keyboard groups, make all battle buttons (including next area) into a single group
 - if you go up from keyboard group but there is no elements further up, you go to tab menu group.
 - Pressing enter in tab menu group will move to the next level of group
