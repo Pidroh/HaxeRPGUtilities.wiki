@@ -1,5 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
+- copy from JS keyboard arrays to Keyboard arrays, instead of directly using the data, because then you can control the timing the arrays get read/emptied
+- weird thing happening with buttonsDown being emptym  v
+- have code related to button and keyboard run somewhere...
 
 - have keyboard groups, make all battle buttons (including next area) into a single group
 - if you go up from keyboard group but there is no elements further up, you go to tab menu group.

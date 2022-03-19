@@ -1,5 +1,7 @@
 # TODO
 ```
+- make buttons empty arrays every frame
+- check if keyboard stuff is getting removed every frame (probably are)
 - When pressing CONFIRM, activate pressed thing for uielement
 - when entering battle tab, enter in the keyboard group (have a map that defines the initial keyboard group of each tab)
 - assign first element in cursor group
