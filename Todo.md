@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- When pressing CONFIRM, activate pressed thing for uielement
 
 - have keyboard groups, make all battle buttons (including next area) into a single group
 - if you go up from keyboard group but there is no elements further up, you go to tab menu group.
