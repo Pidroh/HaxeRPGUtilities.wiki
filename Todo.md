@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- UIInputManager class in UI folder
 - When pressing CONFIRM, activate pressed thing for uielement
 
 - have keyboard groups, make all battle buttons (including next area) into a single group
