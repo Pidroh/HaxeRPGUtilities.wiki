@@ -1,5 +1,6 @@
 # TODO
 ```
+- create cursor group when adding battle buttons
 - UIInputManager class in UI folder
 - add necessary data related to cursor (cursorable?)
 - rename from keyboardgroup to CursorGroup
