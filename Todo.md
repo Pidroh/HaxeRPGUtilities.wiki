@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- rename from keyboardgroup to CursorGroup
-- add necessary data related to cursor (cursorable?)
 - UIInputManager class in UI folder
 - When pressing CONFIRM, activate pressed thing for uielement
 

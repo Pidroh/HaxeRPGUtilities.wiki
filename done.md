@@ -1,5 +1,7 @@
 # TODO
 ```
+- add necessary data related to cursor (cursorable?)
+- rename from keyboardgroup to CursorGroup
 - create class that translates keyboard input to button input
 - finish default UI binding class which initializes a default UI binding group
 - JS mapper to keyboard final keys
