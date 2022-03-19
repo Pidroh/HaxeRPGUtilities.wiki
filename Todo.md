@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- copy from JS keyboard arrays to Keyboard arrays, instead of directly using the data, because then you can control the timing the arrays get read/emptied
 - weird thing happening with buttonsDown being emptym  v
 - have code related to button and keyboard run somewhere...
 
