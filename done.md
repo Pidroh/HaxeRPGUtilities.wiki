@@ -1,5 +1,7 @@
 # TODO
 ```
+- when entering battle tab, enter in the keyboard group (have a map that defines the initial keyboard group of each tab)
+- assign first element in cursor group
 - create cursor group when adding battle buttons
 - UIInputManager class in UI folder
 - add necessary data related to cursor (cursorable?)

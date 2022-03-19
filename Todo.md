@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- assign first element in cursor group
-- when entering battle tab, enter in the keyboard group (have a map that defines the initial keyboard group of each tab)
 - When pressing CONFIRM, activate pressed thing for uielement
 
 - have keyboard groups, make all battle buttons (including next area) into a single group
