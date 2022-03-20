@@ -17,9 +17,8 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ## NEXT VERSIONS
 
-- set support
-- broad sword increase defense
-- heavy sword increase Slash damage
+- keyboard support
+- bad gray text contrast https://imagecolorpicker.com/color-code
 
 SIDE
 - setup steam beta
@@ -28,9 +27,17 @@ SIDE
 
 --- VERSION RE0.0 release
 
+- REORGANIZE THIS LATER, CREATE A LIST OF THINGS YOU WANT FOR STEAM RELEASE
 - character tab
 - popup at region unlock
 - keyboard controls
+- remove limits to equipment
+- set support
+- broad sword increase defense
+- heavy sword increase Slash damage
+- reset button confirmation
+- buff reaper
+- skills from letter to number
 
 SIDE 
 - Steam cloud save

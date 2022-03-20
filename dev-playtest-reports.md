@@ -145,3 +145,13 @@
 - repeated turns are boring and take a long time
 - even worse when you are dealing 0 damage 
 - no red bar thing on HP bar
+
+2021/03/20
+- Keyboard support is barely there and it kinda sucks
+- No animations
+- no damage numbers
+- No effect when taking damage
+- Fighting toberries takes so long even though you can predict the result of the battle
+- repeated turns are boring and take a long time
+- even worse when you are dealing 0 damage 
+- no red bar thing on HP bar

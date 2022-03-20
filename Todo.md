@@ -1,17 +1,15 @@
  # GOAL: Steam beta with test achievements
 ```
-- weird thing happening with buttonsDown being emptym  v
-- have code related to button and keyboard run somewhere...
 
-- have keyboard groups, make all battle buttons (including next area) into a single group
+
 - if you go up from keyboard group but there is no elements further up, you go to tab menu group.
 - Pressing enter in tab menu group will move to the next level of group
 - in equip, maybe have 3 groups... Or just one group? I think 3 groups would be better
  - or maybe have another button press to change things? Like triangle changes sets, square changes the slot, equip/sell etc would be group 1, the actual equipments would be group 2
 - write down how you plan to handle keyboard
-- develop 0.5r OR focus on keyboard since that seems to be a hard point
 
-ORGANIZE THIS TODO LIST IT LOOKS LIKE CRAP X_X JUST GET READY TO RELEASE 0.4r damn it
+- do the whole release pipeline automation (not have to manually commit on git)
+- bad text contrast
 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
@@ -21,13 +19,6 @@ ORGANIZE THIS TODO LIST IT LOOKS LIKE CRAP X_X JUST GET READY TO RELEASE 0.4r da
 
 
 # TO DISCUSS
-- how to get a good stream of play testers without the help of r/incremental?
-- move away from idle games? Or think further on how you can do idle games...
-- do the whole release pipeline automation (not have to manually commit on git)
-- post Steam page in r/incremental before posting requests for Steam beta (maybe ask for Steam betas on feedback friday instead, on next weeks)
-- should do resolution support earlier because that sounds problematic
-- Automate copying to unity assets
- - recreate commons folder from original gri
 
 # UI investigation
 Inkscape will be the UI making tool for now... Or not since you want to programatically enforce a lot of things. Maybe will just have a tool for visualizing the UI? Or not? Sounds faster to just draw from inkscape?
