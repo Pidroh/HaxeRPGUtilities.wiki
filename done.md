@@ -1,5 +1,6 @@
 # TODO
 ```
+- pressing a direction will change currently cursored element
 - make cursored thing be hovered
 - copy from JS keyboard arrays to Keyboard arrays, instead of directly using the data, because then you can control the timing the arrays get read/emptied
 - make buttons empty arrays every frame

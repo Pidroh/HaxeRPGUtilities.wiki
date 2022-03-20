@@ -1,12 +1,13 @@
  # GOAL: Steam beta with test achievements
 ```
-
+- pressing a direction that has nothing will trigger a check for a noElement thing, possibly changing cursor group
+- create cursor group for tabs
+- make upper element thing redirect to tab cursor group
+- make it so that tab cursor group has some memory feature
 
 - if you go up from keyboard group but there is no elements further up, you go to tab menu group.
-- Pressing enter in tab menu group will move to the next level of group
 - in equip, maybe have 3 groups... Or just one group? I think 3 groups would be better
  - or maybe have another button press to change things? Like triangle changes sets, square changes the slot, equip/sell etc would be group 1, the actual equipments would be group 2
-- write down how you plan to handle keyboard
 
 - do the whole release pipeline automation (not have to manually commit on git)
 - bad text contrast
