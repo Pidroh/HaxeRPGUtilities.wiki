@@ -1,5 +1,10 @@
 # TODO
 ```
+- do not allow the cursor on uielements which are invisible
+- make it so that tab cursor group has some memory feature
+- make upper element thing redirect to tab cursor group
+- create cursor group for tabs
+- pressing a direction that has nothing will trigger a check for a noElement thing, possibly changing cursor group
 - pressing a direction will change currently cursored element
 - make cursored thing be hovered
 - copy from JS keyboard arrays to Keyboard arrays, instead of directly using the data, because then you can control the timing the arrays get read/emptied
