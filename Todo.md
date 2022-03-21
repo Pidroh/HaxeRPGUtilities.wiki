@@ -1,8 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
 
-- bug: able to cursor into deleted hidden equipment
-
 - bug: wasd moving two instead of one
 
 - close the tab when you are in the tab cursor group

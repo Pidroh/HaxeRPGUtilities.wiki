@@ -1,5 +1,6 @@
 # TODO
 ```
+- bug: able to cursor into deleted hidden equipment
 - automatic scrolling when using keyboard navigation on scrollable
 - add cursor group to equip
 - separated ui elements into the 3 groups
