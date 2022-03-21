@@ -1,5 +1,6 @@
 # TODO
 ```
+- cursor graphics on inkscape
 - do not allow the cursor on uielements which are invisible
 - make it so that tab cursor group has some memory feature
 - make upper element thing redirect to tab cursor group
