@@ -1,12 +1,17 @@
  # GOAL: Steam beta with test achievements
 ```
- - three groups for now: action buttons, slots, equipments
+- automatic scrolling when using keyboard navigation on scrollable
 - add cursor group to equip
+
+- bug: wasd moving two instead of one
+
 - close the tab when you are in the tab cursor group
 - figure out what to do when you press down in the tab cursor group
  - but I want to do nothing and when you enter the tab cursor group, I want for the tabs to be closed I think
  
- - 
+ - add cursor to regionn
+ - add cursor to story
+ - add cursor to achievement
 
 
 - in equip, maybe have 3 groups... Or just one group? I think 3 groups would be better

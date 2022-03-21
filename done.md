@@ -1,5 +1,6 @@
 # TODO
 ```
+- separated ui elements into the 3 groups
 - add cursor group to title
 - redraw equipment screen with button tooltips
 - cancel tab of upper tab be tab cursor group
