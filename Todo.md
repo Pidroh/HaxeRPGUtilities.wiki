@@ -1,6 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-- close the tab when you are in the tab cursor group
+- use it to stop the auto scrolling to cursored
+- use it to stop the auto cursoring when interacting with the slot button
+- fix the situation with the keyboard and mouse fighting for hover
+  
+
+- close the tab when you are in the tab cursor group? Could also set the south transfer thing instead
 - figure out what to do when you press down in the tab cursor group
  - but I want to do nothing and when you enter the tab cursor group, I want for the tabs to be closed I think
  

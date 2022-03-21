@@ -1,5 +1,6 @@
 # TODO
 ```
+- create a latest input device system 
 - bug: wasd moving two instead of one
 - bug: able to cursor into deleted hidden equipment
 - automatic scrolling when using keyboard navigation on scrollable
