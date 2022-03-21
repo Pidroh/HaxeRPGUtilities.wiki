@@ -1,5 +1,7 @@
 # TODO
 ```
+- add cursor group to title
+- redraw equipment screen with button tooltips
 - cancel tab of upper tab be tab cursor group
 - cancel tab of main tab be tab cursor group
 - change cursor groups when pressing ESC
