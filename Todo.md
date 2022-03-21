@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- use it to stop the auto scrolling to cursored
 - use it to stop the auto cursoring when interacting with the slot button
 - fix the situation with the keyboard and mouse fighting for hover
   

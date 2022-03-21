@@ -1,5 +1,6 @@
 # TODO
 ```
+- use it to stop the auto scrolling to cursored
 - create a latest input device system 
 - bug: wasd moving two instead of one
 - bug: able to cursor into deleted hidden equipment
