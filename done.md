@@ -1,5 +1,6 @@
 # TODO
 ```
+- change cursor groups when pressing ESC
 - disabled hovered style
 - selected hovered style
 - implement cursor graphics ingame
