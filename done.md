@@ -1,5 +1,7 @@
 # TODO
 ```
+- implement cursor graphics ingame
+- export and add cursor images to playscene
 - cursor graphics on inkscape
 - do not allow the cursor on uielements which are invisible
 - make it so that tab cursor group has some memory feature

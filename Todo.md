@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- export and add cursor images to playscene
-- implement cursor graphics ingame
 - close the tab when you are in the tab cursor group
 - figure out what to do when you press down in the tab cursor group
  - but I want to do nothing and when you enter the tab cursor group, I want for the tabs to be closed I think
@@ -22,6 +20,8 @@
 
 
 # TO DISCUSS
+- polish
+  - cursor image KH style that moves around
 
 # UI investigation
 Inkscape will be the UI making tool for now... Or not since you want to programatically enforce a lot of things. Maybe will just have a tool for visualizing the UI? Or not? Sounds faster to just draw from inkscape?
