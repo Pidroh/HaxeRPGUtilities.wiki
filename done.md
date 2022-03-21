@@ -1,5 +1,7 @@
 # TODO
 ```
+- disabled hovered style
+- selected hovered style
 - implement cursor graphics ingame
 - export and add cursor images to playscene
 - cursor graphics on inkscape

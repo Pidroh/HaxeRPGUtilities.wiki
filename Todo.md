@@ -1,9 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
+- change cursor groups when pressing ESC
 - close the tab when you are in the tab cursor group
 - figure out what to do when you press down in the tab cursor group
  - but I want to do nothing and when you enter the tab cursor group, I want for the tabs to be closed I think
- - change cursor groups when pressing ESC
+ 
+ - 
 
 
 - in equip, maybe have 3 groups... Or just one group? I think 3 groups would be better
