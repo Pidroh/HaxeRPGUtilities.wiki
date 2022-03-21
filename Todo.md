@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- cancel tab of main tab be tab cursor group
-- cancel tab of upper tab be tab cursor group
 - close the tab when you are in the tab cursor group
 - figure out what to do when you press down in the tab cursor group
  - but I want to do nothing and when you enter the tab cursor group, I want for the tabs to be closed I think

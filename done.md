@@ -1,5 +1,7 @@
 # TODO
 ```
+- cancel tab of upper tab be tab cursor group
+- cancel tab of main tab be tab cursor group
 - change cursor groups when pressing ESC
 - disabled hovered style
 - selected hovered style
