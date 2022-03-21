@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- use it to stop the auto cursoring when interacting with the slot button
-- fix the situation with the keyboard and mouse fighting for hover
   
 
 - close the tab when you are in the tab cursor group? Could also set the south transfer thing instead

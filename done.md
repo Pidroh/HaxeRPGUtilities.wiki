@@ -1,5 +1,7 @@
 # TODO
 ```
+- fix the situation with the keyboard and mouse fighting for hover
+- use it to stop the auto cursoring when interacting with the slot button
 - use it to stop the auto scrolling to cursored
 - create a latest input device system 
 - bug: wasd moving two instead of one
