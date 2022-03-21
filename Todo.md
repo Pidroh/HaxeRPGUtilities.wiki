@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- automatic scrolling when using keyboard navigation on scrollable
-- add cursor group to equip
+
+- bug: able to cursor into deleted hidden equipment
 
 - bug: wasd moving two instead of one
 

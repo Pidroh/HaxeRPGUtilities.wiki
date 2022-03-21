@@ -1,5 +1,7 @@
 # TODO
 ```
+- automatic scrolling when using keyboard navigation on scrollable
+- add cursor group to equip
 - separated ui elements into the 3 groups
 - add cursor group to title
 - redraw equipment screen with button tooltips
