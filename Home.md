@@ -18,7 +18,7 @@ Welcome to the HaxeRPGUtilities wiki!
 ## NEXT VERSIONS
 
 - keyboard support
-- bad gray text contrast https://imagecolorpicker.com/color-code
+- bad gray text contrast 
 
 SIDE
 - setup steam beta

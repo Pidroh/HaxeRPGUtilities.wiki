@@ -1,5 +1,6 @@
 # TODO
 ```
+- bad text contrast
 - north support to title screen
 - item cursor group to tab north
  - add cursor to story

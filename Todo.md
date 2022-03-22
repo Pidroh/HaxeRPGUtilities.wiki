@@ -1,9 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
 
-
 - do the whole release pipeline automation (not have to manually commit on git)
-- bad text contrast
+
 - areas being unlocked when doing soul crush bug
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
@@ -15,6 +14,7 @@
 # TO DISCUSS
 - polish
   - cursor image KH style that moves around
+- One possible road is: add social links, add story, add QOL, polish game. Then start working on version Z with sprites and visual novel like graphics. Possibly adding a job system... Or adding a dungeon system...?
 
 # UI investigation
 Inkscape will be the UI making tool for now... Or not since you want to programatically enforce a lot of things. Maybe will just have a tool for visualizing the UI? Or not? Sounds faster to just draw from inkscape?
