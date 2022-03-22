@@ -1,17 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- close the tab when you are in the tab cursor group? Could also set the south transfer thing instead
-- figure out what to do when you press down in the tab cursor group
- - but I want to do nothing and when you enter the tab cursor group, I want for the tabs to be closed I think
- 
- - add cursor to regionn
  - add cursor to story
  - add cursor to achievement
+ - north support to title screen
 
-
-- in equip, maybe have 3 groups... Or just one group? I think 3 groups would be better
- - or maybe have another button press to change things? Like triangle changes sets, square changes the slot, equip/sell etc would be group 1, the actual equipments would be group 2
 
 - do the whole release pipeline automation (not have to manually commit on git)
 - bad text contrast
