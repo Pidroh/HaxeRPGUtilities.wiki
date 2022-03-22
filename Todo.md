@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-  
 
 - close the tab when you are in the tab cursor group? Could also set the south transfer thing instead
 - figure out what to do when you press down in the tab cursor group
@@ -16,7 +15,7 @@
 
 - do the whole release pipeline automation (not have to manually commit on git)
 - bad text contrast
-
+- areas being unlocked when doing soul crush
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 

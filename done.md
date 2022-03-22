@@ -1,5 +1,6 @@
 # TODO
 ```
+- set the down group of the reigion whenever you change tab
 - fix the situation with the keyboard and mouse fighting for hover
 - use it to stop the auto cursoring when interacting with the slot button
 - use it to stop the auto scrolling to cursored
