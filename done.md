@@ -1,5 +1,6 @@
 # TODO
 ```
+- areas being unlocked when doing soul crush bug
 - bad text contrast
 - north support to title screen
 - item cursor group to tab north

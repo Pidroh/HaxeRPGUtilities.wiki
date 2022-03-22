@@ -3,7 +3,7 @@
 
 - do the whole release pipeline automation (not have to manually commit on git)
 
-- areas being unlocked when doing soul crush bug
+
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
