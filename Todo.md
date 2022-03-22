@@ -1,7 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- do the whole release pipeline automation (not have to manually commit on git)
+- 
+- re-export unity
+- setup steam beta
 
 
 
@@ -14,7 +15,7 @@
 # TO DISCUSS
 - polish
   - cursor image KH style that moves around
-- One possible road is: add social links, add story, add QOL, polish game. Then start working on version Z with sprites and visual novel like graphics. Possibly adding a job system... Or adding a dungeon system...?
+- One possible road is: add social links, add story, add QOL, polish game. Then start working on version Z with sprites and visual novel like graphics. Possibly adding a job system... Or adding a dungeon system...? Possibly none of those. But job system is a possibility, since I really dislike the current skill system. 
 
 # UI investigation
 Inkscape will be the UI making tool for now... Or not since you want to programatically enforce a lot of things. Maybe will just have a tool for visualizing the UI? Or not? Sounds faster to just draw from inkscape?

@@ -22,8 +22,9 @@ Welcome to the HaxeRPGUtilities wiki!
 
 SIDE
 - setup steam beta
-- Itch io with redirection?
-- Newgrounds release after Steam beta is setup
+- Itch io with redirection
+- Newgrounds release after Steam beta is setup?
+- do the whole release pipeline automation (not have to manually commit on git)
 
 --- VERSION RE0.0 release
 

@@ -1,5 +1,7 @@
 # TODO
 ```
+- update images of unity project
+- check if pre-rellease is putting resources in unity proj
 - areas being unlocked when doing soul crush bug
 - bad text contrast
 - north support to title screen
