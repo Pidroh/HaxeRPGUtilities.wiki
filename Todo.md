@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- north support to title screen
 
 
 - do the whole release pipeline automation (not have to manually commit on git)

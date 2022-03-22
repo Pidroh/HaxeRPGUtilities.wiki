@@ -1,5 +1,6 @@
 # TODO
 ```
+- north support to title screen
 - item cursor group to tab north
  - add cursor to story
  - north handling on region cursor group and area cursor group
