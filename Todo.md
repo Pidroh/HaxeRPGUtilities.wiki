@@ -1,12 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
- - add cursor to achievement
- - north support to title screen
+- north support to title screen
 
 
 - do the whole release pipeline automation (not have to manually commit on git)
 - bad text contrast
-- areas being unlocked when doing soul crush
+- areas being unlocked when doing soul crush bug
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 

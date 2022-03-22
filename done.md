@@ -1,5 +1,6 @@
 # TODO
 ```
+- item cursor group to tab north
  - add cursor to story
  - north handling on region cursor group and area cursor group
  - cancel support on region cursor group
