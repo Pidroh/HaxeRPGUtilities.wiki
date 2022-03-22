@@ -1,5 +1,6 @@
 # TODO
 ```
+ - add cursor to story
  - north handling on region cursor group and area cursor group
  - cancel support on region cursor group
 - set the down group of the reigion whenever you change tab

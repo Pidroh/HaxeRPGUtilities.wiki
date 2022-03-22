@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
- - add cursor to story
  - add cursor to achievement
  - north support to title screen
 
