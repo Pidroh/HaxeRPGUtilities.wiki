@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix initial resolution problem
 - story images incorrect
 - keyboard on unity
 - update images of unity project
