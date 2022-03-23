@@ -1,5 +1,8 @@
 # TODO
 ```
+- skills from letter to number
+- setup steam beta
+- re-export unity
 - unity open url
 - fix initial resolution problem
 - story images incorrect

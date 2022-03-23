@@ -19,26 +19,30 @@ Welcome to the HaxeRPGUtilities wiki!
 
 - keyboard support
 - bad gray text contrast 
+- skills from letter to number
 
 SIDE
 - setup steam beta
-- Itch io with redirection
-- Newgrounds release after Steam beta is setup?
 - do the whole release pipeline automation (not have to manually commit on git)
+ - after git release
+  - Itch io with redirection
+  - Newgrounds release after Steam beta is setup?
+
+
 
 --- VERSION RE0.0 release
 
+- Gamepad with high priority
 - REORGANIZE THIS LATER, CREATE A LIST OF THINGS YOU WANT FOR STEAM RELEASE
 - character tab
 - popup at region unlock
-- keyboard controls
 - remove limits to equipment
 - set support
 - broad sword increase defense
 - heavy sword increase Slash damage
 - reset button confirmation
 - buff reaper
-- skills from letter to number
+
 
 SIDE 
 - Steam cloud save

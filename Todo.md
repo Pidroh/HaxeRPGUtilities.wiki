@@ -1,8 +1,15 @@
  # GOAL: Steam beta with test achievements
 ```
-- re-export unity
-- setup steam beta
-
+- create unstable_phaser inside bin that redirects to main URL
+- clone git deploy repository in a safe place
+- move legacy version to legacy URL
+- 
+- do the whole release pipeline automation (not have to manually commit on git)
+ - do itch redirection
+ - upload newgrouds
+- push browser build since steam beta will take a while
+- look at home.md and decide what to do next
+  - also needs to decide whether to push browser builds or to push Steam beta builds... Even though there are already problems in the Steam build
 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
@@ -12,6 +19,12 @@
 
 
 # TO DISCUSS
+- things for Steam EA 
+ - gamepad support
+ - reset and soul crush bugless on Unity
+ - fix keyboard / mouse usability issues
+ - achievements
+ - Content difference between demo and real game
 - polish
   - cursor image KH style that moves around
 - One possible road is: add social links, add story, add QOL, polish game. Then start working on version Z with sprites and visual novel like graphics. Possibly adding a job system... Or adding a dungeon system...? Possibly none of those. But job system is a possibility, since I really dislike the current skill system. 
