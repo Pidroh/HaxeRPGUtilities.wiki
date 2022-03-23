@@ -1,5 +1,6 @@
 # TODO
 ```
+- story images incorrect
 - keyboard on unity
 - update images of unity project
 - check if pre-rellease is putting resources in unity proj
