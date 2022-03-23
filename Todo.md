@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- 
+- story images incorrect
 - re-export unity
 - setup steam beta
 
