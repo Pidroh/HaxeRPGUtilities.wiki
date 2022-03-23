@@ -1,5 +1,6 @@
 # TODO
 ```
+- unity open url
 - fix initial resolution problem
 - story images incorrect
 - keyboard on unity
