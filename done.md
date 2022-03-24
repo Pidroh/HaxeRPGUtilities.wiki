@@ -1,5 +1,6 @@
 # TODO
 ```
+- having multiple ui elements hovered at the same time is bad usability
 - lower save rate
 - add reload support for C#
 
