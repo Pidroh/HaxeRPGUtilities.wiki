@@ -1,5 +1,6 @@
 # TODO
 ```
+- lower save rate
 - add reload support for C#
 
 - buff the reaper

@@ -1,13 +1,19 @@
  # GOAL: Steam beta with test achievements
 ```
-- write specification for new save system
+- release issue 
+
+- prepare feedback friday post
+- thursday tasks
+
+- save once every N seconds configuration
+- mockup for manual save button
+- 'saving' display
 - make save be manual 
 - rexport unity
 - check if the game bugs on reset or soul crush
 
-- release issue on Unity
-- prepare feedback friday post
-- thursday tasks
+
+
 
 
 
@@ -29,6 +35,7 @@
  - fix keyboard / mouse usability issues
  - achievements
  - Content difference between demo and real game
+ - save frequency configuration? Like disabling auto saving
 - polish
   - cursor image KH style that moves around
 - One possible road is: add social links, add story, add QOL, polish game. Then start working on version Z with sprites and visual novel like graphics. Possibly adding a job system... Or adding a dungeon system...? Possibly none of those. But job system is a possibility, since I really dislike the current skill system. 
