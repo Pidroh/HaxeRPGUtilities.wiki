@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- buff the reaper
 - release issue on Unity
 - prepare feedback friday post
 - thursday tasks

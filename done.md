@@ -1,5 +1,6 @@
 # TODO
 ```
+- buff the reaper
 - put in game credits
 - make main URL be phaser version
 - move legacy version to legacy URL
