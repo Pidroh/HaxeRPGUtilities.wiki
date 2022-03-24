@@ -1,5 +1,9 @@
 # TODO
 ```
+- put in game credits
+- make main URL be phaser version
+- move legacy version to legacy URL
+- clone git deploy repository in a safe place
 - skills from letter to number
 - setup steam beta
 - re-export unity

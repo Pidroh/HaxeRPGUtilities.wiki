@@ -23,9 +23,8 @@ Welcome to the HaxeRPGUtilities wiki!
 
 SIDE
 - setup steam beta
-- do the whole release pipeline automation (not have to manually commit on git)
+- move git release to gri_phaser
  - after git release
-  - Itch io with redirection
   - Newgrounds release after Steam beta is setup?
 
 

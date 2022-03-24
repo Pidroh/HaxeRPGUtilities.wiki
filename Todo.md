@@ -1,15 +1,16 @@
  # GOAL: Steam beta with test achievements
 ```
-- create unstable_phaser inside bin that redirects to main URL
-- clone git deploy repository in a safe place
-- move legacy version to legacy URL
-- 
-- do the whole release pipeline automation (not have to manually commit on git)
- - do itch redirection
- - upload newgrouds
+- buff the reaper
+- release issue on Unity
+- prepare feedback friday post
+- thursday tasks
+
+
+
+- release git
+- upload newgrouds
 - push browser build since steam beta will take a while
 - look at home.md and decide what to do next
-  - also needs to decide whether to push browser builds or to push Steam beta builds... Even though there are already problems in the Steam build
 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
