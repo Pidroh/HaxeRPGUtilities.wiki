@@ -1,14 +1,18 @@
  # GOAL: Steam beta with test achievements
 ```
+- write specification for new save system
+- make save be manual 
+- rexport unity
+- check if the game bugs on reset or soul crush
+
 - release issue on Unity
 - prepare feedback friday post
 - thursday tasks
 
 
 
-- release git
-- upload newgrouds
-- push browser build since steam beta will take a while
+- release git?
+- upload newgrouds?
 - look at home.md and decide what to do next
 
 

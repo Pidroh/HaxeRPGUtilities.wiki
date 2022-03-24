@@ -20,6 +20,7 @@ Welcome to the HaxeRPGUtilities wiki!
 - keyboard support
 - bad gray text contrast 
 - skills from letter to number
+- tweak reaper
 
 SIDE
 - setup steam beta

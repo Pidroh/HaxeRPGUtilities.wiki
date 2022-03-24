@@ -1,5 +1,7 @@
 # TODO
 ```
+- add reload support for C#
+
 - buff the reaper
 - put in game credits
 - make main URL be phaser version
