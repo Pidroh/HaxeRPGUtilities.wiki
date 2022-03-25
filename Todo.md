@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- currently selected region being the keyboard button is bad
 - release issue 
 
 - prepare feedback friday post

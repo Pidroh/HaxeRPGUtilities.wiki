@@ -1,5 +1,6 @@
 # TODO
 ```
+- currently selected region being the keyboard button is bad
 - having multiple ui elements hovered at the same time is bad usability
 - lower save rate
 - add reload support for C#
