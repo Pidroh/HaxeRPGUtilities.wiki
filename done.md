@@ -1,5 +1,7 @@
 # TODO
 ```
+- auto-select memory tab button after story end
+- do not allow confirm event if element invisible
 - keyboard press is ignoring conditions
 - currently selected region being the keyboard button is bad
 - having multiple ui elements hovered at the same time is bad usability
