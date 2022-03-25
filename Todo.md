@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- release issue 
 
 - prepare feedback friday post
 - thursday tasks

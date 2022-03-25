@@ -2,20 +2,7 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # GENERIC RPG IDLE - VERSIONS AND ROADMAP
 
-# CURRENT    2022 / 03 / 18
-
-- button icons image white even when disabled 
-  - (and also, they are white lol should be like the mockup)
-- reorganize button priority in title screen
-- enemy name on region menu
-- item level in 0.04 - remove item variance
-- automation button for area advance
-
---- VERSION RE0.04 release
-
-# IDLE ROADMAP
-
-## NEXT VERSIONS
+# CURRENT    2022 / 03 / 25
 
 - keyboard support
 - bad gray text contrast 
@@ -25,12 +12,14 @@ Welcome to the HaxeRPGUtilities wiki!
 SIDE
 - setup steam beta
 - move git release to gri_phaser
- - after git release
-  - Newgrounds release after Steam beta is setup?
+
+--- VERSION RE0.05 release
+
+# IDLE ROADMAP
+
+## NEXT VERSIONS
 
 
-
---- VERSION RE0.0 release
 
 - Gamepad with high priority
 - REORGANIZE THIS LATER, CREATE A LIST OF THINGS YOU WANT FOR STEAM RELEASE
@@ -41,7 +30,6 @@ SIDE
 - broad sword increase defense
 - heavy sword increase Slash damage
 - reset button confirmation
-- buff reaper
 
 
 SIDE 
@@ -89,12 +77,20 @@ POLISH
 
 ## PAST VERSIONS
 
+- button icons image white even when disabled 
+  - (and also, they are white lol should be like the mockup)
+- reorganize button priority in title screen
+- enemy name on region menu
+- item level in 0.04 - remove item variance
+- automation button for area advance
+
+--- VERSION RE0.04 release
+
 - version name visible
 - rethink disabled color in buttons
 - make every battle start with player turn if player has higher speed. If not, count is zero for both.
 - First achievements based on globals system
 --- VERSION RE0.03 release
-
 
 RE0.02
 - story functional

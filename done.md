@@ -1,5 +1,6 @@
 # TODO
 ```
+- release issue 
 - auto-select memory tab button after story end
 - do not allow confirm event if element invisible
 - keyboard press is ignoring conditions
