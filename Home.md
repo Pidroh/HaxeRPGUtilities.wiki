@@ -17,6 +17,18 @@ SIDE
 
 # IDLE ROADMAP
 
+- to home.md ASSIGN THOSE
+  - save system - high priority
+  - create a priority list of features
+  - gamepad support
+  - reset and soul crush bugless on Unity
+  - fix keyboard / mouse usability issues
+  - achievements
+  - Content difference between demo and real game
+  - save frequency configuration? Like disabling auto saving.
+- polish
+  - cursor image KH style that moves around
+
 ## NEXT VERSIONS
 
 
