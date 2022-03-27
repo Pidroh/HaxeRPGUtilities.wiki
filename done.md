@@ -1,5 +1,7 @@
 # TODO
 ```
+- reset button confirmation
+- get information on reset confirmed from view
 - fix 'hold keyboard  skip area bug'
 - fix mouse problems in Unity (no dragging?)
 - no mouse wheel in unity

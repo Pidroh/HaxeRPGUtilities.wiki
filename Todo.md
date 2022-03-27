@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- reset button confirmation
 - investigate feedback system
 
 - https://www.reddit.com/r/gamedev/comments/toipgd/looking_for_advice_on_building_a_feedback_form/
