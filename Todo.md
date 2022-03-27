@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix 'hold keyboard  skip area bug'
 - reset button confirmation
 - investigate feedback system
 

@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix 'hold keyboard  skip area bug'
 - fix mouse problems in Unity (no dragging?)
 - no mouse wheel in unity
 - release issue 
