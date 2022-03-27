@@ -1,19 +1,16 @@
  # GOAL: Steam beta with test achievements
 ```
-- mockup for manual save button
-- 'saving' display
-- saving when showing dialogs, saving when changing tabs
-- make save be manual 
-- rexport unity
-- check if the game bugs on reset or soul crush
+- fix 'hold keyboard  skip area bug'
+- reset button confirmation
+- investigate feedback system
+
+- https://www.reddit.com/r/gamedev/comments/toipgd/looking_for_advice_on_building_a_feedback_form/
+ - get feedback here on feedback tool
+ - but possibly just follow a tutorial 
+ - how about we go with node js + mongodb + google shit? Or selfhosted stuff is better...?
 
 
 
-
-
-
-- release git?
-- upload newgrouds?
 - look at home.md and decide what to do next
 
 
@@ -24,7 +21,17 @@
 
 
 # TO DISCUSS
-
+- save system
+- things for Steam EA 
+ - gamepad support
+ - reset and soul crush bugless on Unity
+ - fix keyboard / mouse usability issues
+ - achievements
+ - Content difference between demo and real game
+ - save frequency configuration? Like disabling auto saving
+- polish
+  - cursor image KH style that moves around
+- One possible road is: add social links, add story, add QOL, polish game. Then start working on version Z with sprites and visual novel like graphics. Possibly adding a job system... Or adding a dungeon system...? Possibly none of those. But job system is a possibility, since I really dislike the current skill system. 
 
 # UI investigation
 Inkscape will be the UI making tool for now... Or not since you want to programatically enforce a lot of things. Maybe will just have a tool for visualizing the UI? Or not? Sounds faster to just draw from inkscape?

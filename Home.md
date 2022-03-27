@@ -8,68 +8,57 @@ Welcome to the HaxeRPGUtilities wiki!
 - bad gray text contrast 
 - skills from letter to number
 - tweak reaper
-
-SIDE
-- setup steam beta
 - move git release to gri_phaser
+- setup steam beta configuration
 
 --- VERSION RE0.05 release
 
 # IDLE ROADMAP
 
-- to home.md ASSIGN THOSE
-  - save system - high priority
-  - create a priority list of features
-  - gamepad support
-  - reset and soul crush bugless on Unity
-  - fix keyboard / mouse usability issues
-  - achievements
-  - Content difference between demo and real game
-  - save frequency configuration? Like disabling auto saving.
-- polish
-  - cursor image KH style that moves around
-
 ## NEXT VERSIONS
 
-
-
-- Gamepad with high priority
-- REORGANIZE THIS LATER, CREATE A LIST OF THINGS YOU WANT FOR STEAM RELEASE
-- character tab
-- popup at region unlock
-- remove limits to equipment
-- set support
-- broad sword increase defense
-- heavy sword increase Slash damage
+- no mouse wheel in unity
+- fix mouse problems in Unity (no dragging?)
+- fix 'hold keyboard  skip area bug'
 - reset button confirmation
+- investigate feedback system
+
+--- VERSION 0.06R RELEASE
+
+### FOR STEAM EA RELEASE
+- high priority
+ - BUG: 
+   - if you keep holding the keyboard button on advance area, you can go through area not supposed to
+ - reset button confirmation
+ - UNITY: Steam cloud save
+ - gamepad support
+ - fix keyboard / mouse usability issues
+ - Unity batching of sprites
+ - after initial cutscene, title & battle tab only
+ - investigate feedback system
+ - remapable keyboard controls if you have buttons more than confirm, cancel, navigation
+ - no found bugs and usability issues
+- Medium priority
+ - decent save system
+   - save on tab transitions and dialog showings
+ - popup at region unlock
+ - remove limits to equipment
+ - New official achievements for danger areas & normal areas
+ - Content difference between demo and real game
+ - save system configuration
+  - save frequency
+  - save opportunities
+ - disable certain popups
+- low priority (no problem after early access)
+ - broad sword increase defense
+ - heavy sword increase Slash damage
+ - Achievement bonus damage (as an irremovable invisible buff) or just add it as a stat in recalculate stats
+ - set support
+ - character tab
 
 
-SIDE 
-- Steam cloud save
-- achievement images generation (procedurally on Python)
-- new image management system
-  - change way to load images, to automatically generate image loading code using a script
+## TO ASSIGN PRIORITY
 
---- VERSION RE0.0 release
-
-- New official achievements for danger areas & normal areas
-- Achievement bonus damage (as an irremovable invisible buff) or just add it as a stat in recalculate stats
-
---- VERSION RE0.0 release
-
-- remapable keyboard controls
-- offline progress
- - super time speed up when launching from previous save
-  - Either automatically calculate it for the player or let the player use up that time freely
-   - if automatically calculate it, always default to main area
-
---- VERSION RE0.0 release
-
--  A) Steam early access OR create goals to launch on Steam early access (wishlist goal?)
-
---- VERSION RE0.0 release
-
-## BACKLOG (STEAM EARLY ACCESS MINIMUM)
 - Everything include up to version 0.08
 - Animations
 - Damage numbers
@@ -81,11 +70,22 @@ SIDE
 - Other requirements for Early Access (players can leave reviews)
   - https://howtomarketagame.com/2021/09/28/implement-these-features-to-avoid-bad-reviews/
   - Ask in r/gamedev for extra things
+- offline progress
+ - super time speed up when launching from previous save
+  - Either automatically calculate it for the player or let the player use up that time freely
+   - if automatically calculate it, always default to main area
+-  A) Steam early access OR create goals to launch on Steam early access (wishlist goal?)
 
-POLISH
+### MAYBE
+- achievement images generation (procedurally on Python)
+- new image management system
+  - change way to load images, to automatically generate image loading code using a script
+
+### POLISH
 - add headers on region menu
 - make buttons selected in region menu
 - number information for skills
+- cursor image KH style that moves around
 
 ## PAST VERSIONS
 

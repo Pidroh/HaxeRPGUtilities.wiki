@@ -1,5 +1,7 @@
 # TODO
 ```
+- fix mouse problems in Unity (no dragging?)
+- no mouse wheel in unity
 - release issue 
 - auto-select memory tab button after story end
 - do not allow confirm event if element invisible

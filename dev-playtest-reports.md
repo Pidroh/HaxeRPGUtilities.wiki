@@ -155,3 +155,10 @@
 - repeated turns are boring and take a long time
 - even worse when you are dealing 0 damage 
 - no red bar thing on HP bar
+
+2021/03/27
+- after initial cutscene, the game is in the memory tab & there are a bunch of tabs. Ideally you would only have the Title & Battle tab, while the other tabs slowly unlock.
+- no mouse wheel in unity
+- if you keep holding the keyboard button on advance area, you can go through an area you're not supposed to go through
+- persistence improved a lot when using the dude's save
+- batching seems to be a necessity though, since performance drops between tabs
