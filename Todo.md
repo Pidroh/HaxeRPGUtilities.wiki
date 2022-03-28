@@ -1,12 +1,17 @@
  # GOAL: Steam beta with test achievements
 ```
+- create data on post using post data
+- look up guides on Cloud Firestore
+- look up guides on how to write on cloud firestore from node
+
 - investigate feedback system
 
-- https://www.reddit.com/r/gamedev/comments/toipgd/looking_for_advice_on_building_a_feedback_form/
- - get feedback here on feedback tool
- - but possibly just follow a tutorial 
- - how about we go with node js + mongodb + google shit? Or selfhosted stuff is better...?
+https://www.digitalocean.com/community/tutorials/use-expressjs-to-get-url-and-post-parameters
+https://tutswiki.com/nodejs-google-app-engine/
+https://firebase.google.com/docs/admin/setup
 
+DONE
+https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module
 
 
 - look at home.md and decide what to do next

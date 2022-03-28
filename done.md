@@ -1,5 +1,12 @@
 # TODO
 ```
+- user id generation
+- try to do post on local server
+- other way to simulate posts? Since Haxe isn't being helpful
+https://cloud.google.com/appengine/docs/standard/nodejs/create-app - see if you can actually deploy, may need to recreate project?
+- cloud shell or local machine?
+  - may have to use CrossTarget
+- haxe sending stuff by POST
 - reset button confirmation
 - get information on reset confirmed from view
 - fix 'hold keyboard  skip area bug'
