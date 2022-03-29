@@ -1,20 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- create data on post using post data
-- look up guides on Cloud Firestore
-- look up guides on how to write on cloud firestore from node
-
+- record recommended or not in review UI
+- post data using Unity when pressing Ok button
 - investigate feedback system
-
-https://www.digitalocean.com/community/tutorials/use-expressjs-to-get-url-and-post-parameters
-https://tutswiki.com/nodejs-google-app-engine/
-https://firebase.google.com/docs/admin/setup
-
-DONE
-https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module
-
-
-- look at home.md and decide what to do next
+- fix bug on soul crush
 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
@@ -23,24 +12,25 @@ https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-n
 
 
 
+
 # TO DISCUSS
-- save system
-- things for Steam EA 
- - gamepad support
- - reset and soul crush bugless on Unity
- - fix keyboard / mouse usability issues
- - achievements
- - Content difference between demo and real game
- - save frequency configuration? Like disabling auto saving
-- polish
-  - cursor image KH style that moves around
-- One possible road is: add social links, add story, add QOL, polish game. Then start working on version Z with sprites and visual novel like graphics. Possibly adding a job system... Or adding a dungeon system...? Possibly none of those. But job system is a possibility, since I really dislike the current skill system. 
+- adding new content with random bosses which drop amulets (new equipment slot)
+
 
 # UI investigation
 Inkscape will be the UI making tool for now... Or not since you want to programatically enforce a lot of things. Maybe will just have a tool for visualizing the UI? Or not? Sounds faster to just draw from inkscape?
 
 # KHA investigation
 Could draw the font using font size 11, bitmap font also nicely generated. KHA takes a long time to compile and is a bit unstable with many things not implemented. KHA is not so good for me.
+
+# Feedback investigation
+
+https://www.digitalocean.com/community/tutorials/use-expressjs-to-get-url-and-post-parameters
+https://tutswiki.com/nodejs-google-app-engine/
+https://firebase.google.com/docs/admin/setup
+
+DONE
+https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module
 
 
 # MAIN QUEST SYSTEM

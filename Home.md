@@ -27,15 +27,12 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ### FOR STEAM EA RELEASE
 - high priority
- - BUG: 
-   - if you keep holding the keyboard button on advance area, you can go through area not supposed to
- - reset button confirmation
+ - investigate feedback system
  - UNITY: Steam cloud save
  - gamepad support
  - fix keyboard / mouse usability issues
  - Unity batching of sprites
  - after initial cutscene, title & battle tab only
- - investigate feedback system
  - remapable keyboard controls if you have buttons more than confirm, cancel, navigation
  - no found bugs and usability issues
 - Medium priority

@@ -1,5 +1,9 @@
 # TODO
 ```
+- unity script for managing review UI
+- look up guides on how to write on cloud firestore from node
+- look up guides on Cloud Firestore
+- create data on post using post data
 - user id generation
 - try to do post on local server
 - other way to simulate posts? Since Haxe isn't being helpful
