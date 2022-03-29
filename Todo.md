@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- record recommended or not in review UI
 - post data using Unity when pressing Ok button
 - investigate feedback system
 - fix bug on soul crush
@@ -15,6 +14,8 @@
 
 # TO DISCUSS
 - adding new content with random bosses which drop amulets (new equipment slot)
+ - or social links? 
+ - you should be free though, add whatever the fuck you want lol or just work on the steam version
 
 
 # UI investigation
