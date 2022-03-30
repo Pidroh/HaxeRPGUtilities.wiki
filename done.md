@@ -1,5 +1,6 @@
 # TODO
 ```
+- method to get the review json from GRIControl
 - record recommended or not in review UI
 - unity script for managing review UI
 - look up guides on how to write on cloud firestore from node

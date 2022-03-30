@@ -1,8 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
+- create a method to send post json data through unity
 - post data using Unity when pressing Ok button
 - investigate feedback system
 - fix bug on soul crush
+- allow nap always
 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
