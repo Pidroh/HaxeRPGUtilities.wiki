@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- allow nap always
-
 - create a method to send post json data through unity
 - post data using Unity when pressing Ok button
 - investigate feedback system

@@ -17,6 +17,8 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ## NEXT VERSIONS
 
+- fix soul crush delayed bug
+- fix 
 - no mouse wheel in unity
 - fix mouse problems in Unity (no dragging?)
 - fix 'hold keyboard  skip area bug'

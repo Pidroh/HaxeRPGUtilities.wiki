@@ -1,5 +1,6 @@
 # TODO
 ```
+- allow nap at full health
 - fix bug on soul crush
 - method to get the review json from GRIControl
 - record recommended or not in review UI
