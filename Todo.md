@@ -1,10 +1,12 @@
  # GOAL: Steam beta with test achievements
 ```
+- allow nap always
+
 - create a method to send post json data through unity
 - post data using Unity when pressing Ok button
 - investigate feedback system
-- fix bug on soul crush
-- allow nap always
+
+
 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
@@ -17,7 +19,12 @@
 # TO DISCUSS
 - adding new content with random bosses which drop amulets (new equipment slot)
  - or social links? 
+  - this is a highly experimental feature and the actual benefits you want from social links aren't implemented (stat increasing badges, rerollable equipment)
+   - why not implement a Brisa Charm like system with some Spark elements, and use that to get badges + 
  - you should be free though, add whatever the fuck you want lol or just work on the steam version
+
+ SL layer 1:
+  can hang out with people, hanging out increases bar, bar increases level. Level 
 
 
 # UI investigation
