@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- create crosstarget method for communication (just a method that sends a string)
-- make clicking the button send a communication string "feedback_window"
 - add a keyboard shortcut to the button
 - feedback system in Unity
 - Unity batching of sprites
