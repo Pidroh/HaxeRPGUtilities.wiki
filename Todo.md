@@ -1,5 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
+- release issue
+- thursday tasks
 - create a method to send post json data through unity
 - post data using Unity when pressing Ok button
 - investigate feedback system
@@ -18,8 +20,10 @@
 - adding new content with random bosses which drop amulets (new equipment slot)
  - or social links? 
   - this is a highly experimental feature and the actual benefits you want from social links aren't implemented (stat increasing badges, rerollable equipment)
-   - why not implement a Brisa Charm like system with some Spark elements, and use that to get badges + 
+   - why not implement a Brisa Charm like system with some Spark elements, and use that to get badges + rerollable systems
  - you should be free though, add whatever the fuck you want lol or just work on the steam version
+ - prioritize a bit redoing the beginning of the game (should be somewhere? in the backlog)
+ - pops ups are not getting keyboard selected (this is important)
 
  SL layer 1:
   can hang out with people, hanging out increases bar, bar increases level. Level 

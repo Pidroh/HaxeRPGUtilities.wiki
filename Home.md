@@ -29,7 +29,7 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ### FOR STEAM EA RELEASE
 - high priority
- - investigate feedback system
+ - feedback system in Unity
  - UNITY: Steam cloud save
  - gamepad support
  - fix keyboard / mouse usability issues

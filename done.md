@@ -1,5 +1,7 @@
 # TODO
 ```
+- fix auto generated save on testing
+- generated save not loading
 - allow nap at full health
 - fix bug on soul crush
 - method to get the review json from GRIControl
