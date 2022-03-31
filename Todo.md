@@ -1,8 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-- post data using Unity when pressing Ok button
-- investigate feedback system
-
+- create crosstarget method for communication (just a method that sends a string)
+- make clicking the button send a communication string "feedback_window"
+- add a keyboard shortcut to the button
+- feedback system in Unity
+- Unity batching of sprites
+- after initial cutscene, title & battle tab only
 
 
 
@@ -14,6 +17,7 @@
 
 
 # TO DISCUSS
+- buy phone
 - adding new content with random bosses which drop amulets (new equipment slot)
  - or social links? 
   - this is a highly experimental feature and the actual benefits you want from social links aren't implemented (stat increasing badges, rerollable equipment)
@@ -21,6 +25,7 @@
  - you should be free though, add whatever the fuck you want lol or just work on the steam version
 - prioritize a bit redoing the beginning of the game (should be somewhere? in the backlog)
 - pops ups are not getting keyboard selected (this is important)
+- special achievements like: beating the wolf without receiving damage
 
  SL layer 1:
   can hang out with people, hanging out increases bar, bar increases level. Level 

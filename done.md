@@ -1,5 +1,9 @@
 # TODO
 ```
+- add feedback button to layout
+- create layout for feedback button 
+- investigate feedback system
+- post data using Unity when pressing Ok button
 - create a method to send post json data through unity
 - release issue
 - fix auto generated save on testing
