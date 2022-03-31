@@ -19,22 +19,28 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ## NEXT VERSIONS
 
+- feedback system in Unity
+- Unity batching of sprites
+- after initial cutscene, title & battle tab only
+
+--- VERSION 0.07R RELEASE
+
+### FOR STEAM DEMO RELEASE
+- gamepad support 
+- popup at region unlock
+- way to know you are getting area XP
+- damage numbers and simple attack animations
 
 
 ### FOR STEAM EA RELEASE
 - high priority
- - feedback system in Unity
  - UNITY: Steam cloud save
- - gamepad support
  - fix keyboard / mouse usability issues
- - Unity batching of sprites
- - after initial cutscene, title & battle tab only
  - remapable keyboard controls if you have buttons more than confirm, cancel, navigation
  - no found bugs and usability issues
 - Medium priority
  - decent save system
    - save on tab transitions and dialog showings
- - popup at region unlock
  - remove limits to equipment
  - New official achievements for danger areas & normal areas
  - Content difference between demo and real game
@@ -51,20 +57,18 @@ Welcome to the HaxeRPGUtilities wiki!
 
 
 ## TO ASSIGN PRIORITY
-
-- Everything include up to version 0.08
 - Animations
 - Damage numbers
 - red thing on HP bar
 - effect when taking damage
-- battle speed up on damage zero
+- battle speed up on damage zero (if no buffs)
 - battle speed up on successive turns
 - Read bad reviews on Mevius and hero idle thingie
 - Other requirements for Early Access (players can leave reviews)
   - https://howtomarketagame.com/2021/09/28/implement-these-features-to-avoid-bad-reviews/
   - Ask in r/gamedev for extra things
 - offline progress
- - super time speed up when launching from previous save
+ - super time speed up when launching from previous save?
   - Either automatically calculate it for the player or let the player use up that time freely
    - if automatically calculate it, always default to main area
 -  A) Steam early access OR create goals to launch on Steam early access (wishlist goal?)
