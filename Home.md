@@ -2,30 +2,24 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # GENERIC RPG IDLE - VERSIONS AND ROADMAP
 
-# CURRENT    2022 / 03 / 25
+# CURRENT    2022 / 03 / 31
 
-- keyboard support
-- bad gray text contrast 
-- skills from letter to number
-- tweak reaper
-- move git release to gri_phaser
-- setup steam beta configuration
+- fix soul crush delayed bug
+- fix 'hold keyboard  skip area bug'
+- reset button confirmation
+- always allow napping
+- no mouse wheel in unity
+- fix mouse problems in Unity (no dragging?)
+- investigate feedback system
 
---- VERSION RE0.05 release
+--- VERSION 0.06R RELEASE
+
 
 # IDLE ROADMAP
 
 ## NEXT VERSIONS
 
-- fix soul crush delayed bug
-- fix 
-- no mouse wheel in unity
-- fix mouse problems in Unity (no dragging?)
-- fix 'hold keyboard  skip area bug'
-- reset button confirmation
-- investigate feedback system
 
---- VERSION 0.06R RELEASE
 
 ### FOR STEAM EA RELEASE
 - high priority
@@ -87,6 +81,15 @@ Welcome to the HaxeRPGUtilities wiki!
 - cursor image KH style that moves around
 
 ## PAST VERSIONS
+
+- keyboard support
+- bad gray text contrast 
+- skills from letter to number
+- tweak reaper
+- move git release to gri_phaser
+- setup steam beta configuration
+
+--- VERSION RE0.05 release
 
 - button icons image white even when disabled 
   - (and also, they are white lol should be like the mockup)

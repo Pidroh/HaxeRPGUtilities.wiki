@@ -1,5 +1,6 @@
 # TODO
 ```
+- release issue
 - fix auto generated save on testing
 - generated save not loading
 - allow nap at full health
