@@ -14,6 +14,7 @@
 
 
 # TO DISCUSS
+- review system VS feedback system...?
 - buy phone
 - adding new content with random bosses which drop amulets (new equipment slot)
  - or social links? 
