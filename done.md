@@ -1,5 +1,8 @@
 # TODO
 ```
+- complete add a keyboard shortcut to the button
+- bind button to element
+- bind key to button
 - add feedback button to layout
 - create layout for feedback button 
 - investigate feedback system

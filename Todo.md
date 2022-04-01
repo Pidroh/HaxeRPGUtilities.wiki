@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- add a keyboard shortcut to the button
 - feedback system in Unity
 - Unity batching of sprites
 - after initial cutscene, title & battle tab only
