@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- tab memory visibility condition 
 
 - bug: story trigger during hover active resulting still in hover being active
 - after initial cutscene, title & battle tab only
