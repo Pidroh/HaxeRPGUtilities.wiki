@@ -1,5 +1,8 @@
 # TODO
 ```
+- actor hover broken
+- check if retention being called
+- fix retention start date bug
 - saturday tasks
 - show feedback menu when want to show feedback menu in Unity
 - complete add a keyboard shortcut to the button

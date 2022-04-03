@@ -37,3 +37,4 @@ An option to be sorting equipment would be rather nice, maybe locking equipment 
 Soul Crush not having auto advance area being a pain in the ass
 
 --------------------------------------------------------------------------------------------------------
+

@@ -1,8 +1,15 @@
  # GOAL: Steam beta with test achievements
 ```
-- feedback system in Unity
-- Unity batching of sprites
+- feedback button overlap with story buttons
+- feedback button not working in HTML5 version (should not be visible there for now)
+- loot drop messages visible in story mode, along side hover info (pretty broken when moving misc ui setup to title setup)
+
+
 - after initial cutscene, title & battle tab only
+- soul crush HP recovery
+- clear area attack skill refresh
+
+
 
 
 
@@ -14,20 +21,7 @@
 
 
 # TO DISCUSS
-- review system VS feedback system...?
-- buy phone
-- adding new content with random bosses which drop amulets (new equipment slot)
- - or social links? 
-  - this is a highly experimental feature and the actual benefits you want from social links aren't implemented (stat increasing badges, rerollable equipment)
-   - why not implement a Brisa Charm like system with some Spark elements, and use that to get badges + rerollable systems. Then you can build social links on top of that.
- - you should be free though, add whatever the fuck you want lol or just work on the steam version
-- prioritize a bit redoing the beginning of the game (should be somewhere? in the backlog)
-- pops ups are not getting keyboard selected (this is important)
-- special achievements like: beating the wolf without receiving damage
-
- SL layer 1:
-  can hang out with people, hanging out increases bar, bar increases level. Level 
-
+- first street has 15 enemies, a bit much?
 
 # UI investigation
 Inkscape will be the UI making tool for now... Or not since you want to programatically enforce a lot of things. Maybe will just have a tool for visualizing the UI? Or not? Sounds faster to just draw from inkscape?

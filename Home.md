@@ -19,12 +19,14 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ## NEXT VERSIONS
 
-- feedback system in Unity
+- feedback system in Unity with review
 - Unity batching of sprites
 - after initial cutscene, title & battle tab only
 - keyboard support for popups
-
 --- VERSION 0.07R RELEASE
+
+- feedback separated from review (same UI, different tabs)
+--- VERSION 0.08R RELEASE
 
 ### FOR STEAM DEMO RELEASE
 - gamepad support 
@@ -64,6 +66,7 @@ Welcome to the HaxeRPGUtilities wiki!
 - effect when taking damage
 - battle speed up on damage zero (if no buffs)
 - battle speed up on successive turns
+- special achievements like: beating the wolf without receiving damage
 - Read bad reviews on Mevius and hero idle thingie
 - Other requirements for Early Access (players can leave reviews)
   - https://howtomarketagame.com/2021/09/28/implement-these-features-to-avoid-bad-reviews/

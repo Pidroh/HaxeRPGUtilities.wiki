@@ -162,3 +162,13 @@
 - if you keep holding the keyboard button on advance area, you can go through an area you're not supposed to go through
 - persistence improved a lot when using the dude's save
 - batching seems to be a necessity though, since performance drops between tabs
+
+2021/04/02 (browser)
+- actor hover broken
+- feedback button overlap with story buttons
+- feedback button not working in HTML5 version (should not be visible there for now)
+- still too many tabs, no animations, no damage numbers, animated bars, etc
+- nap always available is not a problem
+- loot drop messages visible in story mode, along side hover info (pretty broken when moving misc ui setup to title setup)
+- first street has 15 enemies, a bit much?
+- no damage numbers without animation is a big deal when enemy hits for zero
