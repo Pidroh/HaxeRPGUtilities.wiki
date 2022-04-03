@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- loot drop messages visible in story mode, along side hover info (pretty broken when moving misc ui setup to title setup)
 - after initial cutscene, title & battle tab only
 - soul crush HP recovery
 - clear area attack skill refresh
