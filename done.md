@@ -1,5 +1,6 @@
 # TODO
 ```
+- if trigger story automatically, return to battle afterwards
 - tab region visibility condition
 - loot drop messages visible in story mode, along side hover info (pretty broken when moving misc ui setup to title setup)
 - hide feedback button if story is active

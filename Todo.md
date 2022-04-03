@@ -1,9 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- if trigger story automatically, return to battle afterwards
 - tab memory visibility condition 
 
-
+- bug: story trigger during hover active resulting still in hover being active
 - after initial cutscene, title & battle tab only
 - soul crush HP recovery
 - clear area attack skill refresh
