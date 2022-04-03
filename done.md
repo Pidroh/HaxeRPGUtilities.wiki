@@ -1,5 +1,6 @@
 # TODO
 ```
+- tab region visibility condition
 - loot drop messages visible in story mode, along side hover info (pretty broken when moving misc ui setup to title setup)
 - hide feedback button if story is active
 - hide feedback button in HTML5
