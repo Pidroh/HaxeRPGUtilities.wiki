@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
+- hide feedback button if story is active
 - feedback button overlap with story buttons
-- feedback button not working in HTML5 version (should not be visible there for now)
 - loot drop messages visible in story mode, along side hover info (pretty broken when moving misc ui setup to title setup)
 
 
