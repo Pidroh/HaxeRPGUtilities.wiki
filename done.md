@@ -1,5 +1,6 @@
 # TODO
 ```
+- hide feedback button if story is active
 - hide feedback button in HTML5
 - actor hover broken
 - check if retention being called

@@ -1,10 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- hide feedback button if story is active
-- feedback button overlap with story buttons
 - loot drop messages visible in story mode, along side hover info (pretty broken when moving misc ui setup to title setup)
-
-
 - after initial cutscene, title & battle tab only
 - soul crush HP recovery
 - clear area attack skill refresh
