@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- after initial cutscene, title & battle tab only
-- soul crush HP recovery
 - clear area attack skill refresh
 
 

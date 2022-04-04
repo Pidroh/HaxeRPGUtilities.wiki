@@ -1,5 +1,7 @@
 # TODO
 ```
+- soul crush HP recovery
+- after initial cutscene, title & battle tab only
 - bug: story trigger during hover active resulting still in hover being active
 - tab memory visibility condition 
 - if trigger story automatically, return to battle afterwards
