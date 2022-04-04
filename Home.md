@@ -20,7 +20,6 @@ Welcome to the HaxeRPGUtilities wiki!
 ## NEXT VERSIONS
 
 - feedback system in Unity with review
-- Unity batching of sprites
 - after initial cutscene, title & battle tab only
 - keyboard support for popups
 --- VERSION 0.07R RELEASE

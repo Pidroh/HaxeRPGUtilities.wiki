@@ -1,12 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- bug: story trigger during hover active resulting still in hover being active
 - after initial cutscene, title & battle tab only
 - soul crush HP recovery
 - clear area attack skill refresh
-
-
 
 
 
