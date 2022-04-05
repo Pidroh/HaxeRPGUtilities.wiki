@@ -1,5 +1,7 @@
 # TODO
 ```
+- setupDialog in GRIView add to keyboard group
+- keyboard group for dialog in griview
 - clear area attack skill refresh
 - have some time when changing areas between last enemy death
 - soul crush HP recovery

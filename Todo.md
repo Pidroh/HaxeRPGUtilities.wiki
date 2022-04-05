@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- release or add more stuff?
+- enter in cursor group when showing dialog
+- keyboard support for popups
 
 
 
