@@ -1,6 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- clear area attack skill refresh
+
+- release or add more stuff?
 
 
 
