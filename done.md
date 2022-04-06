@@ -1,5 +1,7 @@
 # TODO
 ```
+- keyboard support for popups
+- enter in cursor group when showing dialog
 - setupDialog in GRIView add to keyboard group
 - keyboard group for dialog in griview
 - clear area attack skill refresh

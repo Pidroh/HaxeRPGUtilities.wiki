@@ -1,8 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- enter in cursor group when showing dialog
-- keyboard support for popups
-
+- dialog for region unlock
 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
