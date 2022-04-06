@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- dialog for region unlock
 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.

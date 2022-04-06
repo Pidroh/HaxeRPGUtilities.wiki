@@ -1,5 +1,6 @@
 # TODO
 ```
+- dialog for region unlock
 - keyboard support for popups
 - enter in cursor group when showing dialog
 - setupDialog in GRIView add to keyboard group
