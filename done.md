@@ -1,5 +1,8 @@
 # TODO
 ```
+- if unity, show feedback button
+- create new method in server on google cloud with new URL
+- take a look at firebase structure
 - tab system for the two uis
 - create feedback UI
 --- VERSION 0.07R RELEASE

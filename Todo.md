@@ -1,6 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-
+- fix F to feedback button
+- feedback form class assign buttons
+- unity code to send to the other URL
 - feedback form on unity with feedback option not just review
 - if never reviewed, open review by default
 - if has reviewed, open feedback by default
