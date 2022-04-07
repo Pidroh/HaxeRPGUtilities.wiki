@@ -1,6 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- unity code to send to the other URL
+- activate server new code
+- test to see feedback on firestore
 - feedback form on unity with feedback option not just review
 - if never reviewed, open review by default
 - if has reviewed, open feedback by default
