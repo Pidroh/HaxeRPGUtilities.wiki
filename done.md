@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix F to feedback button
 - if unity, show feedback button
 - create new method in server on google cloud with new URL
 - take a look at firebase structure
