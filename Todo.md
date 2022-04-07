@@ -1,9 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-- 
-- feedback form on unity with feedback option not just review
+- int to keep track of times reviewed
 - if never reviewed, open review by default
 - if has reviewed, open feedback by default
+- feedback form on unity with feedback option not just review
+
 
 - create mock up for HP damage
 - think about how to do animations 

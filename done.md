@@ -1,5 +1,6 @@
 # TODO
 ```
+- stop input and updating if canvas feedback form is active
 - test to see feedback on firestore
 - activate server new code
 - unity code to send to the other URL
