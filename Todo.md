@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- int to keep track of times reviewed
 - if never reviewed, open review by default
 - if has reviewed, open feedback by default
 - feedback form on unity with feedback option not just review
