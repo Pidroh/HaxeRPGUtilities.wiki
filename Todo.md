@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- cancel multiple times
 - unity code to send to the other URL
 - feedback form on unity with feedback option not just review
 - if never reviewed, open review by default
