@@ -1,5 +1,7 @@
 # TODO
 ```
+- test to see feedback on firestore
+- activate server new code
 - unity code to send to the other URL
 - cancel multiple times
 - feedback form class assign buttons
