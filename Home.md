@@ -2,37 +2,35 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # GENERIC RPG IDLE - VERSIONS AND ROADMAP
 
-# CURRENT    2022 / 03 / 31
+# CURRENT    2022 / 04 / 07
 
-- fix soul crush delayed bug
-- fix 'hold keyboard  skip area bug'
-- reset button confirmation
-- always allow napping
-- no mouse wheel in unity
-- fix mouse problems in Unity (no dragging?)
-- investigate feedback system
-
---- VERSION 0.06R RELEASE
+- feedback system in Unity with review
+- after initial cutscene, title & battle tab only
+- keyboard support for popups
+- popup at region unlock
+--- VERSION 0.07R RELEASE
 
 
 # IDLE ROADMAP
 
 ## NEXT VERSIONS
 
-- feedback system in Unity with review
-- after initial cutscene, title & battle tab only
-- keyboard support for popups
---- VERSION 0.07R RELEASE
-
 - feedback separated from review (same UI, different tabs)
+--- VERSION 0.07R STEAM 
+
+- reinvestigate mobile support
+- try using spine.hx for effect animation
+
+- Touch screen support (?)
+- damage numbers (?)
+- XP get visualization (?)
 --- VERSION 0.08R RELEASE
 
 ### FOR STEAM DEMO RELEASE
 - gamepad support 
-- popup at region unlock
 - way to know you are getting area XP
 - damage numbers and simple attack animations
-
+- high attention on next area button
 
 ### FOR STEAM EA RELEASE
 - high priority
@@ -88,6 +86,16 @@ Welcome to the HaxeRPGUtilities wiki!
 - cursor image KH style that moves around
 
 ## PAST VERSIONS
+
+- fix soul crush delayed bug
+- fix 'hold keyboard  skip area bug'
+- reset button confirmation
+- always allow napping
+- no mouse wheel in unity
+- fix mouse problems in Unity (no dragging?)
+- investigate feedback system
+
+--- VERSION 0.06R RELEASE
 
 - keyboard support
 - bad gray text contrast 

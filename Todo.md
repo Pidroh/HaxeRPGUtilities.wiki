@@ -1,6 +1,13 @@
  # GOAL: Steam beta with test achievements
 ```
 
+- feedback form on unity with feedback option not just review
+- if never reviewed, open review by default
+- if has reviewed, open feedback by default
+
+- create mock up for HP damage
+- think about how to do animations 
+ - spine...? Or custom tool... Spine does soudn better but might be too heavy
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
@@ -11,6 +18,8 @@
 
 # TO DISCUSS
 - first street has 15 enemies, a bit much?
+- hard to notice the advance area button upon defeating enemy
+- rethink UI a bit (adding background to buttons)
 
 # UI investigation
 Inkscape will be the UI making tool for now... Or not since you want to programatically enforce a lot of things. Maybe will just have a tool for visualizing the UI? Or not? Sounds faster to just draw from inkscape?

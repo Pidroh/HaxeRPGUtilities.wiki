@@ -1,5 +1,8 @@
 # TODO
 ```
+- tab system for the two uis
+- create feedback UI
+--- VERSION 0.07R RELEASE
 - dialog for region unlock
 - keyboard support for popups
 - enter in cursor group when showing dialog
