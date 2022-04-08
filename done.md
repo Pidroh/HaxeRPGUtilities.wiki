@@ -1,5 +1,7 @@
 # TODO
 ```
+- keyboard prompts
+- manually render the keyboard prompts to simplify code
 - add 9 patch to game
 - export 9patch 
 - feedback form on unity with feedback option not just review
