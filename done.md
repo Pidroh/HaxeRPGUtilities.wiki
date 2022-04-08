@@ -1,5 +1,7 @@
 # TODO
 ```
+- add 9 patch to game
+- export 9patch 
 - feedback form on unity with feedback option not just review
 - if never reviewed, open review by default
 - int to keep track of times reviewed

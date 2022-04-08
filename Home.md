@@ -16,6 +16,7 @@ Welcome to the HaxeRPGUtilities wiki!
 ## NEXT VERSIONS
 
 - feedback separated from review (same UI, different tabs)
+- keyboard prompts
 --- VERSION 0.07R STEAM 
 
 - reinvestigate mobile support

@@ -1,6 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-
+- manually render the keyboard prompts to simplify code
+- keyboard prompts
+--- VERSION 0.07R STEAM 
 
 - create mock up for HP damage
 - think about how to do animations 
