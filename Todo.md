@@ -1,10 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
---- VERSION 0.07R STEAM 
 
 - create mock up for HP damage
 - think about how to do animations 
  - spine...? Or custom tool... Spine does soudn better but might be too heavy
+
+--- VERSION 0.07R STEAM 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
