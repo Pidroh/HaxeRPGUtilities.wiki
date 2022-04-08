@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix 9layer mask problem
 - divide ui rendering into layers
 - keyboard prompts
 - manually render the keyboard prompts to simplify code
