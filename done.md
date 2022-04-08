@@ -1,5 +1,6 @@
 # TODO
 ```
+- divide ui rendering into layers
 - keyboard prompts
 - manually render the keyboard prompts to simplify code
 - add 9 patch to game
