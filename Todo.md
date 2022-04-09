@@ -1,6 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- redo UI mockup in 
+- do manager tasks
+
+- fix text overboarding buttons
 
 - export place holder animations to use in spine
 - create animation for real on spine
