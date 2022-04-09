@@ -1,7 +1,16 @@
  # GOAL: Steam beta with test achievements
 ```
+- redo UI mockup in 
 
-- create mock up for HP damage
+- export place holder animations to use in spine
+- create animation for real on spine
+- try using spine.hx for effect animation
+- damage numbers (?)
+- XP get visualization (?)
+
+--- VERSION 0.08R RELEASE
+--- VERSION 0.08R STEAM BETA
+
 - think about how to do animations 
  - spine...? Or custom tool... Spine does soudn better but might be too heavy
 
@@ -15,6 +24,7 @@
 
 
 # TO DISCUSS
+- redo UI
 - first street has 15 enemies, a bit much?
 - hard to notice the advance area button upon defeating enemy
 - rethink UI a bit (adding background to buttons)

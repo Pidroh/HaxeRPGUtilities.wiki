@@ -17,15 +17,12 @@ Welcome to the HaxeRPGUtilities wiki!
 
 - feedback separated from review (same UI, different tabs)
 - keyboard prompts
---- VERSION 0.07R STEAM 
-
-- reinvestigate mobile support
 - try using spine.hx for effect animation
-
-- Touch screen support (?)
+- Touch screen support
 - damage numbers (?)
 - XP get visualization (?)
 --- VERSION 0.08R RELEASE
+--- VERSION 0.08R STEAM BETA
 
 ### FOR STEAM DEMO RELEASE
 - gamepad support 

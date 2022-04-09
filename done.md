@@ -1,5 +1,6 @@
 # TODO
 ```
+- increase font size again
 - fix 9layer mask problem
 - divide ui rendering into layers
 - keyboard prompts
