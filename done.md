@@ -1,5 +1,6 @@
 # TODO
 ```
+- loot list label
 - street enemies number adjustment
 - Locked skill hover message going over the box
 - fix text overboarding buttons

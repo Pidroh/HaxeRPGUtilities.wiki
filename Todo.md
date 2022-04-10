@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- loot list label
 - disable equip slot button if no slot of that equipment
 - equipment slot hover update the list
 - region slot hover update the list
