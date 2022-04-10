@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- disable equip slot button if no slot of that equipment
 - equipment slot hover update the list
 - region slot hover update the list
 
@@ -25,6 +24,8 @@
 ```
 # TO DISCUSS
 - new mystic elf enemy with high defense, low speed, low HP, high attack, and anti-pierce
+- Dropped equipment too bright
+- Dropped equipment gets jumbled up on multiline equipments
 
 # UI investigation
 Inkscape will be the UI making tool for now... Or not since you want to programatically enforce a lot of things. Maybe will just have a tool for visualizing the UI? Or not? Sounds faster to just draw from inkscape?

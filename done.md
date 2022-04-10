@@ -1,5 +1,6 @@
 # TODO
 ```
+- disable equip slot button if no slot of that equipment
 - loot list label
 - street enemies number adjustment
 - Locked skill hover message going over the box
