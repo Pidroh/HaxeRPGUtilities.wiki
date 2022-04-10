@@ -17,12 +17,18 @@ Welcome to the HaxeRPGUtilities wiki!
 
 - feedback separated from review (same UI, different tabs)
 - keyboard prompts
-- try using spine.hx for effect animation
 - Touch screen support
-- damage numbers (?)
-- XP get visualization (?)
+- street enemies number adjustment
+- Locked skill hover message going over the box
+- loot list label
 --- VERSION 0.08R RELEASE
 --- VERSION 0.08R STEAM BETA
+
+- try using spine.hx for effect animation
+- damage numbers (?)
+- XP get visualization (?)
+--- VERSION 0.09R RELEASE
+
 
 ### FOR STEAM DEMO RELEASE
 - gamepad support 
@@ -55,6 +61,11 @@ Welcome to the HaxeRPGUtilities wiki!
 
 
 ## TO ASSIGN PRIORITY
+- very confusing initial equipment
+  - equip sell buttons are far below
+  - not 100% percent clear what the euqipment slots are
+- Just selecting a slot tab (like armor) should show armors (but without actually doing the same as clicking)
+- clicking on equipment thing which has no equipments (should be disabled)
 - Animations
 - Damage numbers
 - red thing on HP bar

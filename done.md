@@ -1,5 +1,7 @@
 # TODO
 ```
+- Locked skill hover message going over the box
+- fix text overboarding buttons
 - increase font size again
 - fix 9layer mask problem
 - divide ui rendering into layers

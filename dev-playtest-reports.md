@@ -172,3 +172,11 @@
 - loot drop messages visible in story mode, along side hover info (pretty broken when moving misc ui setup to title setup)
 - first street has 15 enemies, a bit much?
 - no damage numbers without animation is a big deal when enemy hits for zero
+
+2022/04/10 (browser)
+- Locked skill hover message going over the box
+- very confusing initial equipment
+  - equip sell buttons are far below
+  - not 100% percent clear what the euqipment slots are
+- Just selecting a slot tab (like armor) should show armors (but without actually doing the same as clicking)
+- clicking on equipment thing which has no equipments (should be disabled)

@@ -1,8 +1,12 @@
  # GOAL: Steam beta with test achievements
 ```
-- do manager tasks
+- street enemies number adjustment
+- loot list label
 
-- fix text overboarding buttons
+
+
+--- VERSION 0.08R RELEASE
+--- VERSION 0.08R STEAM BETA
 
 - export place holder animations to use in spine
 - create animation for real on spine
@@ -10,13 +14,10 @@
 - damage numbers (?)
 - XP get visualization (?)
 
---- VERSION 0.08R RELEASE
---- VERSION 0.08R STEAM BETA
 
 - think about how to do animations 
  - spine...? Or custom tool... Spine does soudn better but might be too heavy
-
---- VERSION 0.07R STEAM 
+--- VERSION 0.09R RELEASE
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
@@ -26,10 +27,7 @@
 
 
 # TO DISCUSS
-- redo UI
-- first street has 15 enemies, a bit much?
-- hard to notice the advance area button upon defeating enemy
-- rethink UI a bit (adding background to buttons)
+
 
 # UI investigation
 Inkscape will be the UI making tool for now... Or not since you want to programatically enforce a lot of things. Maybe will just have a tool for visualizing the UI? Or not? Sounds faster to just draw from inkscape?
