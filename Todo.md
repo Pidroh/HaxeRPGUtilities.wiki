@@ -1,7 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- street enemies number adjustment
 - loot list label
+- disable equip slot button if no slot of that equipment
+- equipment slot hover update the list
+- region slot hover update the list
 
 
 
@@ -22,12 +24,8 @@
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
-
-
-
-
 # TO DISCUSS
-
+- new mystic elf enemy with high defense, low speed, low HP, high attack, and anti-pierce
 
 # UI investigation
 Inkscape will be the UI making tool for now... Or not since you want to programatically enforce a lot of things. Maybe will just have a tool for visualizing the UI? Or not? Sounds faster to just draw from inkscape?
