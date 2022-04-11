@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- region slot hover update the list
-
 
 
 --- VERSION 0.08R RELEASE

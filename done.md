@@ -1,5 +1,7 @@
 # TODO
 ```
+- clicking on invisible region button
+- region slot hover update the list
 - equipment slot hover update the list
 - disable equip slot button if no slot of that equipment
 - loot list label
