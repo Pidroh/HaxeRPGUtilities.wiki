@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- equipment slot hover update the list
 - region slot hover update the list
 
 
