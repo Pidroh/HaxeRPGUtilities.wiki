@@ -1,5 +1,6 @@
 # TODO
 ```
+- put back entering in cursor group, but instead do not change the graphic only...?
 - do not go into default tab cursor group if using the mouse
 - changed hovered graphics
 - clicking on invisible region button
