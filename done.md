@@ -1,5 +1,7 @@
 # TODO
 ```
+- do not go into default tab cursor group if using the mouse
+- changed hovered graphics
 - clicking on invisible region button
 - region slot hover update the list
 - equipment slot hover update the list
