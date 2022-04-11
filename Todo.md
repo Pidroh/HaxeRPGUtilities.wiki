@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- different hover graphics for selected(should be current), normal (new one) & disabled
 
 
 --- VERSION 0.08R RELEASE
