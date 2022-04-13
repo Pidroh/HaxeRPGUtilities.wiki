@@ -1,12 +1,12 @@
  # GOAL: Steam beta with test achievements
 ```
+- fix event log to not overlap
 
 
---- VERSION 0.08R RELEASE
---- VERSION 0.08R STEAM BETA
 
-- export place holder animations to use in spine
-- create animation for real on spine
+
+--- VERSION 0.08R BROWSER???
+
 - try using spine.hx for effect animation
 - damage numbers (?)
 - XP get visualization (?)
@@ -20,9 +20,27 @@
 
 ```
 # TO DISCUSS
+- using keyboard while something is cursored on mouse results in annoying behavior
 - new mystic elf enemy with high defense, low speed, low HP, high attack, and anti-pierce
 - Dropped equipment too bright
 - Dropped equipment gets jumbled up on multiline equipments
+- Lifethoughts?
+  - System X Fantasy
+   - Persona social links are a content-dependant system to realize a fantasy
+    - making it more system oriented might crush players expectations or create something too different
+   - Dragon forms in BoF are also kinda fantasy content-based, kinda?
+     - can be made more system-based, kinda, but there would be a higher demand for art to realize the DRAGON fantasy and BoF reborn fantasy
+   - FF Jobs have a lower demand on graphics, the system is the fantasy
+   - being a blacksmith fantasy is also a system-oriented fantasy
+
+## Animation system design
+- ui elements have an override of attributes for animations
+- there is a Spine animation manager
+- you can load skeleton datas
+- you can load skeletons
+- every animation is associated with one skeleton
+- you can associate ui elements to bones
+- can use spine information to check if animation is playing
 
 # UI investigation
 Inkscape will be the UI making tool for now... Or not since you want to programatically enforce a lot of things. Maybe will just have a tool for visualizing the UI? Or not? Sounds faster to just draw from inkscape?

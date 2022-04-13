@@ -1,5 +1,10 @@
 # TODO
 ```
+- make damage numbers not appear outside of battle tab
+- integrate spine with gri view
+- created basic spine classes
+- create animation for real on spine
+- export place holder animations to use in spine
 - put back entering in cursor group, but instead do not change the graphic only...?
 - do not go into default tab cursor group if using the mouse
 - changed hovered graphics
