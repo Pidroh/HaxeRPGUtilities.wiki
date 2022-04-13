@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix event log to not overlap
 - make damage numbers not appear outside of battle tab
 - integrate spine with gri view
 - created basic spine classes

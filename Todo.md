@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix event log to not overlap
 
 
 
