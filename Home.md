@@ -26,16 +26,15 @@ Welcome to the HaxeRPGUtilities wiki!
 
 --- VERSION 0.08R BROWSER
 
-- try using spine.hx for effect animation
-- damage numbers (?)
-- XP get visualization (?)
+- damage numbers 
+- XP get visualization
+- hover MP & HP
 --- VERSION 0.09R
 
 
 ### FOR STEAM DEMO RELEASE
 - gamepad support 
-- way to know you are getting area XP
-- damage numbers and simple attack animations
+- simple attack animations
 - high attention on next area button
 
 ### FOR STEAM EA RELEASE
