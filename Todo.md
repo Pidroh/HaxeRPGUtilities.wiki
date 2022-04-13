@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- hover MP & HP
 
 --- VERSION 0.09R RELEASE
 
