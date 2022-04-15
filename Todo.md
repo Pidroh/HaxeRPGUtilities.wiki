@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- install spine
+- get gri wiki from git
 - setting up the other branch for homebase
 - setting up the other computer
 - thursday tasks
