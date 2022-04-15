@@ -1,5 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
+- install spine
+- setting up the other branch for homebase
+- setting up the other computer
+- thursday tasks
+- investigate gamepad on phaser
 
 --- VERSION 0.09R RELEASE
 
