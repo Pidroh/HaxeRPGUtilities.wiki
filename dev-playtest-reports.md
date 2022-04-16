@@ -180,3 +180,11 @@
   - not 100% percent clear what the euqipment slots are
 - Just selecting a slot tab (like armor) should show armors (but without actually doing the same as clicking)
 - clicking on equipment thing which has no equipments (should be disabled)
+
+2022/04/16
+- game is more fun with damage numbers
+- title tab button disappearing sucks
+- hard to notice you have stopped gaining experience once XP is maxed out (maybe increase the XP cap)
+- it's a bit weird when the enemy dies (death animation...?)
+- hard to know which region you are browsing in (either animate the buttons or add the header on area buttons or both)
+- XP numbers overlapping some times (change positioning algorithm)

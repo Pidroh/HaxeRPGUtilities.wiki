@@ -1,5 +1,13 @@
 # TODO
 ```
+- using keyboard while something is cursored on mouse results in annoying behavior
+- Dropped equipment too bright
+- XP numbers overlapping some times (change positioning algorithm)
+- increase XP cap
+- title tab button disappearing fix
+- setting up the other computer
+- setting up the other branch for homebase
+- get gri wiki from git
 - hover MP & HP
 - fix event log to not overlap
 - make damage numbers not appear outside of battle tab

@@ -1,0 +1,16 @@
+# ROADMAP
+Current Goal: release on Steam early access
+
+
+2022 Goals: launch game on console
+
+### Launch game on Console kouryaku
+- To launch game on console it is better to already have good results on Steam
+  - best way to get good results on Steam is to release many times on Steam
+- Good amount of reviews is desirable to show good results on Steam
+- To get a good amount of reviews with GRI / similar games, it is better if the game is long and deep
+ - How long and how deep though, is a hard question 
+  - average play time of reviewers should be longer than Daily Espada
+  - number of reviews shuold also be higher than Daily Espada (three times higher)
+
+- Idle games have been on the Switch but even those are a bit more sophisticated graphically

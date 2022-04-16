@@ -1,29 +1,17 @@
  # GOAL: Steam beta with test achievements
 ```
-- get gri wiki from git
-- setting up the other branch for homebase
-- setting up the other computer
-- thursday tasks
+- simple attack animation
 - investigate gamepad on phaser
 
+
 --- VERSION 0.09R RELEASE
+
+- move things from manager.md to life thoughts once you have internet
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
 # TO DISCUSS
-- using keyboard while something is cursored on mouse results in annoying behavior
-- new mystic elf enemy with high defense, low speed, low HP, high attack, and anti-pierce
-- Dropped equipment too bright
-- Dropped equipment gets jumbled up on multiline equipments
-- Lifethoughts?
-  - System X Fantasy
-   - Persona social links are a content-dependant system to realize a fantasy
-    - making it more system oriented might crush players expectations or create something too different
-   - Dragon forms in BoF are also kinda fantasy content-based, kinda?
-     - can be made more system-based, kinda, but there would be a higher demand for art to realize the DRAGON fantasy and BoF reborn fantasy
-   - FF Jobs have a lower demand on graphics, the system is the fantasy
-   - being a blacksmith fantasy is also a system-oriented fantasy
 
 ## Animation system design
 - ui elements have an override of attributes for animations

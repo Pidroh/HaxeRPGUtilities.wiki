@@ -29,6 +29,8 @@ Welcome to the HaxeRPGUtilities wiki!
 - damage numbers 
 - XP get visualization
 - hover MP & HP
+- Dropped equipment too bright
+- using keyboard while something is cursored on mouse results in annoying behavior
 --- VERSION 0.09R
 
 
@@ -36,6 +38,7 @@ Welcome to the HaxeRPGUtilities wiki!
 - gamepad support 
 - simple attack animations
 - high attention on next area button
+
 
 ### FOR STEAM EA RELEASE
 - high priority
@@ -62,6 +65,9 @@ Welcome to the HaxeRPGUtilities wiki!
 
 
 ## TO ASSIGN PRIORITY
+- it's a bit weird when the enemy dies (death animation...?)
+- NEED SETS BEFORE ADDING: new mystic elf enemy with high defense, low speed, low HP, high attack, and anti-pierce
+- hard to know which region you are browsing in (either animate the buttons or add the header on area buttons or both)
 - very confusing initial equipment
   - equip sell buttons are far below
   - not 100% percent clear what the euqipment slots are
