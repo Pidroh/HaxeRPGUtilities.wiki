@@ -31,12 +31,12 @@ Welcome to the HaxeRPGUtilities wiki!
 - hover MP & HP
 - Dropped equipment too bright
 - using keyboard while something is cursored on mouse results in annoying behavior
+- simple attack animations
 --- VERSION 0.09R
 
 
 ### FOR STEAM DEMO RELEASE
 - gamepad support 
-- simple attack animations
 - high attention on next area button
 
 

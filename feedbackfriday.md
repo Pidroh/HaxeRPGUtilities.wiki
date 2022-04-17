@@ -38,3 +38,7 @@ Soul Crush not having auto advance area being a pain in the ass
 
 --------------------------------------------------------------------------------------------------------
 
+DATABASE FEEDBACK
+"Add exit, allow me to minimize, and allow for auto reatart of lvl(may be in the game and I'm not far enough in yet). I may submit more later. Thanks for now."
+
+"Started the game. BOOM... it's fullscreen with no settings whatsoever. There is no mode choice, no resolution choice, nothing. The only way around is to alt+enter but than I still can't resize the window. IMO there should be either free choice of size (like I can resize web browser) or at least a set number of available resolutions like NGU. "

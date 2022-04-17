@@ -1,11 +1,13 @@
  # GOAL: Steam beta with test achievements
 ```
-- simple attack animation
-- investigate gamepad on phaser
+- put equiipment names when showing sets but not when normal equip
+- high attention on next area button
+- mockup of set buttons
 
 
 --- VERSION 0.09R RELEASE
 
+- investigate gamepad on phaser
 - move things from manager.md to life thoughts once you have internet
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.

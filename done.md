@@ -1,5 +1,10 @@
 # TODO
 ```
+- hover on set button
+- investigate how the actor battle view does hovering to copy that
+- set button input processing in GRIControlEquip? Or GRIControl? Let's make it GRI Control
+- class for set button view
+- simple attack animation
 - using keyboard while something is cursored on mouse results in annoying behavior
 - Dropped equipment too bright
 - XP numbers overlapping some times (change positioning algorithm)
