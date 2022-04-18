@@ -1,5 +1,7 @@
 # TODO
 ```
+- redo equipment mockup with new positioning for set buttons and main action buttons
+- cursor group for set buttons in battle
 - new layout for set buttons in battle 
 - mockup of set buttons
 - put equiipment names when showing sets but not when normal equip

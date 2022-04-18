@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- cursor group for set buttons in battle
-- redo equipment mockup with new positioning for set buttons and main action buttons
 - set buttons on equipment
 - high attention on next area button
 
