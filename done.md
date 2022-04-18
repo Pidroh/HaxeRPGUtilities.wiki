@@ -1,5 +1,8 @@
 # TODO
 ```
+- call highlight method in griequipcontrol
+- call highlight method in gricontrol
+- create highlight method in set view
 - keyboard navigation out of equip set buttons
 - tweak distance of buttons in equip main action and in set buttons
 - redo equipment mockup with new positioning for set buttons and main action buttons
