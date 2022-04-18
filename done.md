@@ -1,5 +1,8 @@
 # TODO
 ```
+- new layout for set buttons in battle 
+- mockup of set buttons
+- put equiipment names when showing sets but not when normal equip
 - hover on set button
 - investigate how the actor battle view does hovering to copy that
 - set button input processing in GRIControlEquip? Or GRIControl? Let's make it GRI Control
