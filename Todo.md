@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- keyboard navigation out of equip set buttons
 - add hover to equip set buttons
 - set buttons on equipment
 - high attention on next area button

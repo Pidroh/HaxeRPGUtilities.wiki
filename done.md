@@ -1,5 +1,6 @@
 # TODO
 ```
+- keyboard navigation out of equip set buttons
 - tweak distance of buttons in equip main action and in set buttons
 - redo equipment mockup with new positioning for set buttons and main action buttons
 - cursor group for set buttons in battle
