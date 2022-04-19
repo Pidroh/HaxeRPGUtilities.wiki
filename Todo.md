@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- set buttons on equipment
 - high attention on next area button
 
 

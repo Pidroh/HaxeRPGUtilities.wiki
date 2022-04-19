@@ -1,5 +1,6 @@
 # TODO
 ```
+- set buttons on equipment
 - call highlight method in griequipcontrol
 - call highlight method in gricontrol
 - create highlight method in set view
