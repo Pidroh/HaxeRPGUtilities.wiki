@@ -1,18 +1,26 @@
  # GOAL: Steam beta with test achievements
 ```
-- high attention on next area button
-
-
+- Exit button
+- resolution ideas (try NGU)
+- implement resolutions
 
 --- VERSION 0.09R RELEASE
 
-- investigate gamepad on phaser
+
 - move things from manager.md to life thoughts once you have internet
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
 # TO DISCUSS
+- player feedback handling (screen size, exit button)
+- now that you have set support, you can add new content
+ - basic equipment for magic attack
+ - new challenge areas based on magic attack
+ - anti-pierce attribute
+ - anti-pierce challenge areas (mystic elf, advanced Tortoise with even higher scaling + bonuses)
+ - new simpler initial equipment for the first few areas (possibly through treasure chests instead of drops)
+ - after all the above, have areas you can only enter once in a while (by using some kind of ticket that drops randomly) to get advanced equipment (there is also story mode to code... so maybe areas once in a while won't make it for a while)
 
 ## Animation system design
 - ui elements have an override of attributes for animations

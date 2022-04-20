@@ -1,5 +1,7 @@
 # TODO
 ```
+- unity joypad implemented
+- test X and circle joypad unity
 - set buttons on equipment
 - call highlight method in griequipcontrol
 - call highlight method in gricontrol

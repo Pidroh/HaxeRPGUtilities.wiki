@@ -37,7 +37,6 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ### FOR STEAM DEMO RELEASE
 - gamepad support 
-- high attention on next area button
 
 
 ### FOR STEAM EA RELEASE
@@ -66,6 +65,7 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ## TO ASSIGN PRIORITY
 - it's a bit weird when the enemy dies (death animation...?)
+- high attention on next area button
 - NEED SETS BEFORE ADDING: new mystic elf enemy with high defense, low speed, low HP, high attack, and anti-pierce
 - hard to know which region you are browsing in (either animate the buttons or add the header on area buttons or both)
 - very confusing initial equipment
