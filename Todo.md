@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- Exit button
 - resolution ideas (try NGU)
 - implement resolutions
 

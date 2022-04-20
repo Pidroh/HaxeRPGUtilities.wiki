@@ -1,5 +1,6 @@
 # TODO
 ```
+- Exit button
 - unity joypad implemented
 - test X and circle joypad unity
 - set buttons on equipment
