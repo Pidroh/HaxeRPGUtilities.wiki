@@ -1,5 +1,7 @@
 # TODO
 ```
+- implement resolutions
+- resolution ideas (try NGU)
 - Exit button
 - unity joypad implemented
 - test X and circle joypad unity

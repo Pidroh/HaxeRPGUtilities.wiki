@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- resolution ideas (try NGU)
-- implement resolutions
 
 --- VERSION 0.09R RELEASE
 
