@@ -1,5 +1,7 @@
 # TODO
 ```
+- commit: data structures for region data (gricontrol/battlemanager)
+- fix compilation problems
 - implement resolutions
 - resolution ideas (try NGU)
 - Exit button

@@ -1,5 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
+- put region data in battlemanager configuration while also putting region name in GRICconfiguration
+- write tests for loading and saving with bm in dimension
+- big update for Steam next fest?
+ - write reasoning for big update (marketing isn't the main goal, main goal is to try something new and get feedback from a bunch of new players, making the Steam Next Fest meaningful)
+- story mode support
 
 --- VERSION 0.09R RELEASE
 
@@ -18,6 +23,12 @@
  - anti-pierce challenge areas (mystic elf, advanced Tortoise with even higher scaling + bonuses)
  - new simpler initial equipment for the first few areas (possibly through treasure chests instead of drops)
  - after all the above, have areas you can only enter once in a while (by using some kind of ticket that drops randomly) to get advanced equipment (there is also story mode to code... so maybe areas once in a while won't make it for a while)
+
+## Region Data System
+new data structure contain region name, region type, procedural enemy sheet
+
+## Story Mode System design
+
 
 ## Animation system design
 - ui elements have an override of attributes for animations

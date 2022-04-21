@@ -43,7 +43,7 @@ Welcome to the HaxeRPGUtilities wiki!
 - high priority
  - UNITY: Steam cloud save
  - fix keyboard / mouse usability issues
- - remapable keyboard controls 
+ - remapable keyboard controls?
  - no found bugs and usability issues
 - Medium priority
  - decent save system
@@ -59,7 +59,6 @@ Welcome to the HaxeRPGUtilities wiki!
  - broad sword increase defense
  - heavy sword increase Slash damage
  - Achievement bonus damage (as an irremovable invisible buff) or just add it as a stat in recalculate stats
- - set support
  - character tab
 
 
