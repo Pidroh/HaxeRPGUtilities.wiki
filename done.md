@@ -1,5 +1,6 @@
 # TODO
 ```
+- send GRIControl the configurations when setting up in setupTitle
 - make tests work again
 - commit: data structures for region data (gricontrol/battlemanager)
 - fix compilation problems
