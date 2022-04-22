@@ -1,5 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
+- put buttons for configurations in title screen
+- enforce configuration change through title screen
 - put region data in battlemanager configuration while also putting region name in GRICconfiguration
 - write tests for loading and saving with bm in dimension
 - big update for Steam next fest?

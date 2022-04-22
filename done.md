@@ -1,5 +1,6 @@
 # TODO
 ```
+- make tests work again
 - commit: data structures for region data (gricontrol/battlemanager)
 - fix compilation problems
 - implement resolutions
