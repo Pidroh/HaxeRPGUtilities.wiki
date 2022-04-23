@@ -1,5 +1,6 @@
 # TODO
 ```
+- put region data in battlemanager configuration while also putting region name in GRICconfiguration
 - enforce configuration change through title screen
 - put buttons for configurations in title screen
 - Continue button have int data to know which continue button it is

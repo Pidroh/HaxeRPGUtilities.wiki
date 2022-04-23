@@ -24,31 +24,40 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ## NEXT VERSIONS
 
---- VERSION 0.08R BROWSER
-
 - damage numbers 
 - XP get visualization
 - hover MP & HP
-- Dropped equipment too bright
-- using keyboard while something is cursored on mouse results in annoying behavior
 - simple attack animations
---- VERSION 0.09R
+- fix: using keyboard while something is cursored on mouse resulting in annoying behavior
+- Steam: gamepad support
+- Dropped equipment color adjustment
+--- VERSION 0.09R BROWSER
+
+--- VERSION 0.09R UNITY
+
+
+
+
+### STORY MODE TODO LIST IN ORDER OF PLAYABILITY
+- Implement a region with a couple of areas in the new format, no drops
+- implement fixed drop on area cleared, add drops for some weapon and armor
+- create new drop system and implement it to stop old things dropping
+- implement system for different resource - different item type upgrade
 
 
 ### FOR STEAM DEMO RELEASE
-- gamepad support 
-
+ - Enough features are present
 
 ### FOR STEAM EA RELEASE
 - high priority
  - UNITY: Steam cloud save
  - fix keyboard / mouse usability issues
- - remapable keyboard controls?
+ - remapable keyboard controls? (could be unnecessary)
  - no found bugs and usability issues
 - Medium priority
  - decent save system
    - save on tab transitions and dialog showings
- - remove limits to equipment
+ - remove limits to equipment (? maybe not... Maybe just a dialog?)
  - New official achievements for danger areas & normal areas
  - Content difference between demo and real game
  - save system configuration

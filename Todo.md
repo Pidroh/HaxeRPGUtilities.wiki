@@ -1,12 +1,16 @@
  # GOAL: Steam beta with test achievements
 ```
-- put region data in battlemanager configuration while also putting region name in GRICconfiguration
+- Implement a region with a couple of areas in the new format, no drops
+
+--- VERSION 0.09R BROWSER ONCE YOU GET HOME
+
+
 - write tests for loading and saving with bm in dimension
 - big update for Steam next fest?
  - write reasoning for big update (marketing isn't the main goal, main goal is to try something new and get feedback from a bunch of new players, making the Steam Next Fest meaningful)
 - story mode support
 
---- VERSION 0.09R RELEASE
+
 
 
 - move things from manager.md to life thoughts once you have internet
@@ -25,9 +29,34 @@
  - after all the above, have areas you can only enter once in a while (by using some kind of ticket that drops randomly) to get advanced equipment (there is also story mode to code... so maybe areas once in a while won't make it for a while)
 
 ## Region Data System
-new data structure contain region name, region type, procedural enemy sheet
+new data structure contain region name, region type, procedural enemy sheet, everything necessary for a challenge region and for a new story mode region
 
 ## Story Mode System design
+- Differences from Lagrima Continent
+ - no Soul Crush
+ - increase-able level cap
+ - finite content
+ - finite loot
+ - new scaling of stats as necessary
+ - new level up system (choose from 3 random stats)
+- New Main Systems
+ - new semiprocedural region system
+  - fixed only once prize for clearing
+  - drops with multiple rarities (some of them unique, only drop once)
+  - can only get drops for which max resource is higher than 0
+ - boss generation system based on a given hero
+   - procedurally create a challenging boss based on given hero stats
+ - new upgrade system
+   - each equipment type has their own currencies
+   - costs to upgrade start low and scale
+   - limit break is still there
+   - adding magic properties to the item is also a thing (after limit breaking X times can reset the item and add magic property)
+ - Resource cap system
+  - resources have caps
+  - certain areas have cap increasing clear bonuses
+  - NOTE: I have decided to go against a crafting system to reduce the scope of the game
+
+
 
 
 ## Animation system design
