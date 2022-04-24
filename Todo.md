@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- sets not available from the beginning
 --- VERSION 0.10 UNITY
 --- VERSION 0.10 BROWSER
 

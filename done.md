@@ -1,5 +1,6 @@
 # TODO
 ```
+- sets not available from the beginning
 - adamanstoise name getting cut off
 --- VERSION 0.10 UNITY
 - examine soul crush problem
