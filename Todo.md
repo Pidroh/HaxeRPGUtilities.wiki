@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix region not unlock
 --- VERSION 0.09R BROWSER ONCE YOU GET HOME
 
 - write cutscenes

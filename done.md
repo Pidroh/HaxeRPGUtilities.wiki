@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix region not unlock
 - fixed title screen button appear
 - put region data in battlemanager configuration while also putting region name in GRICconfiguration
 - enforce configuration change through title screen
