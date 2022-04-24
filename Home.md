@@ -4,11 +4,14 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # CURRENT    2022 / 04 / 07
 
-- feedback system in Unity with review
-- after initial cutscene, title & battle tab only
-- keyboard support for popups
-- popup at region unlock
---- VERSION 0.07R BROWSER
+- damage numbers 
+- XP get visualization
+- hover MP & HP
+- simple attack animations
+- fix: using keyboard while something is cursored on mouse resulting in annoying behavior
+- Steam: gamepad support
+- Dropped equipment color adjustment
+--- VERSION 0.09R BROWSER
 
 - feedback separated from review (same UI, different tabs)
 - keyboard prompts
@@ -24,14 +27,7 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ## NEXT VERSIONS
 
-- damage numbers 
-- XP get visualization
-- hover MP & HP
-- simple attack animations
-- fix: using keyboard while something is cursored on mouse resulting in annoying behavior
-- Steam: gamepad support
-- Dropped equipment color adjustment
---- VERSION 0.09R BROWSER
+
 
 --- VERSION 0.09R UNITY
 
@@ -109,6 +105,12 @@ Welcome to the HaxeRPGUtilities wiki!
 - cursor image KH style that moves around
 
 ## PAST VERSIONS
+
+- feedback system in Unity with review
+- after initial cutscene, title & battle tab only
+- keyboard support for popups
+- popup at region unlock
+--- VERSION 0.07R BROWSER
 
 - fix soul crush delayed bug
 - fix 'hold keyboard  skip area bug'

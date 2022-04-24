@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
---- VERSION 0.09R BROWSER ONCE YOU GET HOME
 
 - write cutscenes
 - clean up all these tasks whend doing saturday tasks

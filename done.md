@@ -1,5 +1,6 @@
 # TODO
 ```
+--- VERSION 0.09R BROWSER ONCE YOU GET HOME
 - fix region not unlock
 - fixed title screen button appear
 - put region data in battlemanager configuration while also putting region name in GRICconfiguration
