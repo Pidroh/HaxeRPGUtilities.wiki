@@ -9,19 +9,10 @@ Welcome to the HaxeRPGUtilities wiki!
 - hover MP & HP
 - simple attack animations
 - fix: using keyboard while something is cursored on mouse resulting in annoying behavior
-- Steam: gamepad support
+- Steam: gamepad support & save fixes & small QOL
 - Dropped equipment color adjustment
---- VERSION 0.09R BROWSER
+--- VERSION 0.09R BROWSER & STEAM
 
-- feedback separated from review (same UI, different tabs)
-- keyboard prompts
-- Touch screen support
-- street enemies number adjustment
-- Locked skill hover message going over the box
-- loot list label
-- tweaked graphics
-- hovered tweaks
---- VERSION 0.08R STEAM BETA
 
 # IDLE ROADMAP
 
@@ -34,16 +25,10 @@ Welcome to the HaxeRPGUtilities wiki!
 - sets not available from the beginning
 - button reminders visibile even if button is disabled
 - adamanstoise name getting cut off
---- VERSION 0.10 UNITY
+- MORE?
+--- VERSION 0.10 BROWSER
 
 
-
-
-### STORY MODE TODO LIST IN ORDER OF PLAYABILITY
-- Implement a region with a couple of areas in the new format, no drops
-- implement fixed drop on area cleared, add drops for some weapon and armor
-- create new drop system and implement it to stop old things dropping
-- implement system for different resource - different item type upgrade
 
 
 
@@ -115,6 +100,16 @@ Welcome to the HaxeRPGUtilities wiki!
 - cursor image KH style that moves around
 
 ## PAST VERSIONS
+
+- feedback separated from review (same UI, different tabs)
+- keyboard prompts
+- Touch screen support
+- street enemies number adjustment
+- Locked skill hover message going over the box
+- loot list label
+- tweaked graphics
+- hovered tweaks
+--- VERSION 0.08R STEAM BETA
 
 - feedback system in Unity with review
 - after initial cutscene, title & battle tab only

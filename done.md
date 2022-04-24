@@ -1,5 +1,6 @@
 # TODO
 ```
+- adamanstoise name getting cut off
 --- VERSION 0.10 UNITY
 - examine soul crush problem
 - button reminders visibile even if button is disabled
