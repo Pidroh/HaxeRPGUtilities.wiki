@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- remove hover on mouse triggering equip tab change, but keep on keyboard
 - sets not available from the beginning
 - button reminders visibile even if button is disabled
 - adamanstoise name getting cut off
