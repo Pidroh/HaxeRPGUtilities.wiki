@@ -1,0 +1,56 @@
+title: A fine morning.
+tags: 
+colorID: 0
+position: 0,0
+---
+<<HBUTTONLABELWake upH>>
+It's a fine morning. 
+You head for the door, ready to go outside.
+Mom: You're going out today too? Where to?
+You: Kill some monsters, mom.
+Mom: Why do I even ask, she does this every day...
+===
+title: Time for dinner
+tags: 
+colorID: 0
+position: 200,0
+---
+<HCONDITION return global["maxarea"] > 2; H>
+<<HBUTTONLABELI'm hungry...H>>
+Your rumbling stomach made you decide to go back home.
+You: I'm back
+Mom: Good, it's time for dinner.
+You: Hey mom...
+Mom: What is wrong, dear?
+You: I'm leaving town
+Mom: Hahahahaa, oh You...
+Mom: And I'm Mboi, God of Waterways!
+You: ...
+Mom: C'mon, eat up.
+You go back to bed, unsatisfied with what your mom said.
+===
+title: Become stronger
+tags: 
+colorID: 0
+position: 0, 400
+---
+<HCONDITION return global["herolevel"] > 8; H>
+<<HBUTTONLABELHow do I get stronger...H>>
+You stop moving and take a deep breath. 
+You stare at your hands, which are stronger than ever.
+Yet, something concerns you.
+You: I feel like it becomes harder and harder to become stronger...
+A shady man approaches you.
+Man: Hey kid.
+You: Who are you?
+Man: Name's Cid. 
+You: I feel like I've seen that name before...
+Cid: You wanna become stronger? Heh. Sometimes you gotta lose it all to reach a new height.
+Cid: Anyways, take this. It teaches you how to Soul Crush.
+He hands you an old scroll.
+You: I shouldn't really take things from strangers...
+You: But oh well. I'll take a shot. Hope it doesn't get me killed.
+Cid: You may not be able to do it now, but someday... Good luck, kid.
+---
+Soul Crush is now accessible. You need to be at a certain level to use it.
+===

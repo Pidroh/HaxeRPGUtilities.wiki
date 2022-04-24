@@ -1,0 +1,52 @@
+[
+	{
+		"title": "Start",
+		"tags": "",
+		"body": "The sun is setting. \nNot wanting to be late, you head out for the road.",
+		"position": {
+			"x": -1425,
+			"y": -541
+		},
+		"colorID": 0
+	},
+	{
+		"title": "A golden statue",
+		"tags": "",
+		"body": "You enter in a house, a man comes to meet you.\nIsabel: Hey, hope you didn't wait.\nThe man smiles when he sees you.\nMarino: For a mischief-maker, you are good at keeping time.\nIsabel: The meeting place is behind the church, right? St. Isabel.\nThe man picks up a golden statue of a woman.\nMarino: Just get the package and give them the statue. \nThe man gives you a severe look as you pick up the statue, almost angry.\nMarino: That statue is a beautiful work of art. Take good care of it.\nMarino: And do not cause trouble. Are we clear?\nYou nod assuringly and head out of the house.",
+		"position": {
+			"x": -1209,
+			"y": -540
+		},
+		"colorID": 0
+	},
+	{
+		"title": "The deal",
+		"tags": "",
+		"body": "In the back of the church three man in armor are waiting for you.\nIsabel: You have the package?\nThe man points his hand to a large wooden box.\nIsabel: That thing is huge. How am I gonna carry that...?\nKnight: You will use my personal carriage. The rider is a man of trust.\nYou nod repeatedly, convinced.\nYou take out the golden statue, for the man to see.\nThe man nods at you and comes closer to take the statue.\n...\n...\n...\n5 days later.\nYou sleep peacefully in your bed.\nUntil you wake up as someone loudly knocks on the door.\nIsabel: You better have a pretty good reason to be knocking there.\nSoldier: You have been summoned by Dom Pedro IV. \nYou yawn, looking at the soldier.\nSoldier: The King has a royal request of most urgence.\nAnd off you go, to meet the king.",
+		"position": {
+			"x": -989,
+			"y": -540
+		},
+		"colorID": 0
+	},
+	{
+		"title": "The Court",
+		"tags": "",
+		"body": "You walk into the courtroom.\nMarino: This is Isabel. There is no one better suited for the job, your majesty.\nThe King, Dom Pedro IV, looks at you with a mix of disgust and distrust.\nDom Pedro IV: Marino, I was expecting someone a bit more... Human.\nMarino: She IS human, your majesty. The Sahi may be mystical, but they are as human as I am.\nDom Pedro IV: ...Isabel. I do not trust you or your kind. But I trust Marino. \nDom Pedro IV: Yet, I want you to hear my request. My daughter has been captured.\nDom Pedro IV: Please, rescue her.\nIsabel: It would be my honor, your majesty. I'll do whatever it takes to save our royal princess.\nThe King looked surprised at your words.\nDom Pedro IV: She has manners. You have raised her well, Marino. \nDom Pedro IV: Go to the east gate and ask for Victor. He will tell you what you need to know.",
+		"position": {
+			"x": -768,
+			"y": -541
+		},
+		"colorID": 0
+	},
+	{
+		"title": "Victor of the Royal Guard",
+		"tags": "",
+		"body": "Victor; You must be Isabel. I'm Victor of the Royal Guard. \nThe man does not seen happy to meet you.\nVictor: The princess is believed to be held at San Marcelo Fort. I will accompany you.\nIsabel: Pleasure to meet you, sir Victor.\nIsabel: Who captured the princess? Are they asking for ransom?\nVictor: You do not need to know. \nIsabel: ...Listen, Victor. We want the same thing.\nIsabel: To save the princess.\nVictor: ...Apologies. They believe it was the leader of the Royal Guard who captured her.\nIsabel: Oh... Guess we'll know when we get there. Let's go.",
+		"position": {
+			"x": -553,
+			"y": -547
+		},
+		"colorID": 0
+	}
+]

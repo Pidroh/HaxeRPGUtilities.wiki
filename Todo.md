@@ -1,13 +1,30 @@
  # GOAL: Steam beta with test achievements
 ```
+- fix region not unlock
+--- VERSION 0.09R BROWSER ONCE YOU GET HOME
+
+- write cutscenes
+- clean up all these tasks whend doing saturday tasks
+- once cutscenes are ready, create new league for that content?
+- Story Mode
+ - use new story mode structure you designed?
+ - or create simpler structure that reuses what you have built so far a bit more?
+
+
+WHAT DO YOU WANT TO OFFER PLAYERS?
+ - interesting, addictive, self-balanced, infinite content
+HOW DOES STORY MODE ADD INTO THAT?
+ - It doesn't. It is finite, limited content. 
+
 - Implement a region with a couple of areas in the new format, no drops
 
---- VERSION 0.09R BROWSER ONCE YOU GET HOME
+
 
 
 - write tests for loading and saving with bm in dimension
 - big update for Steam next fest?
  - write reasoning for big update (marketing isn't the main goal, main goal is to try something new and get feedback from a bunch of new players, making the Steam Next Fest meaningful)
+ - but keep releasing small content upgrades
 - story mode support
 
 
