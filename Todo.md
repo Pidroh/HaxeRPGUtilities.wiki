@@ -1,8 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-# 0.09 patch on browser
-
-- make every set start with that specific skill set
 - remove hover on mouse triggering equip tab change, but keep on keyboard
 - sets not available from the beginning
 - button reminders visibile even if button is disabled

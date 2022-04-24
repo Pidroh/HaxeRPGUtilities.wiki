@@ -1,5 +1,7 @@
 # TODO
 ```
+- make every set start with that specific skill set
+# 0.09 patch on browser
 - Unlock an area wtf as soon as you start the game
 --- VERSION 0.09R BROWSER ONCE YOU GET HOME
 - fix region not unlock
