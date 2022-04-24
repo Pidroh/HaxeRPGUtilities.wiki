@@ -1,52 +1,26 @@
  # GOAL: Steam beta with test achievements
 ```
+# 0.09 patch on browser
+
+- make every set start with that specific skill set
+- remove hover on mouse triggering equip tab change, but keep on keyboard
+- sets not available from the beginning
+- button reminders visibile even if button is disabled
+- adamanstoise name getting cut off
+--- VERSION 0.10 UNITY
+--- VERSION 0.10 BROWSER
 
 - write cutscenes
-- clean up all these tasks whend doing saturday tasks
-- once cutscenes are ready, create new league for that content?
-- Story Mode
- - use new story mode structure you designed?
- - or create simpler structure that reuses what you have built so far a bit more?
-
-
-WHAT DO YOU WANT TO OFFER PLAYERS?
- - interesting, addictive, self-balanced, infinite content
-HOW DOES STORY MODE ADD INTO THAT?
- - It doesn't. It is finite, limited content. 
-
-- Implement a region with a couple of areas in the new format, no drops
-
-
-
-
-- write tests for loading and saving with bm in dimension
-- big update for Steam next fest?
- - write reasoning for big update (marketing isn't the main goal, main goal is to try something new and get feedback from a bunch of new players, making the Steam Next Fest meaningful)
- - but keep releasing small content upgrades
-- story mode support
-
-
-
-
-- move things from manager.md to life thoughts once you have internet
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
 # TO DISCUSS
-- player feedback handling (screen size, exit button)
-- now that you have set support, you can add new content
- - basic equipment for magic attack
- - new challenge areas based on magic attack
- - anti-pierce attribute
- - anti-pierce challenge areas (mystic elf, advanced Tortoise with even higher scaling + bonuses)
- - new simpler initial equipment for the first few areas (possibly through treasure chests instead of drops)
- - after all the above, have areas you can only enter once in a while (by using some kind of ticket that drops randomly) to get advanced equipment (there is also story mode to code... so maybe areas once in a while won't make it for a while)
 
 ## Region Data System
 new data structure contain region name, region type, procedural enemy sheet, everything necessary for a challenge region and for a new story mode region
 
-## Story Mode System design
+## Story Mode System design OUTDATED TOO COMPLEX
 - Differences from Lagrima Continent
  - no Soul Crush
  - increase-able level cap

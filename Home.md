@@ -29,7 +29,12 @@ Welcome to the HaxeRPGUtilities wiki!
 
 
 
---- VERSION 0.09R UNITY
+- make every set start with that specific skill set
+- remove hover on mouse triggering equip tab change, but keep on keyboard
+- sets not available from the beginning
+- button reminders visibile even if button is disabled
+- adamanstoise name getting cut off
+--- VERSION 0.10 UNITY
 
 
 
@@ -71,13 +76,11 @@ Welcome to the HaxeRPGUtilities wiki!
 ## TO ASSIGN PRIORITY
 - it's a bit weird when the enemy dies (death animation...?)
 - high attention on next area button
-- NEED SETS BEFORE ADDING: new mystic elf enemy with high defense, low speed, low HP, high attack, and anti-pierce
+- new mystic elf enemy with high defense, low speed, low HP, high attack, and anti-pierce
 - hard to know which region you are browsing in (either animate the buttons or add the header on area buttons or both)
 - very confusing initial equipment
   - equip sell buttons are far below
   - not 100% percent clear what the euqipment slots are
-- Animations
-- Damage numbers
 - red thing on HP bar
 - effect when taking damage
 - battle speed up on damage zero (if no buffs)
@@ -92,6 +95,13 @@ Welcome to the HaxeRPGUtilities wiki!
   - Either automatically calculate it for the player or let the player use up that time freely
    - if automatically calculate it, always default to main area
 -  A) Steam early access OR create goals to launch on Steam early access (wishlist goal?)
+- now that you have set support, you can add new content
+ - basic equipment for magic attack
+ - new challenge areas based on magic attack
+ - anti-pierce attribute
+ - anti-pierce challenge areas (mystic elf, advanced Tortoise with even higher scaling + bonuses)
+ - new simpler initial equipment for the first few areas (possibly through treasure chests instead of drops)
+ - after all the above, have areas you can only enter once in a while (by using some kind of ticket that drops randomly) to get advanced equipment (there is also story mode to code... so maybe areas once in a while won't make it for a while)
 
 ### MAYBE
 - achievement images generation (procedurally on Python)

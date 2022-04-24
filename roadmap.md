@@ -1,8 +1,13 @@
 # ROADMAP
 Current Goal: release on Steam early access
 
+TAKE IT EASY, A GOOD DEVELOPER IS A HAPPY DEVELOPER
 
 2022 Goals: launch game on console
+
+Keep going with small updates instead of trying to go for a bigger update, because it is easier on you psychologically
+
+EA GRI => GRI => Market Research for GRI Graphics => GRI with Graphics => Market Research for new project
 
 ### Launch game on Console kouryaku
 - To launch game on console it is better to already have good results on Steam

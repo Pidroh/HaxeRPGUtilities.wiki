@@ -188,3 +188,9 @@
 - it's a bit weird when the enemy dies (death animation...?)
 - hard to know which region you are browsing in (either animate the buttons or add the header on area buttons or both)
 - XP numbers overlapping some times (change positioning algorithm)
+
+2022/04/24
+- Unlock an area wtf as soon as you start the game
+- Sets button showing up below, a bit confusing, "red mage of defense" and etc, player can lose their skills by changing set (maybe make every set start with that specific skill set)
+- button reminders visibile even if button is disabled
+- adamanstoise name getting cut off

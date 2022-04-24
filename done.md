@@ -1,5 +1,6 @@
 # TODO
 ```
+- Unlock an area wtf as soon as you start the game
 --- VERSION 0.09R BROWSER ONCE YOU GET HOME
 - fix region not unlock
 - fixed title screen button appear
