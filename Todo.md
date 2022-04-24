@@ -1,7 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
 - sets not available from the beginning
-- button reminders visibile even if button is disabled
 - adamanstoise name getting cut off
 --- VERSION 0.10 UNITY
 --- VERSION 0.10 BROWSER

@@ -1,5 +1,6 @@
 # TODO
 ```
+- button reminders visibile even if button is disabled
 - remove hover on mouse triggering equip tab change, but keep on keyboard
 - make every set start with that specific skill set
 # 0.09 patch on browser
