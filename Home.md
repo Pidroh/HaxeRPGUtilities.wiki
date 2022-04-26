@@ -25,7 +25,6 @@ Welcome to the HaxeRPGUtilities wiki!
 - sets not available from the beginning
 - button reminders visibile even if button is disabled
 - adamanstoise name getting cut off
-- MORE?
 --- VERSION 0.10 BROWSER
 
 

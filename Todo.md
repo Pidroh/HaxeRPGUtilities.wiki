@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- test if error is actually being sent / saved
 - right now, save problems don't crash the game, so you can send that error to the server
 - Steam cloud save
 - https://partner.steamgames.com/doc/api/ISteamRemoteStorage
