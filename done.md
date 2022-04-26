@@ -1,5 +1,7 @@
 # TODO
 ```
+- save to local file too when saving 
+- test save game on mac x_x
 - sets not available from the beginning
 - adamanstoise name getting cut off
 --- VERSION 0.10 UNITY

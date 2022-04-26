@@ -1,9 +1,21 @@
  # GOAL: Steam beta with test achievements
 ```
+- error report API
+- right now, save problems don't crash the game, so you can send that error to the server
+- Steam cloud save
+- https://partner.steamgames.com/doc/api/ISteamRemoteStorage
+- tuesday night monday manager tasks
+
+- save problem candidates
+ - cannot save to local storage (CLEAR)
+ - json is somehow corrupted 
+
+- write cutscenes
+
 --- VERSION 0.10 UNITY
 --- VERSION 0.10 BROWSER
 
-- write cutscenes
+
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 

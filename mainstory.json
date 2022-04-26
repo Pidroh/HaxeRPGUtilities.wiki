@@ -4,8 +4,8 @@
 		"tags": "",
 		"body": "The sun is setting. \nNot wanting to be late, you head out for the road.",
 		"position": {
-			"x": -1425,
-			"y": -541
+			"x": -1447,
+			"y": -576
 		},
 		"colorID": 0
 	},
@@ -14,28 +14,28 @@
 		"tags": "",
 		"body": "You enter in a house, a man comes to meet you.\nIsabel: Hey, hope you didn't wait.\nThe man smiles when he sees you.\nMarino: For a mischief-maker, you are good at keeping time.\nIsabel: The meeting place is behind the church, right? St. Isabel.\nThe man picks up a golden statue of a woman.\nMarino: Just get the package and give them the statue. \nThe man gives you a severe look as you pick up the statue, almost angry.\nMarino: That statue is a beautiful work of art. Take good care of it.\nMarino: And do not cause trouble. Are we clear?\nYou nod assuringly and head out of the house.",
 		"position": {
-			"x": -1209,
-			"y": -540
+			"x": -1214,
+			"y": -572
 		},
 		"colorID": 0
 	},
 	{
 		"title": "The deal",
 		"tags": "",
-		"body": "In the back of the church three man in armor are waiting for you.\nIsabel: You have the package?\nThe man points his hand to a large wooden box.\nIsabel: That thing is huge. How am I gonna carry that...?\nKnight: You will use my personal carriage. The rider is a man of trust.\nYou nod repeatedly, convinced.\nYou take out the golden statue, for the man to see.\nThe man nods at you and comes closer to take the statue.\n...\n...\n...\n5 days later.\nYou sleep peacefully in your bed.\nUntil you wake up as someone loudly knocks on the door.\nIsabel: You better have a pretty good reason to be knocking there.\nSoldier: You have been summoned by Dom Pedro IV. \nYou yawn, looking at the soldier.\nSoldier: The King has a royal request of most urgence.\nAnd off you go, to meet the king.",
+		"body": "In the back of the church three man in armor are waiting for you.\nIsabel: You have the package?\nThe man points his hand to a large wooden box.\nIsabel: That thing is huge. How am I gonna carry that...?\nKnight: You will use my personal carriage. The rider is a man of trust.\nYou nod repeatedly, convinced.\nYou take out the golden statue, for the man to see.\nThe man nods at you and comes closer to take the statue.\n...\n...\n...\n5 days later.\nYou wake up as the sun light hits your face.\nYou were sleeping peacefully in your bed.",
 		"position": {
-			"x": -989,
-			"y": -540
+			"x": -983,
+			"y": -568
 		},
 		"colorID": 0
 	},
 	{
 		"title": "The Court",
 		"tags": "",
-		"body": "You walk into the courtroom.\nMarino: This is Isabel. There is no one better suited for the job, your majesty.\nThe King, Dom Pedro IV, looks at you with a mix of disgust and distrust.\nDom Pedro IV: Marino, I was expecting someone a bit more... Human.\nMarino: She IS human, your majesty. The Sahi may be mystical, but they are as human as I am.\nDom Pedro IV: ...Isabel. I do not trust you or your kind. But I trust Marino. \nDom Pedro IV: Yet, I want you to hear my request. My daughter has been captured.\nDom Pedro IV: Please, rescue her.\nIsabel: It would be my honor, your majesty. I'll do whatever it takes to save our royal princess.\nThe King looked surprised at your words.\nDom Pedro IV: She has manners. You have raised her well, Marino. \nDom Pedro IV: Go to the east gate and ask for Victor. He will tell you what you need to know.",
+		"body": "You walk into the courtroom.\nMarino: This is Isabel. There is no one better suited for the job, your majesty.\nThe King, Dom Pedro IV, looks at you with a mix of disgust and distrust.\nDom Pedro IV: Marino, are you sure we can trust this... Creature?\nMarino: She IS human, your majesty. The Children of Sahi may be mystical, but they are as human as I am.\nDom Pedro IV: ...Isabel. I do not trust you or your kind. But I trust Marino. \nDom Pedro IV: I want you to hear my request. My daughter has been captured.\nDom Pedro IV: Rescue her. And make no mistake, I strive to be fair.\nDom Pedro IV: Complete this job and you'll be rewarded accordingly.\nIsabel: It would be my honor, your majesty. I'll do whatever it takes to save our royal princess.\nThe King looked surprised at your words.\nDom Pedro IV: She has manners. You have raised her well, Marino. \nDom Pedro IV: Go to the east gate and ask for Victor. He will tell you what you need to know.",
 		"position": {
-			"x": -768,
-			"y": -541
+			"x": -541,
+			"y": -553
 		},
 		"colorID": 0
 	},
@@ -44,8 +44,68 @@
 		"tags": "",
 		"body": "Victor; You must be Isabel. I'm Victor of the Royal Guard. \nThe man does not seen happy to meet you.\nVictor: The princess is believed to be held at San Marcelo Fort. I will accompany you.\nIsabel: Pleasure to meet you, sir Victor.\nIsabel: Who captured the princess? Are they asking for ransom?\nVictor: You do not need to know. \nIsabel: ...Listen, Victor. We want the same thing.\nIsabel: To save the princess.\nVictor: ...Apologies. They believe it was the leader of the Royal Guard who captured her.\nIsabel: Oh... Guess we'll know when we get there. Let's go.",
 		"position": {
-			"x": -553,
-			"y": -547
+			"x": -307,
+			"y": -539
+		},
+		"colorID": 0
+	},
+	{
+		"title": "First time",
+		"tags": "",
+		"body": "Victor of the Royal Guard does not seem to stop staring at you.\nIsabel: First time seeing a child of Sahi?\nVictor: Ah, my apologies. Did not mean to stare. \nVictor: Yes, it is. The blue is a beautiful color.\nIsabel: You don't think of us as monsters?\nVictor: I am a knight, it is not for me to think or not think such things.\nVictor: Speaking as Victor, the man, I would say we have little to gain and a lot to lose from labeling who is human and who is not.\nIsabel: Lovely thoughts, Victor. Keep them to your heart.\nIsabel: But best not to voice them. Unless you are ready to fight for a cause which doesn't really concern you.\nYou and Victor continue on the road.",
+		"position": {
+			"x": -1446,
+			"y": -319
+		},
+		"colorID": 0
+	},
+	{
+		"title": "Royal Guard Honor",
+		"tags": "",
+		"body": "Isabel: If you don't care that about my hair color, then why do you look angry?\nVictor: This duty should have been given to the members of the Royal Guard. \nVictor: They could have even sent me alone. It is my duty to protect the princess.\nVictor: You are not necessary, and yet...\nIsabel: I see. They suspect the Royal Guard is involved, so that is why I was called.\nVictor: There is no way any member of the Royal Guard is involved in this.\nVictor: The enemy plans to spread distrust and hurt our honor.\nVictor: You, Isabel, has become a stain of dirt in our name.\nIsabel: ...\nIsabel: I agree with you. I don't think the Royal Guard is behind this either.\nVictor looks surprised at your words. \nIsabel: Let us hurry. The faster we can save the princess and find out who the real enemy is, the faster the Royal Guard name can be cleaned.",
+		"position": {
+			"x": -1212,
+			"y": -326
+		},
+		"colorID": 0
+	},
+	{
+		"title": "Arrest Isabel",
+		"tags": "",
+		"body": "Victor: Princess! You are safe!!\nPrincess: Victor, good of you to come. \nThe princess looks at you, with serious, calm eyes.\nPrincess: And you are?\nIsabel: Isabel, your highness.\nPrincess: Arrest Isabel, Victor.\nVictor: ...I'm sorry? You misunderstand, Princess, Isabel helped rescue you.\nPrincess; I am aware. But she is also a criminal.\nIsabel: May I ask what my crimes are, your highness?\nPrincess: Royalty abduction and assassination of the Royal Guard.\nIsabel draws her weapon. Victor does the same and moves closer to the princess.\nIsabel: I can kill you both without problem, you know?\nPrincess: You could. But what would you do next? Go back to the castle and report our deaths?\nPrincess: Or perhaps you would run away after killing us, becoming a wanted criminal.\nPrincess: Either way, Marino would lose his job and you don't want that, do you?\nIsabel: You are way, way smarter than I thought, Princess. Bravo.\nIsabel: Well, if I get arrested, Marino would lose his job the same way, so... Might as well kill you both and keep my freedom.\nVictor: Can someone explain me what is happening here...? Why would Isabel abduct the Princess and then help rescue her?\nPrincess: It is all Marino's plot. He plans to increase his influence over the kingdom.\nPrincess: I guess he also wants to put his pawn, Isabel here, in a more advantageous position.\nThe tension builds up in the room as Victor and Isabel stare at each other.\nVictor: Run Princess, I can at least save time.\nPrincess: Put down your sword, Victor. You are not arresting her. And Isabel won't fight you.\nIsabel: I won't? Why?\nPrincess: There is a way we can both get what we want. And more. \nPrincess: Why don't you listen to my offer? I'm sure it will be to your liking.\n.\n.\n.\nTo be continued in the next update.",
+		"position": {
+			"x": -527,
+			"y": -323
+		},
+		"colorID": 0
+	},
+	{
+		"title": "Breakfast",
+		"tags": "",
+		"body": "You cook eggs while Marino makes orange tea.\nYou both sit down for breakfast.\nIsabel: The tea tastes weird today. \nMarino: Sorry, couldn't sleep well last night. Must have screwed it up...\nIsabel: Worried about the plan? \nMarino: ...Yes. As should be you. Repeat the plan.\nIsabel: We meet the King. He asks me to rescue the princess. I rescue the princess. \nIsabel: I become a hero. Visconde Marino becomes Conde Marino, a nice promotion. \nIsabel: Am I missing anything?\nMarino: Perfect. Except for what you did 5 days ago.\nIsabel: I made your plan even better. You should thank me.\nMarino: You did, but at the cost of blood. Unnecessary.\nThe room becomes silent as you both finish your meal.\nIsabel: Let us go. Don't wanna keep the King waiting.",
+		"position": {
+			"x": -776,
+			"y": -572
+		},
+		"colorID": 0
+	},
+	{
+		"title": "The Troll",
+		"tags": "",
+		"body": "A troll stands in the gates of the Fort San Marcelo. \nIsabel: Stand back, Victor. I'll handle him. \nVictor looks disappointed at himself, but nods, leaving the battle to you.",
+		"position": {
+			"x": -986,
+			"y": -323
+		},
+		"colorID": 0
+	},
+	{
+		"title": "The strength of the Children of Sahi",
+		"tags": "",
+		"body": "Victor: I have heard the children of Sahi were strong, but didn't know it was such power.\nVictor: I wish I had such strength...\nIsabel: Be careful with what you wish for. It comes at a cost. \nVictor: ...\nVictor: You also don't think the Royal Guard is behind the abduction of the princess?\nIsabel: I don't. Something else is at work here. More sinister.\nVictor smiles at you and nods.\nVictor: I feel the same.\nYou both look over to Fort San Marcelo.\nVictor: Let us hurry!",
+		"position": {
+			"x": -768,
+			"y": -319
 		},
 		"colorID": 0
 	}
