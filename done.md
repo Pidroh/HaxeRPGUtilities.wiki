@@ -1,5 +1,6 @@
 # TODO
 ```
+- put the save when sending review / error / feedback
 - if send error request, send the error on unity
 - error report API on server
 - save to local file too when saving 
