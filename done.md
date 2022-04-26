@@ -1,5 +1,7 @@
 # TODO
 ```
+- if send error request, send the error on unity
+- error report API on server
 - save to local file too when saving 
 - test save game on mac x_x
 - sets not available from the beginning
