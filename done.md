@@ -1,5 +1,7 @@
 # TODO
 ```
+- create areas for chapter I region
+- right now, save problems don't crash the game, so you can send that error to the server
 - test if error is actually being sent / saved
 - put the save when sending review / error / feedback
 - if send error request, send the error on unity

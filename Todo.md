@@ -1,14 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- right now, save problems don't crash the game, so you can send that error to the server
-- Steam cloud save
-- https://partner.steamgames.com/doc/api/ISteamRemoteStorage
-- tuesday night monday manager tasks
-
-- save problem candidates
- - cannot save to local storage (CLEAR)
- - json is somehow corrupted 
-
+- enemies for  chapter I region
+- what to do with enemies?
+- start creating some initial data for the areas in the story
 - write cutscenes
 
 --- VERSION 0.10 UNITY
@@ -20,6 +14,9 @@
 
 ```
 # TO DISCUSS
+tiny bug: when reaching the "Limit Breake" of any equipment, the game shows the wrong resource. Lagrima (square) instead of Lagrima Stones (Circle) 
+Since we see damage numbers now during combat... would it be possible to also see healing numbers?
+more fluff than anything, but i think it is missing 🙂 Possibly also for damage of "dots" like blood?
 
 ## Region Data System
 new data structure contain region name, region type, procedural enemy sheet, everything necessary for a challenge region and for a new story mode region

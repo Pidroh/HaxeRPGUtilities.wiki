@@ -37,6 +37,8 @@ Welcome to the HaxeRPGUtilities wiki!
 ### FOR STEAM EA RELEASE
 - high priority
  - UNITY: Steam cloud save
+  - Steam cloud save
+  - https://partner.steamgames.com/doc/api/ISteamRemoteStorage
  - fix keyboard / mouse usability issues
  - remapable keyboard controls? (could be unnecessary)
  - no found bugs and usability issues
