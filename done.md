@@ -1,5 +1,6 @@
 # TODO
 ```
+- placeholder enemies for  chapter I region
 - create areas for chapter I region
 - right now, save problems don't crash the game, so you can send that error to the server
 - test if error is actually being sent / saved

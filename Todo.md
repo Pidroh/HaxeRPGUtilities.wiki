@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- enemies for  chapter I region
 - what to do with enemies?
 - start creating some initial data for the areas in the story
 - write cutscenes
@@ -20,6 +19,13 @@ more fluff than anything, but i think it is missing 🙂 Possibly also for damag
 
 ## Region Data System
 new data structure contain region name, region type, procedural enemy sheet, everything necessary for a challenge region and for a new story mode region
+
+## Enemy Names?
+ - right now there are two systems for enemy names, challenge area enemies and procedural area enemies
+ - they are both coded in enemyLabels (GRIControl)
+ - just keep story enemies in the first array of enemy labels?
+
+
 
 ## Story Mode System design OUTDATED TOO COMPLEX
 - Differences from Lagrima Continent
