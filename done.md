@@ -1,5 +1,6 @@
 # TODO
 ```
+- enforce max area from region data
 - change save file between different dimensions
 - feed region name from new region data system, even for first region
 - feed area name from new region data system

@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- enforce max area from region data
 - load enemies from the new region data / area data stuff
 - see how the region lock things are happening...?
 - actual enemies
