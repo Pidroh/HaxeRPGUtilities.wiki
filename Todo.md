@@ -1,8 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-- what to do with enemies?
-- start creating some initial data for the areas in the story
-- write cutscenes
+- feed region name from new region data system, even for first region
+- change save file between different dimensions
+- enforce max area from region data
+- load enemies from the new region data / area data stuff
+- see how the region lock things are happening...?
+- actual enemies
 
 --- VERSION 0.10 UNITY
 --- VERSION 0.10 BROWSER

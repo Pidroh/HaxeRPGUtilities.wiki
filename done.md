@@ -1,5 +1,7 @@
 # TODO
 ```
+- feed area name from new region data system
+- add the dimension and see what happens
 - placeholder enemies for  chapter I region
 - create areas for chapter I region
 - right now, save problems don't crash the game, so you can send that error to the server
