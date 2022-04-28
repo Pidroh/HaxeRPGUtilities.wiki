@@ -1,5 +1,6 @@
 # TODO
 ```
+- feed region name from new region data system, even for first region
 - feed area name from new region data system
 - add the dimension and see what happens
 - placeholder enemies for  chapter I region

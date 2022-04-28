@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- feed region name from new region data system, even for first region
 - change save file between different dimensions
 - enforce max area from region data
 - load enemies from the new region data / area data stuff
