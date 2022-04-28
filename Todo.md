@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- change save file between different dimensions
 - enforce max area from region data
 - load enemies from the new region data / area data stuff
 - see how the region lock things are happening...?
