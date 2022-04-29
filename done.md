@@ -1,5 +1,6 @@
 # TODO
 ```
+- separate the story modes between the two dimensions
 - stop showing empty area button on region tab
 - fix hover on graciosa hills broken
 - correct reading from area data for enemy sheets / names & enemy number

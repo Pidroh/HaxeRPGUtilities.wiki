@@ -1,7 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-- play test to find other problems
+- create code in story VS project to export both story modes
+- add both text in hxml
 - add story to the content
+- play test to find other problems
+- achievements unlocking in both modes in a weird way kinda...?
 
 - once everything working out perfectly, do the actual enemies
 
