@@ -1,5 +1,6 @@
 # TODO
 ```
+- create code in story VS project to export both story modes
 - separate the story modes between the two dimensions
 - stop showing empty area button on region tab
 - fix hover on graciosa hills broken
