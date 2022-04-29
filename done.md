@@ -1,5 +1,7 @@
 # TODO
 ```
+- fix hover on graciosa hills broken
+- correct reading from area data for enemy sheets / names & enemy number
 - correct enemy name in amazonia road chapter I
 - correct reading enemy number from the sheet
 - unlock chapter 1 after clearing '5 days'

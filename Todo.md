@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- correct reading from area data for enemy sheets / names & enemy number
+- stop showing empty area button on region tab
 - play test to find other problems
 - add story to the content
 
