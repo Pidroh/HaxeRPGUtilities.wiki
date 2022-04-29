@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix: Marino~s house not allow advance
 - do not hide lagrima continent when going to Amazonia road
 - see how the region lock things are happening...?
 - actual enemies
