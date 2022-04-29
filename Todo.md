@@ -1,5 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
+- also save in correct dimension
 - load enemies from the new region data / area data stuff
 - see how the region lock things are happening...?
 - actual enemies
