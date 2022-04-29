@@ -1,5 +1,6 @@
 # TODO
 ```
+- do not hide lagrima continent when going to Amazonia road
 - fix: Marino~s house not allow advance
 - also save in correct dimension
 - change code to know if on safe area & fix test

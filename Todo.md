@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- do not hide lagrima continent when going to Amazonia road
-- see how the region lock things are happening...?
+- unlock chapter 1 after clearing '5 days'
+- correct 
 - actual enemies
 
 --- VERSION 0.10 UNITY
