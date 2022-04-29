@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- also save in correct dimension
-- load enemies from the new region data / area data stuff
+- fix: Marino~s house not allow advance
+- do not hide lagrima continent when going to Amazonia road
 - see how the region lock things are happening...?
 - actual enemies
 
