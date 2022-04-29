@@ -1,7 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
 - correct reading from area data for enemy sheets / names & enemy number
-- actual enemies
+- play test to find other problems
+- add story to the content
+
+- once everything working out perfectly, do the actual enemies
 
 --- VERSION 0.10 UNITY
 --- VERSION 0.10 BROWSER

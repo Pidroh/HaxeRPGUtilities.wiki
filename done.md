@@ -1,5 +1,6 @@
 # TODO
 ```
+- correct reading enemy number from the sheet
 - unlock chapter 1 after clearing '5 days'
 - do not hide lagrima continent when going to Amazonia road
 - fix: Marino~s house not allow advance
