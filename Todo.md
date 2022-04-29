@@ -1,7 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- unlock chapter 1 after clearing '5 days'
-- correct 
+- correct reading from area data for enemy sheets / names & enemy number
 - actual enemies
 
 --- VERSION 0.10 UNITY

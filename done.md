@@ -1,5 +1,6 @@
 # TODO
 ```
+- unlock chapter 1 after clearing '5 days'
 - do not hide lagrima continent when going to Amazonia road
 - fix: Marino~s house not allow advance
 - also save in correct dimension
