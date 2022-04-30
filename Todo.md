@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- add both text in hxml
 - add story to the content
 - play test to find other problems
 - achievements unlocking in both modes in a weird way kinda...?
