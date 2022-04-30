@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- look at the story triggers you already have and think about which story triggers you want to have (trigger on enter area?)
-- create story locks inside GRIConfigurer, instead of in the yarn files, should be better
+- support for story triggering when entering area
+- story trigger when entering hills
 - add story to the content
 - play test to find other problems
 - achievements unlocking in both modes in a weird way kinda...?
@@ -20,6 +20,7 @@
 tiny bug: when reaching the "Limit Breake" of any equipment, the game shows the wrong resource. Lagrima (square) instead of Lagrima Stones (Circle) 
 Since we see damage numbers now during combat... would it be possible to also see healing numbers?
 more fluff than anything, but i think it is missing 🙂 Possibly also for damage of "dots" like blood?
+single parent JRPG with monster raising (parent, baby, two or one monster)
 
 ## Region Data System
 new data structure contain region name, region type, procedural enemy sheet, everything necessary for a challenge region and for a new story mode region
