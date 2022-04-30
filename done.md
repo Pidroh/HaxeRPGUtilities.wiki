@@ -1,5 +1,6 @@
 # TODO
 ```
+- enforce ID on saving story
 - add ID as id:blabla in tag
 - add both text in hxml
 - make sure second yarn json has correct name
