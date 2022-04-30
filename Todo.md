@@ -1,5 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
+- create code to read the tags as two arrays of strings and then save that in the json?
+- add some kind of id to the story instead of relying on title which is bad, also for saving
+- look at the story triggers you already have and think about which story triggers you want to have (trigger on enter area?)
+- create story locks inside GRIConfigurer, instead of in the yarn files, should be better
 - add story to the content
 - play test to find other problems
 - achievements unlocking in both modes in a weird way kinda...?

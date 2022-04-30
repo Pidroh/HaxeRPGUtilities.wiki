@@ -1,5 +1,6 @@
 # TODO
 ```
+- add ID as id:blabla in tag
 - add both text in hxml
 - make sure second yarn json has correct name
 - create code in story VS project to export both story modes
