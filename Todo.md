@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- make sure second yarn json has correct name
 - add both text in hxml
 - add story to the content
 - play test to find other problems
