@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- render both groups
 - put dimension id into griconfiguration
 - change the unlock check to also include dimension id
 - play test to find other problems
