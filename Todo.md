@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- change AchievementModelData to have an array of group holders
 - render both groups
 - put dimension id into griconfiguration
 - change the unlock check to also include dimension id
