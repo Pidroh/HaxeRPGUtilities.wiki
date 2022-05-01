@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix test & change the unlock check to also include dimension id
 - put dimension id into griconfiguration
 - render both groups
 - fix test & change AchievementModelData to have an array of group holders 

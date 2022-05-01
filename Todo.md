@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- change the unlock check to also include dimension id
 - play test to find other problems
 
 
@@ -9,12 +8,11 @@
 --- VERSION 0.10 UNITY
 --- VERSION 0.10 BROWSER
 
-
-
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
 # TO DISCUSS
+can see achievements in amazonia road even though there are no achievements available there 
 tiny bug: when reaching the "Limit Breake" of any equipment, the game shows the wrong resource. Lagrima (square) instead of Lagrima Stones (Circle) 
 Since we see damage numbers now during combat... would it be possible to also see healing numbers?
 more fluff than anything, but i think it is missing 🙂 Possibly also for damage of "dots" like blood?
