@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- initialize cutscene extra data saying that all cutscenes to be triggered by griconfigurer are not autovisible
 - enforce auto visible and not auto visible
 - story trigger when entering hills
 - add story to the content
