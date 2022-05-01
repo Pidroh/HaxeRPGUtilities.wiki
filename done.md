@@ -1,5 +1,6 @@
 # TODO
 ```
+- support for story triggering through config.eventToStoryTriggers
 - gameeventtrigger API
 - enforce ID on saving story
 - add ID as id:blabla in tag
