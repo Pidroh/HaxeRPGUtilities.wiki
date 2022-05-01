@@ -1,8 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
+- character name as Isabel in amazonia
+
 - play test to find other problems
-
-
 - once everything working out perfectly, do the actual enemies
 
 --- VERSION 0.10 UNITY
@@ -12,11 +12,13 @@
 
 ```
 # TO DISCUSS
-can see achievements in amazonia road even though there are no achievements available there 
+- change the saturday stuff to another day to free up weekend
+- should at the very least start with a different enemy in amazonia
+fix situation of achievements not saving
 tiny bug: when reaching the "Limit Breake" of any equipment, the game shows the wrong resource. Lagrima (square) instead of Lagrima Stones (Circle) 
 Since we see damage numbers now during combat... would it be possible to also see healing numbers?
 more fluff than anything, but i think it is missing 🙂 Possibly also for damage of "dots" like blood?
-single parent JRPG with monster raising (parent, baby, two or one monster)
+single parent JRPG with monster raising (parent & baby during battle, two or one monster)
 
 ## Region Data System
 new data structure contain region name, region type, procedural enemy sheet, everything necessary for a challenge region and for a new story mode region
