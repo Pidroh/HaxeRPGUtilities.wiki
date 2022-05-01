@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- enforce auto visible and not auto visible
 - story trigger when entering hills
 - add story to the content
 - play test to find other problems

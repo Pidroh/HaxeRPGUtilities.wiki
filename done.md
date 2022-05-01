@@ -1,5 +1,6 @@
 # TODO
 ```
+- enforce auto visible and not auto visible
 - initialize cutscene extra data saying that all cutscenes to be triggered by griconfigurer are not autovisible
 - support for story triggering through config.eventToStoryTriggers
 - gameeventtrigger API
