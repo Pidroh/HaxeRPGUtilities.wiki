@@ -5,6 +5,8 @@
 - play test to find other problems
 - achievements unlocking in both modes in a weird way kinda...?
 
+- investigate weird reset button that only triggers AFTER loading the save
+
 - once everything working out perfectly, do the actual enemies
 
 --- VERSION 0.10 UNITY
