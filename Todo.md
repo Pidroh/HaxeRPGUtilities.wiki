@@ -1,11 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-- story trigger when entering hills
-- add story to the content
+- change AchievementModelData to have an array of group holders
+- render both groups
+- put dimension id into griconfiguration
+- change the unlock check to also include dimension id
 - play test to find other problems
-- achievements unlocking in both modes in a weird way kinda...?
 
-- investigate weird reset button that only triggers AFTER loading the save
 
 - once everything working out perfectly, do the actual enemies
 

@@ -1,5 +1,8 @@
 # TODO
 ```
+- create new class AchievementGroupHolder which also has dimension id information
+- add story to the content
+- story trigger when entering hills
 - enforce auto visible and not auto visible
 - initialize cutscene extra data saying that all cutscenes to be triggered by griconfigurer are not autovisible
 - support for story triggering through config.eventToStoryTriggers
