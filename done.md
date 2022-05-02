@@ -1,5 +1,6 @@
 # TODO
 ```
+- character name as Isabel in amazonia
 - save request when changing dimension
 - fix test & change the unlock check to also include dimension id
 - put dimension id into griconfiguration

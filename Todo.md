@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- character name as Isabel in amazonia
 
 - play test to find other problems
 - once everything working out perfectly, do the actual enemies
