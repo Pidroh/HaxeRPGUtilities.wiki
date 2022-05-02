@@ -1,6 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-
+- add images for the four characters
+- fix problem with story lines getting cut off
 - play test to find other problems
 - once everything working out perfectly, do the actual enemies
 
