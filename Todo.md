@@ -1,6 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix problem with story lines getting cut off
+- make the check for peaceful area work even after reloading at peaceful area
+- create isabel battle image
 - play test to find other problems
 - once everything working out perfectly, do the actual enemies
 
