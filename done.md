@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix story scenes that have a ';'
 - add troll to gate of marcelo
 - equipment not getting dropped at chapter 1
 - feed enemy sheets into griconfigurer
