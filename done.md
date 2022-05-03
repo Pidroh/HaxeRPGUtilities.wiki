@@ -1,5 +1,7 @@
 # TODO
 ```
+- isabel battle image in playscene 
+- create isabel battle image
 - make the check for peaceful area work even after reloading at peaceful area
 - fix problem with story lines getting cut off
 - add images for the four characters
