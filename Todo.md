@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- level cap on amazonia
-- rebalance the game
 
 
 --- VERSION 0.10 UNITY

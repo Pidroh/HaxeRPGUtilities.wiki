@@ -1,5 +1,6 @@
 # TODO
 ```
+- level cap on amazonia
 - fix story scenes that have a ';'
 - add troll to gate of marcelo
 - equipment not getting dropped at chapter 1
