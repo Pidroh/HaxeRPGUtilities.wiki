@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- play test to find other problems
-- once everything working out perfectly, do the actual enemies
+- rebalance the game
+- fix story scenes that have a ';'
 
 --- VERSION 0.10 UNITY
 --- VERSION 0.10 BROWSER
@@ -10,6 +10,7 @@
 
 ```
 # TO DISCUSS
+- change region and area to chapter 1 after finishing the behind the church cutscene
 - new story of a child of Tupa trying to assassinate Isabel (to introduce both children of sahi and children of tupa)
 - change the saturday stuff to another day to free up weekend
 - should at the very least start with a different enemy in amazonia

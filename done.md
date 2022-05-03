@@ -1,5 +1,13 @@
 # TODO
 ```
+- add troll to gate of marcelo
+- equipment not getting dropped at chapter 1
+- feed enemy sheets into griconfigurer
+- enemy sheets created
+- make sure levels are normal levels and not challenge area levels
+ - street: stray cat, giant rat
+ - forest: nutkin, elf toad
+- think up enemies to have in the areas
 - isabel battle image swapping through gri configuration
 - figure out how griview is swapping battle actor icon
 - isabel battle image in playscene 
