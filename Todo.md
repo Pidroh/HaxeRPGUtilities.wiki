@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- anti pierce boss
 go for content for now
 --- VERSION 0.10 UNITY
 --- VERSION 0.10 BROWSER

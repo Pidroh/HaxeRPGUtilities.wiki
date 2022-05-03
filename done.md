@@ -1,5 +1,6 @@
 # TODO
 ```
+- anti pierce boss
 - add support for anti pierce
 - level cap on amazonia
 - fix story scenes that have a ';'
