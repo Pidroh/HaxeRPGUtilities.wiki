@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- figure out how griview is swapping battle actor icon
-- isabel battle image swapping through gri configuration
 - play test to find other problems
 - once everything working out perfectly, do the actual enemies
 

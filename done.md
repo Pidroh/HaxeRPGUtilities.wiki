@@ -1,5 +1,7 @@
 # TODO
 ```
+- isabel battle image swapping through gri configuration
+- figure out how griview is swapping battle actor icon
 - isabel battle image in playscene 
 - create isabel battle image
 - make the check for peaceful area work even after reloading at peaceful area
