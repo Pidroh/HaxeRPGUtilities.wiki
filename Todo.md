@@ -1,9 +1,13 @@
  # GOAL: Steam beta with test achievements
 ```
-
-
+- anti pierce boss
+go for content for now
 --- VERSION 0.10 UNITY
 --- VERSION 0.10 BROWSER
+
+- counter attack mechanic
+- counter attack weapon
+- coutner attack boss
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 

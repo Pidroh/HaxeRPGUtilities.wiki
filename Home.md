@@ -25,6 +25,7 @@ Welcome to the HaxeRPGUtilities wiki!
 - sets not available from the beginning
 - button reminders visibile even if button is disabled
 - adamanstoise name getting cut off
+- Amazonia road chapter 1
 --- VERSION 0.10 BROWSER
 
 

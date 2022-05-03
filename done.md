@@ -1,5 +1,6 @@
 # TODO
 ```
+- add support for anti pierce
 - level cap on amazonia
 - fix story scenes that have a ';'
 - add troll to gate of marcelo
