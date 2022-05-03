@@ -1,5 +1,6 @@
 # TODO
 ```
+- make the check for peaceful area work even after reloading at peaceful area
 - fix problem with story lines getting cut off
 - add images for the four characters
 - need image for Victor, for Pedro, for Marino, for Iracema
