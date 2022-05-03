@@ -1,5 +1,6 @@
 # TODO
 ```
+- add images for the four characters
 - need image for Victor, for Pedro, for Marino, for Iracema
 - character name as Isabel in amazonia
 - save request when changing dimension

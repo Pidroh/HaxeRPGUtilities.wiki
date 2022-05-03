@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- add images for the four characters
 - fix problem with story lines getting cut off
 - play test to find other problems
 - once everything working out perfectly, do the actual enemies
@@ -12,6 +11,7 @@
 
 ```
 # TO DISCUSS
+- new story of a child of Tupa trying to assassinate Isabel (to introduce both children of sahi and children of tupa)
 - change the saturday stuff to another day to free up weekend
 - should at the very least start with a different enemy in amazonia
 fix situation of achievements not saving
