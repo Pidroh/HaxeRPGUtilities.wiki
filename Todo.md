@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- check if bufferconter is null to optimize adding counter buffer
 - text to make it clear it's a counter attack
 
 go for content for now
