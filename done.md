@@ -1,5 +1,8 @@
 # TODO
 ```
+- save damage received as an actor stat
+- create counter attack datas
+- do counters that take into account defense & damage 
 - if turn ticking & has counter attack, do a counter attack instead of a normal turn
 - if attacked with counter, feed the counter attack buffer
 - arrays for both datas (counter data & buffer data)
