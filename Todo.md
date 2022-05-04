@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- speed up turn counter IF counter attack 
 - check if bufferconter is null to optimize adding counter buffer
 - text to make it clear it's a counter attack
 

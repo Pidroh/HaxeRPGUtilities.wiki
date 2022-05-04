@@ -1,5 +1,6 @@
 # TODO
 ```
+- speed up turn counter IF counter attack 
 - save damage received as an actor stat
 - create counter attack datas
 - do counters that take into account defense & damage 
