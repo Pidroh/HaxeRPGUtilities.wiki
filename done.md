@@ -1,5 +1,6 @@
 # TODO
 ```
+- if attacked with counter, feed the counter attack buffer
 - arrays for both datas (counter data & buffer data)
 - create counter attack buffer data
 - create counter attack data

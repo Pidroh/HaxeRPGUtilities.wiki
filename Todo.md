@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- if attacked with counter, feed the counter attack buffer
+- if turn ticking & has counter attack, do a counter attack instead of a normal turn
 
 go for content for now
 --- VERSION 0.10 UNITY
@@ -15,7 +15,7 @@ go for content for now
 ```
 
 # COUNTER DESIGN SPECIFICATION
-Once a character that has counter is attacked, there will be a short delay (shorter than normal attack delay). The words counter will flash on the countering character as he progresses to do a normal attack animation (and use the counter)
+Once a character that has counter is attacked, there will be a short delay (shorter than normal attack delay). The words counter will flash on the countering character as he progresses to do a normal attack animation (and use the counter). If actor is dead after the attack, there is no counter attack.
 
 # COUNTERATTACK IMPLEMENTATION
 There is an attribute called "Counterattack". If zero, it has no counter attack. if bigger than zero, it looks up counter information from a counter attack table.
