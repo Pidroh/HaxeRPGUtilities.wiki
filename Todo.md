@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- hide damage-last-turn
 
 - take a break
 
