@@ -1,5 +1,6 @@
 # TODO
 ```
+- text to make it clear it's a counter attack
 - check if bufferconter is null to optimize adding counter buffer
 - speed up turn counter IF counter attack 
 - save damage received as an actor stat

@@ -1,6 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-- text to make it clear it's a counter attack
+- hide damage-last-turn
+
+- take a break
+
+- create new animation for the counter attack text
 
 go for content for now
 --- VERSION 0.10 UNITY
