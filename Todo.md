@@ -1,6 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- if turn ticking & has counter attack, do a counter attack instead of a normal turn
+- do counters that take into account defense & damage (save damage received at counter attack buffer)
+- speed up turn counter IF counter attack 
+- check if bufferconter is null to optimize adding counter buffer
+- text to make it clear it's a counter attack
 
 go for content for now
 --- VERSION 0.10 UNITY
