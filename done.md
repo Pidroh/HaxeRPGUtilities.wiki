@@ -1,5 +1,8 @@
 # TODO
 ```
+- arrays for both datas (counter data & buffer data)
+- create counter attack buffer data
+- create counter attack data
 - anti pierce boss
 - add support for anti pierce
 - level cap on amazonia

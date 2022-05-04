@@ -1,17 +1,33 @@
  # GOAL: Steam beta with test achievements
 ```
+- if attacked with counter, feed the counter attack buffer
+
 go for content for now
 --- VERSION 0.10 UNITY
 --- VERSION 0.10 BROWSER
 
 - counter attack mechanic
-- counter attack weapon
+- counter attack weapon 
 - coutner attack boss
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
+
+# COUNTER DESIGN SPECIFICATION
+Once a character that has counter is attacked, there will be a short delay (shorter than normal attack delay). The words counter will flash on the countering character as he progresses to do a normal attack animation (and use the counter)
+
+# COUNTERATTACK IMPLEMENTATION
+There is an attribute called "Counterattack". If zero, it has no counter attack. if bigger than zero, it looks up counter information from a counter attack table.
+- Counterattack information
+ - Element
+ - defense influence
+ - attack influence
+ - damage influence
+if entity with counter attack is attacked, feed a data array called "buffered counters", and increase turn count speed. If there is a buffered counter, do not do the normal turn action, instead do a counter without increasing the turn count. If there are no counters buffered, put the turn count speed back up.
+
 # TO DISCUSS
+- think of new system for the naming things (for the counter attack specifically)
 - change region and area to chapter 1 after finishing the behind the church cutscene
 - new story of a child of Tupa trying to assassinate Isabel (to introduce both children of sahi and children of tupa)
 - change the saturday stuff to another day to free up weekend
