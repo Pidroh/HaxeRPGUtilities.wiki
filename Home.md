@@ -2,34 +2,21 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # GENERIC RPG IDLE - VERSIONS AND ROADMAP
 
-# CURRENT    2022 / 04 / 07
+# CURRENT    2022 / 05 / 05
 
-- damage numbers 
-- XP get visualization
-- hover MP & HP
-- simple attack animations
-- fix: using keyboard while something is cursored on mouse resulting in annoying behavior
-- Steam: gamepad support & save fixes & small QOL
-- Dropped equipment color adjustment
---- VERSION 0.09R BROWSER & STEAM
-
-
-# IDLE ROADMAP
-
-## NEXT VERSIONS
-
-
-
+- new mystic elf challenge area enemy
 - make every set start with that specific skill set
 - remove hover on mouse triggering equip tab change, but keep on keyboard
 - sets not available from the beginning
-- button reminders visibile even if button is disabled
+- fix: button reminders visibile even if button is disabled
 - adamanstoise name getting cut off
 - Amazonia road chapter 1
 --- VERSION 0.10 BROWSER
 
 
+# IDLE ROADMAP
 
+## NEXT VERSIONS
 
 
 ### FOR STEAM DEMO RELEASE
@@ -102,6 +89,15 @@ Welcome to the HaxeRPGUtilities wiki!
 - cursor image KH style that moves around
 
 ## PAST VERSIONS
+
+- damage numbers 
+- XP get visualization
+- hover MP & HP
+- simple attack animations
+- fix: using keyboard while something is cursored on mouse resulting in annoying behavior
+- Steam: gamepad support & save fixes & small QOL
+- Dropped equipment color adjustment
+--- VERSION 0.09R BROWSER & STEAM
 
 - feedback separated from review (same UI, different tabs)
 - keyboard prompts

@@ -1,5 +1,7 @@
 # TODO
 ```
+--- VERSION 0.10 BROWSER
+- release issue for 0.10
 - hide damage-last-turn
 - text to make it clear it's a counter attack
 - check if bufferconter is null to optimize adding counter buffer

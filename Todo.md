@@ -1,14 +1,13 @@
  # GOAL: Steam beta with test achievements
 ```
+- fix unity version problems
+- test unity version
+- release unity version on steam playtest
+- get demo ready for Steam
+--- VERSION 0.10 UNITY
 
-- take a break
 
 - create new animation for the counter attack text
-
-go for content for now
---- VERSION 0.10 UNITY
---- VERSION 0.10 BROWSER
-
 - counter attack mechanic
 - counter attack weapon 
 - coutner attack boss
@@ -30,6 +29,7 @@ There is an attribute called "Counterattack". If zero, it has no counter attack.
 if entity with counter attack is attacked, feed a data array called "buffered counters", and increase turn count speed. If there is a buffered counter, do not do the normal turn action, instead do a counter without increasing the turn count. If there are no counters buffered, put the turn count speed back up.
 
 # TO DISCUSS
+- add soul crush verification to release notes
 - think of new system for the naming things (for the counter attack specifically)
 - change region and area to chapter 1 after finishing the behind the church cutscene
 - new story of a child of Tupa trying to assassinate Isabel (to introduce both children of sahi and children of tupa)
