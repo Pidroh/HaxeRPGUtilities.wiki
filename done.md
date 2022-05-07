@@ -1,5 +1,6 @@
 # TODO
 ```
+- if there are no enemies, clear counter attack 
 - coutner attack boss
 - counter attack weapon 
 - create new animation for the counter attack text
