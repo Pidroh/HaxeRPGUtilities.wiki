@@ -1,14 +1,19 @@
  # GOAL: Steam beta with test achievements
 ```
+
+- check every region if is visible every frame
+- check that against seen variable to decide if show region unlock message or not
+- update region button stuff to work with visibility instead
+
 - redo region progression system to have non-linear unlock of regions
 - fix the currency bugs reported
 - flan enemies
+ - ice: high magic defense, low speed, high magic attack
+ - thunder: very low magic defense, high speed, low attack
+ - fire: very low magic defense, low speed, high attack
 
-- decide how to do the elemental rods...
- - elemental rods buff max MP
- - buff a certain element
- - increase magic attack
- - they are kinda useless except for magic spells
+- elemental rods buff max MP
+
 
 --- VERSION 0.11 
 

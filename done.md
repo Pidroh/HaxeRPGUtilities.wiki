@@ -1,5 +1,6 @@
 # TODO
 ```
+- add scroll to region buttons
 - elemental rods
 - support for attribute that buffs elemental damage
 - Calm Mod => defense up attack down
