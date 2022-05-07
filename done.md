@@ -1,5 +1,7 @@
 # TODO
 ```
+- elemental rods
+- support for attribute that buffs elemental damage
 - Calm Mod => defense up attack down
 - Dense Mod => defense up speed down
 - if there are no enemies, clear counter attack 
