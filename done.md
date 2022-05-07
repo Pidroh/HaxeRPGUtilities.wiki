@@ -1,5 +1,6 @@
 # TODO
 ```
+- coutner attack boss
 - counter attack weapon 
 - create new animation for the counter attack text
 - submit steam demo
