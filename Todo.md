@@ -1,13 +1,16 @@
  # GOAL: Steam beta with test achievements
 ```
-- counter attack weapon 
 - coutner attack boss
+- if there are no enemies, clear counter attack 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
 
 # TO DISCUSS
+- counter attack going from 0 to 2 is not previewable in the equipment view like piercing from 0 to whatever
+ - probably has to initialize as zero somewhere in reinit status or recalculate stats or something
+- selling bunch of equipments does not reset the scroll stuff
 - GRIControl automated tests that go into every single challenge area ? Or just create an actual auto player?
 - automatically generate release.hxml from build.hxml? too many bugs happening from forgetting to do stuff
 - test the game AFTER hitting release (add that to the release notes...), with some gutaiteki tests

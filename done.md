@@ -1,5 +1,6 @@
 # TODO
 ```
+- counter attack weapon 
 - create new animation for the counter attack text
 - submit steam demo
 - fix up steam demo
