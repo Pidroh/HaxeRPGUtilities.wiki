@@ -15,7 +15,10 @@ Current Priority List:
  - faster builds at the price of attack
  - stronger builds at the price of speed
 - Content Streamline
- - 
+ - only simpler equipment available at first, in the first few areas, but unavailable in later areas
+  - no magic items in earlier areas (maybe items only get magic mods from level 8 or so?)
+ - complex mods like blood unavailable in earlier areas
+ 
 
 
 

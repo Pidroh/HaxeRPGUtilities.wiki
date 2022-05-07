@@ -1,5 +1,16 @@
  # GOAL: Steam beta with test achievements
 ```
+- support for attribute that buffs elemental damage
+- elemental rods
+- decide how to do the elemental rods...
+ - elemental rods buff max MP
+ - buff a certain element
+ - increase magic attack
+ - they are kinda useless except for magic spells
+
+
+- flan enemies
+--- VERSION 0.11 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 

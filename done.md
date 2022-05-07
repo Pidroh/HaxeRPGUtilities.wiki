@@ -1,5 +1,7 @@
 # TODO
 ```
+- Calm Mod => defense up attack down
+- Dense Mod => defense up speed down
 - if there are no enemies, clear counter attack 
 - coutner attack boss
 - counter attack weapon 

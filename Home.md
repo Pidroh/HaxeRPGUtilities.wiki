@@ -19,12 +19,13 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ## NEXT VERSIONS
 
-Counter attack challenge area
-Intense Mod => attack up speed down
-Counter attack weapon
-Dense Mod => defense up speed down
-Calm Mod => defense up attack down
+- Counter attack challenge area
+- Intense Mod => attack up speed down
+- Counter attack weapon
+- Dense Mod => defense up speed down
+- Calm Mod => defense up attack down
 --- VERSION 0.11 
+
 
 Weak only to magic bosses (one for each element with slightly different mechanics)
 Mystic Elf be super strong against magic
