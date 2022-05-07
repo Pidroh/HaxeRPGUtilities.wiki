@@ -4,19 +4,38 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # CURRENT    2022 / 05 / 05
 
+- Amazonia road chapter 1
 - new mystic elf challenge area enemy
 - make every set start with that specific skill set
 - remove hover on mouse triggering equip tab change, but keep on keyboard
 - sets not available from the beginning
 - fix: button reminders visibile even if button is disabled
 - adamanstoise name getting cut off
-- Amazonia road chapter 1
 --- VERSION 0.10 BROWSER
+--- VERSION 0.10 STEAM
 
 
 # IDLE ROADMAP
 
 ## NEXT VERSIONS
+
+Counter attack challenge area
+Intense Mod => attack up speed down
+Counter attack weapon
+Dense Mod => defense up speed down
+Calm Mod => defense up attack down
+--- VERSION 0.11 
+
+Weak only to magic bosses (one for each element with slightly different mechanics)
+Mystic Elf be super strong against magic
+Magic weapon (less focus on normal attacks and more focus on skill attacks, MP buffing etc)
+Revamp region unlock system so that each region has it's own managed lock, so you can change the unlock order
+Remix unlock order of region
+--- VERSION 0.12
+
+Speed at cost of attack mods
+Attack at cost of speed mods
+--- VERSION 0.13
 
 
 ### FOR STEAM DEMO RELEASE

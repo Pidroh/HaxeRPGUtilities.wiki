@@ -1,5 +1,11 @@
 # TODO
 ```
+- create new animation for the counter attack text
+- submit steam demo
+- fix up steam demo
+- fix up home md to have something regarding 0.11
+- post on feedback friday
+- rexport unity because fixed shit
 --- VERSION 0.10 BROWSER
 - release issue for 0.10
 - hide damage-last-turn

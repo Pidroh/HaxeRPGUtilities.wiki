@@ -1,20 +1,27 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix unity version problems
-- test unity version
-- release unity version on steam playtest
-- get demo ready for Steam
---- VERSION 0.10 UNITY
-
-
-- create new animation for the counter attack text
-- counter attack mechanic
 - counter attack weapon 
 - coutner attack boss
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
+
+# TO DISCUSS
+- GRIControl automated tests that go into every single challenge area ? Or just create an actual auto player?
+- automatically generate release.hxml from build.hxml? too many bugs happening from forgetting to do stuff
+- test the game AFTER hitting release (add that to the release notes...), with some gutaiteki tests
+- region selection scroll
+- reduce loading time of complex save files
+- add soul crush verification to release notes
+- think of new system for the naming things (for the counter attack specifically)
+- auto change player region and area to chapter 1 after finishing the behind the church cutscene
+- new story of a child of Tupa trying to assassinate Isabel (to introduce both children of sahi and children of tupa)
+fix situation of achievements not saving
+tiny bug: when reaching the "Limit Breake" of any equipment, the game shows the wrong resource. Lagrima (square) instead of Lagrima Stones (Circle) 
+Since we see damage numbers now during combat... would it be possible to also see healing numbers?
+more fluff than anything, but i think it is missing 🙂 Possibly also for damage of "dots" like blood?
+single parent JRPG with monster raising (parent & baby during battle, two or one monster)
 
 # COUNTER DESIGN SPECIFICATION
 Once a character that has counter is attacked, there will be a short delay (shorter than normal attack delay). The words counter will flash on the countering character as he progresses to do a normal attack animation (and use the counter). If actor is dead after the attack, there is no counter attack.
@@ -28,18 +35,7 @@ There is an attribute called "Counterattack". If zero, it has no counter attack.
  - damage influence
 if entity with counter attack is attacked, feed a data array called "buffered counters", and increase turn count speed. If there is a buffered counter, do not do the normal turn action, instead do a counter without increasing the turn count. If there are no counters buffered, put the turn count speed back up.
 
-# TO DISCUSS
-- add soul crush verification to release notes
-- think of new system for the naming things (for the counter attack specifically)
-- change region and area to chapter 1 after finishing the behind the church cutscene
-- new story of a child of Tupa trying to assassinate Isabel (to introduce both children of sahi and children of tupa)
-- change the saturday stuff to another day to free up weekend
-- should at the very least start with a different enemy in amazonia
-fix situation of achievements not saving
-tiny bug: when reaching the "Limit Breake" of any equipment, the game shows the wrong resource. Lagrima (square) instead of Lagrima Stones (Circle) 
-Since we see damage numbers now during combat... would it be possible to also see healing numbers?
-more fluff than anything, but i think it is missing 🙂 Possibly also for damage of "dots" like blood?
-single parent JRPG with monster raising (parent & baby during battle, two or one monster)
+
 
 ## Region Data System
 new data structure contain region name, region type, procedural enemy sheet, everything necessary for a challenge region and for a new story mode region
