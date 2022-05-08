@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- investigate bug of UNLOCK CHAPTER 1 => go straight to marino's hosue without going to isabel's house
 - explanation for mystic attribute
 - counter attack name show instead of number
 - explanation for coutner attack attribute

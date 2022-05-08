@@ -1,5 +1,6 @@
 # TODO
 ```
+- investigate bug of UNLOCK CHAPTER 1 => go straight to marino's hosue without going to isabel's house
 - fix: if SETs are invisible, you can still activate the keyboard group
 - Remix unlock order of region
 - Mystic Elf be super strong against magic
