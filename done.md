@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix: if SETs are invisible, you can still activate the keyboard group
 - Remix unlock order of region
 - Mystic Elf be super strong against magic
 - flan attack be magical attack

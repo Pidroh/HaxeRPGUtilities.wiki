@@ -33,11 +33,13 @@ Welcome to the HaxeRPGUtilities wiki!
 --- VERSION 0.11 
 
 
-
+- Speed at cost of attack mods
+- Attack at cost of speed mods
+- healing numbers
+- blood numbers
 --- VERSION 0.12
 
-Speed at cost of attack mods
-Attack at cost of speed mods
+
 --- VERSION 0.13
 
 

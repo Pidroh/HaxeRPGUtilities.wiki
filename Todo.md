@@ -1,12 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- if SETs are invisible, you can still activate the keyboard group
- - Write some kind of check so it only tries to activate if anything is visible in there
+- investigate bug of UNLOCK CHAPTER 1 => go straight to marino's hosue without going to isabel's house
 - explanation for mystic attribute
 - counter attack name show instead of number
 - explanation for coutner attack attribute
-
-
 --- VERSION 0.11 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
