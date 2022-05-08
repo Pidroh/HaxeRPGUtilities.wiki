@@ -1,9 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-- Remix unlock order of region
-
 - if SETs are invisible, you can still activate the keyboard group
  - Write some kind of check so it only tries to activate if anything is visible in there
+- explanation for mystic attribute
+- counter attack name show instead of number
+- explanation for coutner attack attribute
+
 
 --- VERSION 0.11 
 

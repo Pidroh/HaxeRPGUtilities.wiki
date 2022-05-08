@@ -1,5 +1,6 @@
 # TODO
 ```
+- Remix unlock order of region
 - Mystic Elf be super strong against magic
 - flan attack be magical attack
 - magical attribute that changes NORMAL attack to be magic damage
