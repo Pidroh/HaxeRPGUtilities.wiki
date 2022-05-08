@@ -1,5 +1,10 @@
 # TODO
 ```
+- fix the currency bugs reported
+- redo region progression system to have non-linear unlock of regions
+- update region button stuff to work with visibility instead
+- check that against seen variable to decide if show region unlock message or not
+- check every region if is visible every frame
 - add scroll to region buttons
 - elemental rods
 - support for attribute that buffs elemental damage

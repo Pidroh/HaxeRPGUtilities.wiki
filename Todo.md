@@ -1,12 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- check every region if is visible every frame
-- check that against seen variable to decide if show region unlock message or not
-- update region button stuff to work with visibility instead
-
-- redo region progression system to have non-linear unlock of regions
-- fix the currency bugs reported
 - flan enemies
  - ice: high magic defense, low speed, high magic attack
  - thunder: very low magic defense, high speed, low attack
@@ -14,6 +7,8 @@
 
 - elemental rods buff max MP
 
+- if SETs are invisible, you can still activate the keyboard group
+ - Write some kind of check so it only tries to activate if anything is visible in there
 
 --- VERSION 0.11 
 
