@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- explanation for mystic attribute
 - counter attack name show instead of number
 - explanation for coutner attack attribute
 --- VERSION 0.11 
