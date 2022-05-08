@@ -1,5 +1,7 @@
 # TODO
 ```
+- magical attribute that changes NORMAL attack to be magic damage
+- normal attack code separate from execute attack code
 - elemental rods buff max MP
 - fix the currency bugs reported
 - redo region progression system to have non-linear unlock of regions

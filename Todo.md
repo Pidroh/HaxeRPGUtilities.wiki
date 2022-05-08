@@ -1,8 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- normal attack code separate from execute attack code
-- magical attribute that changes NORMAL attack to be 
 - flan attack be magical attack
 - Mystic Elf be super strong against magic
 - Remix unlock order of region
