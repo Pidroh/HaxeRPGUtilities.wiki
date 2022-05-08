@@ -1,5 +1,7 @@
 # TODO
 ```
+- Mystic Elf be super strong against magic
+- flan attack be magical attack
 - magical attribute that changes NORMAL attack to be magic damage
 - normal attack code separate from execute attack code
 - elemental rods buff max MP

@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- flan attack be magical attack
-- Mystic Elf be super strong against magic
 - Remix unlock order of region
 
 - if SETs are invisible, you can still activate the keyboard group
