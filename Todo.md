@@ -1,11 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-- flan enemies
- - ice: high magic defense, low speed, high magic attack
- - thunder: very low magic defense, high speed, low attack
- - fire: very low magic defense, low speed, high attack
 
-- elemental rods buff max MP
+- normal attack code separate from execute attack code
+- magical attribute that changes NORMAL attack to be 
+- flan attack be magical attack
+- Mystic Elf be super strong against magic
+- Remix unlock order of region
 
 - if SETs are invisible, you can still activate the keyboard group
  - Write some kind of check so it only tries to activate if anything is visible in there

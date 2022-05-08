@@ -1,5 +1,6 @@
 # TODO
 ```
+- elemental rods buff max MP
 - fix the currency bugs reported
 - redo region progression system to have non-linear unlock of regions
 - update region button stuff to work with visibility instead

@@ -24,14 +24,16 @@ Welcome to the HaxeRPGUtilities wiki!
 - Counter attack weapon
 - Dense Mod => defense up speed down
 - Calm Mod => defense up attack down
+- Magic weapon (less focus on normal attacks and more focus on skill attacks, MP buffing etc)
+- Weak only to magic bosses (one for each element with slightly different mechanics)
+- Revamp region unlock system so that each region has it's own managed lock, so you can change the unlock order
+- flan attack be magical attack - AND ELEMENTAL
+- Mystic Elf be super strong against magic
+- Remix unlock order of region
 --- VERSION 0.11 
 
 
-Weak only to magic bosses (one for each element with slightly different mechanics)
-Mystic Elf be super strong against magic
-Magic weapon (less focus on normal attacks and more focus on skill attacks, MP buffing etc)
-Revamp region unlock system so that each region has it's own managed lock, so you can change the unlock order
-Remix unlock order of region
+
 --- VERSION 0.12
 
 Speed at cost of attack mods
