@@ -32,12 +32,15 @@ Welcome to the HaxeRPGUtilities wiki!
 - Remix unlock order of region
 - Speed at cost of attack mods
 - Attack at cost of speed mods
+- healing numbers
+- blood numbers
 --- VERSION 0.11 
 
 
-
-- healing numbers
-- blood numbers
+- create system for mods to have level range when dropping
+- make certain mods not drop until certain levels
+- create system for item types to have level ranges
+- create initial item types separated from normal items
 --- VERSION 0.12
 
 - polish

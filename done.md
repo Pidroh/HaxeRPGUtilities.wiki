@@ -1,5 +1,9 @@
 # TODO
 ```
+- create initial item types separated from normal items
+- create system for item types to have level ranges
+- make certain mods not drop until certain levels
+- create system for mods to have level range when dropping
 - show healing with numbers
 - create event for healing 
 - consider adding "-13\nblood" as a text to show
