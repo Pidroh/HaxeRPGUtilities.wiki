@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- create event for healing 
-- show healing with numbers
 
 --- VERSION 0.11 
 

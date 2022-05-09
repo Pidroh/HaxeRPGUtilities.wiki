@@ -1,5 +1,7 @@
 # TODO
 ```
+- show healing with numbers
+- create event for healing 
 - consider adding "-13\nblood" as a text to show
 - create blood event for when you lose damage due to blood (OR make it be a part of the normal attack?)
 - Attack at cost of speed mods
