@@ -1,5 +1,7 @@
 # TODO
 ```
+- Attack at cost of speed mods
+- Speed at cost of attack mods
 - explanation for coutner attack attribute
 - fix counter attack going over bounding box
 - counter attack name show instead of number

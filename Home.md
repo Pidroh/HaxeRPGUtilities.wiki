@@ -30,11 +30,12 @@ Welcome to the HaxeRPGUtilities wiki!
 - flan attack be magical attack - AND ELEMENTAL
 - Mystic Elf be super strong against magic
 - Remix unlock order of region
+- Speed at cost of attack mods
+- Attack at cost of speed mods
 --- VERSION 0.11 
 
 
-- Speed at cost of attack mods
-- Attack at cost of speed mods
+
 - healing numbers
 - blood numbers
 --- VERSION 0.12
