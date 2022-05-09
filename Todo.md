@@ -1,5 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
+- create event for healing 
+- show healing with numbers
+
 --- VERSION 0.11 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
