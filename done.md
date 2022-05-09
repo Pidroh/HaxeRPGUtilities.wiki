@@ -1,5 +1,6 @@
 # TODO
 ```
+- counter attack name show instead of number
 - explanation for mystic attribute
 - investigate bug of UNLOCK CHAPTER 1 => go straight to marino's hosue without going to isabel's house
 - fix: if SETs are invisible, you can still activate the keyboard group
