@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix to counter from 0 to 2 preview
 - create initial item types separated from normal items
 - create system for item types to have level ranges
 - make certain mods not drop until certain levels

@@ -194,3 +194,15 @@
 - Sets button showing up below, a bit confusing, "red mage of defense" and etc, player can lose their skills by changing set (maybe make every set start with that specific skill set)
 - button reminders visibile even if button is disabled
 - adamanstoise name getting cut off
+
+2022/05/10
+- the privacy button is overlaping with the export save stuff, fix if easily fixable. Not a big deal because not on Steam.
+- Two options: Road of Amazonia and Lagrima Continent... Maybe Road of Amazonia should come first?
+- What is being cursored when playing with the keyboard isn't that clear (maybe put a bigger frame on top of the button...?) Like a blue rect thingy
+- can take a while before you get your first piece of weapon...
+- If you are sleeping peacefully in your bed, how come you are behind the church...? And what to do after going behind the church lol. The exploration aspect is kinda nice but still... 
+- no separation between region buttons and area buttons. Area buttons also not clear.
+- no lore on areas, specially those without enemies feels a bit dry
+- story mode could really use a transition into it, feels very sudden. Maybe a fade in and buttons coming up?
+- scene where Isabel meets victor could get a rework
+- Treetrunk has +-15 for speed...

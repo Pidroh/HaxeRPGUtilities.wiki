@@ -34,17 +34,38 @@ Welcome to the HaxeRPGUtilities wiki!
 - Attack at cost of speed mods
 - healing numbers
 - blood numbers
---- VERSION 0.11 
-
-
 - create system for mods to have level range when dropping
 - make certain mods not drop until certain levels
 - create system for item types to have level ranges
 - create initial item types separated from normal items
+--- VERSION 0.11 
+
+
+
 --- VERSION 0.12
 
 - polish
 --- VERSION 0.13
+
+THINGS TO FIX
+
+- fix: selling bunch of equipments does not reset the scroll stuff
+- fix situation of achievements not saving
+- Two options: Road of Amazonia and Lagrima Continent... Maybe Road of Amazonia should come first?
+- What is being cursored when playing with the keyboard isn't that clear (maybe put a bigger frame on top of the button...?) Like a blue rect thingy
+- Treetrunk has +-15 for speed...
+
+- MEDIUM
+- auto change player region and area to chapter 1 after finishing the behind the church cutscene
+  - If you are sleeping peacefully in your bed, how come you are behind the church...? And what to do after going behind the church lol. The exploration aspect is kinda nice but still... 
+- no separation between region buttons and area buttons. Area buttons also not clear.
+- no lore on areas, specially those without enemies feels a bit dry
+- story mode could really use a transition into it, feels very sudden. Maybe a fade in and buttons coming up?
+- scene where Isabel meets victor could get a rework
+- fix: reduce loading time of complex save files
+
+- LOW 
+ - the privacy button is overlaping with the export save stuff, fix if easily fixable. Not a big deal because not on Steam.
 
 
 ### FOR STEAM DEMO RELEASE
@@ -78,31 +99,19 @@ Welcome to the HaxeRPGUtilities wiki!
 ## TO ASSIGN PRIORITY
 - it's a bit weird when the enemy dies (death animation...?)
 - high attention on next area button
-- new mystic elf enemy with high defense, low speed, low HP, high attack, and anti-pierce
 - hard to know which region you are browsing in (either animate the buttons or add the header on area buttons or both)
-- very confusing initial equipment
-  - equip sell buttons are far below
-  - not 100% percent clear what the euqipment slots are
 - red thing on HP bar
 - effect when taking damage
 - battle speed up on damage zero (if no buffs)
 - battle speed up on successive turns
 - special achievements like: beating the wolf without receiving damage
 - Read bad reviews on Mevius and hero idle thingie
-- Other requirements for Early Access (players can leave reviews)
-  - https://howtomarketagame.com/2021/09/28/implement-these-features-to-avoid-bad-reviews/
-  - Ask in r/gamedev for extra things
 - offline progress
  - super time speed up when launching from previous save?
   - Either automatically calculate it for the player or let the player use up that time freely
    - if automatically calculate it, always default to main area
 -  A) Steam early access OR create goals to launch on Steam early access (wishlist goal?)
 - now that you have set support, you can add new content
- - basic equipment for magic attack
- - new challenge areas based on magic attack
- - anti-pierce attribute
- - anti-pierce challenge areas (mystic elf, advanced Tortoise with even higher scaling + bonuses)
- - new simpler initial equipment for the first few areas (possibly through treasure chests instead of drops)
  - after all the above, have areas you can only enter once in a while (by using some kind of ticket that drops randomly) to get advanced equipment (there is also story mode to code... so maybe areas once in a while won't make it for a while)
 
 ### MAYBE
