@@ -39,7 +39,7 @@ Welcome to the HaxeRPGUtilities wiki!
 - blood numbers
 --- VERSION 0.12
 
-
+- polish
 --- VERSION 0.13
 
 
