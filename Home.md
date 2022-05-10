@@ -39,6 +39,9 @@ Welcome to the HaxeRPGUtilities wiki!
 - create system for item types to have level ranges
 - create initial item types separated from normal items
 - fix: selling bunch of equipments does not reset the scroll stuff
+
+- fix situation of achievements not saving
+- road of amazonia come first (only in the list?)
 --- VERSION 0.11 
 
 
@@ -50,8 +53,7 @@ Welcome to the HaxeRPGUtilities wiki!
 
 THINGS TO FIX
 
-- fix situation of achievements not saving
-- Two options: Road of Amazonia and Lagrima Continent... Maybe Road of Amazonia should come first?
+
 - What is being cursored when playing with the keyboard isn't that clear (maybe put a bigger frame on top of the button...?) Like a blue rect thingy
 - Treetrunk has +-15 for speed...
 

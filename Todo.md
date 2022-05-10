@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- scroll back up when changing tabs
 --- VERSION 0.11 
 
 - next thursday organize and post the videos on coutner attack

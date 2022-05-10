@@ -1,5 +1,6 @@
 # TODO
 ```
+- scroll back up when changing tabs
 - fix to counter from 0 to 2 preview
 - create initial item types separated from normal items
 - create system for item types to have level ranges
