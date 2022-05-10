@@ -40,9 +40,11 @@ Welcome to the HaxeRPGUtilities wiki!
 - create initial item types separated from normal items
 - fix: selling bunch of equipments does not reset the scroll stuff
 - Treetrunk has +-15 for speed...
-- fix situation of achievements not saving
 - road of amazonia come first (only in the list)
-- MC miniature on turn order is wrong in amazonia
+- fix: MC miniature on turn order is wrong in amazonia
+- fix situation of achievements not saving
+
+- What is being cursored when playing with the keyboard isn't that clear (maybe put a bigger frame on top of the button...?) Like a blue rect thingy
 --- VERSION 0.11 
 
 
@@ -53,8 +55,6 @@ Welcome to the HaxeRPGUtilities wiki!
 --- VERSION 0.13
 
 THINGS TO FIX
-
-- What is being cursored when playing with the keyboard isn't that clear (maybe put a bigger frame on top of the button...?) Like a blue rect thingy
 
 - MEDIUM
 - auto change player region and area to chapter 1 after finishing the behind the church cutscene
