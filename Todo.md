@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- MP max fix for rod
 - fix situation of achievements not saving
 - road of amazonia come first (only in the list)
 - fix counter attack hyouji

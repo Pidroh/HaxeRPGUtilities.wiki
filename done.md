@@ -1,5 +1,6 @@
 # TODO
 ```
+- MP max fix for rod
 - Treetrunk has +-15 for speed...
 - scroll back up when changing tabs
 - fix to counter from 0 to 2 preview
