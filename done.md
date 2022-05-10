@@ -1,5 +1,6 @@
 # TODO
 ```
+- road of amazonia come first (only in the list)
 - fix situation of achievements not saving
 - MP max fix for rod
 - Treetrunk has +-15 for speed...

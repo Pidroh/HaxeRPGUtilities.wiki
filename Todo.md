@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- road of amazonia come first (only in the list)
 - fix counter attack hyouji
+
 --- VERSION 0.11 
 
 - next thursday organize and post the videos on coutner attack
