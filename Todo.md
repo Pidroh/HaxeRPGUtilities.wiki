@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix counter attack hyouji
-
+  - access the attribute data thingy from the stat view (stat view?)
+- MC miniature on turn order is wrong in amazonia
 --- VERSION 0.11 
 
 - next thursday organize and post the videos on coutner attack
