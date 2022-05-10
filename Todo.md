@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix situation of achievements not saving
 - road of amazonia come first (only in the list)
 - fix counter attack hyouji
 --- VERSION 0.11 

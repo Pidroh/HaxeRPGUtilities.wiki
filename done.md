@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix situation of achievements not saving
 - MP max fix for rod
 - Treetrunk has +-15 for speed...
 - scroll back up when changing tabs

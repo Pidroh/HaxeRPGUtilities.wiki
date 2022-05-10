@@ -55,7 +55,7 @@ Welcome to the HaxeRPGUtilities wiki!
 THINGS TO FIX
 
 - What is being cursored when playing with the keyboard isn't that clear (maybe put a bigger frame on top of the button...?) Like a blue rect thingy
-
+- MC miniature on turn order is wrong in amazonia
 
 - MEDIUM
 - auto change player region and area to chapter 1 after finishing the behind the church cutscene
