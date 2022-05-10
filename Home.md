@@ -42,7 +42,6 @@ Welcome to the HaxeRPGUtilities wiki!
 - Treetrunk has +-15 for speed...
 - fix situation of achievements not saving
 - road of amazonia come first (only in the list)
-
 - MC miniature on turn order is wrong in amazonia
 --- VERSION 0.11 
 

@@ -1,5 +1,7 @@
 # TODO
 ```
+- MC miniature on turn order is wrong in amazonia
+  - access the attribute data thingy from the stat view (stat view?)
 - fix counter attack hyouji
 - road of amazonia come first (only in the list)
 - fix situation of achievements not saving
