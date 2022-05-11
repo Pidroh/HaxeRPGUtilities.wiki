@@ -1,5 +1,12 @@
  # GOAL: Steam beta with test achievements
 ```
+- feed area name into new region view data
+- make area name be read from new system
+- remove old array based system
+- procedurally generated areas have lore
+- some challenge areas lore
+- amaozonia areas lore
+- scene where Isabel meets victor could get a rework
 --- VERSION 0.11 
 
 - next thursday organize and post the videos on coutner attack
@@ -11,6 +18,8 @@
 # TO DISCUSS
 - automatically generate release.hxml from build.hxml? too many bugs happening from forgetting to do stuff
 - new story of a child of Tupa trying to assassinate Isabel (to introduce both children of sahi and children of tupa)
+- story notes: king also had his body fucked up by the crystal, he did to get it's power, however, it is set in the castle to bring prosperity to the kingddom and he cannot move from there
+- Iracema appoints Isabel as the new elite of the royal guard, Victor is against it. The King too kinda.
 
 # COUNTER DESIGN SPECIFICATION
 Once a character that has counter is attacked, there will be a short delay (shorter than normal attack delay). The words counter will flash on the countering character as he progresses to do a normal attack animation (and use the counter). If actor is dead after the attack, there is no counter attack.

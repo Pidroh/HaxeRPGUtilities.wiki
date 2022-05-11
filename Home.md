@@ -60,9 +60,9 @@ THINGS TO FIX
 - auto change player region and area to chapter 1 after finishing the behind the church cutscene
   - If you are sleeping peacefully in your bed, how come you are behind the church...? And what to do after going behind the church lol. The exploration aspect is kinda nice but still... 
 - no separation between region buttons and area buttons. Area buttons also not clear.
-- no lore on areas, specially those without enemies feels a bit dry
+
 - story mode could really use a transition into it, feels very sudden. Maybe a fade in and buttons coming up?
-- scene where Isabel meets victor could get a rework
+
 - fix: reduce loading time of complex save files
 
 - LOW 
