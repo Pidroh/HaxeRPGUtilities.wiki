@@ -1,5 +1,6 @@
 # TODO
 ```
+- make area name be read from new system
 - feed area name into new region view data
 - create new data format for region view data & area view data
 - What is being cursored when playing with the keyboard isn't that clear (maybe put a bigger frame on top of the button...?) Like a blue rect thingy

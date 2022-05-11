@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- make area name be read from new system
 - remove old array based system
 - procedurally generated areas have lore
 - some challenge areas lore
