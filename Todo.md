@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- feed area name into new region view data
 - make area name be read from new system
 - remove old array based system
 - procedurally generated areas have lore
