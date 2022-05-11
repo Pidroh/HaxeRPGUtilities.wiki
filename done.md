@@ -1,5 +1,7 @@
 # TODO
 ```
+- fix bug of amazonia area over the max thingy
+- amaozonia areas lore
 - some challenge areas lore
 - lagrima continent lore
 - procedurally generated areas have lore
