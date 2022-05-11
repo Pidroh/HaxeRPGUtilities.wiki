@@ -1,5 +1,6 @@
 # TODO
 ```
+- procedurally generated areas have lore
 - remove old array based system
 - make area name be read from new system
 - feed area name into new region view data

@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- procedurally generated areas have lore
 - some challenge areas lore
 - amaozonia areas lore
 - scene where Isabel meets victor could get a rework
@@ -13,6 +12,7 @@
 ```
 
 # TO DISCUSS
+- button press effect
 - automatically generate release.hxml from build.hxml? too many bugs happening from forgetting to do stuff
 - new story of a child of Tupa trying to assassinate Isabel (to introduce both children of sahi and children of tupa)
 - story notes: king also had his body fucked up by the crystal, he did to get it's power, however, it is set in the castle to bring prosperity to the kingddom and he cannot move from there
