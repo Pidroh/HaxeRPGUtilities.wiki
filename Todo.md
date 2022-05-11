@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- remove old array based system
 - procedurally generated areas have lore
 - some challenge areas lore
 - amaozonia areas lore
