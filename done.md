@@ -1,5 +1,7 @@
 # TODO
 ```
+- some challenge areas lore
+- lagrima continent lore
 - procedurally generated areas have lore
 - remove old array based system
 - make area name be read from new system

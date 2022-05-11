@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- some challenge areas lore
 - amaozonia areas lore
 - scene where Isabel meets victor could get a rework
 --- VERSION 0.11 
