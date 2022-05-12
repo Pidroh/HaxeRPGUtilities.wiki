@@ -43,12 +43,12 @@ Welcome to the HaxeRPGUtilities wiki!
 - road of amazonia come first (only in the list)
 - fix: MC miniature on turn order is wrong in amazonia
 - fix situation of achievements not saving
-
 - What is being cursored when playing with the keyboard isn't that clear (maybe put a bigger frame on top of the button...?) Like a blue rect thingy
+- description of various areas and regions
 --- VERSION 0.11 
 
 
-
+- scene where Isabel meets victor could get a rework
 --- VERSION 0.12
 
 - polish
