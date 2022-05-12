@@ -1,8 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-
---- VERSION 0.11 
-release steam & browser
+--- VERSION 0.11 unity
+release steam demo / playtest & browser
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 

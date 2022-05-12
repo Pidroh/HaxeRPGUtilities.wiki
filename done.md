@@ -1,5 +1,6 @@
 # TODO
 ```
+--- VERSION 0.11 browser
 - fix challenge area have lore from lagrima
 - fix bug of amazonia area over the max thingy
 - amaozonia areas lore

@@ -2,22 +2,7 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # GENERIC RPG IDLE - VERSIONS AND ROADMAP
 
-# CURRENT    2022 / 05 / 05
-
-- Amazonia road chapter 1
-- new mystic elf challenge area enemy
-- make every set start with that specific skill set
-- remove hover on mouse triggering equip tab change, but keep on keyboard
-- sets not available from the beginning
-- fix: button reminders visibile even if button is disabled
-- adamanstoise name getting cut off
---- VERSION 0.10 BROWSER
---- VERSION 0.10 STEAM
-
-
-# IDLE ROADMAP
-
-## NEXT VERSIONS
+# CURRENT    2022 / 05 / 12
 
 - Counter attack challenge area
 - Intense Mod => attack up speed down
@@ -48,6 +33,15 @@ Welcome to the HaxeRPGUtilities wiki!
 --- VERSION 0.11 
 
 
+--- VERSION 0.10 STEAM
+
+
+# IDLE ROADMAP
+
+## NEXT VERSIONS
+
+
+
 - scene where Isabel meets victor could get a rework
 --- VERSION 0.12
 
@@ -59,9 +53,6 @@ THINGS TO FIX
 - MEDIUM
 - auto change player region and area to chapter 1 after finishing the behind the church cutscene
   - If you are sleeping peacefully in your bed, how come you are behind the church...? And what to do after going behind the church lol. The exploration aspect is kinda nice but still... 
-- no separation between region buttons and area buttons. Area buttons also not clear.
-
-- story mode could really use a transition into it, feels very sudden. Maybe a fade in and buttons coming up?
 
 - fix: reduce loading time of complex save files
 
@@ -127,6 +118,15 @@ THINGS TO FIX
 - cursor image KH style that moves around
 
 ## PAST VERSIONS
+
+- Amazonia road chapter 1
+- new mystic elf challenge area enemy
+- make every set start with that specific skill set
+- remove hover on mouse triggering equip tab change, but keep on keyboard
+- sets not available from the beginning
+- fix: button reminders visibile even if button is disabled
+- adamanstoise name getting cut off
+--- VERSION 0.10 BROWSER 05/05
 
 - damage numbers 
 - XP get visualization
