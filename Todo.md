@@ -1,13 +1,13 @@
  # GOAL: Steam beta with test achievements
 ```
---- VERSION 0.11 unity
-release steam demo / playtest & browser
+- quick write up of the
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
 
 # TO DISCUSS
+- loading screen for save...? Unity version takes a long time to load
 - having beautiful isometric pixel art for battles? Then you can be inspired by all the popular stuff on twitter
 - button press effect
 - automatically generate release.hxml from build.hxml? too many bugs happening from forgetting to do stuff
