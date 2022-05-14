@@ -1,8 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- make train method give you XP
 - decide how you are going to decide the bonuses (similar to mod system?)
 - make reroll method reroll bonuses
+- make combined method call both methods
 - create code talentmodel methods to reroll and level up on settalent thingies
 - create currency model system to actually spend currency
 - system in battle manager to have conditional bonuses at recalculation

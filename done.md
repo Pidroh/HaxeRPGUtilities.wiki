@@ -1,5 +1,6 @@
 # TODO
 ```
+- make train method give you XP
 - add talent model persistence to village persistence
 - create talent model persistence for all the talent persistence
 - make all talent persistence classes into typedef
