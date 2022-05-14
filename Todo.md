@@ -1,6 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-- create code talentmodel methods to level up and ponder on settalent thingies
+- make train method spend currency in the thingie
+- make train method give you XP
+- decide how you are going to decide the bonuses (similar to mod system?)
+- make reroll method reroll bonuses
+- create code talentmodel methods to reroll and level up on settalent thingies
+- create currency model system to actually spend currency
 - system in battle manager to have conditional bonuses at recalculation
 - feed battlemanager conditional bonuses for the talents
 - create unit test for this
