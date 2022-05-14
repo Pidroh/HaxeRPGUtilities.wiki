@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- make train method spend currency in the thingie
 - make train method give you XP
 - decide how you are going to decide the bonuses (similar to mod system?)
 - make reroll method reroll bonuses

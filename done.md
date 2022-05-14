@@ -1,5 +1,6 @@
 # TODO
 ```
+- make train method spend currency in the thingie
 - create currency spend data format
 - create code to test for conditions
 - create new battlemanager condition system (in RPG Data?) "Set has item type in item slot" condition
