@@ -1,20 +1,44 @@
  # GOAL: Steam beta with test achievements
 ```
-- quick write up of the
+- create code talentmodel methods to level up and ponder on settalent thingies
+- system in battle manager to have conditional bonuses at recalculation
+- feed battlemanager conditional bonuses for the talents
+- create unit test for this
+
+- write down design stuff for the time system and do the whole PRATICE SWORD => waste time thingy
+
+
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
 
 # TO DISCUSS
+- cursor being
 - loading screen for save...? Unity version takes a long time to load
-- having beautiful isometric pixel art for battles? Then you can be inspired by all the popular stuff on twitter
+- GRIART: having beautiful isometric pixel art for battles? Then you can be inspired by all the popular stuff on twitter
 - button press effect
 - automatically generate release.hxml from build.hxml? too many bugs happening from forgetting to do stuff
 - new story of a child of Tupa trying to assassinate Isabel (to introduce both children of sahi and children of tupa)
 - story notes: king also had his body fucked up by the crystal, he did to get it's power, however, it is set in the castle to bring prosperity to the kingddom and he cannot move from there
 - Iracema appoints Isabel as the new elite of the royal guard, Victor is against it. The King too kinda.
 - lagrima boring grinding boring: best way to fix I think is adding the persona-like systems on top (battling increasing currency you can use to spend in the routine stuff). The second way to make it better is by adding the challenge areas
+
+# skill system
+ - persistent data: XP and level
+ - recalculate max level in real time
+
+# Weapon Skill System
+ - persistent data: 
+    - points
+    - per set: points used
+      - minor bonus info & high bonus info & path chosen info
+ - each level gives 0.5% damage bonus
+ - training action which gives points and XP
+ - each set has major bonuses and simple bonuses
+   - "Improve Your Form" => allows you to spend those points to generate a random upgrade PER set. Quality of that depends on weapon skill level
+   - as you reroll simple bonuses by imrpoving the form (or simply "think" about them without rerolling) by using points, you fill up a bar that gives you a major bonus (you can then choose between 3 major bonuses)
+ 
 
 # COUNTER DESIGN SPECIFICATION
 Once a character that has counter is attacked, there will be a short delay (shorter than normal attack delay). The words counter will flash on the countering character as he progresses to do a normal attack animation (and use the counter). If actor is dead after the attack, there is no counter attack.
@@ -29,14 +53,6 @@ There is an attribute called "Counterattack". If zero, it has no counter attack.
 if entity with counter attack is attacked, feed a data array called "buffered counters", and increase turn count speed. If there is a buffered counter, do not do the normal turn action, instead do a counter without increasing the turn count. If there are no counters buffered, put the turn count speed back up.
 
 
-
-## Region Data System
-new data structure contain region name, region type, procedural enemy sheet, everything necessary for a challenge region and for a new story mode region
-
-## Enemy Names?
- - right now there are two systems for enemy names, challenge area enemies and procedural area enemies
- - they are both coded in enemyLabels (GRIControl)
- - just keep story enemies in the first array of enemy labels?
 
 
 

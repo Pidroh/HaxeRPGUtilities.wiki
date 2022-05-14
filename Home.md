@@ -30,10 +30,7 @@ Welcome to the HaxeRPGUtilities wiki!
 - fix situation of achievements not saving
 - What is being cursored when playing with the keyboard isn't that clear (maybe put a bigger frame on top of the button...?) Like a blue rect thingy
 - description of various areas and regions
---- VERSION 0.11 
-
-
---- VERSION 0.10 STEAM
+--- VERSION 0.11 BROWSER & STEAM
 
 
 # IDLE ROADMAP

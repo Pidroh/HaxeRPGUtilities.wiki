@@ -1,5 +1,9 @@
 # TODO
 ```
+- create code to test for conditions
+- create new battlemanager condition system (in RPG Data?) "Set has item type in item slot" condition
+- create data classes for weapon skills particularities
+- create data classes for skills
 --- VERSION 0.11 unity
 test game on unity
 --- VERSION 0.11 browser
