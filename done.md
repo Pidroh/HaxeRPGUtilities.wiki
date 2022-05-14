@@ -1,5 +1,8 @@
 # TODO
 ```
+- add talent model persistence to village persistence
+- create talent model persistence for all the talent persistence
+- make all talent persistence classes into typedef
 - make train method spend currency in the thingie
 - create currency spend data format
 - create code to test for conditions

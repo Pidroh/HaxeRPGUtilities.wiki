@@ -18,7 +18,8 @@
 ```
 
 # TO DISCUSS
-- cursor being
+- 'sell worse' take into account equipment upgrade level
+- cursor covering keyboard button
 - loading screen for save...? Unity version takes a long time to load
 - GRIART: having beautiful isometric pixel art for battles? Then you can be inspired by all the popular stuff on twitter
 - button press effect
