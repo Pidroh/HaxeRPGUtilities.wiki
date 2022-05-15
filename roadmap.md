@@ -20,7 +20,13 @@ TAKE IT EASY, A GOOD DEVELOPER IS A HAPPY DEVELOPER
 
 Keep going with small updates instead of trying to go for a bigger update, because it is easier on you psychologically
 
+PATH 1)
 EA GRI => GRI => reconsider going with GRI graphics or not => Market Research for GRI Graphics => GRI with Graphics => Market Research for new project
+
+PATH 2)
+EA GRI => GRI => NEO GRI with 2D dungeons and multiple party members => Market research for NEO GRI graphics => NEO GRI with graphics
+
+Path 2 takes longer but fixes the main issues with GRI being an idle game and is more likely to get on Switch
 
 ### Launch game on Console kouryaku
 - To launch game on console it is better to already have good results on Steam

@@ -1,8 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- feed some basic mods for attack magic attack defense speed magic defense
 - make reroll method reroll bonuses
 - make combined method call both methods
+- from 20:00 clean sink
 - create currency model system to actually spend currency
 - system in battle manager to have conditional bonuses at recalculation
 - feed battlemanager conditional bonuses for the talents player has

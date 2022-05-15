@@ -1,5 +1,6 @@
 # TODO
 ```
+- feed some basic mods for attack magic attack defense speed magic defense
      - 1, 1, 1.5, 3, 7.5
     - probably a bit weaker scaling since they are cumulative
    - How to scale grand bonuses? (same way?)
