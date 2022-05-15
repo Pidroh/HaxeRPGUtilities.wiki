@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- make reroll method reroll bonuses
+- add roll with rank
 - make combined method call both methods
 - from 20:00 clean sink
 - create currency model system to actually spend currency
