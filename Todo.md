@@ -1,12 +1,18 @@
  # GOAL: Steam beta with test achievements
 ```
-- add roll with rank
-- make combined method call both methods
-- from 20:00 clean sink
-- create currency model system to actually spend currency
 - system in battle manager to have conditional bonuses at recalculation
 - feed battlemanager conditional bonuses for the talents player has
 - create unit test for this
+
+- create layout for the feature
+- add a prototype-ish tab for the feature
+
+- goal: rerollable mods without ranks
+
+- make combined method call both methods (train and reroll)
+
+- add roll with rank
+
 
 - write down design stuff for the time system and do the whole PRATICE SWORD => waste time thingy
 
