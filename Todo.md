@@ -1,12 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-- decide how you are going to decide the bonuses (similar to mod system?)
+- feed some basic mods for attack magic attack defense speed magic defense
 - make reroll method reroll bonuses
 - make combined method call both methods
-- create code talentmodel methods to reroll and level up on settalent thingies
 - create currency model system to actually spend currency
 - system in battle manager to have conditional bonuses at recalculation
-- feed battlemanager conditional bonuses for the talents
+- feed battlemanager conditional bonuses for the talents player has
 - create unit test for this
 
 - write down design stuff for the time system and do the whole PRATICE SWORD => waste time thingy

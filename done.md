@@ -1,5 +1,10 @@
 # TODO
 ```
+     - 1, 1, 1.5, 3, 7.5
+    - probably a bit weaker scaling since they are cumulative
+   - How to scale grand bonuses? (same way?)
+     - 1, 3, 6, 10, 15, 20
+   - how to scale the mods?
 - make train method give you XP
 - add talent model persistence to village persistence
 - create talent model persistence for all the talent persistence
