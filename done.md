@@ -1,5 +1,6 @@
 # TODO
 ```
+- feed battlemanager conditional bonuses for the talents player has
 - system in battle manager to have conditional bonuses at recalculation
 - create currency model system to actually spend currency
 - make reroll method reroll bonuses without rank

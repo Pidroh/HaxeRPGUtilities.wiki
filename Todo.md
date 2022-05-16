@@ -1,12 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-- feed battlemanager conditional bonuses for the talents player has
+- 
 - create unit test for this
-
 - create layout for the feature
 - add a prototype-ish tab for the feature
-
-- goal: rerollable mods without ranks
+- goal: rerollable mods without ranks in a proto-ish tab
 
 - make combined method call both methods (train and reroll)
 
