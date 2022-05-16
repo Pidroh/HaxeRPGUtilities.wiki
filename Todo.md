@@ -1,8 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- port test above to do it through a talent instead
-- create unit test for this
-- create layout for the feature
+- new tab called training\nprototype
+- start building prototype of feature by using the newly added layout there (talent_set_widgets)
 - add a prototype-ish tab for the feature
 - goal: rerollable mods without ranks in a proto-ish tab
 

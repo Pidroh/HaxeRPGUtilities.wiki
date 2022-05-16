@@ -1,5 +1,7 @@
 # TODO
 ```
+- create layout for the feature
+- create unit test for this
 - create unit test for speed increase on broad sword 
 - feed battlemanager conditional bonuses for the talents player has
 - system in battle manager to have conditional bonuses at recalculation
