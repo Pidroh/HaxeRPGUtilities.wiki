@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- system in battle manager to have conditional bonuses at recalculation
 - feed battlemanager conditional bonuses for the talents player has
 - create unit test for this
 
