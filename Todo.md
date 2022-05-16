@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- 
+- port test above to do it through a talent instead
 - create unit test for this
 - create layout for the feature
 - add a prototype-ish tab for the feature
