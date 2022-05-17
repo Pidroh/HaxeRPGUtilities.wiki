@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- story cutscene buttons don't have a scroll
+- fix: story cutscene buttons going out bounds when hovering
 - 'sell worse' take into account equipment upgrade level 
  (never sell upgraded stuff? and never use it to sell)
 - if on upgrade mode and change equipment tabs, the upgrade cost gets hidden on top
