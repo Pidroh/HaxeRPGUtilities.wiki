@@ -1,5 +1,6 @@
 # TODO
 ```
+- if on upgrade mode and change equipment tabs, the upgrade cost gets hidden on top
 - 'sell worse' take into account equipment upgrade level 
 - can hover on invisible memory button
 - fix: story cutscene buttons going out bounds when hovering
