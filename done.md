@@ -1,5 +1,6 @@
 # TODO
 ```
+- disable cursor moving (automatic moving?) if using mouse
 - add text in the end of amazonia saying you can play You's story
 - two achievement tabs (remove proto one)
 - privacy button overlap

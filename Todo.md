@@ -1,7 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
 - Fix: Can access region tab as soon as you enter Amazonia
-- disable cursor moving (automatic moving?) if using mouse
 # 0.12
 
  - Weapon pratice system continuation
