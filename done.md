@@ -1,5 +1,6 @@
 # TODO
 ```
+- two achievement tabs (remove proto one)
 - privacy button overlap
   - maybe need to recalculate layouts after making them invisible?
 - investigate why privacy stuff won't be on top
