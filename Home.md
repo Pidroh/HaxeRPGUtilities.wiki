@@ -37,24 +37,32 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ## NEXT VERSIONS
 
-
-
-- scene where Isabel meets victor could get a rework
+- cursor covering keyboard button
+- privacy button overlap
+- Can access region tab and achievement tab as soon as you enter Amazonia... Why?
+- two achievement tabs (remove proto one)
+- add text in the end of amazonia saying you can play You's story
 --- VERSION 0.12
 
 - polish
 --- VERSION 0.13
 
+
 THINGS TO FIX
-
-- MEDIUM
+#### HIGH
+- 'sell worse' take into account equipment upgrade level
+- loading screen for save...? Unity version takes a long time to load
+- if on upgrade mode and change equipment tabs, the upgrade cost gets hidden on top
+- character selection screen after pressing start on title (no dimension selection when first time player)
+#### MEDIUM
+- button press effect
 - auto change player region and area to chapter 1 after finishing the behind the church cutscene
-  - If you are sleeping peacefully in your bed, how come you are behind the church...? And what to do after going behind the church lol. The exploration aspect is kinda nice but still... 
-
-- fix: reduce loading time of complex save files
-
-- LOW 
- - the privacy button is overlaping with the export save stuff, fix if easily fixable. Not a big deal because not on Steam.
+ - If you are sleeping peacefully in your bed, how come you are behind the church...? And what to do after going behind the church lol. The exploration aspect is kinda nice but still... 
+- fix: reduce loading time of complex save files (?)
+- Chapter 1 places don't have lore
+- Add a set label to them
+#### LOW 
+- scene where Isabel meets victor could get a rework
 
 
 ### FOR STEAM DEMO RELEASE

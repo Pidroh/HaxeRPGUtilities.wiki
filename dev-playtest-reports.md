@@ -206,3 +206,20 @@
 - story mode could really use a transition into it, feels very sudden. Maybe a fade in and buttons coming up?
 - scene where Isabel meets victor could get a rework
 - Treetrunk has +-15 for speed...
+
+2022/05/17
+- the privacy button is overlaping with the export save stuff, fix it because might send game to other portals.
+- Road of Amazonia & Lagrima hard to know difference for a new player (maybe just have a start game option for new players...? That would be a bit confusing though. But kinda necessary because new players impression have priority too BUT this is for getting new players, which is mainly a marketing concern)
+   - look below for an idea about this
+- Can access region tab and achievement tab as soon as you enter Amazonia... Why?
+- two achievement tabs (remove old one)
+- Behind the church getting stuck until go to region tab
+- Chapter 1 places don't have lore
+- no explanation that you should go to Lagrima Continent for the rest of the story
+  - maybe have a START button in the title screen that leads to a character selection UI which has some explanation on each character
+- Can take quite some time before getting the first weapon
+- set buttons come up later on which is good but it is a bit hard to know what they are lol
+  - Add a set label to them
+  - possibly disable buttons 
+  - maybe a cutscene explaining them?
+- if on upgrade mode and change equipment tabs, the upgrade cost gets hidden on top

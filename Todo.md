@@ -1,17 +1,19 @@
  # GOAL: Steam beta with test achievements
 ```
-- new tab called training\nprototype
-- start building prototype of feature by using the newly added layout there (talent_set_widgets)
-- add a prototype-ish tab for the feature
-- goal: rerollable mods without ranks in a proto-ish tab
+- privacy button overlap
+- Can access region tab and achievement tab as soon as you enter Amazonia... Why?
+- two achievement tabs (remove proto one)
+- add text in the end of amazonia saying you can play You's story
+# 0.12
 
-- make combined method call both methods (train and reroll)
-
-- add roll with rank
-
-
-- write down design stuff for the time system and do the whole PRATICE SWORD => waste time thingy
-
+ - Weapon pratice system continuation
+    - new tab called training\nprototype
+    - start building prototype of feature by using the newly added layout there (talent_set_widgets)
+    - add a prototype-ish tab for the feature
+    - goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
+    - make combined method call both methods (train and reroll)
+    - add roll with rank
+    - write down design stuff for the time system and do the whole PRATICE SWORD => waste time thingy
 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
@@ -19,16 +21,7 @@
 ```
 
 # TO DISCUSS
-- 'sell worse' take into account equipment upgrade level
-- cursor covering keyboard button
-- loading screen for save...? Unity version takes a long time to load
-- GRIART: having beautiful isometric pixel art for battles? Then you can be inspired by all the popular stuff on twitter
-- button press effect
-- automatically generate release.hxml from build.hxml? too many bugs happening from forgetting to do stuff
-- new story of a child of Tupa trying to assassinate Isabel (to introduce both children of sahi and children of tupa)
-- story notes: king also had his body fucked up by the crystal, he did to get it's power, however, it is set in the castle to bring prosperity to the kingddom and he cannot move from there
-- Iracema appoints Isabel as the new elite of the royal guard, Victor is against it. The King too kinda.
-- lagrima boring grinding boring: best way to fix I think is adding the persona-like systems on top (battling increasing currency you can use to spend in the routine stuff). The second way to make it better is by adding the challenge areas
+
 
 # skill system
  - persistent data: XP and level
@@ -142,6 +135,12 @@ WINNER: Battle Result button
  - player to know what dropped while he was idle
 
 # STORY STRUCTURE
+
+## EXTRA NOTES
+- new story of a child of Tupa trying to assassinate Isabel (to introduce both children of sahi and children of tupa)
+- story notes: king also had his body fucked up by the crystal, he did to get it's power, however, it is set in the castle to bring prosperity to the kingddom and he cannot move from there
+- Iracema appoints Isabel as the new elite of the royal guard, Victor is against it. The King too kinda. Which is why he tests her making her kill members of her own race.
+## EXTRA NOTES END
 
 - character wakes up and goes off to battle
 - Character thinks about chancellor and if he is doing a job - scene cuts off to chancellor telling the king he knows just the one to save the princess

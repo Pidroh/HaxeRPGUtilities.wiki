@@ -1,5 +1,6 @@
 # TODO
 ```
+- cursor covering keyboard button
 - create layout for the feature
 - create unit test for this
 - create unit test for speed increase on broad sword 

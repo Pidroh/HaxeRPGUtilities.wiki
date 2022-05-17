@@ -7,14 +7,15 @@ Quality game with a focus => Good Reviews => Console Release
 
 Current Priority List:
  - polish the demo
+ - add last minute content to the demo
 
 After demo:
- - think up content of the full version (some areas / skills that are full version only)
+ - think up content of the full version (some areas / skills that are full version only) VS the demo
  - continue story mode
 
 
 
-TAKE IT EASY, A GOOD DEVELOPER IS A HAPPY DEVELOPER
+**___TAKE IT EASY, A GOOD DEVELOPER IS A HAPPY DEVELOPER____**
 
 2022 Goals: launch game on console
 
@@ -26,7 +27,7 @@ EA GRI => GRI => reconsider going with GRI graphics or not => Market Research fo
 PATH 2)
 EA GRI => GRI => NEO GRI with 2D dungeons and multiple party members => Market research for NEO GRI graphics => NEO GRI with graphics
 
-Path 2 takes longer but fixes the main issues with GRI being an idle game and is more likely to get on Switch
+Path 2 takes longer but fixes the main issues with GRI being an idle game and is more likely to get on Switch. Path doesn't necessarily need to continue the story since you can make it a different 'franchise'.
 
 ### Launch game on Console kouryaku
 - To launch game on console it is better to already have good results on Steam
@@ -37,4 +38,4 @@ Path 2 takes longer but fixes the main issues with GRI being an idle game and is
   - average play time of reviewers should be longer than Daily Espada
   - number of reviews shuold also be higher than Daily Espada (three times higher)
 
-- Idle games have been on the Switch but even those are a bit more sophisticated graphically
+- Idle games have been on the Switch but even those are a bit more sophisticated graphically. They also have some action gameplay elements OR are use big IPs
