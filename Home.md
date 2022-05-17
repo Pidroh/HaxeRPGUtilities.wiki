@@ -42,7 +42,16 @@ Welcome to the HaxeRPGUtilities wiki!
 - Can access region tab and achievement tab as soon as you enter Amazonia... Why?
 - two achievement tabs (remove proto one)
 - add text in the end of amazonia saying you can play You's story
+
+- loading screen for save...? Unity version takes a long time to load
+- story cutscene buttons don't have a scroll
+- 'sell worse' take into account equipment upgrade level 
+ (never sell upgraded stuff? and never use it to sell)
+- if on upgrade mode and change equipment tabs, the upgrade cost gets hidden on top
+- character selection screen after pressing start on title (no dimension selection when first time player)
+- button press effect
 --- VERSION 0.12
+
 
 - polish
 --- VERSION 0.13
@@ -50,12 +59,9 @@ Welcome to the HaxeRPGUtilities wiki!
 
 THINGS TO FIX
 #### HIGH
-- 'sell worse' take into account equipment upgrade level
-- loading screen for save...? Unity version takes a long time to load
-- if on upgrade mode and change equipment tabs, the upgrade cost gets hidden on top
-- character selection screen after pressing start on title (no dimension selection when first time player)
+
 #### MEDIUM
-- button press effect
+- Fix: Can access region tab as soon as you enter Amazonia
 - auto change player region and area to chapter 1 after finishing the behind the church cutscene
  - If you are sleeping peacefully in your bed, how come you are behind the church...? And what to do after going behind the church lol. The exploration aspect is kinda nice but still... 
 - fix: reduce loading time of complex save files (?)

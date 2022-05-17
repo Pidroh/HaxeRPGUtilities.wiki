@@ -1,5 +1,6 @@
 # TODO
 ```
+- loading screen for save...? Unity version takes a long time to load
 - disable cursor moving (automatic moving?) if using mouse
 - add text in the end of amazonia saying you can play You's story
 - two achievement tabs (remove proto one)
