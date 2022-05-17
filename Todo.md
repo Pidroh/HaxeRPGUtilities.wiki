@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- privacy button overlap
 - Can access region tab and achievement tab as soon as you enter Amazonia... Why?
 - two achievement tabs (remove proto one)
 - add text in the end of amazonia saying you can play You's story

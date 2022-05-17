@@ -1,5 +1,8 @@
 # TODO
 ```
+- privacy button overlap
+  - maybe need to recalculate layouts after making them invisible?
+- investigate why privacy stuff won't be on top
 - cursor covering keyboard button
 - create layout for the feature
 - create unit test for this
