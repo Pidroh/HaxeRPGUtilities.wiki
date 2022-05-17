@@ -1,5 +1,6 @@
 # TODO
 ```
+- can hover on invisible memory button
 - fix: story cutscene buttons going out bounds when hovering
 - fix: story cutscene buttons scroll bug no mask
 - loading screen for save...? Unity version takes a long time to load
