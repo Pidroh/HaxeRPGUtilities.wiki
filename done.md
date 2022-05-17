@@ -1,5 +1,6 @@
 # TODO
 ```
+- 'sell worse' take into account equipment upgrade level 
 - can hover on invisible memory button
 - fix: story cutscene buttons going out bounds when hovering
 - fix: story cutscene buttons scroll bug no mask

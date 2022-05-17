@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- 'sell worse' take into account equipment upgrade level 
  (never sell upgraded stuff? and never use it to sell)
 - if on upgrade mode and change equipment tabs, the upgrade cost gets hidden on top
 - character selection screen after pressing start on title (no dimension selection when first time player)
