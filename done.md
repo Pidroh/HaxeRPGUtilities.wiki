@@ -1,5 +1,6 @@
 # TODO
 ```
+- add text in the end of amazonia saying you can play You's story
 - two achievement tabs (remove proto one)
 - privacy button overlap
   - maybe need to recalculate layouts after making them invisible?
