@@ -1,5 +1,6 @@
 # TODO
 ```
+- add description and title to each dimension
 - add button to dimension widget
 - add description to dimension widget
 - add title to dimension widget

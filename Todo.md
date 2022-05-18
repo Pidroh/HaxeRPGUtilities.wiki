@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- add description and title to each dimension
 - add a character sprite to gri config
 - add a character sprite to each dimension
 - make new character selection mode only trigger if it's your first time? (how to check?)
