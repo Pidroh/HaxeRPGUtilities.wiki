@@ -1,5 +1,7 @@
 # TODO
 ```
+- character selection screen after pressing start on title (no dimension selection when first time player)
+- make new character selection mode only trigger if it's your first time? (how to check?)
 - add a character sprite to each dimension
 - add a character sprite to gri config
 - add description and title to each dimension

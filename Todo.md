@@ -1,7 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- make new character selection mode only trigger if it's your first time? (how to check?)
-- character selection screen after pressing start on title (no dimension selection when first time player)
+- description on title 
 - button press effect
 # 0.12
 
