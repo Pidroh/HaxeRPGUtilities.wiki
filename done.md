@@ -1,5 +1,7 @@
 # TODO
 ```
+- add a character sprite to each dimension
+- add a character sprite to gri config
 - add description and title to each dimension
 - add button to dimension widget
 - add description to dimension widget

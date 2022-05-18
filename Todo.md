@@ -1,11 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- add a character sprite to gri config
-- add a character sprite to each dimension
 - make new character selection mode only trigger if it's your first time? (how to check?)
-- add descriptions to both configurations
-
-
 - character selection screen after pressing start on title (no dimension selection when first time player)
 - button press effect
 # 0.12
