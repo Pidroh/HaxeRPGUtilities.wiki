@@ -1,8 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- 
-- create new mode in gri title view for character selection
+- process input for character select start button
 - make new character selection mode only trigger if it's your first time? (how to check?)
+- add descriptions to both configurations
 
 
 - character selection screen after pressing start on title (no dimension selection when first time player)

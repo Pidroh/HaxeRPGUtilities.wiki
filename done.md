@@ -1,5 +1,7 @@
 # TODO
 ```
+- create new mode in gri title view for character selection
+- do something with same mechanism as acceptance persistence for the character selection
 - create the 2 texts (explanation text, explanation title) for gri configuration
 - create layout 
 - create mockup
