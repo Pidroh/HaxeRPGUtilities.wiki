@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- process input for character select start button
 - make new character selection mode only trigger if it's your first time? (how to check?)
 - add descriptions to both configurations
 
