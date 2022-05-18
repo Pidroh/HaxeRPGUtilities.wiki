@@ -1,8 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- create the three texts (button text, explanation text, explanation title) for gri configuration
+- 
 - create new mode in gri title view for character selection
 - make new character selection mode only trigger if it's your first time? (how to check?)
+
 
 - character selection screen after pressing start on title (no dimension selection when first time player)
 - button press effect

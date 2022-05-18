@@ -1,5 +1,6 @@
 # TODO
 ```
+- create the 2 texts (explanation text, explanation title) for gri configuration
 - create layout 
 - create mockup
 - if on upgrade mode and change equipment tabs, the upgrade cost gets hidden on top
