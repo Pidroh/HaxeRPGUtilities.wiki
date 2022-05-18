@@ -1,5 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
+- add title to dimension widget
+- add description to dimension widget
+- add button to dimension widget
 - make new character selection mode only trigger if it's your first time? (how to check?)
 - add descriptions to both configurations
 
