@@ -1,5 +1,8 @@
 # TODO
 ```
+- add button to dimension widget
+- add description to dimension widget
+- add title to dimension widget
 - add icon to add dimension widget
 - create add dimension widget method in view
 - process input for character select start button
