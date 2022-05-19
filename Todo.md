@@ -1,6 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- description on title 
+- system for artificial press style
+- keyboard short cuts trigger artificial press style
 - button press effect
 # 0.12
 
