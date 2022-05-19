@@ -1,5 +1,8 @@
 # TODO
 ```
+- button press effect
+- keyboard short cuts trigger artificial press style
+- system for artificial press style
 - enforce pressed style
 - pressed style for button
 - character selection screen after pressing start on title (no dimension selection when first time player)

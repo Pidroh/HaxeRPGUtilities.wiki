@@ -1,8 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- system for artificial press style
-- keyboard short cuts trigger artificial press style
-- button press effect
 # 0.12
 
  - Weapon pratice system continuation
