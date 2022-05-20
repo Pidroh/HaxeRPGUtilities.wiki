@@ -1,5 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
+- implement message telling you to play as you in the last area (in place of enemy view?)
+- add transporter from the behind the church cutscene to Isabel's bed
 - release browser GRI on gamejolt
 
 - write down design of time system

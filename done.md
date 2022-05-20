@@ -1,5 +1,6 @@
 # TODO
 ```
+- implement 'no bar, max level label' in XP bar if necesssary
 - create a thing so that only bindev gets the new tab
 - create release file for gamejolt
 - new tab called training\nprototype
