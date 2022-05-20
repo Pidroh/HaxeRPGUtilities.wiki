@@ -1,5 +1,11 @@
 # TODO
 ```
+# 0.12
+- update logo to be readable in small resolutions x-x
+- create windows build and send
+- release 0.12r unity
+- release 0.12r browser
+- https://github.com/Pidroh/HaxeRPGUtilities/issues/25
 - button press effect
 - keyboard short cuts trigger artificial press style
 - system for artificial press style

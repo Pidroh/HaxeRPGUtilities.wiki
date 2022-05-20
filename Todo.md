@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-# 0.12
 
  - Weapon pratice system continuation
     - new tab called training\nprototype
@@ -17,6 +16,8 @@
 ```
 
 # TO DISCUSS
+- test game on big screen on windows using display
+- mac demo for next fest? (seems a bit useless though...)
 - your small capsule on Steam for GRI is unreadable
 
 

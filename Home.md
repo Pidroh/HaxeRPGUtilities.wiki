@@ -4,45 +4,11 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # CURRENT    2022 / 05 / 12
 
-- Counter attack challenge area
-- Intense Mod => attack up speed down
-- Counter attack weapon
-- Dense Mod => defense up speed down
-- Calm Mod => defense up attack down
-- Magic weapon (less focus on normal attacks and more focus on skill attacks, MP buffing etc)
-- Weak only to magic bosses (one for each element with slightly different mechanics)
-- Revamp region unlock system so that each region has it's own managed lock, so you can change the unlock order
-- flan attack be magical attack - AND ELEMENTAL
-- Mystic Elf be super strong against magic
-- Remix unlock order of region
-- Speed at cost of attack mods
-- Attack at cost of speed mods
-- healing numbers
-- blood numbers
-- create system for mods to have level range when dropping
-- make certain mods not drop until certain levels
-- create system for item types to have level ranges
-- create initial item types separated from normal items
-- fix: selling bunch of equipments does not reset the scroll stuff
-- Treetrunk has +-15 for speed...
-- road of amazonia come first (only in the list)
-- fix: MC miniature on turn order is wrong in amazonia
-- fix situation of achievements not saving
-- What is being cursored when playing with the keyboard isn't that clear (maybe put a bigger frame on top of the button...?) Like a blue rect thingy
-- description of various areas and regions
---- VERSION 0.11 BROWSER & STEAM
-
-
-# IDLE ROADMAP
-
-## NEXT VERSIONS
-
 - cursor covering keyboard button
 - privacy button overlap
 - Can access region tab and achievement tab as soon as you enter Amazonia... Why?
 - two achievement tabs (remove proto one)
 - add text in the end of amazonia saying you can play You's story
-
 - loading screen for save...? Unity version takes a long time to load
 - story cutscene buttons don't have a scroll
 - 'sell worse' take into account equipment upgrade level 
@@ -52,6 +18,12 @@ Welcome to the HaxeRPGUtilities wiki!
 - button press effect
 --- VERSION 0.12
 
+
+
+
+# IDLE ROADMAP
+
+## NEXT VERSIONS
 
 - polish
 --- VERSION 0.13
@@ -67,6 +39,7 @@ THINGS TO FIX
 - fix: reduce loading time of complex save files (?)
 - Chapter 1 places don't have lore
 - Add a set label to them
+- add filters for equipment
 #### LOW 
 - scene where Isabel meets victor could get a rework
 
@@ -129,6 +102,34 @@ THINGS TO FIX
 - cursor image KH style that moves around
 
 ## PAST VERSIONS
+
+- Counter attack challenge area
+- Intense Mod => attack up speed down
+- Counter attack weapon
+- Dense Mod => defense up speed down
+- Calm Mod => defense up attack down
+- Magic weapon (less focus on normal attacks and more focus on skill attacks, MP buffing etc)
+- Weak only to magic bosses (one for each element with slightly different mechanics)
+- Revamp region unlock system so that each region has it's own managed lock, so you can change the unlock order
+- flan attack be magical attack - AND ELEMENTAL
+- Mystic Elf be super strong against magic
+- Remix unlock order of region
+- Speed at cost of attack mods
+- Attack at cost of speed mods
+- healing numbers
+- blood numbers
+- create system for mods to have level range when dropping
+- make certain mods not drop until certain levels
+- create system for item types to have level ranges
+- create initial item types separated from normal items
+- fix: selling bunch of equipments does not reset the scroll stuff
+- Treetrunk has +-15 for speed...
+- road of amazonia come first (only in the list)
+- fix: MC miniature on turn order is wrong in amazonia
+- fix situation of achievements not saving
+- What is being cursored when playing with the keyboard isn't that clear (maybe put a bigger frame on top of the button...?) Like a blue rect thingy
+- description of various areas and regions
+--- VERSION 0.11 BROWSER & STEAM 05/12 (?)
 
 - Amazonia road chapter 1
 - new mystic elf challenge area enemy
