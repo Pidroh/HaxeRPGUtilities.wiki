@@ -1,5 +1,6 @@
 # TODO
 ```
+- create a thing so that only bindev gets the new tab
 - create release file for gamejolt
 - new tab called training\nprototype
 # 0.12

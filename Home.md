@@ -9,7 +9,6 @@ Welcome to the HaxeRPGUtilities wiki!
 - button press effect
 - add text in the end of amazonia saying you can play You's story
 - loading screen for save
-
 - cursor covering keyboard button
 - privacy button overlap
 - story cutscene buttons don't have a scroll bug

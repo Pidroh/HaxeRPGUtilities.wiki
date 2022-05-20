@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- create a thing so that only bindev gets the new tab
 - release browser GRI on gamejolt
 
 - write down design of time system
@@ -22,6 +21,10 @@
 - equipment filters
 - mac demo for next fest? (seems a bit useless though...)
 - your small capsule on Steam for GRI is unreadable
+- feedback: wanted to transfer save from steam
+- feedback: not getting exp after level 20 interpreted as a bug
+  - make it clear level has been maxed (hide bar and make it "max level")
+  - add an "area" which instead of an enemy has a message saying you finished Isabel's story and can play as you from the title tab
 
 
 # skill system
