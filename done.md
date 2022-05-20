@@ -1,5 +1,6 @@
 # TODO
 ```
+- data format and message for safe room
 - implement 'no bar, max level label' in XP bar if necesssary
 - create a thing so that only bindev gets the new tab
 - create release file for gamejolt
