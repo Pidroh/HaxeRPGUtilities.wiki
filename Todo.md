@@ -1,14 +1,17 @@
  # GOAL: Steam beta with test achievements
 ```
+- create a thing so that only bindev gets the new tab
+- release browser GRI on gamejolt
 
- - Weapon pratice system continuation
-    - new tab called training\nprototype
-    - start building prototype of feature by using the newly added layout there (talent_set_widgets)
-    - add a prototype-ish tab for the feature
-    - goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
-    - make combined method call both methods (train and reroll)
-    - add roll with rank
-    - write down design stuff for the time system and do the whole PRATICE SWORD => waste time thingy
+- write down design of time system
+- create talentview.hx
+- create method to instatiate a talent set practice widget
+- create logic to 
+- start building prototype of feature by using the newly added layout there (talent_set_widgets)
+- goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
+- make combined method call both methods (train and reroll)
+- add roll with rank
+- write down design stuff for the time system and do the whole PRATICE SWORD => waste time thingy
 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
@@ -16,7 +19,7 @@
 ```
 
 # TO DISCUSS
-- test game on big screen on windows using display
+- equipment filters
 - mac demo for next fest? (seems a bit useless though...)
 - your small capsule on Steam for GRI is unreadable
 

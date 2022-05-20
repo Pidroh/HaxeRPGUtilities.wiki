@@ -4,18 +4,16 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # CURRENT    2022 / 05 / 12
 
-- cursor covering keyboard button
-- privacy button overlap
-- Can access region tab and achievement tab as soon as you enter Amazonia... Why?
-- two achievement tabs (remove proto one)
-- add text in the end of amazonia saying you can play You's story
-- loading screen for save...? Unity version takes a long time to load
-- story cutscene buttons don't have a scroll
 - 'sell worse' take into account equipment upgrade level 
- (never sell upgraded stuff? and never use it to sell)
-- if on upgrade mode and change equipment tabs, the upgrade cost gets hidden on top
 - character selection screen after pressing start on title (no dimension selection when first time player)
 - button press effect
+- add text in the end of amazonia saying you can play You's story
+- loading screen for save
+
+- cursor covering keyboard button
+- privacy button overlap
+- story cutscene buttons don't have a scroll bug
+- fix:" if on upgrade mode and change equipment tabs, the upgrade cost gets hidden on top
 --- VERSION 0.12
 
 

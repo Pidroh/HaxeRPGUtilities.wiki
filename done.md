@@ -1,5 +1,7 @@
 # TODO
 ```
+- create release file for gamejolt
+- new tab called training\nprototype
 # 0.12
 - update logo to be readable in small resolutions x-x
 - create windows build and send
