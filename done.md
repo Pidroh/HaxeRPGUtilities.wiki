@@ -1,5 +1,6 @@
 # TODO
 ```
+- create change region - area request event creatable by battle manager
 - commit: migrate event system from UIElements to a more broad system
 - make current data event array from uimanager take data from the holder
 - add data event holder to uielement manager
