@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- enforce change region event through data event holder passed to battle manager
 - create event transformer system
 - make region - area change when you get a story first happen event for that cutscene
 
