@@ -1,5 +1,6 @@
 # TODO
 ```
+- add layout near set button 
 - have each item type have an array of item abbreviations
 - fix: cost / upgrade labels going over mask
 - make completed story ALSO trigger an region unlock :D :D perfect!

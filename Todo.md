@@ -1,8 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- add layout near set button
 - research if you can use the lists (maybe used in region?) or whatever to feed the elements
 - create method to feed the abbreviations to the view
+  (layout id: equip_filter_buttons)
 
 - add equipment filters
 - release browser GRI on gamejolt
