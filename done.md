@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix: cost / upgrade labels going over mask
 - make completed story ALSO trigger an region unlock :D :D perfect!
 - enforce region unlock
 - create new event for region unlock 

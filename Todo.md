@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix: cost / upgrade labels going over mask
 
 - take a new look at things to add... possibly equipment filters 
 - release browser GRI on gamejolt
