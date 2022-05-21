@@ -1,8 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- make sure you can identify the first time you enter a cutscene through something that is NOT the memory UI
-- story control also have an event holder
-- call event transformer update on story control
 - create logic to go over story control events
 
 - make region - area change when you get a story first happen event for that cutscene

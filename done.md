@@ -1,5 +1,8 @@
 # TODO
 ```
+- call event transformer update on story control
+- story control also have an event holder
+- make sure you can identify the first time you enter a cutscene through something that is NOT the memory UI
 - call update method for event transformer
 - create event transformer system
 - logic to compare and then shoot event
