@@ -1,7 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- make region - area change when you get a story first happen event for that cutscene
+- TestCommit: make region - area change when you get a story first happen event for that cutscene
 
 
 

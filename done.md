@@ -1,5 +1,6 @@
 # TODO
 ```
+- on initializer of gri control, have the transformer of cutscene to area change
 - create logic to go over story control events
 - call event transformer update on story control
 - story control also have an event holder
