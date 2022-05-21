@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- take a new look at things to add... possibly equipment filters 
+- 
+- add equipment filters
 - release browser GRI on gamejolt
 
 - write down design of time system
