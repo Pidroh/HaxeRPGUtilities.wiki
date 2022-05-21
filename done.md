@@ -1,5 +1,6 @@
 # TODO
 ```
+- logic to compare and then shoot event
 - enforce change region event through data event holder passed to battle manager
 - create change region - area request event creatable by battle manager
 - commit: migrate event system from UIElements to a more broad system
