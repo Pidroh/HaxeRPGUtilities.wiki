@@ -1,5 +1,6 @@
 # TODO
 ```
+- call update method for event transformer
 - create event transformer system
 - logic to compare and then shoot event
 - enforce change region event through data event holder passed to battle manager

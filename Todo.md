@@ -1,10 +1,14 @@
  # GOAL: Steam beta with test achievements
 ```
-- call update method for event transformer
+- make sure you can identify the first time you enter a cutscene through something that is NOT the memory UI
+- story control also have an event holder
+- call event transformer update on story control
+- create logic to go over story control events
+
 - make region - area change when you get a story first happen event for that cutscene
 
 
-- make sure you can identify the first time you enter a cutscene through something that is NOT the memory UI
+
 - create a system that you can assign 
 - add transporter from the behind the church cutscene to Isabel's bed
 
