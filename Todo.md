@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- create event transformer system
+- call update method for event transformer
 - make region - area change when you get a story first happen event for that cutscene
 
 
