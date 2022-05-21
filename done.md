@@ -1,5 +1,8 @@
 # TODO
 ```
+- commit: migrate event system from UIElements to a more broad system
+- make current data event array from uimanager take data from the holder
+- add data event holder to uielement manager
 - implement message telling you to play as you in the last area (in place of enemy view?)
 - feed message from safe room
 - instantiate the UIelement for the message in top of enemy view

@@ -1,6 +1,15 @@
  # GOAL: Steam beta with test achievements
 ```
+- create change region - area request event creatable by battle manager
+- enforce change region event through data event holder passed to battle manager
+- create event transformer system
+- make region - area change when you get a story first happen event for that cutscene
+
+
+- make sure you can identify the first time you enter a cutscene through something that is NOT the memory UI
+- create a system that you can assign 
 - add transporter from the behind the church cutscene to Isabel's bed
+
 - release browser GRI on gamejolt
 
 - write down design of time system
