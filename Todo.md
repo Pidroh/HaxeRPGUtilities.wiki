@@ -1,6 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- TestCommit: make region - area change when you get a story first happen event for that cutscene
+- create new event for region unlock 
+- enforce region unlock
+- make completed story ALSO trigger an region unlock :D :D perfect!
 
 
 

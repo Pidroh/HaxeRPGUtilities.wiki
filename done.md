@@ -1,5 +1,6 @@
 # TODO
 ```
+- TestCommit: make region - area change when you get a story first happen event for that cutscene
 - on initializer of gri control, have the transformer of cutscene to area change
 - create logic to go over story control events
 - call event transformer update on story control
