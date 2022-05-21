@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- create logic to go over story control events
 
 - make region - area change when you get a story first happen event for that cutscene
 
