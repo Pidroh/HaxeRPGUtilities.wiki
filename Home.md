@@ -31,11 +31,8 @@ THINGS TO FIX
 
 #### MEDIUM
 - Fix: Can access region tab as soon as you enter Amazonia
-- auto change player region and area to chapter 1 after finishing the behind the church cutscene
- - If you are sleeping peacefully in your bed, how come you are behind the church...? And what to do after going behind the church lol. The exploration aspect is kinda nice but still... 
-- fix: reduce loading time of complex save files (?)
 - Chapter 1 places don't have lore
-- Add a set label to them
+- Add a set label above the set buttons
 - add filters for equipment
 #### LOW 
 - scene where Isabel meets victor could get a rework

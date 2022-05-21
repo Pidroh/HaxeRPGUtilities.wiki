@@ -1,14 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- create new event for region unlock 
-- enforce region unlock
-- make completed story ALSO trigger an region unlock :D :D perfect!
+- fix: cost / upgrade labels going over mask
 
-
-
-- create a system that you can assign 
-- add transporter from the behind the church cutscene to Isabel's bed
-
+- take a new look at things to add... possibly equipment filters 
 - release browser GRI on gamejolt
 
 - write down design of time system
@@ -31,9 +25,6 @@
 - mac demo for next fest? (seems a bit useless though...)
 - your small capsule on Steam for GRI is unreadable
 - feedback: wanted to transfer save from steam
-- feedback: not getting exp after level 20 interpreted as a bug
-  - make it clear level has been maxed (hide bar and make it "max level")
-  - add an "area" which instead of an enemy has a message saying you finished Isabel's story and can play as you from the title tab
 
 
 # skill system
