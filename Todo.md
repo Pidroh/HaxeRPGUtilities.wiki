@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix bug
+- align layout with equip buttons X, remove spacing, aling Y with equipped buttons, move equip buttons further down
 - release browser GRI on gamejolt
 
 - write down design of time system
