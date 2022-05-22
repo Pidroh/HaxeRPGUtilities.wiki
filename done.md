@@ -1,5 +1,6 @@
 # TODO
 ```
+- make sure sell worse doesn't sell stuff equipped in other slots
 - sell worse equipment reset offset
 - select current filter
 - have all option for filters
