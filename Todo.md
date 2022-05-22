@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- add the filter view thing to 
+- do the TODO in gricontrolequip
 - add equipment filters
 - release browser GRI on gamejolt
 

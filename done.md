@@ -1,5 +1,7 @@
 # TODO
 ```
+- send the equipment type current to filter control
+- add the filter control thing to gri control equip
 - create method to feed the abbreviations to the view
 - research if you can use the lists (maybe used in region?) or whatever to feed the elements
 - add layout near set button 
