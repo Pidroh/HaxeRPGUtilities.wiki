@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- start without any filters on
-- only show filter options you have
 - hovers on filters
 - have all option for filters
 - select current filter

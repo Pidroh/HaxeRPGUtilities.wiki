@@ -1,5 +1,7 @@
 # TODO
 ```
+- only show filter options you have
+- start without any filters on
 - initialize filters when setting up the view
 - reset offset when changing filter
 - align layout with equip buttons X, remove spacing, aling Y with equipped buttons, move equip buttons further down
