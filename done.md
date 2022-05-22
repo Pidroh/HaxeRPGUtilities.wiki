@@ -1,5 +1,6 @@
 # TODO
 ```
+- align layout with equip buttons X, remove spacing, aling Y with equipped buttons, move equip buttons further down
 - fix bug
 - do the TODO in gricontrolequip
 - send the equipment type current to filter control

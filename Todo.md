@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- align layout with equip buttons X, remove spacing, aling Y with equipped buttons, move equip buttons further down
+- reset offset when changing filter
 - release browser GRI on gamejolt
 
 - write down design of time system
