@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- have all option for filters
 - select current filter
 
 - did I do thursday tasks?
