@@ -1,6 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- reset offset when changing filter
+- use filter system to write more tasks
+- 
+
+- did I do thursday tasks?
 - release browser GRI on gamejolt
 
 - write down design of time system
