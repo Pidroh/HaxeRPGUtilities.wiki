@@ -1,8 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
+- make sure sell worse doesn't sell stuff equipped in other slots
 
-- did I do thursday tasks?
-- release browser GRI on gamejolt
+- release browser GRI on gamejolt on Friday
+  - while maximizing polish might sound like a good priority, I think adding content is (a) better for the future (b) increase chances of game doing well because current game can be a bit repetitive
 
 - write down design of time system
 - create talentview.hx

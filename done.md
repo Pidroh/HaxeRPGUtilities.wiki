@@ -1,5 +1,6 @@
 # TODO
 ```
+- sell worse equipment reset offset
 - select current filter
 - have all option for filters
 - hovers on filters
