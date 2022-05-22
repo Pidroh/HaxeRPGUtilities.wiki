@@ -1,5 +1,6 @@
 # TODO
 ```
+- hovers on filters
 - only show filter options you have
 - start without any filters on
 - initialize filters when setting up the view
