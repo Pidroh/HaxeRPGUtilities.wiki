@@ -1,5 +1,6 @@
 # TODO
 ```
+- select current filter
 - have all option for filters
 - hovers on filters
 - only show filter options you have

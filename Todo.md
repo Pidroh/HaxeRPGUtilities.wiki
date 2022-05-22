@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- select current filter
 
 - did I do thursday tasks?
 - release browser GRI on gamejolt
