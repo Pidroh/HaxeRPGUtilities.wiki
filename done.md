@@ -1,5 +1,6 @@
 # TODO
 ```
+- do the TODO in gricontrolequip
 - send the equipment type current to filter control
 - add the filter control thing to gri control equip
 - create method to feed the abbreviations to the view

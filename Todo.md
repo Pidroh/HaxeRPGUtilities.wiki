@@ -1,7 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- do the TODO in gricontrolequip
-- add equipment filters
+- fix bug
 - release browser GRI on gamejolt
 
 - write down design of time system
