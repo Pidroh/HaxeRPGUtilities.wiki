@@ -1,7 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-- use filter system to write more tasks
-- 
+- start without any filters on
+- only show filter options you have
+- hovers on filters
+- have all option for filters
+- select current filter
 
 - did I do thursday tasks?
 - release browser GRI on gamejolt
