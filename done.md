@@ -1,5 +1,7 @@
 # TODO
 ```
+- have start practice button disappear because of tag change
+- have that button show mode and switch tags
 - have one talent show one button to start practice
 - create method shell to instatiate a talent set practice widget
 - create talentview.hx

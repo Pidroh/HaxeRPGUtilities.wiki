@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- have that button show mode and switch tags
-- have start practice button disappear because of tag change
 - have new button appear because of tag change for change form
 
 - start building prototype of feature by using the newly added layout there (talent_set_widgets)
