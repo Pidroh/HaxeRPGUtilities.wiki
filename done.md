@@ -1,5 +1,9 @@
 # TODO
 ```
+- have one talent show one button to start practice
+- create method shell to instatiate a talent set practice widget
+- create talentview.hx
+- write down design of time system
 - make sure sell worse doesn't sell stuff equipped in other slots
 - sell worse equipment reset offset
 - select current filter

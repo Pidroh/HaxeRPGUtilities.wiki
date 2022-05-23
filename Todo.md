@@ -1,18 +1,22 @@
  # GOAL: Steam beta with test achievements
 ```
+- have that button show mode and switch tags
+- have start practice button disappear because of tag change
+- have new button appear because of tag change for change form
+
+- start building prototype of feature by using the newly added layout there (talent_set_widgets)
+- goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
+
+- make combined method call both methods (train and reroll)
+- add roll with rank
+- write down design stuff for the time system and do the whole PRATICE SWORD => waste time thingy
+
+
 
 - release browser GRI on gamejolt on Friday
   - while maximizing polish might sound like a good priority, I think adding content is (a) better for the future (b) increase chances of game doing well because current game can be a bit repetitive
 
-- write down design of time system
-- create talentview.hx
-- create method to instatiate a talent set practice widget
-- create logic to 
-- start building prototype of feature by using the newly added layout there (talent_set_widgets)
-- goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
-- make combined method call both methods (train and reroll)
-- add roll with rank
-- write down design stuff for the time system and do the whole PRATICE SWORD => waste time thingy
+
 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
@@ -20,7 +24,8 @@
 ```
 
 # TO DISCUSS
-- equipment filters
+- increase size of label upgrade sell since limit break kinda goes into number
+- change naming of item to stop +++++ madness
 - mac demo for next fest? (seems a bit useless though...)
 - your small capsule on Steam for GRI is unreadable
 - feedback: wanted to transfer save from steam
@@ -29,6 +34,12 @@
 # skill system
  - persistent data: XP and level
  - recalculate max level in real time
+
+ # TIME SYSTEM
+- time is a resource
+- you get time as a linear result of engaging into battles
+  - turns and enemy strength, number of enemies killed etc, is irrelevant here
+- actions can consume different amounts of time
 
 # Weapon Skill System
  - persistent data: 
@@ -54,10 +65,6 @@ There is an attribute called "Counterattack". If zero, it has no counter attack.
  - damage influence
 if entity with counter attack is attacked, feed a data array called "buffered counters", and increase turn count speed. If there is a buffered counter, do not do the normal turn action, instead do a counter without increasing the turn count. If there are no counters buffered, put the turn count speed back up.
 
-
-
-
-
 ## Story Mode System design OUTDATED TOO COMPLEX
 - Differences from Lagrima Continent
  - no Soul Crush
@@ -82,7 +89,6 @@ if entity with counter attack is attacked, feed a data array called "buffered co
   - resources have caps
   - certain areas have cap increasing clear bonuses
   - NOTE: I have decided to go against a crafting system to reduce the scope of the game
-
 
 
 
@@ -114,7 +120,6 @@ https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-n
 # MAIN QUEST SYSTEM
 my current idea is to have lagrima continent as it is, free progression, and have the story area be a single region called main quest where you have a bunch of areas. And have the main quest reset whenever you lose (state this somewhere). The main quest is procedurally generated but mainly from hand inputted data. The story will trigger whenever you clear an area. There will be areas without enemies(what does this mean? Like travelling between regions?).
 
-
 # LOOT VISUALIZATION DISCUSSION
 ### Options
 WINNER: Battle Result button
@@ -122,7 +127,7 @@ WINNER: Battle Result button
  - potential for cool animations
  - closest to traditional RPG result screens (GOOD) 
 - popup with all items gotten (accumulates as you get them)
- - nice, no super drawbacks, used in Arcanum
+ - nice, no super drawbacks, used in Arcanum (I guess just the item part?)
 
 ### Bad choice
 - put them in a log with other things
