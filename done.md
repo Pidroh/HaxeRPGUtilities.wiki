@@ -1,5 +1,6 @@
 # TODO
 ```
+- move hover further right
 - there is a problem when doing preview on equipment tab, it shows weapons for example while showing armor filter
 - fix problems with selling equipment and broken saves
 - have new button appear because of tag change for change form

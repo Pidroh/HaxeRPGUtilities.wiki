@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- move hover further right
 - increase size of label upgrade sell since limit break kinda goes into number
 - change naming of item to stop +++++ madness
 - to get the save file https://github.com/gkngkc/UnityStandaloneFileBrowser
