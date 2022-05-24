@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix problems with selling equipment and broken saves
 - have new button appear because of tag change for change form
 - have start practice button disappear because of tag change
 - have that button show mode and switch tags
