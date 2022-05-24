@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
 - gray portion goes inside button text if two line text
-- change naming of item to stop +++++ madness
+  - increase equip button distance + move gray portion up?
 - to get the save file https://github.com/gkngkc/UnityStandaloneFileBrowser
 0.13 version
 
