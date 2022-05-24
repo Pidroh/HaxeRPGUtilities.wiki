@@ -223,3 +223,12 @@
   - possibly disable buttons 
   - maybe a cutscene explaining them?
 - if on upgrade mode and change equipment tabs, the upgrade cost gets hidden on top
+
+2022/05/24
+- there is a problem when doing preview on equipment tab, it shows weapons for example while showing armor filter
+- the hover gets in the way when browsing equipment, move it further right like arcanum
+- broad sword level 3 and treetrunk level 1, discard worse discarded the broad sword 
+  - I think there is a test that says if one has an attribute the other doesn't, it is worse, BUT what if it is a reduction...?
+- if you ohld enter while fighting challenge areas, it kinda skips the dialog for attribute permanent
+- savedata (1).json has a weird case of selling undefined item bugging up everything
+- savedata (2).json has a more fucked up case... wtf is going on with sell all?

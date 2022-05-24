@@ -22,8 +22,21 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ## NEXT VERSIONS
 
-- polish
+
+- equipment filters
+- small polish changes
+- fix problems with selling equipment and broken saves
+- there is a problem when doing preview on equipment tab, it shows weapons for example while showing armor filter
+- move hover further right
+- increase size of label upgrade sell since limit break kinda goes into number
+- change naming of item to stop +++++ madness
 --- VERSION 0.13
+
+- if you ohld enter while fighting challenge areas, it kinda skips the dialog for attribute permanent
+- save import on Steam
+--- VERSION 0.14
+
+- feedback: wanted to transfer save from steam
 
 
 THINGS TO FIX

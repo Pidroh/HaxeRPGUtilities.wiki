@@ -1,7 +1,20 @@
  # GOAL: Steam beta with test achievements
 ```
+- fix problems with selling equipment and broken saves
+- there is a problem when doing preview on equipment tab, it shows weapons for example while showing armor filter
+- move hover further right
+- increase size of label upgrade sell since limit break kinda goes into number
+- change naming of item to stop +++++ madness
+- to get the save file https://github.com/gkngkc/UnityStandaloneFileBrowser
+0.13 version
 
-- start building prototype of feature by using the newly added layout there (talent_set_widgets)
+- store change form button in talentsinglesetwidget
+- feed set pos and talent pos to practice button data
+- implement reroll method in talentmodel
+- actually reroll form when pressing button
+- instantiate ui element that will show the form text
+- feed form text
+- make sure bonus is being applied
 - goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
 
 - make combined method call both methods (train and reroll)
@@ -10,10 +23,8 @@
 
 
 
-- release browser GRI on gamejolt on Friday
+- release browser GRI on gamejolt on Friday - also update itch io version?
   - while maximizing polish might sound like a good priority, I think adding content is (a) better for the future (b) increase chances of game doing well because current game can be a bit repetitive
-
-
 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
@@ -21,11 +32,7 @@
 ```
 
 # TO DISCUSS
-- increase size of label upgrade sell since limit break kinda goes into number
-- change naming of item to stop +++++ madness
-- mac demo for next fest? (seems a bit useless though...)
-- your small capsule on Steam for GRI is unreadable
-- feedback: wanted to transfer save from steam
+- The garden: idle capitalist "mini game" embeded
 
 
 # skill system
