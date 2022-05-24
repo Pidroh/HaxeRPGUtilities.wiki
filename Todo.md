@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- increase size of label upgrade sell since limit break kinda goes into number
+- gray portion goes inside button text if two line text
 - change naming of item to stop +++++ madness
 - to get the save file https://github.com/gkngkc/UnityStandaloneFileBrowser
 0.13 version
