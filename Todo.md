@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- there is a problem when doing preview on equipment tab, it shows weapons for example while showing armor filter
 - move hover further right
 - increase size of label upgrade sell since limit break kinda goes into number
 - change naming of item to stop +++++ madness
