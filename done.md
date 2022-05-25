@@ -1,5 +1,7 @@
 # TODO
 ```
+- add gamejolt folder to pre-release stuff
+- release on gamejolt
 - add jolt build to hxml
 0.13 version browser
 - fix problem with prototype system

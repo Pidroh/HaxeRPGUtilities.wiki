@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- release on gamejolt
-- add gamejolt folder to pre-release stuff
 
 - store change form button in talentsinglesetwidget
 - feed set pos and talent pos to practice button data
