@@ -1,6 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-0.13 version
+- create jolt.hxml
+- release on gamejolt
 
 - store change form button in talentsinglesetwidget
 - feed set pos and talent pos to practice button data
@@ -27,7 +28,7 @@
 
 # TO DISCUSS
 - The garden: idle capitalist "mini game" embeded
-
+- the problem that can be seen in the test-channel visual
 
 # skill system
  - persistent data: XP and level

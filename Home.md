@@ -4,24 +4,6 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # CURRENT    2022 / 05 / 12
 
-- 'sell worse' take into account equipment upgrade level 
-- character selection screen after pressing start on title (no dimension selection when first time player)
-- button press effect
-- add text in the end of amazonia saying you can play You's story
-- loading screen for save
-- cursor covering keyboard button
-- privacy button overlap
-- story cutscene buttons don't have a scroll bug
-- fix:" if on upgrade mode and change equipment tabs, the upgrade cost gets hidden on top
---- VERSION 0.12
-
-
-
-
-# IDLE ROADMAP
-
-## NEXT VERSIONS
-
 
 - equipment filters
 - small polish changes
@@ -33,7 +15,11 @@ Welcome to the HaxeRPGUtilities wiki!
 - save import on Steam
 --- VERSION 0.13
 
+# IDLE ROADMAP
 
+## NEXT VERSIONS
+
+???
 --- VERSION 0.14
 
 
