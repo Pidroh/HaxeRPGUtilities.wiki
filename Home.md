@@ -27,16 +27,16 @@ Welcome to the HaxeRPGUtilities wiki!
 - small polish changes
 - fix problems with selling equipment and broken saves
 - there is a problem when doing preview on equipment tab, it shows weapons for example while showing armor filter
-- move hover further right
+- move hover further right 
 - increase size of label upgrade sell since limit break kinda goes into number
 - change naming of item to stop +++++ madness
+- save import on Steam
 --- VERSION 0.13
 
 - if you ohld enter while fighting challenge areas, it kinda skips the dialog for attribute permanent
-- save import on Steam
+  - buffer time where there is no input
 --- VERSION 0.14
 
-- feedback: wanted to transfer save from steam
 
 
 THINGS TO FIX
@@ -46,7 +46,6 @@ THINGS TO FIX
 - Fix: Can access region tab as soon as you enter Amazonia
 - Chapter 1 places don't have lore
 - Add a set label above the set buttons
-- add filters for equipment
 #### LOW 
 - scene where Isabel meets victor could get a rework
 

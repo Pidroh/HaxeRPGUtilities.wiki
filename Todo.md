@@ -1,8 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- gray portion goes inside button text if two line text
-  - increase equip button distance + move gray portion up?
-- to get the save file https://github.com/gkngkc/UnityStandaloneFileBrowser
+- decide if add something else or just release
 0.13 version
 
 - store change form button in talentsinglesetwidget
