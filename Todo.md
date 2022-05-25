@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- decide if add something else or just release
 0.13 version
 
 - store change form button in talentsinglesetwidget

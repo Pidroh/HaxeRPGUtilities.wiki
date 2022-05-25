@@ -33,8 +33,7 @@ Welcome to the HaxeRPGUtilities wiki!
 - save import on Steam
 --- VERSION 0.13
 
-- if you ohld enter while fighting challenge areas, it kinda skips the dialog for attribute permanent
-  - buffer time where there is no input
+
 --- VERSION 0.14
 
 
@@ -48,6 +47,8 @@ THINGS TO FIX
 - Add a set label above the set buttons
 #### LOW 
 - scene where Isabel meets victor could get a rework
+- if you ohld enter while fighting challenge areas, it kinda skips the dialog for attribute permanent
+  - buffer time where there is no input
 
 
 ### FOR STEAM DEMO RELEASE
