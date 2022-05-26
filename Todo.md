@@ -1,7 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- handle persistence master initialization management in gri village control
-- feed form text
+- make sure reapply bonus is called somewhere
 - make sure bonus is being applied
 - goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
 

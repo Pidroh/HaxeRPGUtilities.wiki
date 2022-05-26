@@ -1,5 +1,8 @@
 # TODO
 ```
+- feed form text
+- gri config have a save id for village dimension that can be different from normal save id
+- handle persistence master initialization management in gri village control
 - move gri talent stuff to gri village
 - create gri village control
 - finish implementation of getBonusText in griviewutilities
