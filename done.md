@@ -1,5 +1,8 @@
 # TODO
 ```
+- instantiate ui element that will show the form text
+- actually reroll form when pressing button
+- implement reroll method in talentmodel
 - feed set pos and talent pos to practice button data
 - store change form button in talentsinglesetwidget
 0.13r Steam demo

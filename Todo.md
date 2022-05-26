@@ -1,8 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- implement reroll method in talentmodel
-- actually reroll form when pressing button
-- instantiate ui element that will show the form text
+- move equip view hover text generation (attack+1 speed+20%) to a reusable method
 - feed form text
 - make sure bonus is being applied
 - goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
