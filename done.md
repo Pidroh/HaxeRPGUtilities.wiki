@@ -1,5 +1,6 @@
 # TODO
 ```
+0.13r Steam demo
 - add gamejolt folder to pre-release stuff
 - release on gamejolt
 - add jolt build to hxml

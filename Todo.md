@@ -1,6 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
 
+- keep making the features below
+
 - store change form button in talentsinglesetwidget
 - feed set pos and talent pos to practice button data
 - implement reroll method in talentmodel
