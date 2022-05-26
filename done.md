@@ -1,5 +1,6 @@
 # TODO
 ```
+- feed set pos and talent pos to practice button data
 - store change form button in talentsinglesetwidget
 0.13r Steam demo
 - add gamejolt folder to pre-release stuff

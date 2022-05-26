@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- feed set pos and talent pos to practice button data
 - implement reroll method in talentmodel
 - actually reroll form when pressing button
 - instantiate ui element that will show the form text
