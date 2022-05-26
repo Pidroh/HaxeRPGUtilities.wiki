@@ -1,5 +1,7 @@
 # TODO
 ```
+- reapply conditional bonuses after rerolling talent
+- reapply conditional bonuses after loading data
 - feed form text
 - gri config have a save id for village dimension that can be different from normal save id
 - handle persistence master initialization management in gri village control
