@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- move gri talent stuff to gri village
 - handle persistence master initialization management in gri village control
 - feed form text
 - make sure bonus is being applied

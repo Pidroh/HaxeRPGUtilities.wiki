@@ -1,5 +1,6 @@
 # TODO
 ```
+- move gri talent stuff to gri village
 - create gri village control
 - finish implementation of getBonusText in griviewutilities
 - move equip view hover text generation (attack+1 speed+20%) to a reusable method
