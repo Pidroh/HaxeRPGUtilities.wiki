@@ -1,5 +1,6 @@
 # TODO
 ```
+- move equip view hover text generation (attack+1 speed+20%) to a reusable method
 - instantiate ui element that will show the form text
 - actually reroll form when pressing button
 - implement reroll method in talentmodel

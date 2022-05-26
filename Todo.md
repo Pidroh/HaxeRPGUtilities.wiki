@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- move equip view hover text generation (attack+1 speed+20%) to a reusable method
 - feed form text
 - make sure bonus is being applied
 - goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
