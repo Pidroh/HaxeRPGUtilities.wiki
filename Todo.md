@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- implement decreasing points when reroll
 - implement disable button if nott enough points
 - show current points in talent view
 - show current points in practice view

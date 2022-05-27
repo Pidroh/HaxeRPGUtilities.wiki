@@ -1,5 +1,6 @@
 # TODO
 ```
+- implement decreasing points when reroll
 - initialize all talent currencies when starting talent model (might not be enough...)
 - disable study button if not enough time
 - make study method reward points
