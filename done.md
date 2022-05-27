@@ -1,5 +1,6 @@
 # TODO
 ```
+- implement disable button if nott enough points
 - implement decreasing points when reroll
 - initialize all talent currencies when starting talent model (might not be enough...)
 - disable study button if not enough time

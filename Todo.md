@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- implement disable button if nott enough points
 - show current points in talent view
 - show current points in practice view
 - show time in village too (do not use tab tags to manage it)
