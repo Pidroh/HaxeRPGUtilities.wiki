@@ -1,5 +1,7 @@
 # TODO
 ```
+- create add currency method with float options that saves it into a buffer
+- add currencymodel to battlemanager
 - make sure bonus is being applied ONLY to that set
 - have a final condition for each set that you can easily add
 - enforce set condition

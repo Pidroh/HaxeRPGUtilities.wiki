@@ -1,13 +1,16 @@
  # GOAL: Steam beta with test achievements
 ```
+- update time currency if during battle
+- implement time system
+- implement time => study => get point system
+- fix the look of the gri set widget
+
 - goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
 - no import save button in title in JS build like that
 
 - make combined method call both methods (train and reroll)
 - add roll with rank
 - write down design stuff for the time system and do the whole PRATICE SWORD => waste time thingy
-
-
 
 - release browser GRI on gamejolt on Friday - also update itch io version?
   - while maximizing polish might sound like a good priority, I think adding content is (a) better for the future (b) increase chances of game doing well because current game can be a bit repetitive
@@ -18,6 +21,7 @@
 ```
 
 # TO DISCUSS
+- auto-repeat button
 - The garden: idle capitalist "mini game" embeded
 - the problem that can be seen in the test-channel visual
 
