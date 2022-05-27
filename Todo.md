@@ -1,10 +1,12 @@
  # GOAL: Steam beta with test achievements
 ```
-- initialize all talent currencies when starting talent model (might not be enough...)
 - implement decreasing points when reroll
 - implement disable button if nott enough points
+- show current points in talent view
+- show current points in practice view
+- show time in village too (do not use tab tags to manage it)
 - fix the look of the gri set widget
-
+- stop showing time in title screen
 - goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
 - no import save button in title in JS build like that
 
