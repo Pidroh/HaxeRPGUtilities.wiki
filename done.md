@@ -1,5 +1,6 @@
 # TODO
 ```
+- make sure bonus is being applied ONLY to that set
 - have a final condition for each set that you can easily add
 - enforce set condition
 - create set condition enum

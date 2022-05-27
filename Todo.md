@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- make sure bonus is being applied ONLY to that set
 - goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
 - no import save button in title in JS build like that
 
