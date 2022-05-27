@@ -1,5 +1,6 @@
 # TODO
 ```
+- update time currency if during battle
 - create add currency method with float options that saves it into a buffer
 - add currencymodel to battlemanager
 - make sure bonus is being applied ONLY to that set

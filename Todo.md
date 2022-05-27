@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- update time currency if during battle
 - implement time system
 - implement time => study => get point system
 - fix the look of the gri set widget
