@@ -1,8 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- disable study button if not enough time
+- initialize all talent currencies when starting talent model (might not be enough...)
 - implement decreasing points when reroll
-- implement de
+- implement disable button if nott enough points
 - fix the look of the gri set widget
 
 - goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)

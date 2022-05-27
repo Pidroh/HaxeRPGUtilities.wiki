@@ -1,5 +1,6 @@
 # TODO
 ```
+- disable study button if not enough time
 - make study method reward points
 - make study method consume time
 - add study button 
