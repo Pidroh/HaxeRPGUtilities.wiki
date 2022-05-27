@@ -1,5 +1,6 @@
 # TODO
 ```
+- add study button 
 - update bar amount using time
 - implement time system
 - update time currency if during battle

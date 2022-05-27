@@ -1,6 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- implement time => study => get point system
+- implement use time to get points
+- disable button if not enough time
+- implement decreasing points when reroll
+- implement de
 - fix the look of the gri set widget
 
 - goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
