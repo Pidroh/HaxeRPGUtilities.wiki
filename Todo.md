@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- implement time system
 - implement time => study => get point system
 - fix the look of the gri set widget
 

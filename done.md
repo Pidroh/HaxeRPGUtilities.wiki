@@ -1,5 +1,7 @@
 # TODO
 ```
+- update bar amount using time
+- implement time system
 - update time currency if during battle
 - create add currency method with float options that saves it into a buffer
 - add currencymodel to battlemanager
