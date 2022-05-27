@@ -1,7 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- implement use time to get points
-- disable button if not enough time
+- disable study button if not enough time
 - implement decreasing points when reroll
 - implement de
 - fix the look of the gri set widget

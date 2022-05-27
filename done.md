@@ -1,5 +1,7 @@
 # TODO
 ```
+- make study method reward points
+- make study method consume time
 - add study button 
 - update bar amount using time
 - implement time system
