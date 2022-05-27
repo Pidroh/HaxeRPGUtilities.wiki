@@ -1,5 +1,9 @@
 # TODO
 ```
+- have a final condition for each set that you can easily add
+- enforce set condition
+- create set condition enum
+- find out why save is breaking :(
 - reapply conditional bonuses after rerolling talent
 - reapply conditional bonuses after loading data
 - feed form text
