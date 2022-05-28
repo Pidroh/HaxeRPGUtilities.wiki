@@ -1,5 +1,6 @@
 # TODO
 ```
+- max time and max point
 - add max value support to currency model
   - enforce max value when adding currency
   - add max value to currency meta info

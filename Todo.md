@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- max time and max point
 - no import save button in title in JS build like that
 - show set names
 - show practice menu title
