@@ -1,8 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- calculate max XP of talent
 - make talent level up when enough XP
-- make practice only available at level 2
+- make practice only available at level 2 of talent
 - make talent data be saved
 - make rolling the form increase form XP
 - show bonus selection dialog
