@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- show set names
+- fix equipment layout for sets with width
 - show practice menu title
 - add time left text to time bar
 - add xp left text to level up xp bar
@@ -21,6 +21,8 @@
 - auto-repeat button
 - The garden: idle capitalist "mini game" embeded
 - the problem that can be seen in the test-channel visual
+- Killer talent 
+  - does overlay damage to next enemy + speed up next turn
 
 # skill system
  - persistent data: XP and level

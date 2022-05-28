@@ -1,5 +1,6 @@
 # TODO
 ```
+- show set names
 - no import save button in title in JS build like that
 - max time and max point
 - add max value support to currency model
