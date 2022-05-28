@@ -1,5 +1,6 @@
 # TODO
 ```
+- show time in village too (do not use tab tags to manage it)
 - feed point bar in practice view
 - add point bar in practice view
 - fix adding points instead of spending

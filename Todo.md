@@ -1,11 +1,13 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- show time in village too (do not use tab tags to manage it)
+- investigate why the fuck you can click on the button disable (multiple buttons...?)
+- only show time in battle and in practice
 - stop showing time in title screen
 - fix form reroll to not accumulate bonuses
 - goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
+- max time and max point
 - no import save button in title in JS build like that
+
 
 - make combined method call both methods (train and reroll)
 - add roll with rank
