@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix equipment layout for sets with width
 - show practice menu title
 - add time left text to time bar
 - add xp left text to level up xp bar
