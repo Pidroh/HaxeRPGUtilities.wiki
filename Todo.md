@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- return button not showing in talent single set mode?
+- enforce return button in practice mode
 - layout overflow in width in talent single set mode
 - offset study button to the widget 
 - create point bar and offset to the widget  in talent widget
