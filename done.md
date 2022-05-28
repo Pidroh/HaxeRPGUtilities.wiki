@@ -1,5 +1,6 @@
 # TODO
 ```
+- clicking on tab should reset back to talent mode
 - create point bar and offset to the widget in single set
 - offset effect text
 - offset practice button

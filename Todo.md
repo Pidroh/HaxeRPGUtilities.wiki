@@ -1,12 +1,13 @@
  # GOAL: Steam beta with test achievements
 ```
-- show current points in practice view
-- clicking on tab should reset back to talent mode
 - return button not showing in talent single set mode?
 - layout overflow in width in talent single set mode
 - offset study button to the widget 
 - create point bar and offset to the widget  in talent widget
 - show current points in talent view
+
+- add point bar in practice view
+- feed point bar in practice view
 
 - show time in village too (do not use tab tags to manage it)
 - stop showing time in title screen
