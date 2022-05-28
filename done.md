@@ -1,5 +1,11 @@
 # TODO
 ```
+- add max value support to currency model
+  - enforce max value when adding currency
+  - add max value to currency meta info
+  - have a map of currency meta infos
+  - create a class for currency meta info
+- goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
 - fix form reroll to not accumulate bonuses
 - stop showing time in title screen
 - only show time in battle and in practice

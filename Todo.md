@@ -1,9 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-- goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
 - max time and max point
 - no import save button in title in JS build like that
-
+- show set names
+- show practice menu title
+- add time left text to time bar
+- add xp left text to level up xp bar
 
 - make combined method call both methods (train and reroll)
 - add roll with rank
