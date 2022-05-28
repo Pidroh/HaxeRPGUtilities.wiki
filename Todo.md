@@ -1,7 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- show current points in talent view
-
+- fix adding points instead of spending
 - add point bar in practice view
 - feed point bar in practice view
 

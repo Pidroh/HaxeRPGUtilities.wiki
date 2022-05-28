@@ -1,5 +1,6 @@
 # TODO
 ```
+- show current points in talent view
 - create point bar and offset to the widget  in talent widget
 - offset study button to the widget 
 - layout overflow in width in talent single set mode
