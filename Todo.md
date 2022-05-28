@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- no import save button in title in JS build like that
 - show set names
 - show practice menu title
 - add time left text to time bar
