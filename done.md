@@ -1,5 +1,6 @@
 # TODO
 ```
+- feed point bar in practice view
 - add point bar in practice view
 - fix adding points instead of spending
 - show current points in talent view
