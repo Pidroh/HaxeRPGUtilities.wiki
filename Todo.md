@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- investigate why the fuck you can click on the button disable (multiple buttons...?)
 - only show time in battle and in practice
 - stop showing time in title screen
 - fix form reroll to not accumulate bonuses
