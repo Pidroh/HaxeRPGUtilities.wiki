@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- move battle setbuttons layout further down
 
 
 CONTENT:
