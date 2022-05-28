@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix form reroll to not accumulate bonuses
 - goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
 - max time and max point
 - no import save button in title in JS build like that
