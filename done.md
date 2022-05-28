@@ -1,5 +1,6 @@
 # TODO
 ```
+- make studying the talent increase talent XP
 - fix story bug offset
 - unlock auto-repeat condition
 - make it so that either auto-repeat or auto-advance  can be active at a time

@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- make studying the talent increase talent XP
+- calculate max XP of talent
 - make talent level up when enough XP
 - make practice only available at level 2
 - make talent data be saved
@@ -13,9 +13,15 @@ CONTENT:
 - add roll with rank
 
 
+
+
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
+
+# TALENT XP SYSTEM
+- different talents may be harder to learn
+- XP follows some kind of exponential growth
 
 # TO DISCUSS
 - story seems bugged up (when trigerring the second story, the first story is still showing...)
@@ -24,6 +30,8 @@ CONTENT:
 - the problem that can be seen in the test-channel visual
 - Killer talent 
   - does overlay damage to next enemy + speed up next turn
+
+
 
 # skill system
  - persistent data: XP and level
