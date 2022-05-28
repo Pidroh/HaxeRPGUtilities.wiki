@@ -1,5 +1,6 @@
 # TODO
 ```
+- show practice menu title
 - fix equipment layout for sets with width
 - show set names
 - no import save button in title in JS build like that

@@ -1,15 +1,14 @@
  # GOAL: Steam beta with test achievements
 ```
-- show practice menu title
+- change archetype of all bars in grivillage to different archetypes
+- tweak size of the new village bar archetypes
+- stop showing time bar if on practice mode
 - add time left text to time bar
 - add xp left text to level up xp bar
+- add talent name to talent widget
 
-- make combined method call both methods (train and reroll)
 - add roll with rank
 - write down design stuff for the time system and do the whole PRATICE SWORD => waste time thingy
-
-- release browser GRI on gamejolt on Friday - also update itch io version?
-  - while maximizing polish might sound like a good priority, I think adding content is (a) better for the future (b) increase chances of game doing well because current game can be a bit repetitive
 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
