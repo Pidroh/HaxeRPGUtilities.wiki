@@ -1,9 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- auto-repeat logic in battlemanager with bool
-- create auto-repeat toggle button
-- make it so that either auto-repeat or auto-advance  can be active at a time
-
 
 CONTENT:
 - add roll with rank
@@ -14,7 +10,8 @@ CONTENT:
 ```
 
 # TO DISCUSS
-- auto-repeat button
+- story seems bugged up (when trigerring the second story, the first story is still showing...)
+  - I think it's the offsets
 - The garden: idle capitalist "mini game" embeded
 - the problem that can be seen in the test-channel visual
 - Killer talent 

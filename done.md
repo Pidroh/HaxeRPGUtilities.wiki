@@ -1,5 +1,9 @@
 # TODO
 ```
+- unlock auto-repeat condition
+- make it so that either auto-repeat or auto-advance  can be active at a time
+- create auto-repeat toggle button
+- auto-repeat logic in battlemanager with bool
 - create graphic for auto-repeat
 - move battle setbuttons layout further down
 - add talent name to talent widget and set name to single set widget
