@@ -1,6 +1,7 @@
 # TODO
 ```
 - initialize runtime data of talent and calculate max XP of talent
+- initialize runtime data of talent and calculate max XP of talent
 - make studying the talent increase talent XP
 - fix story bug offset
 - unlock auto-repeat condition
