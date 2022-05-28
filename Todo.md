@@ -1,10 +1,12 @@
  # GOAL: Steam beta with test achievements
 ```
+- auto-repeat logic in battlemanager with bool
+- create auto-repeat toggle button
+- make it so that either auto-repeat or auto-advance  can be active at a time
 
 
 CONTENT:
 - add roll with rank
-- write down design stuff for the time system and do the whole PRATICE SWORD => waste time thingy
 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.

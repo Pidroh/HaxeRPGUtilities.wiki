@@ -1,5 +1,6 @@
 # TODO
 ```
+- create graphic for auto-repeat
 - move battle setbuttons layout further down
 - add talent name to talent widget and set name to single set widget
 - add xp left text to level up xp bar
