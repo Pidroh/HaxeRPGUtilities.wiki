@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- offset study button to the widget 
-- create point bar and offset to the widget  in talent widget
 - show current points in talent view
 
 - add point bar in practice view

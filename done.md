@@ -1,5 +1,7 @@
 # TODO
 ```
+- create point bar and offset to the widget  in talent widget
+- offset study button to the widget 
 - layout overflow in width in talent single set mode
 - enforce return button in practice mode
 - add return button to practice mode
