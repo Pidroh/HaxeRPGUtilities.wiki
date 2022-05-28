@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- change archetype of all bars in grivillage to different archetypes
-- tweak size of the new village bar archetypes
 - stop showing time bar if on practice mode
 - add time left text to time bar
 - add xp left text to level up xp bar

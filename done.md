@@ -1,5 +1,7 @@
 # TODO
 ```
+- tweak size of the new village bar archetypes
+- change archetype of all bars in grivillage to different archetypes
 - show practice menu title
 - fix equipment layout for sets with width
 - show set names
