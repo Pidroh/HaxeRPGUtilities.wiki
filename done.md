@@ -1,5 +1,7 @@
 # TODO
 ```
+- stop showing time in title screen
+- only show time in battle and in practice
 - investigate why the fuck you can click on the button disable (multiple buttons...?)
 - show time in village too (do not use tab tags to manage it)
 - feed point bar in practice view

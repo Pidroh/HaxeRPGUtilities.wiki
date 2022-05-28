@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- only show time in battle and in practice
-- stop showing time in title screen
 - fix form reroll to not accumulate bonuses
 - goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
 - max time and max point
