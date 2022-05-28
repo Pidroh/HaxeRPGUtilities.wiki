@@ -1,5 +1,8 @@
 # TODO
 ```
+- add talent name to talent widget and set name to single set widget
+- add xp left text to level up xp bar
+- add time left text to time bar
 - stop showing time bar if on practice mode
 - tweak size of the new village bar archetypes
 - change archetype of all bars in grivillage to different archetypes

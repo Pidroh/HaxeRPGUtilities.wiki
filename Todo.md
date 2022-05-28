@@ -1,9 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- add time left text to time bar
-- add xp left text to level up xp bar
-- add talent name to talent widget
+- move battle setbuttons layout further down
 
+
+CONTENT:
 - add roll with rank
 - write down design stuff for the time system and do the whole PRATICE SWORD => waste time thingy
 
