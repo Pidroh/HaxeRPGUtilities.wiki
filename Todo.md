@@ -1,5 +1,13 @@
  # GOAL: Steam beta with test achievements
 ```
+- make studying the talent increase talent XP
+- make talent level up when enough XP
+- make practice only available at level 2
+- make talent data be saved
+- make rolling the form increase form XP
+- show bonus selection dialog
+- make it so that if you reset the game without choosing your bonus, you can still choose it
+
 
 CONTENT:
 - add roll with rank
