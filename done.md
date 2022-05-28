@@ -1,5 +1,6 @@
 # TODO
 ```
+- add point bar in practice view
 - fix adding points instead of spending
 - show current points in talent view
 - create point bar and offset to the widget  in talent widget

@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- add point bar in practice view
 - feed point bar in practice view
 
 - show time in village too (do not use tab tags to manage it)
