@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- stop showing time bar if on practice mode
 - add time left text to time bar
 - add xp left text to level up xp bar
 - add talent name to talent widget

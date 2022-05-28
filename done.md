@@ -1,5 +1,6 @@
 # TODO
 ```
+- stop showing time bar if on practice mode
 - tweak size of the new village bar archetypes
 - change archetype of all bars in grivillage to different archetypes
 - show practice menu title
