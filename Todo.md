@@ -1,10 +1,16 @@
  # GOAL: Steam beta with test achievements
 ```
-- show current points in talent view
 - show current points in practice view
+- clicking on tab should reset back to talent mode
+- return button not showing in talent single set mode?
+- layout overflow in width in talent single set mode
+- offset study button to the widget 
+- create point bar and offset to the widget  in talent widget
+- show current points in talent view
+
 - show time in village too (do not use tab tags to manage it)
-- fix the look of the gri set widget
 - stop showing time in title screen
+- fix form reroll to not accumulate bonuses
 - goal: rerollable mods without ranks in a proto-ish tab (this might need the time system to work)
 - no import save button in title in JS build like that
 

@@ -1,5 +1,10 @@
 # TODO
 ```
+- create point bar and offset to the widget in single set
+- offset effect text
+- offset practice button
+- instantiate the widget as an empty object
+- instantiate single set widget as empty obj
 - implement disable button if nott enough points
 - implement decreasing points when reroll
 - initialize all talent currencies when starting talent model (might not be enough...)
