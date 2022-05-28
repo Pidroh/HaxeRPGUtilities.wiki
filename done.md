@@ -1,5 +1,6 @@
 # TODO
 ```
+- layout overflow in width in talent single set mode
 - enforce return button in practice mode
 - add return button to practice mode
 - clicking on tab should reset back to talent mode

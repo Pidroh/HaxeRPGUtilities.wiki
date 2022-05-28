@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- layout overflow in width in talent single set mode
 - offset study button to the widget 
 - create point bar and offset to the widget  in talent widget
 - show current points in talent view
