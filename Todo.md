@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- make practice only available at level 2 of talent
 - make talent data be saved
 - make rolling the form increase form XP
 - show bonus selection dialog
