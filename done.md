@@ -1,5 +1,8 @@
 # TODO
 ```
+# VILLAGE SYSTEM 1
+- talent level show
+- talent name show
 - make current system presentable
 - make talent data be loaded
 - make talent data be saved

@@ -1,9 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- talent name show
-- talent level show
-
-# VILLAGE SYSTEM 1
 
 - make rolling the form increase form XP
 - show bonus selection dialog
