@@ -1,5 +1,8 @@
 # TODO
 ```
+- commit : xp and point going over max bug
+- XP also going above max?
+- fix point going over max bug
 - show talent XP
 - leveled up talents give more practice points when studying
 # VILLAGE SYSTEM 1

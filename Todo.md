@@ -1,7 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix point going over max bug
-- XP also going above max?
+- increase PP max to 500
 - test a bit village system 1
 # VILLAGE SYSTEM 1 REVISED
 
