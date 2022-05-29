@@ -1,5 +1,6 @@
 # TODO
 ```
+- make talent level up when enough XP
 - initialize runtime data of talent and calculate max XP of talent
 - initialize runtime data of talent and calculate max XP of talent
 - make studying the talent increase talent XP
