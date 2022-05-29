@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- make talent data be saved
 - make rolling the form increase form XP
 - show bonus selection dialog
 - make it so that if you reset the game without choosing your bonus, you can still choose it

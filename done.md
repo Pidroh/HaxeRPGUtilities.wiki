@@ -1,5 +1,7 @@
 # TODO
 ```
+- make talent data be loaded
+- make talent data be saved
 - make practice only available at level 2 of talent
 - make talent level up when enough XP
 - initialize runtime data of talent and calculate max XP of talent
