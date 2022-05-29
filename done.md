@@ -1,5 +1,6 @@
 # TODO
 ```
+- make current system presentable
 - make talent data be loaded
 - make talent data be saved
 - make practice only available at level 2 of talent

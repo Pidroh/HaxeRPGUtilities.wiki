@@ -1,5 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
+- talent name show
+- talent level show
+
+# VILLAGE SYSTEM 1
+
 - make rolling the form increase form XP
 - show bonus selection dialog
 - make it so that if you reset the game without choosing your bonus, you can still choose it
@@ -8,16 +13,32 @@
 CONTENT:
 - add roll with rank
 
-
-
-
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
 
-# TALENT XP SYSTEM
-- different talents may be harder to learn
-- XP follows some kind of exponential growth
+# VILLAGE SYSTEM 1
+- Can study talents to gain XP and level up the talent
+- Can practice talents on each set
+- leveled up talents give more practice points when studying
+- talent capped at level 3
+- talent for Broad Sword only
+- interface understandable
+
+# VILLAGE SYSTEM 2
+- Weapon talent give +1% increase to weapon damage
+- can see the bonus that talent gives through a hover, alongside the button explanation (below it?)
+
+# VILLAGE SYSTEM 3
+- there are villagers, which have memory level and friendship level
+- can hang out, which raises both levels
+- on level up will give max level of a talent OR an item which raises max attribute
+- can increase social talents ()
+- some levels of affection require a certain attribute
+- some people need a certain attribute to level up
+
+# VILLAGE SYSTEM 4
+- can do activities together to raise talents
 
 # TO DISCUSS
 - story seems bugged up (when trigerring the second story, the first story is still showing...)
