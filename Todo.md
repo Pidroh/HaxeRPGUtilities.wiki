@@ -1,9 +1,14 @@
  # GOAL: Steam beta with test achievements
 ```
 
+# VILLAGE SYSTEM 1 REVISED
+
 - make rolling the form increase form XP
-- show bonus selection dialog
-- make it so that if you reset the game without choosing your bonus, you can still choose it
+  - show bonus selection dialog
+  - make it so that if you reset the game without choosing your bonus, you can still choose it
+
+# VILLAGE SYSTEM 2 REVISED
+
 
 
 CONTENT:
@@ -21,9 +26,11 @@ CONTENT:
 - talent for Broad Sword only
 - interface understandable
 
-# VILLAGE SYSTEM 2
-- Weapon talent give +1% increase to weapon damage
-- can see the bonus that talent gives through a hover, alongside the button explanation (below it?)
+# VILLAGE SYSTEM 2A
+- can level up form to get higher bonuses
+  
+
+
 
 # VILLAGE SYSTEM 3
 - there are villagers, which have memory level and friendship level
@@ -33,8 +40,14 @@ CONTENT:
 - some levels of affection require a certain attribute
 - some people need a certain attribute to level up
 
+
+
 # VILLAGE SYSTEM 4
 - can do activities together to raise talents
+
+# VILLAGE SYSTEM 4B
+- Weapon talent give +1% increase to weapon damage
+- can see the bonus that talent gives through a hover, alongside the button explanation (below it?)
 
 # TO DISCUSS
 - story seems bugged up (when trigerring the second story, the first story is still showing...)
