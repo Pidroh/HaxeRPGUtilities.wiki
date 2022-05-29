@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- increase PP max to 500
+- make it take way longer to get to level 3 talent (what kind of balance to use...)
 - test a bit village system 1
 # VILLAGE SYSTEM 1 REVISED
 
@@ -51,6 +51,7 @@ CONTENT:
 - can see the bonus that talent gives through a hover, alongside the button explanation (below it?)
 
 # TO DISCUSS
+- add talents for wood sword and tree trunk, make them easier to level up maybe
 - story seems bugged up (when trigerring the second story, the first story is still showing...)
   - I think it's the offsets
 - The garden: idle capitalist "mini game" embeded

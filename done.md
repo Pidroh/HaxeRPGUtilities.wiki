@@ -1,5 +1,6 @@
 # TODO
 ```
+- increase PP max to 500
 - commit : xp and point going over max bug
 - XP also going above max?
 - fix point going over max bug
