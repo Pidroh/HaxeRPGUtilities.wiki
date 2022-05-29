@@ -1,5 +1,6 @@
 # TODO
 ```
+- show talent XP
 - leveled up talents give more practice points when studying
 # VILLAGE SYSTEM 1
 - talent level show

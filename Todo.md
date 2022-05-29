@@ -1,6 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-
+- fix point going over max bug
+- XP also going above max?
+- test a bit village system 1
 # VILLAGE SYSTEM 1 REVISED
 
 - make rolling the form increase form XP
