@@ -1,10 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- make north of both cursor groups be tab cursor group
 - make it take way longer to get to level 3 talent (what kind of balance to use... maybe expand to level 5 since level 2 unlocks practice mode)
 - test
  - bar hovers on the bars
- - keyboard support 
  - new balance
 - test a bit village system 1
 # VILLAGE SYSTEM 1 REVISED

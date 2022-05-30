@@ -1,5 +1,6 @@
 # TODO
 ```
+- make north of both cursor groups be tab cursor group
 - activate cursor group when changing mode
 - make talent cursor group initial group for tab
 - feed cursor group practice
