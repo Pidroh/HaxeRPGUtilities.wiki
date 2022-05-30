@@ -1,9 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-- bar hovers on the bars
 - if you don't have sets unlocked when you unlock the practice system, unlock sets
 - keyboard support for the whole thing :(
 - make it take way longer to get to level 3 talent (what kind of balance to use...)
+- test
+ - bar hovers on the bars
 - test a bit village system 1
 # VILLAGE SYSTEM 1 REVISED
 
