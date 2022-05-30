@@ -1,5 +1,6 @@
 # TODO
 ```
+- only show practice tab once you have 50 of time
 - increase PP max to 500
 - commit : xp and point going over max bug
 - XP also going above max?
