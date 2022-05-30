@@ -1,5 +1,6 @@
 # TODO
 ```
+# VILLAGE SYSTEM 1 REVISED
 - make it take way longer to get to level 3 talent (what kind of balance to use... maybe expand to level 5 since level 2 unlocks practice mode)
 - change talent XP to have the numbers described below
 - write a test code for the scaling resource to see if it behaves like that (reproduce numbers below)
