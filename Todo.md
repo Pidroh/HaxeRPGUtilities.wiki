@@ -1,6 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- keyboard support for the whole thing :(
+- make talent cursor group initial group for tab
+- activate cursor group when changing mode
 - make it take way longer to get to level 3 talent (what kind of balance to use... maybe expand to level 5 since level 2 unlocks practice mode)
 - test
  - bar hovers on the bars

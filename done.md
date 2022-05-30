@@ -1,5 +1,7 @@
 # TODO
 ```
+- feed cursor group practice
+- feed cursor group talent
 - if you don't have sets unlocked when you unlock the practice system, only show first set
 - bar hovers on the bars
 - hover explanation on what study does and the cost 
