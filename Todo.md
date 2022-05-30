@@ -1,16 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- change talent XP to have the numbers described below
 
-
-- new talent XP system 
- over write values: 50, 250, 350, 500 (1.25 multiplier from there), 625, 780
-
-- make it take way longer to get to level 3 talent (what kind of balance to use... maybe expand to level 5 since level 2 unlocks practice mode)
-- test
- - bar hovers on the bars
- - new balance
-- test a bit village system 1
 # VILLAGE SYSTEM 1 REVISED
 
 - make rolling the form increase form XP
