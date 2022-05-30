@@ -1,5 +1,7 @@
 # TODO
 ```
+- write a test code for the scaling resource to see if it behaves like that (reproduce numbers below)
+- create overwrite system for scalable resources
 - make north of both cursor groups be tab cursor group
 - activate cursor group when changing mode
 - make talent cursor group initial group for tab

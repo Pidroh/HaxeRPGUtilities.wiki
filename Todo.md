@@ -1,5 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
+- change talent XP to have the numbers described below
+
+
+- new talent XP system 
+ over write values: 50, 250, 350, 500 (1.25 multiplier from there), 625, 780
+
 - make it take way longer to get to level 3 talent (what kind of balance to use... maybe expand to level 5 since level 2 unlocks practice mode)
 - test
  - bar hovers on the bars
@@ -17,6 +23,7 @@
 
 CONTENT:
 - add roll with rank
+- 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
@@ -32,9 +39,6 @@ CONTENT:
 
 # VILLAGE SYSTEM 2A
 - can level up form to get higher bonuses
-  
-
-
 
 # VILLAGE SYSTEM 3
 - there are villagers, which have memory level and friendship level
@@ -43,8 +47,6 @@ CONTENT:
 - can increase social talents ()
 - some levels of affection require a certain attribute
 - some people need a certain attribute to level up
-
-
 
 # VILLAGE SYSTEM 4
 - can do activities together to raise talents
@@ -55,6 +57,7 @@ CONTENT:
 
 # TO DISCUSS
 - still selling broad sword for tree trunk wtf man write a test for that and fix it
+- five year goal?
 - add talents for wood sword and tree trunk, make them easier to level up maybe
 - story seems bugged up (when trigerring the second story, the first story is still showing...)
   - I think it's the offsets
