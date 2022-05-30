@@ -1,5 +1,7 @@
 # TODO
 ```
+- activate cursor group when changing mode
+- make talent cursor group initial group for tab
 - feed cursor group practice
 - feed cursor group talent
 - if you don't have sets unlocked when you unlock the practice system, only show first set
