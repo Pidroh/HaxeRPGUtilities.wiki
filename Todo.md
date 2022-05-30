@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- hover explanation on what study does and the cost 
 - bar hovers on the bars
 - if you don't have sets unlocked when you unlock the practice system, unlock sets
 - keyboard support for the whole thing :(

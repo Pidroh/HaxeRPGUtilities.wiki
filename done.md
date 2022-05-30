@@ -1,5 +1,6 @@
 # TODO
 ```
+- hover explanation on what study does and the cost 
 - only show practice tab once you have 50 of time
 - increase PP max to 500
 - commit : xp and point going over max bug
