@@ -1,7 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- make it so the rarity / rank of the Form bonus you get is random and based on a distribution
+- get random rank prize when rolling and use that to generate the mod
 - show distribution on hover of change form making it clear it is related to the rank
 - support for rarer form bonuses
 
