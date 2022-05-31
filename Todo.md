@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- getAPrize method implementation (may have to send a random)
 - create method that will give the distribution of rarities
 
 - make it so the rarity / rank of the Form bonus you get is random and based on a distribution

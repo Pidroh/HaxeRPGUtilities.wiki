@@ -1,5 +1,6 @@
 # TODO
 ```
+- getAPrize method implementation (may have to send a random)
 - class for distributions of rarities
 - define how you want to distribute rarities throughout ranks
 
