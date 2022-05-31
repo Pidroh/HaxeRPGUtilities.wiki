@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- create method that will give the distribution of rarities
 
 - make it so the rarity / rank of the Form bonus you get is random and based on a distribution
 - show distribution on hover of change form making it clear it is related to the rank
@@ -41,6 +40,14 @@ Rank D (66%)
 Rank C (10%)
 Rank B (3%)
 Rank A (1%)
+
+Rank 6
+Rank D (62%)
+Rank C (30%)
+Rank B (5%)
+Rank A (3%)
+
+F E D C B A A+ S S+ X X+ Y Y+ Z Z+
 
 # VILLAGE SYSTEM 1
 - Can study talents to gain XP and level up the talent
