@@ -232,3 +232,9 @@
 - if you ohld enter while fighting challenge areas, it kinda skips the dialog for attribute permanent
 - savedata (1).json has a weird case of selling undefined item bugging up everything
 - savedata (2).json has a more fucked up case... wtf is going on with sell all?
+
+2022/05/31
+- talent should start at level 0, with practice unlocking at level 1
+- why you only have broad sword... for talnet practice
+- can practice broad sword but doesn't have broad sword... (might be okay?)
+- broad sword getting sword in place of tree trunk (sucks)

@@ -1,21 +1,47 @@
  # GOAL: Steam beta with test achievements
 ```
+- getAPrize method implementation (may have to send a random)
+- create method that will give the distribution of rarities
 
-- make rolling the form increase form XP
-  - show bonus selection dialog
-  - make it so that if you reset the game without choosing your bonus, you can still choose it
+- make it so the rarity / rank of the Form bonus you get is random and based on a distribution
+- show distribution on hover of change form making it clear it is related to the rank
+- support for rarer form bonuses
 
-# VILLAGE SYSTEM 2
+# VILLAGE SYSTEM 2A
 
 
 
-CONTENT:
-- add roll with rank
-- 
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
+
+Rank 1
+Rank F (80%)
+Rank E (20%)
+
+Rank 2
+Rank F (50%)
+Rank E (45%)
+Rank D (5%)
+
+Rank 3
+Rank F (20%)
+Rank E (67%)
+Rank D (10%)
+Rank C (3%)
+
+Rank 4
+Rank E (50%)
+Rank D (45%)
+Rank C (5%)
+
+Rank 5
+Rank E (20%)
+Rank D (66%)
+Rank C (10%)
+Rank B (3%)
+Rank A (1%)
 
 # VILLAGE SYSTEM 1
 - Can study talents to gain XP and level up the talent
@@ -26,7 +52,13 @@ CONTENT:
 - interface understandable
 
 # VILLAGE SYSTEM 2A
-- can level up form to get higher bonuses
+- support for rarer form bonuses
+- make it so the rarity / rank of the Form bonus you get is random and based on a distribution
+
+# VILLAGE SYSTEM 2B
+- make rolling the form increase form XP
+  - show bonus selection dialog
+  - make it so that if you reset the game without choosing your bonus, you can still choose it
 
 # VILLAGE SYSTEM 3
 - there are villagers, which have memory level and friendship level
@@ -44,15 +76,7 @@ CONTENT:
 - can see the bonus that talent gives through a hover, alongside the button explanation (below it?)
 
 # TO DISCUSS
-- still selling broad sword for tree trunk wtf man write a test for that and fix it
-- five year goal?
-- add talents for wood sword and tree trunk, make them easier to level up maybe
-- story seems bugged up (when trigerring the second story, the first story is still showing...)
-  - I think it's the offsets
-- The garden: idle capitalist "mini game" embeded
-- the problem that can be seen in the test-channel visual
-- Killer talent 
-  - does overlay damage to next enemy + speed up next turn
+
 
 
 

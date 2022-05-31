@@ -19,8 +19,14 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ## NEXT VERSIONS
 
-???
+- still selling broad sword for tree trunk wtf man write a test for that and fix it
+- auto repeat toggle
 --- VERSION 0.14
+
+- talent should start at level 0, with practice unlocking at level 1
+- talent studying for wood sword, tree trunk, broad sword
+- form bonuses with different rarities
+--- VERSION 0.15
 
 
 
