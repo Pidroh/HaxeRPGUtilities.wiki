@@ -1,5 +1,6 @@
 # TODO
 ```
+- get random rank prize when rolling and use that to generate the mod
 - implement method to get the mod from the prize ranking
 - create method that will give the distribution of rarities
 - getAPrize method implementation (may have to send a random)

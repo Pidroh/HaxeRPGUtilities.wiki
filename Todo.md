@@ -1,8 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- get random rank prize when rolling and use that to generate the mod
 - show distribution on hover of change form making it clear it is related to the rank
-- support for rarer form bonuses
+- get set talent XP when rerolling form
+- level up talent set thing
 
 # VILLAGE SYSTEM 2A
 
@@ -46,7 +46,9 @@ Rank C (30%)
 Rank B (5%)
 Rank A (3%)
 
-F E D C B A A+ S S+ X X+ Y Y+ Z Z+
+F E D C B 
+A A+ S S+ X 
+X+ Y Y+ Z Z+
 
 # VILLAGE SYSTEM 1
 - Can study talents to gain XP and level up the talent
