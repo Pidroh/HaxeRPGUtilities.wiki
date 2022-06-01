@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- auto repeat toggle
+- release issue
 --- VERSION 0.14 BROWSER
 --- VERSION 0.14 STEAM DEMO
 
