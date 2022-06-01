@@ -1,6 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
---- VERSION 0.14 STEAM DEMO
+- launch new grounds 
+- do thursday
 
 - show distribution on hover of change form making it clear it is related to the rank
 - get set talent XP when rerolling form

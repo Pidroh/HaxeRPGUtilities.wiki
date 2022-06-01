@@ -1,5 +1,6 @@
 # TODO
 ```
+--- VERSION 0.14 STEAM DEMO
 - make currency visualizer in gri equip only show lagrima and lagrima stone
 --- VERSION 0.14 BROWSER
 - release issue
