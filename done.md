@@ -1,5 +1,6 @@
 # TODO
 ```
+- make currency visualizer in gri equip only show lagrima and lagrima stone
 --- VERSION 0.14 BROWSER
 - release issue
 - still selling broad sword for tree trunk wtf man write a test for that and fix it
