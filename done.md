@@ -1,5 +1,7 @@
 # TODO
 ```
+--- VERSION 0.14 BROWSER
+- release issue
 - still selling broad sword for tree trunk wtf man write a test for that and fix it
 - write test for selling broad sword auto when have tree trunk
 - get random rank prize when rolling and use that to generate the mod

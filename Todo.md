@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- release issue
---- VERSION 0.14 BROWSER
 --- VERSION 0.14 STEAM DEMO
 
 - show distribution on hover of change form making it clear it is related to the rank
@@ -87,7 +85,14 @@ X+ Y Y+ Z Z+
 - can see the bonus that talent gives through a hover, alongside the button explanation (below it?)
 
 # TO DISCUSS
-
+- GRI DECK BUILDER WITH POLISHED BUT NON-ANIMATED GRAPHICS
+  - 5 decks corresponding to the 5 sets? May be too much so maybe 3 decks for rogue mode
+    - these graphics? https://nanamiyuki.com/guidelines
+    - https://seraphcircle.itch.io/sc-monster-pack-4-deluxe-edition might be better...
+     - https://seraphcircle.itch.io/sc-anime-essentials effects!! those look great sounds ideal
+     - https://dreams-circle.itch.io/
+    - for icons, UI, etc https://wenrexa.itch.io/wenrexa-game-assets-1
+- currency_time and others being shown in equip control
 
 
 

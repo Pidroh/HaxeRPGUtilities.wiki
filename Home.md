@@ -2,26 +2,16 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # GENERIC RPG IDLE - VERSIONS AND ROADMAP
 
-# CURRENT    2022 / 05 / 12
+# CURRENT    2022 / 06 / 01
 
-
-- equipment filters
-- small polish changes
-- fix problems with selling equipment and broken saves
-- there is a problem when doing preview on equipment tab, it shows weapons for example while showing armor filter
-- move hover further right 
-- increase size of label upgrade sell since limit break kinda goes into number
-- change naming of item to stop +++++ madness
-- save import on Steam
---- VERSION 0.13
+- still selling broad sword for tree trunk wtf man write a test for that and fix it
+- auto repeat toggle
+--- VERSION 0.14 
 
 # IDLE ROADMAP
 
 ## NEXT VERSIONS
 
-- still selling broad sword for tree trunk wtf man write a test for that and fix it
-- auto repeat toggle
---- VERSION 0.14
 
 - talent should start at level 0, with practice unlocking at level 1
 - talent studying for wood sword, tree trunk, broad sword
@@ -101,6 +91,16 @@ THINGS TO FIX
 - cursor image KH style that moves around
 
 ## PAST VERSIONS
+
+- equipment filters
+- small polish changes
+- fix problems with selling equipment and broken saves
+- there is a problem when doing preview on equipment tab, it shows weapons for example while showing armor filter
+- move hover further right 
+- increase size of label upgrade sell since limit break kinda goes into number
+- change naming of item to stop +++++ madness
+- save import on Steam
+--- VERSION 0.13 GIT 05/19 (?)
 
 - Counter attack challenge area
 - Intense Mod => attack up speed down
