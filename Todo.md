@@ -1,5 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
+- auto repeat toggle
+--- VERSION 0.14 BROWSER
+--- VERSION 0.14 STEAM DEMO
+
 - show distribution on hover of change form making it clear it is related to the rank
 - get set talent XP when rerolling form
 - level up talent set thing

@@ -1,5 +1,7 @@
 # TODO
 ```
+- still selling broad sword for tree trunk wtf man write a test for that and fix it
+- write test for selling broad sword auto when have tree trunk
 - get random rank prize when rolling and use that to generate the mod
 - implement method to get the mod from the prize ranking
 - create method that will give the distribution of rarities
