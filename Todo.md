@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- launch new grounds 
 - do thursday
 
 - show distribution on hover of change form making it clear it is related to the rank
