@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix bar max XP to show real value on point XP max
 - level up talent set thing
 - get set talent XP when rerolling form
 - add debug command to get max resources & show distribution on hover of change form making it clear it is related to the rank

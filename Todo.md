@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix bar max XP to show real value on point XP max
 - show talent set thing point level
 
 - fix weird bugs of form bonuses
