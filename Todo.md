@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- get set talent XP when rerolling form
 - level up talent set thing
 - fix weird bugs of form bonuses
 
