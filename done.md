@@ -1,5 +1,6 @@
 # TODO
 ```
+- show rank of acquired bonus
 - store rank of acquired bonus
 - show talent set thing point level
 - fix bar max XP to show real value on point XP max
