@@ -1,5 +1,6 @@
 # TODO
 ```
+- level up talent set thing
 - get set talent XP when rerolling form
 - add debug command to get max resources & show distribution on hover of change form making it clear it is related to the rank
 - launch new grounds 

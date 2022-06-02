@@ -1,6 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- level up talent set thing
+- fix bar max XP to show real value on point XP max
+- show talent set thing point level
+
 - fix weird bugs of form bonuses
 
 # VILLAGE SYSTEM 2A
