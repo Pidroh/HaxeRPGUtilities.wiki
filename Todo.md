@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-
+- show rank of acquired bonus
 - fix weird bugs of form bonuses
 
 # VILLAGE SYSTEM 2A
