@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix practice point max feeding
 - hide bars if at max level point level
 - hide bars if at max level talent level
 - talent studying for all weapons
