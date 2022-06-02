@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- hide bars if at max level talent level
-- hide bars if at max level point level
 --- VERSION 0.15
 
 

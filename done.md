@@ -1,5 +1,7 @@
 # TODO
 ```
+- hide bars if at max level point level
+- hide bars if at max level talent level
 - talent studying for all weapons
 - talent should start at level 0, with practice unlocking at level 1
 # VILLAGE SYSTEM 2A
