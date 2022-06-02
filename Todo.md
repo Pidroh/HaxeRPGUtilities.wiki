@@ -1,8 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- talent should start at level 0, with practice unlocking at level 1
-- talent studying for wood sword, tree trunk, broad sword
+- talent studying for all weapons
 - hide bars if at max level talent level
 - hide bars if at max level point level
 --- VERSION 0.15
@@ -16,43 +14,6 @@
 
 ```
 
-Rank 1
-Rank F (80%)
-Rank E (20%)
-
-Rank 2
-Rank F (50%)
-Rank E (45%)
-Rank D (5%)
-
-Rank 3
-Rank F (20%)
-Rank E (67%)
-Rank D (10%)
-Rank C (3%)
-
-Rank 4
-Rank E (50%)
-Rank D (45%)
-Rank C (5%)
-
-Rank 5
-Rank E (20%)
-Rank D (66%)
-Rank C (10%)
-Rank B (3%)
-Rank A (1%)
-
-Rank 6
-Rank D (62%)
-Rank C (30%)
-Rank B (5%)
-Rank A (3%)
-
-F E D C B 
-A A+ S S+ X 
-X+ Y Y+ Z Z+
-
 # VILLAGE SYSTEM 1
 - Can study talents to gain XP and level up the talent
 - Can practice talents on each set
@@ -64,11 +25,6 @@ X+ Y Y+ Z Z+
 # VILLAGE SYSTEM 2A
 - support for rarer form bonuses
 - make it so the rarity / rank of the Form bonus you get is random and based on a distribution
-
-# VILLAGE SYSTEM 2B
-- make rolling the form increase form XP
-  - show bonus selection dialog
-  - make it so that if you reset the game without choosing your bonus, you can still choose it
 
 # VILLAGE SYSTEM 3
 - there are villagers, which have memory level and friendship level
@@ -84,6 +40,9 @@ X+ Y Y+ Z Z+
 # VILLAGE SYSTEM 4B
 - Weapon talent give +1% increase to weapon damage
 - can see the bonus that talent gives through a hover, alongside the button explanation (below it?)
+
+# VILLAGE SYSTEM ??
+- have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
 - remake the roll system to be better (roll forms without comitting to them, also accumulate around 5 or so in a buffer, then choose the ones you want to learn and assign to the Sets. Have only one practice level instead of multiple per set. )
