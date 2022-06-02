@@ -1,12 +1,17 @@
  # GOAL: Steam beta with test achievements
 ```
-- do thursday
-
-- show distribution on hover of change form making it clear it is related to the rank
 - get set talent XP when rerolling form
 - level up talent set thing
+- fix weird bugs of form bonuses
 
 # VILLAGE SYSTEM 2A
+
+- talent should start at level 0, with practice unlocking at level 1
+- talent studying for wood sword, tree trunk, broad sword
+- form bonuses with different rarities
+--- VERSION 0.15
+
+
 
 
 
@@ -86,6 +91,7 @@ X+ Y Y+ Z Z+
 
 # TO DISCUSS
 - GRI DECK BUILDER WITH POLISHED BUT NON-ANIMATED GRAPHICS
+  - play some card battlers on mobile
   - 5 decks corresponding to the 5 sets? May be too much so maybe 3 decks for rogue mode
     - these graphics? https://nanamiyuki.com/guidelines
     - https://seraphcircle.itch.io/sc-monster-pack-4-deluxe-edition might be better...

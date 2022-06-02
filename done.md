@@ -1,5 +1,6 @@
 # TODO
 ```
+- add debug command to get max resources & show distribution on hover of change form making it clear it is related to the rank
 - launch new grounds 
 --- VERSION 0.14 STEAM DEMO
 - make currency visualizer in gri equip only show lagrima and lagrima stone
