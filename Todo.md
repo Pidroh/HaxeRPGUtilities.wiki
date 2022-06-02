@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- talent studying for all weapons
 - hide bars if at max level talent level
 - hide bars if at max level point level
 --- VERSION 0.15

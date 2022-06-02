@@ -1,5 +1,6 @@
 # TODO
 ```
+- talent studying for all weapons
 - talent should start at level 0, with practice unlocking at level 1
 # VILLAGE SYSTEM 2A
 - show rank of acquired bonus
