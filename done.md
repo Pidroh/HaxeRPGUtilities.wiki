@@ -1,5 +1,6 @@
 # TODO
 ```
+# VILLAGE SYSTEM 2A
 - show rank of acquired bonus
 - store rank of acquired bonus
 - show talent set thing point level

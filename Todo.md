@@ -1,12 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix weird bugs of form bonuses
-
-# VILLAGE SYSTEM 2A
 
 - talent should start at level 0, with practice unlocking at level 1
 - talent studying for wood sword, tree trunk, broad sword
-- form bonuses with different rarities
+- hide bars if at max level talent level
+- hide bars if at max level point level
 --- VERSION 0.15
 
 
@@ -88,6 +86,7 @@ X+ Y Y+ Z Z+
 - can see the bonus that talent gives through a hover, alongside the button explanation (below it?)
 
 # TO DISCUSS
+- remake the roll system to be better (roll forms without comitting to them, also accumulate around 5 or so in a buffer, then choose the ones you want to learn and assign to the Sets. Have only one practice level instead of multiple per set. )
 - GRI DECK BUILDER WITH POLISHED BUT NON-ANIMATED GRAPHICS
   - play some card battlers on mobile
   - 5 decks corresponding to the 5 sets? May be too much so maybe 3 decks for rogue mode
