@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- show talent set thing point level
 
 - fix weird bugs of form bonuses
 
