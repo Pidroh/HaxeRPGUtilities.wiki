@@ -1,6 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-
+- create Arcanum actions interpreter
+- rethink life lol
 
 --- VERSION 0.15
 
@@ -9,6 +10,29 @@
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
+
+# Arcanum System
+- initial actions: collect flowers & rest
+- rest recovers both stamina and Mental
+- 5 flowers to "Throw flowers in the wind", which unlocks
+  - 10 flowers to "Contemplation area"
+    - unlocks Mental resource (similar to stamina)
+    - unlocks "Think up" action which gives Imagination per Second on the cost of Mental
+  - 10 flowers to "Give flower to old man"
+    - unlocks 50 flowers to "Prayers of time for Sahi"
+      - this unlocks the passage of time (time resource starts to accumulate)
+    - unlock "Buy old bottle" -> old bottles 
+- having mental unlocks
+  - introduce yourself to the old man (gets you 1 affection & he tells you you are in Acre (changing the name of the place to Acre))
+- having imagination unlocks
+  - Create space for flowers -> increase max flowers
+  - Improve bottle usage -> improves bottle increase of max flowers
+  - The Depth of a Bottle -> uses mental and imagination to unlock bottles increasing imagination
+- every 100 time accumulation will make a flower become a dead flower if you have space for dead flowers. Can use mental to waste a dead flower to think about death (give both imagination & mortality type thoughts)
+- by using time you can spend time with the old man (social type action). You need both time, mental and imagination to spend time with him. This increases his affection towards you. The 10 flowers you gave to him before also raise the affection.
+- Gaining affection will raise affection level.
+- Old man affection level 1 unlock: The old man teaches you how to open the mind portal, unlocking Isabel's story
+- 
 
 # VILLAGE SYSTEM 1
 - Can study talents to gain XP and level up the talent
