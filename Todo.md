@@ -1,6 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- requirement 
+- max support in action
+- 
 
 
 GOAL: get a working arcanum like system for the first 3 actions
