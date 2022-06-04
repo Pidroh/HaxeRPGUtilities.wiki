@@ -1,5 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
+- requirement 
+
+
+GOAL: get a working arcanum like system for the first 3 actions
+
 - create Arcanum actions interpreter
 - rethink life lol
 

@@ -1,5 +1,8 @@
 # TODO
 ```
+- write down test reading of json and check if data loads correctly
+- create JsonText.hx class
+- create test folder in Arcania
 - fix practice point max feeding
 - hide bars if at max level point level
 - hide bars if at max level talent level
