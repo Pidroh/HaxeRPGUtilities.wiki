@@ -1,5 +1,6 @@
 # TODO
 ```
+- create json for resources
 - arcania control gri class creation with class for hardcoded jsons too
 - examine how resources are going in Arcanum so you can design that system before hand... (Currency system use or not...? also has to decide)
 - max support in action

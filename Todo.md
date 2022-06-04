@@ -1,6 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-- create json for resources
+- create arcania model method to load jsons
+- create json method to load array of basics
+- figure out how you are going to do village (multiple tabs inside the village tab?)
+  - if possible I don't wanna work on that right now, maybe open show the view with a keyboard command? I want to be able to prototype faster :(
+- create a button for every action
 - create arcania UImanager integration
 
 
