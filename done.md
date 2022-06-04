@@ -1,5 +1,6 @@
 # TODO
 ```
+- max support in action
 - requirement interpretation test
 - requirement interpretation for X>5
 - write down test reading of json and check if data loads correctly
