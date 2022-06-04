@@ -1,9 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-- create 
+- create json for resources
+- create arcania UImanager integration
 
 
-GOAL: get a working arcanum like system for the first 3 actions
+GOAL: get a working arcanum like system for the first 3 actions with UI
 
 - create Arcanum actions interpreter
 - rethink life lol
@@ -72,6 +73,10 @@ GOAL: get a working arcanum like system for the first 3 actions
 # TO DISCUSS
 - remake the roll system to be better (roll forms without comitting to them, also accumulate around 5 or so in a buffer, then choose the ones you want to learn and assign to the Sets. Have only one practice level instead of multiple per set. )
 - GRI DECK BUILDER WITH POLISHED BUT NON-ANIMATED GRAPHICS
+  - maybe not that much of a good idea because you could just make it a normal RPG battle system with 3 players
+    - easier to explain (it's persona 2D in college)
+    - the JRPG battle mechanics you want are proven (Slay the Spire style mechanics are also proven but a bit overdone now)
+    - would require same effort kinda or more
   - play some card battlers on mobile
   - 5 decks corresponding to the 5 sets? May be too much so maybe 3 decks for rogue mode
     - these graphics? https://nanamiyuki.com/guidelines

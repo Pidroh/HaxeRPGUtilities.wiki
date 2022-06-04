@@ -1,5 +1,7 @@
 # TODO
 ```
+- arcania control gri class creation with class for hardcoded jsons too
+- examine how resources are going in Arcanum so you can design that system before hand... (Currency system use or not...? also has to decide)
 - max support in action
 - requirement interpretation test
 - requirement interpretation for X>5
