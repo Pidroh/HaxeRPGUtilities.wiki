@@ -1,5 +1,6 @@
 # TODO
 ```
+- read effects when reading action
 - update action progress and resources accordingly
 - if action has duration, save the action in the runtime as the running action
 - update resource views on update method to put in current values

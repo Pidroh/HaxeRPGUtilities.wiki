@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- read effects when reading action
 - also make action running if action is perpetual
 - make the other two actions also work
 - stop action if not enough to pay (disable action)
@@ -75,6 +74,8 @@ GOAL: get a working arcanum like system for the first 3 actions with UI
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
+
+- seriously consider making your own version of Crystal League 
 - remake the roll system to be better (roll forms without comitting to them, also accumulate around 5 or so in a buffer, then choose the ones you want to learn and assign to the Sets. Have only one practice level instead of multiple per set. )
 - GRI DECK BUILDER WITH POLISHED BUT NON-ANIMATED GRAPHICS
   - maybe not that much of a good idea because you could just make it a normal RPG battle system with 3 players
