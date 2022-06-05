@@ -2,7 +2,7 @@
 ```
 - if click on running action, stop it
 - running action auto-stop 
-- stop action if not enough to pay (disable action)
+
 - start game with full stamina
 - create arcania UImanager integration
 

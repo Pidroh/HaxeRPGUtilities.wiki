@@ -1,5 +1,6 @@
 # TODO
 ```
+- stop action if not enough to pay (disable action)
 - inforce cost
 - make the other two actions also work
 - also make action running if action is perpetual
