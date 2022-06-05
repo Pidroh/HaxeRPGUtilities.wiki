@@ -1,5 +1,8 @@
 # TODO
 ```
+- if action effect can't make a difference, stop action
+- enforce max of resource
+- interpret max values from json
 - if click on running action, stop it
 - stop action if not enough to pay (disable action)
 - inforce cost
