@@ -1,5 +1,10 @@
 # TODO
 ```
+- create basic persistence class
+- feed button name
+- create a button for every action
+- create json method to load array of basics
+- create arcania model method to load jsons
 - create json for resources
 - arcania control gri class creation with class for hardcoded jsons too
 - examine how resources are going in Arcanum so you can design that system before hand... (Currency system use or not...? also has to decide)
