@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- call loadData in arcania control
-- 
+- create two new layouts, one for action and another for resources, export them
+- add resource views
 - create arcania UImanager integration
 
 

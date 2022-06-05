@@ -1,5 +1,6 @@
 # TODO
 ```
+- call loadData in arcania control
 - make action be executed on button press
 - create typedef for full persistence object
 - create basic persistence class
