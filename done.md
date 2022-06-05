@@ -1,5 +1,6 @@
 # TODO
 ```
+- update resource views on update method to put in current values
 - fix running issues
 - add resource views
 - create two new layouts, one for action and another for resources, export them
