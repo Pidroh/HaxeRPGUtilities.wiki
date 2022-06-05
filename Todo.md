@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- create typedef for full persistence object
-- make action be executed on button press
+- call loadData in arcania control
+- 
 - create arcania UImanager integration
 
 

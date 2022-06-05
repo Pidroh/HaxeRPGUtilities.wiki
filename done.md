@@ -1,5 +1,7 @@
 # TODO
 ```
+- make action be executed on button press
+- create typedef for full persistence object
 - create basic persistence class
 - feed button name
 - create a button for every action
