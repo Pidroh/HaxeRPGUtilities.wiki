@@ -1,5 +1,8 @@
 # TODO
 ```
+- inforce cost
+- make the other two actions also work
+- also make action running if action is perpetual
 - read effects when reading action
 - update action progress and resources accordingly
 - if action has duration, save the action in the runtime as the running action
