@@ -1,7 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
+- read effects when reading action
+- also make action running if action is perpetual
 - make the other two actions also work
-- stop action if 
+- stop action if not enough to pay (disable action)
+- start game with full stamina
 - create arcania UImanager integration
 
 
