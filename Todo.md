@@ -1,6 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- add resource views
+- fix running issues
+- update resource views on update method to put in current values
 - create arcania UImanager integration
 
 

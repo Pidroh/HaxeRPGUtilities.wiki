@@ -1,5 +1,6 @@
 # TODO
 ```
+- add resource views
 - create two new layouts, one for action and another for resources, export them
 - call loadData in arcania control
 - make action be executed on button press
