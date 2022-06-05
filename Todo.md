@@ -1,8 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- running action auto-stop 
-
-- start game with full stamina
 - create arcania UImanager integration
 
 

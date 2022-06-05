@@ -1,5 +1,7 @@
 # TODO
 ```
+- start game with full stamina
+- running action auto-stop 
 - if action effect can't make a difference, stop action
 - enforce max of resource
 - interpret max values from json
