@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- if click on running action, stop it
 - running action auto-stop 
 
 - start game with full stamina
