@@ -1,5 +1,6 @@
 # TODO
 ```
+- make sure require without expression is being processed correctly
 - add json for give flowers old man
 - add json for contemplation area
 GOAL 1: get a working arcanum like system for the first 3 actions with UI
