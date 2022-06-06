@@ -1,5 +1,7 @@
 # TODO
 ```
+- add json for contemplation area
+GOAL 1: get a working arcanum like system for the first 3 actions with UI
 - start game with full stamina
 - running action auto-stop 
 - if action effect can't make a difference, stop action

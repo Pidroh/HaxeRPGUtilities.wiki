@@ -1,12 +1,13 @@
  # GOAL: Steam beta with test achievements
 ```
-- create arcania UImanager integration
+- add json for give flowers old man
+- make sure require without expression is being processed correctly
+- enforce require without expression
+- add hovers to action that shows cost, among others
+GOAL 2: two actions that get unlock (make contemplation area, give flowers to old man), hover showing cost of action
 
+- think up goal 3
 
-GOAL: get a working arcanum like system for the first 3 actions with UI
-
-- create Arcanum actions interpreter
-- rethink life lol
 
 --- VERSION 0.15
 
@@ -20,7 +21,7 @@ GOAL: get a working arcanum like system for the first 3 actions with UI
 - initial actions: collect flowers & rest
 - rest recovers both stamina and Mental
 - 5 flowers to "Throw flowers in the wind", which unlocks
-  - 10 flowers to "Contemplation area"
+  - 10 flowers to "Make contemplation area"
     - unlocks Mental resource (similar to stamina)
     - unlocks "Think up" action which gives Imagination per Second on the cost of Mental
   - 10 flowers to "Give flower to old man"
