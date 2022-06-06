@@ -1,5 +1,7 @@
 # TODO
 ```
+GOAL 2: two actions that get unlock (make contemplation area, give flowers to old man), hover showing cost of action
+- add hovers to action that shows cost, among others
 - limit layout width to avoid overflow
 - if requirements met, update seen
 - if seen is 0, hide action
