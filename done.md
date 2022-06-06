@@ -1,5 +1,8 @@
 # TODO
 ```
+- make sure actions increase value upon use
+- enforce require without expression
+
 - make sure require without expression is being processed correctly
 - add json for give flowers old man
 - add json for contemplation area
