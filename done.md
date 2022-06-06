@@ -1,5 +1,6 @@
 # TODO
 ```
+- add json for give flowers old man
 - add json for contemplation area
 GOAL 1: get a working arcanum like system for the first 3 actions with UI
 - start game with full stamina

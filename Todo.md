@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- add json for give flowers old man
 - make sure require without expression is being processed correctly
 - enforce require without expression
 - add hovers to action that shows cost, among others
