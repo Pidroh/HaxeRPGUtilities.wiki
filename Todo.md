@@ -1,10 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-- make max 1 action disappear after use
 
 GOAL 3: running actions have selected button, make bottle actually make bottle. Bottle increase max flowers. 
 
-- think up goal 3
+GOAL 4: 
+
 
 
 --- VERSION 0.15
