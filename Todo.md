@@ -1,8 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- run  selected
-- 
+- make bottle make bottle
+- design mod system so that one thing can increase max of another
+- bottle increase max flowers (mod system)
+- make max 1 action disappear
 
 GOAL 3: running actions have selected button, make bottle actually make bottle. Bottle increase max flowers. 
 
