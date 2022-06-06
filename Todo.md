@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- make bottle make bottle
+- create a method to handle all value changes
 - design mod system so that one thing can increase max of another
 - bottle increase max flowers (mod system)
 - make max 1 action disappear after use
