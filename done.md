@@ -1,5 +1,6 @@
 # TODO
 ```
+- create a method to handle all value changes
 - mod interpretation from json
 - make bottle make bottle
 - make K cheat also max out arcania resources
