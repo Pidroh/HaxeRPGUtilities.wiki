@@ -1,8 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- create test for resource increasing another resource max mod
-- design mod system so that one thing can increase max of another
-- bottle increase max flowers (mod system)
 - make max 1 action disappear after use
 
 GOAL 3: running actions have selected button, make bottle actually make bottle. Bottle increase max flowers. 

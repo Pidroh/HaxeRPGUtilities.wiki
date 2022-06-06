@@ -1,5 +1,8 @@
 # TODO
 ```
+- bottle increase max flowers (mod system)
+- design mod system so that one thing can increase max of another
+- create test for resource increasing another resource max mod
 - make sure pressing K to max all resources will also apply respective mods
 - create a method to handle all value changes
 - mod interpretation from json
