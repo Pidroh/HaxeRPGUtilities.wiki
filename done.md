@@ -1,5 +1,6 @@
 # TODO
 ```
+- if requirements met, update seen
 - if seen is 0, hide action
 - make sure actions increase value upon use
 - enforce require without expression

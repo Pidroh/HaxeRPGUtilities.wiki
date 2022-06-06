@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- if requirements met, update seen
 - add hovers to action that shows cost, among others
 
 GOAL 2: two actions that get unlock (make contemplation area, give flowers to old man), hover showing cost of action
