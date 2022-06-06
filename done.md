@@ -1,5 +1,6 @@
 # TODO
 ```
+- make K cheat also max out arcania resources
 - run  selected
 GOAL 2: two actions that get unlock (make contemplation area, give flowers to old man), hover showing cost of action
 - add hovers to action that shows cost, among others
