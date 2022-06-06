@@ -1,5 +1,6 @@
 # TODO
 ```
+GOAL 3: running actions have selected button, make bottle actually make bottle. Bottle increase max flowers. 
 - make max 1 action disappear after use
 - bottle increase max flowers (mod system)
 - design mod system so that one thing can increase max of another

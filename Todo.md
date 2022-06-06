@@ -1,7 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
 
-GOAL 3: running actions have selected button, make bottle actually make bottle. Bottle increase max flowers. 
+Do tuesday task
+Define everything you want from the system for release.
 
 GOAL 4: 
 
