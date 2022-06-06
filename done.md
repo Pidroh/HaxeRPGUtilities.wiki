@@ -1,5 +1,6 @@
 # TODO
 ```
+- make sure pressing K to max all resources will also apply respective mods
 - create a method to handle all value changes
 - mod interpretation from json
 - make bottle make bottle

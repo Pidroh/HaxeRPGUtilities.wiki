@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- make sure pressing K to max all resources will also apply respective mods
+- create test for resource increasing another resource max mod
 - design mod system so that one thing can increase max of another
 - bottle increase max flowers (mod system)
 - make max 1 action disappear after use
