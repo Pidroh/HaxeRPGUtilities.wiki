@@ -1,5 +1,6 @@
 # TODO
 ```
+- generate json related Mind to Sahi
 - Esoterism resource json and Esoterism generation action json, which require offering flowers to Sahi
 - hide resources if not visible
 - Create new arcania content plan that includes blessings of Sahi and removes bonding with the old man

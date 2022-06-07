@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- generate json related Mind to Sahi
 - implement so far or make more jsons
 
 - Mind to Sahi (requires esoterism & level > 5)
