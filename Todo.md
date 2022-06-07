@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- Esoterism resource json and Esoterism generation action json, which require offering flowers to Sahi
 - generate json related Mind to Sahi
 - implement so far or make more jsons
 
