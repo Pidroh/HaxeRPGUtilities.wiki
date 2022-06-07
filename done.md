@@ -1,5 +1,7 @@
 # TODO
 ```
+- hide resources if not visible
+- Create new arcania content plan that includes blessings of Sahi and removes bonding with the old man
 GOAL 3: running actions have selected button, make bottle actually make bottle. Bottle increase max flowers. 
 - make max 1 action disappear after use
 - bottle increase max flowers (mod system)

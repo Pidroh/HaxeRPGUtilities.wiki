@@ -8,15 +8,36 @@ Welcome to the HaxeRPGUtilities wiki!
 - auto repeat toggle
 --- VERSION 0.14 
 
+
+
 # IDLE ROADMAP
 
 ## NEXT VERSIONS
+ 
+- begin game in village while unlocking Isabel and You
+- grow stronger through the village
+--- VERSION 0.15
 
+- Begin game with village
+- can slowly unlock upgrades and unlock a way to go play as Isabel / You
+- a way to grow stronger through the village
+ - takes time (time resource)
+ - requires progressing either as Sara or Isabel (get to level 30 to unlock this, which unlocks a tree of upgrades)
+ - requires / can be enhanced by the systems in the game 
+- one extra chapter of story
+--- EARLY ACCESS (TENTATIVE)
 
+DONE BUT UNRELEASED:
 - talent should start at level 0, with practice unlocking at level 1
 - talent studying for wood sword, tree trunk, broad sword
 - form bonuses with different rarities
---- VERSION 0.15
+WANT:
+roll system remake (see below)
+--- VERSION WEAPON TALENT (not sure when)
+
+- remake the roll system to be better (roll forms without comitting to them, also accumulate around 5 or so in a buffer, then choose the ones you want to learn and assign to the Sets. Have only one practice level instead of multiple per set. )
+
+
 
 
 

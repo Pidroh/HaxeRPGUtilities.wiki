@@ -1,8 +1,43 @@
  # GOAL: Steam beta with test achievements
 ```
+- Esoterism resource json and Esoterism generation action json, which require offering flowers to Sahi
+- generate json related Mind to Sahi
+- implement so far or make more jsons
 
-Do tuesday task
-Define everything you want from the system for release.
+- Mind to Sahi (requires esoterism & level > 5)
+  - mind to sahi unlocks 2 upgrades (life & attack)
+  - life unlocks defense
+  - attack
+- Mind to Sahi II (costs esoterism & level > 20), raises max of defense & life & attack
+  - Unlocks "Bless of flesh", which increases max of defense & life upgrades
+  - unlocks "Spirit Bless", which increases max of attack, unlocks magic attack && speed
+  - unlocks Higher Esoterism upgrade to increase max esoterism
+- Mind to Sahi III (costs esoterism & level > 50), raises max of all unlocked stat upgrades
+  - unlocks "Smile of Sahi", which  increases max of bless of flesh and spirit bless
+    - unlocks expensive "Touch of Sahi", which increases smile of Sahi max, and also unlocks percent-based life increase, percent based attack increase, percent based magic attack increase
+  - unlocks Higher Esoterism upgrade to increase max esoterism
+- Mind to Sahi IV (costs esoterism & level > 70), raises a bunch of maxes
+  - unlocks percent based speed & defense
+- Further Minds to Sahi mainly increase various maxes
+
+
+
+
+
+GOAL 4: power up through the village (blessings of Sahi)
+GOAL 5: test the system and make sure it is worth adding
+GOAL 6: fix UI by making it work nice with the village tab, while disabling weapon talent for now
+GOAL 6A: add save/load
+GOAL 7: redo game beginning, unlock isabel & you through village
+ - esoterism to unlock opening the Mind Door (which unlocks "Leave" action, which takes you to character selection in title tab)
+GOAL 8: test and polish, version 0.15
+
+- village (missing features)
+  - right side event log
+  - working UI with tabs
+  - unlock Isabel & you through village
+  - training system to upgrade yourself
+--- VERSION 0.15
 
 GOAL 4: 
 
@@ -16,7 +51,20 @@ GOAL 4:
 
 ```
 
-# Arcanum System
+# Arcania 
+## Basics System
+- Rest recover Stamina and Mental
+- Flower upgrade line => imagination upgrade line
+- mental => Esoterism generation (Commune)
+- mental => Imagination generation (think up)
+## Upgrade System
+Can use commune to unlock Isabel&You
+Can use commune to unlock stat upgrades for both girls
+ - Reaching level 3 in-game allows you to get first Speak with Sahi, which unlocks one upgrade for each stat, with different quantities and costs in esoterism
+ - Next upgrades on level 15, 35, 50, etc
+ - After level 50 or so also unlock percent upgrades. Violently increase level unlock requirements.
+
+# Arcania OLD
 - initial actions: collect flowers & rest
 - rest recovers both stamina and Mental
 - 5 flowers to "Throw flowers in the wind", which unlocks
@@ -34,10 +82,6 @@ GOAL 4:
   - Improve bottle usage -> improves bottle increase of max flowers
   - The Depth of a Bottle -> uses mental and imagination to unlock bottles increasing imagination
 - every 100 time accumulation will make a flower become a dead flower if you have space for dead flowers. Can use mental to waste a dead flower to think about death (give both imagination & mortality type thoughts)
-- by using time you can spend time with the old man (social type action). You need both time, mental and imagination to spend time with him. This increases his affection towards you. The 10 flowers you gave to him before also raise the affection.
-- Gaining affection will raise affection level.
-- Old man affection level 1 unlock: The old man teaches you how to open the mind portal, unlocking Isabel's story
-- 
 
 # VILLAGE SYSTEM 1
 - Can study talents to gain XP and level up the talent
@@ -72,7 +116,7 @@ GOAL 4:
 # TO DISCUSS
 
 - seriously consider making your own version of Crystal League 
-- remake the roll system to be better (roll forms without comitting to them, also accumulate around 5 or so in a buffer, then choose the ones you want to learn and assign to the Sets. Have only one practice level instead of multiple per set. )
+
 - GRI DECK BUILDER WITH POLISHED BUT NON-ANIMATED GRAPHICS
   - maybe not that much of a good idea because you could just make it a normal RPG battle system with 3 players
     - easier to explain (it's persona 2D in college)
