@@ -1,5 +1,6 @@
 # TODO
 ```
+- 5 resources for stat bonuses which require themselves to be shown
 - player level as a resource that starts as 99999 for now
 - enforce requirement with child
 - add test for & and OR 

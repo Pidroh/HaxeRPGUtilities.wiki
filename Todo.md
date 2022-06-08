@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- 5 resources for stat bonuses which require themselves to be shown
 
 GOAL 4A: power up functions without actual power ups
 GOAL 4B: try out system and think if it is worth adding into the game
