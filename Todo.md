@@ -1,7 +1,12 @@
  # GOAL: Steam beta with test achievements
 ```
-- implement player stat bonuses
-- implement so far or make more jsons
+- 5 resources for stat bonuses which require themselves to be shown
+
+GOAL 4A: power up functions without actual power ups
+GOAL 4B: try out system and think if it is worth adding into the game
+GOAL 4C: enforce minimum power up functions through the village (blessings of Sahi)
+
+- write down GOAL 6 tasks OR add more jsons
 
 
 - Mind to Sahi (requires esoterism & level > 5)
@@ -24,7 +29,7 @@
 
 
 
-GOAL 4: power up through the village (blessings of Sahi)
+
 GOAL 5: test the system and make sure it is worth adding
 GOAL 6: fix UI by making it work nice with the village tab, while disabling weapon talent for now
 GOAL 6A: add save/load

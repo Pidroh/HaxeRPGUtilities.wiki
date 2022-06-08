@@ -1,5 +1,6 @@
 # TODO
 ```
+- player level as a resource that starts as 99999 for now
 - enforce requirement with child
 - add test for & and OR 
 - implement condition that has &
