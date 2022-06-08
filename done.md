@@ -1,5 +1,6 @@
 # TODO
 ```
+- make arcania stuff be village tab exclusive
 - create a compiler directive to disable weapon talent system
 GOAL 4C: enforce minimum power up functions through the village (blessings of Sahi)
 - in Village update access Arcania system to get the stats needed and integrate to battle manager outside stat bonuses
