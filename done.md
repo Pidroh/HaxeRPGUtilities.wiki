@@ -1,5 +1,6 @@
 # TODO
 ```
+GOAL 6: fix UI by making it work nice with the village tab, while disabling weapon talent for now
 - make arcania stuff be village tab exclusive
 - create a compiler directive to disable weapon talent system
 GOAL 4C: enforce minimum power up functions through the village (blessings of Sahi)

@@ -1,8 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-GOAL 6: fix UI by making it work nice with the village tab, while disabling weapon talent for now
-
-- write down GOAL 6 tasks OR add more jsons
 
 
 - Mind to Sahi (requires esoterism & level > 5)
@@ -22,11 +19,6 @@ GOAL 6: fix UI by making it work nice with the village tab, while disabling weap
 - Further Minds to Sahi mainly increase various maxes
 
 
-
-
-
-
-GOAL 6: fix UI by making it work nice with the village tab, while disabling weapon talent for now
 GOAL 6A: add save/load
 GOAL 7: redo game beginning, unlock isabel & you through village
  - esoterism to unlock opening the Mind Door (which unlocks "Leave" action, which takes you to character selection in title tab)
