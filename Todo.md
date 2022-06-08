@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- in Village update access Arcania system to get the stats needed and integrate to battle manager outside stat bonuses
-GOAL 4C: enforce minimum power up functions through the village (blessings of Sahi)
 - create a compiler directive to disable weapon talent system
 - make arcania stuff be village tab exclusive
 GOAL 6: fix UI by making it work nice with the village tab, while disabling weapon talent for now

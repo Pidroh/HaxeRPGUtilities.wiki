@@ -1,5 +1,10 @@
 # TODO
 ```
+GOAL 4C: enforce minimum power up functions through the village (blessings of Sahi)
+- in Village update access Arcania system to get the stats needed and integrate to battle manager outside stat bonuses
+- use both of those to feed the outsidebattlestats of the Battlemanager
+- use the keys of the arcania stat to create an array of RuntimeUnits and an array of Battle Manager stat names
+- create a map of Arcania Stat TO player battle manager stat
 - make outside stat bonuses be added in stat recalculation
 - add outside stat bonuses to battle manager
 GOAL 4B: try out system and think if it is worth adding into the game
