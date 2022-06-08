@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- enforce requirement with child
 - implement player stat bonuses
 - implement so far or make more jsons
 
