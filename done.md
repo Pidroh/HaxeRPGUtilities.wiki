@@ -1,5 +1,6 @@
 # TODO
 ```
+- make life, attack, defense upgrades
 - generate json related Mind to Sahi
 - Esoterism resource json and Esoterism generation action json, which require offering flowers to Sahi
 - hide resources if not visible

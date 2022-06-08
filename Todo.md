@@ -2,6 +2,9 @@
 ```
 - implement so far or make more jsons
 
+- implement condition that has &
+- implement player stat bonuses
+
 - Mind to Sahi (requires esoterism & level > 5)
   - mind to sahi unlocks 2 upgrades (life & attack)
   - life unlocks defense
