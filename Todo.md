@@ -1,6 +1,12 @@
  # GOAL: Steam beta with test achievements
 ```
-
+- show gains from Sit down
+- show costs of Sit down
+- define way you can have something for results where the results are unclear
+  - have a field for a flowery result, like ??? or A place to think
+- add flowery result to throwing flowers into the wind & a place to think
+- add an event log with the separating bars
+- make the system understandable
 
 - Mind to Sahi (requires esoterism & level > 5)
   - mind to sahi unlocks 2 upgrades (life & attack)
@@ -17,7 +23,6 @@
 - Mind to Sahi IV (costs esoterism & level > 70), raises a bunch of maxes
   - unlocks percent based speed & defense
 - Further Minds to Sahi mainly increase various maxes
-
 
 GOAL 6A: add save/load
 GOAL 7: redo game beginning, unlock isabel & you through village
