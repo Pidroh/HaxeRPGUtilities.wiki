@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- create a compiler directive to disable weapon talent system
 - make arcania stuff be village tab exclusive
 GOAL 6: fix UI by making it work nice with the village tab, while disabling weapon talent for now
 
