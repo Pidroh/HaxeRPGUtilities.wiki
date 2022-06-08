@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-
-GOAL 4A: power up functions without actual power ups
 GOAL 4B: try out system and think if it is worth adding into the game
 GOAL 4C: enforce minimum power up functions through the village (blessings of Sahi)
 
