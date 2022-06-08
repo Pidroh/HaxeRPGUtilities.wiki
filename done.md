@@ -1,5 +1,6 @@
 # TODO
 ```
+- add test for & and OR 
 - implement condition that has &
 - make life, attack, defense upgrades
 - generate json related Mind to Sahi

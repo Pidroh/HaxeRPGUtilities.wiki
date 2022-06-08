@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- add test for & and OR 
+- enforce requirement with child
 - implement player stat bonuses
 - implement so far or make more jsons
 
