@@ -1,6 +1,6 @@
 # ROADMAP
 Current Goal: release on Steam early access
-Concurrent Goal: remake Crystal League
+Concurrent Goal: remake Crystal League?
 
 - write down Arcanum-based system you want to have more or less 
 

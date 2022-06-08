@@ -1,9 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
+- add test for & and OR 
+- implement player stat bonuses
 - implement so far or make more jsons
 
-- implement condition that has &
-- implement player stat bonuses
 
 - Mind to Sahi (requires esoterism & level > 5)
   - mind to sahi unlocks 2 upgrades (life & attack)
@@ -115,22 +115,6 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
-
-- seriously consider making your own version of Crystal League 
-
-- GRI DECK BUILDER WITH POLISHED BUT NON-ANIMATED GRAPHICS
-  - maybe not that much of a good idea because you could just make it a normal RPG battle system with 3 players
-    - easier to explain (it's persona 2D in college)
-    - the JRPG battle mechanics you want are proven (Slay the Spire style mechanics are also proven but a bit overdone now)
-    - would require same effort kinda or more
-  - play some card battlers on mobile
-  - 5 decks corresponding to the 5 sets? May be too much so maybe 3 decks for rogue mode
-    - these graphics? https://nanamiyuki.com/guidelines
-    - https://seraphcircle.itch.io/sc-monster-pack-4-deluxe-edition might be better...
-     - https://seraphcircle.itch.io/sc-anime-essentials effects!! those look great sounds ideal
-     - https://dreams-circle.itch.io/
-    - for icons, UI, etc https://wenrexa.itch.io/wenrexa-game-assets-1
-- currency_time and others being shown in equip control
 
 
 
