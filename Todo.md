@@ -1,7 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-GOAL 4B: try out system and think if it is worth adding into the game
+- in Village update access Arcania system to get the stats needed and integrate to battle manager outside stat bonuses
 GOAL 4C: enforce minimum power up functions through the village (blessings of Sahi)
+- create a compiler directive to disable weapon talent system
+- make arcania stuff be village tab exclusive
+GOAL 6: fix UI by making it work nice with the village tab, while disabling weapon talent for now
 
 - write down GOAL 6 tasks OR add more jsons
 
@@ -27,7 +30,6 @@ GOAL 4C: enforce minimum power up functions through the village (blessings of Sa
 
 
 
-GOAL 5: test the system and make sure it is worth adding
 GOAL 6: fix UI by making it work nice with the village tab, while disabling weapon talent for now
 GOAL 6A: add save/load
 GOAL 7: redo game beginning, unlock isabel & you through village

@@ -1,5 +1,8 @@
 # TODO
 ```
+- make outside stat bonuses be added in stat recalculation
+- add outside stat bonuses to battle manager
+GOAL 4B: try out system and think if it is worth adding into the game
 GOAL 4A: power up functions without actual power ups
 - 5 resources for stat bonuses which require themselves to be shown
 - player level as a resource that starts as 99999 for now
