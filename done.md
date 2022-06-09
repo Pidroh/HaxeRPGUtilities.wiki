@@ -1,5 +1,7 @@
 # TODO
 ```
+- imagine and commune should be continuous actions
+- resources don't have description
 - Agressive Moon & Nurturing moon giving by SECOND, not just raw give
 - flower vase has infinite amount
 - integrate log and make it work

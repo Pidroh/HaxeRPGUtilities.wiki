@@ -1,9 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- resources don't have description
-- imagine and commune should be continuous actions
 - Cannot buy nurturing moon
 - creativity does nothing
+
+- saturday or sunday: try out streaming on Steam
 
 - fix small issues and fix bugs
 - make the system understandable
