@@ -1,5 +1,9 @@
 # TODO
 ```
+- create method to move layout object to beginning of array
+- method to feed log view
+- create N log widgets in log view
+- create log view class
 - have unlock things create event object
 - show costs of Sit down
 - show gains from Sit down

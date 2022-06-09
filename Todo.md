@@ -1,9 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- create log view
-- create N log widgets in log view
-- method to feed log view
-- create method to move layout object to beginning of array
+- integrate log and make it work
 - add bars to log 
 
 - make the system understandable
