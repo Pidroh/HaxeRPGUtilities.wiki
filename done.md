@@ -1,5 +1,7 @@
 # TODO
 ```
+- Agressive Moon & Nurturing moon giving by SECOND, not just raw give
+- flower vase has infinite amount
 - integrate log and make it work
 - create method to move layout object to beginning of array
 - method to feed log view

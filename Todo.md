@@ -1,7 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
+- resources don't have description
+- imagine and commune should be continuous actions
+- Cannot buy nurturing moon
+- creativity does nothing
 
-- fix system
+- fix small issues and fix bugs
 - make the system understandable
 
 - Mind to Sahi (requires esoterism & level > 5)
