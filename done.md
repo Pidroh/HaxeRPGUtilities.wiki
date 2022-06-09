@@ -1,5 +1,8 @@
 # TODO
 ```
+- have unlock things create event object
+- show costs of Sit down
+- show gains from Sit down
 - add max values to resources
 GOAL 6: fix UI by making it work nice with the village tab, while disabling weapon talent for now
 - make arcania stuff be village tab exclusive

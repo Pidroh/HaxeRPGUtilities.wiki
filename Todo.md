@@ -1,11 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-- show gains from Sit down
-- show costs of Sit down
-- define way you can have something for results where the results are unclear
-  - have a field for a flowery result, like ??? or A place to think
-- add flowery result to throwing flowers into the wind & a place to think
-- add an event log with the separating bars
+- create log view
+- create N log widgets in log view
+- method to feed log view
+- create method to move layout object to beginning of array
+- add bars to log 
+
 - make the system understandable
 
 - Mind to Sahi (requires esoterism & level > 5)
