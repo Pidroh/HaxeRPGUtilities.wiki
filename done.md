@@ -1,5 +1,6 @@
 # TODO
 ```
+- Cannot buy nurturing moon
 - imagine and commune should be continuous actions
 - resources don't have description
 - Agressive Moon & Nurturing moon giving by SECOND, not just raw give

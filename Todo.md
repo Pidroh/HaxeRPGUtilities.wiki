@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- Cannot buy nurturing moon
+- how to increase  max  esoterism
 - creativity does nothing
 
 - saturday or sunday: try out streaming on Steam
