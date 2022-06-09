@@ -1,8 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- integrate log and make it work
-- add bars to log 
 
+- fix system
 - make the system understandable
 
 - Mind to Sahi (requires esoterism & level > 5)

@@ -1,5 +1,6 @@
 # TODO
 ```
+- integrate log and make it work
 - create method to move layout object to beginning of array
 - method to feed log view
 - create N log widgets in log view
