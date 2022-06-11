@@ -1,5 +1,6 @@
 # TODO
 ```
+- actual hover in resource
 - Cannot buy nurturing moon
 - imagine and commune should be continuous actions
 - resources don't have description

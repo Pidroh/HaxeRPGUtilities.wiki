@@ -1,7 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-- how to increase  max  esoterism
+- draw mod when doing basic hover
+- add description for the resources
+- enforce run field
+- show run field in hover
 - creativity does nothing
+ - creativity, esoterism, mental to give flowers a bonus to max esoterism 
 
 - saturday or sunday: try out streaming on Steam
 
