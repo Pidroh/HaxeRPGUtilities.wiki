@@ -1,5 +1,6 @@
 # TODO
 ```
+- read story json
 - create the story triggers
 - create story jsons
 - GOAL 6A: add save/load
