@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- enforce initial story
-- enforce story triggers
+- have stamina and mental start at 0
+- 
 - have big story view
 - increase font sizes of arcania log and resources
 

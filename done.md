@@ -1,5 +1,8 @@
 # TODO
 ```
+- fix bug of text cutting wrong to the right when breaking line at a big word
+- enforce story triggers
+- enforce initial story
 - read story json
 - create the story triggers
 - create story jsons
