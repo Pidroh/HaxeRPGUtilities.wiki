@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- draw mod when doing basic hover
-- add description for the resources
 - enforce run field
 - show run field in hover
 - creativity does nothing
