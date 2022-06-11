@@ -1,5 +1,6 @@
 # TODO
 ```
+- have stamina and mental start at 0
 - fix bug of text cutting wrong to the right when breaking line at a big word
 - enforce story triggers
 - enforce initial story
