@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- create the story triggers
 - enforce initial story
 - enforce story triggers
 - have big story view
