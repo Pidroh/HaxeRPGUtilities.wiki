@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
- - possibly add costs of flower to opening yourself up to Saci
 
 - saturday or sunday: try out streaming on Steam
 
