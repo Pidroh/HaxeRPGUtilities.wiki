@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- investigate if correctly reading run field (using a test in json AND THEN comparing test json to real json)
 - fix: creativity does nothing
  - creativity, esoterism, mental to give flowers a bonus to max esoterism 
  - possibly add costs of flower to opening yourself up to Saci

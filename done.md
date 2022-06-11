@@ -1,5 +1,6 @@
 # TODO
 ```
+- investigate if correctly reading run field (using a test in json AND THEN comparing test json to real json)
 - enforce run field
 - add description for the resources
 - draw mod when doing basic hover
