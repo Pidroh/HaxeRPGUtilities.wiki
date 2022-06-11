@@ -1,8 +1,25 @@
  # GOAL: Steam beta with test achievements
 ```
-- add story events 
+- create the story triggers
+- enforce initial story
+- enforce story triggers
+- have big story view
+- increase font sizes of arcania log and resources
 
-GOAL 7: redo game beginning, unlock isabel & you through village
+GOAL 7: new story sequences & small readability polish
+
+- I open my eyes. I feel exhausted and fog is everywhere
+- I feel better. Looks like I managed to arrive at a new dimension. 
+- I realize I don't know how to go back. Getting a bit scared.
+- The fog recedes. I can see an aged man, sitting by the grass
+- The old man talks to me |if I want to go back to my dimension, only the Gods can help
+- I can feel Sahi | My patroness God.\\n We are not exactly best friends, but she is the one who can get me out of here.
+- Sahi is invading my mind, overwriting my senses
+
+
+GOAL 7A: test and polish, version 0.15
+
+GOAL 8A: IF you feel like it's worth it, redo game beginning, unlock isabel & you through village
  - esoterism to unlock opening the Mind Door (which unlocks "Leave" action, which takes you to character selection in title tab)
 
 - Mind to Sahi (requires esoterism & level > 5)
@@ -21,8 +38,6 @@ GOAL 7: redo game beginning, unlock isabel & you through village
   - unlocks percent based speed & defense
 - Further Minds to Sahi mainly increase various maxes
 
-
-GOAL 8: test and polish, version 0.15
 
 - village (missing features)
   - right side event log

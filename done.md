@@ -1,5 +1,6 @@
 # TODO
 ```
+- create story jsons
 - GOAL 6A: add save/load
  - possibly add costs of flower to opening yourself up to Saci
  - creativity, esoterism, mental to give flowers a bonus to max esoterism 
