@@ -1,10 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
+- add story events 
 
-- saturday or sunday: try out streaming on Steam
-
-- fix small issues and fix bugs
-- make the system understandable
+GOAL 7: redo game beginning, unlock isabel & you through village
+ - esoterism to unlock opening the Mind Door (which unlocks "Leave" action, which takes you to character selection in title tab)
 
 - Mind to Sahi (requires esoterism & level > 5)
   - mind to sahi unlocks 2 upgrades (life & attack)
@@ -22,9 +21,7 @@
   - unlocks percent based speed & defense
 - Further Minds to Sahi mainly increase various maxes
 
-GOAL 6A: add save/load
-GOAL 7: redo game beginning, unlock isabel & you through village
- - esoterism to unlock opening the Mind Door (which unlocks "Leave" action, which takes you to character selection in title tab)
+
 GOAL 8: test and polish, version 0.15
 
 - village (missing features)
@@ -112,7 +109,7 @@ Can use commune to unlock stat upgrades for both girls
 - Tayra, son of Tupa => people 1
 - Children of Sahi => people 2
 - Lusitani => people 3
-
+- Persona fan game could be: Akihiko + Yusuke + Chie + Makoto
 
 
 # skill system
