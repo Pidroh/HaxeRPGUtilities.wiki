@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- enforce run field
 - show run field in hover
 - creativity does nothing
  - creativity, esoterism, mental to give flowers a bonus to max esoterism 

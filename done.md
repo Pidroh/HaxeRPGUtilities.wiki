@@ -1,5 +1,6 @@
 # TODO
 ```
+- enforce run field
 - add description for the resources
 - draw mod when doing basic hover
 - actual hover in resource
