@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix: creativity does nothing
- - creativity, esoterism, mental to give flowers a bonus to max esoterism 
  - possibly add costs of flower to opening yourself up to Saci
 
 - saturday or sunday: try out streaming on Steam
@@ -112,6 +110,9 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
+- Tayra, son of Tupa => people 1
+- Children of Sahi => people 2
+- Lusitani => people 3
 
 
 

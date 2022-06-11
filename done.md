@@ -1,5 +1,7 @@
 # TODO
 ```
+ - creativity, esoterism, mental to give flowers a bonus to max esoterism 
+- fix: creativity does nothing
 - investigate if correctly reading run field (using a test in json AND THEN comparing test json to real json)
 - enforce run field
 - add description for the resources
