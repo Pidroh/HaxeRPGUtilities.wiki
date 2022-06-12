@@ -4,10 +4,7 @@
 GOAL 7A: test and polish, version 0.15
 
 
-- Mind to Sahi (requires esoterism & level > 5)
-  - mind to sahi unlocks 2 upgrades (life & attack)
-  - life unlocks defense
-  - attack
+
 - Mind to Sahi II (costs esoterism & level > 20), raises max of defense & life & attack
   - Unlocks "Bless of flesh", which increases max of defense & life upgrades
   - unlocks "Spirit Bless", which increases max of attack, unlocks magic attack && speed
@@ -22,14 +19,8 @@ GOAL 7A: test and polish, version 0.15
 
 
 - village (missing features)
-  - right side event log
   - working UI with tabs
-  - unlock Isabel & you through village
-  - training system to upgrade yourself
 --- VERSION 0.15
-
-GOAL 4: 
-
 
 
 --- VERSION 0.15
@@ -39,6 +30,25 @@ GOAL 4:
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
+
+# Persona thoughts
+- look up what happened to AKihiko afterwards
+ - he became a cop
+ - Persona 3 2009-2010
+ - Persona 4 2011-2012
+ - Persona 5 2016
+- look up trailer for Persona 5
+- list systems you could have for Fansona Akihiko
+ - Cooking - 5 / 7 / 
+ - Gardening
+ - DIY / crafting
+ - fishing
+ - boxing
+ - running
+ - mountain climbing
+ - book reading
+
+ RATING = ease to develop / marketing value / gameplay richness
 
 # Arcania 
 ## Basics System

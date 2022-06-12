@@ -8,8 +8,6 @@ Welcome to the HaxeRPGUtilities wiki!
 - auto repeat toggle
 --- VERSION 0.14 
 
-
-
 # IDLE ROADMAP
 
 ## NEXT VERSIONS
@@ -18,8 +16,6 @@ Welcome to the HaxeRPGUtilities wiki!
 - grow stronger through the village
 --- VERSION 0.15
 
-- Begin game with village
-- can slowly unlock upgrades and unlock a way to go play as Isabel / You
 - a way to grow stronger through the village
  - takes time (time resource)
  - requires progressing either as Sara or Isabel (get to level 30 to unlock this, which unlocks a tree of upgrades)
