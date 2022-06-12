@@ -1,5 +1,6 @@
 # TODO
 ```
+- reapply mods when loading
 - restore saving of arcania
 - unlock village tab from the beginning
 GOAL 7: new story sequences & small readability polish

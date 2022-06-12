@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- reapply mods when loading
 
 GOAL 7A: test and polish, version 0.15
 
