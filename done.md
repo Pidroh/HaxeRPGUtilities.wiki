@@ -1,5 +1,7 @@
 # TODO
 ```
+- restore saving of arcania
+- unlock village tab from the beginning
 GOAL 7: new story sequences & small readability polish
 - increase font sizes of arcania log and resources
 - fix weird bug of very specific texts having wrong heights

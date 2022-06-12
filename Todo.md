@@ -1,19 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- I open my eyes. I feel exhausted and fog is everywhere
-- I feel better. Looks like I managed to arrive at a new dimension. 
-- I realize I don't know how to go back. Getting a bit scared.
-- The fog recedes. I can see an aged man, sitting by the grass
-- The old man talks to me |if I want to go back to my dimension, only the Gods can help
-- I can feel Sahi | My patroness God.\\n We are not exactly best friends, but she is the one who can get me out of here.
-- Sahi is invading my mind, overwriting my senses
-
+- reapply mods when loading
 
 GOAL 7A: test and polish, version 0.15
 
-GOAL 8A: IF you feel like it's worth it, redo game beginning, unlock isabel & you through village
- - esoterism to unlock opening the Mind Door (which unlocks "Leave" action, which takes you to character selection in title tab)
 
 - Mind to Sahi (requires esoterism & level > 5)
   - mind to sahi unlocks 2 upgrades (life & attack)
