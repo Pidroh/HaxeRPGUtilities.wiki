@@ -1,5 +1,8 @@
 # TODO
 ```
+GOAL 7: new story sequences & small readability polish
+- increase font sizes of arcania log and resources
+- fix weird bug of very specific texts having wrong heights
 - have stamina and mental start at 0
 - fix bug of text cutting wrong to the right when breaking line at a big word
 - enforce story triggers

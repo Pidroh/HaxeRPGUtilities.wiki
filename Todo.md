@@ -1,10 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- 
-- have big story view
-- increase font sizes of arcania log and resources
-
-GOAL 7: new story sequences & small readability polish
 
 - I open my eyes. I feel exhausted and fog is everywhere
 - I feel better. Looks like I managed to arrive at a new dimension. 
