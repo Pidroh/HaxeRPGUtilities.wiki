@@ -1,5 +1,8 @@
 # TODO
 ```
+- Spirit Bless
+- Bless of Flesh
+- mind to sahi II
 - see if you can get weapon improve system back to players to try it
 - reapply mods when loading
 - restore saving of arcania

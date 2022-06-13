@@ -1,13 +1,14 @@
  # GOAL: Steam beta with test achievements
 ```
+- Higher Esoterism
 
-GOAL 7A: test and polish, version 0.15
+GOAL 7A: test and polish, version 0.15 (wednesday)
 
 
 
 - Mind to Sahi II (costs esoterism & level > 20), raises max of defense & life & attack
-  - Unlocks "Bless of flesh", which increases max of defense & life upgrades
-  - unlocks "Spirit Bless", which increases max of attack, unlocks magic attack && speed
+  - Unlocks "Bless of flesh", which increases max of defense & life upgrades & max speed & unlocks speed
+  - unlocks "Spirit Bless", which increases max of attack, max of magic attack and max of magic defense, unlocks magic attack && unlocks magic defense
   - unlocks Higher Esoterism upgrade to increase max esoterism
 - Mind to Sahi III (costs esoterism & level > 50), raises max of all unlocked stat upgrades
   - unlocks "Smile of Sahi", which  increases max of bless of flesh and spirit bless
@@ -113,10 +114,11 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
-- Tayra, son of Tupa => people 1
+- look up 
+- Tayra, son of Guaraci => people 1
 - Children of Sahi => people 2
 - Lusitani => people 3
-- Persona fan game could be: Akihiko + Yusuke + Chie + Makoto
+- Persona fan game could be: Akihiko + Yusuke + Chie + Makoto/Sae
 
 
 # skill system
