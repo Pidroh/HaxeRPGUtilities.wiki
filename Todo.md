@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- Higher Esoterism
 
 GOAL 7A: test and polish, version 0.15 (wednesday)
 

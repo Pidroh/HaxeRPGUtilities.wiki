@@ -1,5 +1,6 @@
 # TODO
 ```
+- Higher Esoterism
 - Spirit Bless
 - Bless of Flesh
 - mind to sahi II
