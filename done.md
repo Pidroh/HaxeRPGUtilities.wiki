@@ -1,5 +1,6 @@
 # TODO
 ```
+- feed level from battlemanager
 - content: define more subsystems to increase max esoterism
 - change tab name for village
 - change content that talks about going back home
