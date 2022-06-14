@@ -1,5 +1,8 @@
 # TODO
 ```
+- content: define more subsystems to increase max esoterism
+- change tab name for village
+- change content that talks about going back home
 - embed flower perpetual
 - dwell on flowers max 1
 - fix current problems with Saci mind I and II

@@ -1,9 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- change content that talks about going back home
-- change tab name for village
-
-- content: define more subsystems to increase max esoterism
 
 - flower ornament resource -> craft from flowers, imagination & a bit of esoterism, gets max esoterism
 
