@@ -1,10 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-
-add duration to some of the actions like esotericdreams
 Functional and attainable Mind to Sahi III
 
-- flower ornament resource -> craft from flowers, imagination & a bit of esoterism, gets max esoterism (unnecessary for now?)
 --- VERSION 0.15
 - 
 
