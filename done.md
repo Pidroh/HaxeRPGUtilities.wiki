@@ -1,5 +1,7 @@
 # TODO
 ```
+- embed flower perpetual
+- dwell on flowers max 1
 - fix current problems with Saci mind I and II
 - creativity to unlock flower ornament resource making
 - flower ornament resource

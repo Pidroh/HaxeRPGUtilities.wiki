@@ -1,5 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
+- change content that talks about going back home
+- change tab name for village
 
 - content: define more subsystems to increase max esoterism
 
@@ -9,8 +11,8 @@
 - feature request: support for actions which have COST, RUN, and MODs. This means that it's an upgrade that takes time to make, has a COST to start and a cost to RUN. 
 
 add duration to some of the actions like esotericdreams
-
-GOAL 7A: test and polish, version 0.15 (wednesday)
+Functional and attainable Mind to Sahi III
+--- VERSION 0.15
 - 
 
 - Mind to Sahi III (costs esoterism & level > 50), raises max of all unlocked stat upgrades
@@ -22,8 +24,7 @@ GOAL 7A: test and polish, version 0.15 (wednesday)
 - Further Minds to Sahi mainly increase various maxes
 
 
-Functional and attainable Mind to Sahi III
---- VERSION 0.15
+
 
 
 

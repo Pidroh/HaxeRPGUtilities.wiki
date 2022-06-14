@@ -18,6 +18,7 @@ Welcome to the HaxeRPGUtilities wiki!
 - Functional and attainable Mind to Sahi III
 --- VERSION 0.15
 
+- keyboard support for village
 - upgrade system needs preview of what increases when upgrading
 - showing hover of equipping information when hovering over it
 - remove monster stat info when hovering over region buttons
