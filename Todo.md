@@ -1,14 +1,18 @@
  # GOAL: Steam beta with test achievements
 ```
 
+- content: define more subsystems to increase max esoterism
+
+- flower ornament resource -> craft from flowers, imagination & a bit of esoterism, gets max esoterism
+
+
+- feature request: support for actions which have COST, RUN, and MODs. This means that it's an upgrade that takes time to make, has a COST to start and a cost to RUN. 
+
+add duration to some of the actions like esotericdreams
+
 GOAL 7A: test and polish, version 0.15 (wednesday)
+- 
 
-
-
-- Mind to Sahi II (costs esoterism & level > 20), raises max of defense & life & attack
-  - Unlocks "Bless of flesh", which increases max of defense & life upgrades & max speed & unlocks speed
-  - unlocks "Spirit Bless", which increases max of attack, max of magic attack and max of magic defense, unlocks magic attack && unlocks magic defense
-  - unlocks Higher Esoterism upgrade to increase max esoterism
 - Mind to Sahi III (costs esoterism & level > 50), raises max of all unlocked stat upgrades
   - unlocks "Smile of Sahi", which  increases max of bless of flesh and spirit bless
     - unlocks expensive "Touch of Sahi", which increases smile of Sahi max, and also unlocks percent-based life increase, percent based attack increase, percent based magic attack increase
@@ -18,11 +22,7 @@ GOAL 7A: test and polish, version 0.15 (wednesday)
 - Further Minds to Sahi mainly increase various maxes
 
 
-- village (missing features)
-  - working UI with tabs
---- VERSION 0.15
-
-
+Functional and attainable Mind to Sahi III
 --- VERSION 0.15
 
 
@@ -30,6 +30,8 @@ GOAL 7A: test and polish, version 0.15 (wednesday)
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
+
+# cooking systems
 
 # Persona thoughts
 - look up what happened to AKihiko afterwards
@@ -47,6 +49,15 @@ GOAL 7A: test and polish, version 0.15 (wednesday)
  - running
  - mountain climbing
  - book reading
+
+ ## Cooking System for Persona game
+ - you have ingredients which are resources
+ - you can get ingredients from shops directly or from shopping areas ("gathering" areas which consume 'wallet money', which you can feed from your savings, and drops random ingredients, this can get you good ingredients, you can then use timed button presses to speed it up or just leave it idle, alongisde cool down abilities. Or some other mini game which is not dexterity based but gameplay based?) I think that just using time resource VS idle gains is enough. That means no crazy system, just pick an area, use up time currency and then you can access a temporary shop with some rare ingredients.
+ - recipes are just something you "craft"
+ - Recipes give a temporary buff (that lasts quite some time)
+ - the more different food you eat, the more bonuses you get (with harder and harder threesholds? similar to Proto23 skill/proficiency system or Arcanum action improvement thingy)
+
+
 
  RATING = ease to develop / marketing value / gameplay richness
 
@@ -113,11 +124,7 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
-- look up 
-- Tayra, son of Guaraci => people 1
-- Children of Sahi => people 2
-- Lusitani => people 3
-- Persona fan game could be: Akihiko + Yusuke + Chie + Makoto/Sae
+- IF speeding up battles can make the game fun and exciting, ONLY then you can consider remaking the game with better graphics
 
 
 # skill system
@@ -237,6 +244,9 @@ WINNER: Battle Result button
 - new story of a child of Tupa trying to assassinate Isabel (to introduce both children of sahi and children of tupa)
 - story notes: king also had his body fucked up by the crystal, he did to get it's power, however, it is set in the castle to bring prosperity to the kingddom and he cannot move from there
 - Iracema appoints Isabel as the new elite of the royal guard, Victor is against it. The King too kinda. Which is why he tests her making her kill members of her own race.
+- Tayra, son of Guaraci => people 1
+- Children of Sahi => people 2
+- Lusitani => people 3
 ## EXTRA NOTES END
 
 - character wakes up and goes off to battle

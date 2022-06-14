@@ -8,18 +8,27 @@ Welcome to the HaxeRPGUtilities wiki!
 - auto repeat toggle
 --- VERSION 0.14 
 
+
+
 # IDLE ROADMAP
 
 ## NEXT VERSIONS
  
-- begin game in village while unlocking Isabel and You
 - grow stronger through the village
+- Functional and attainable Mind to Sahi III
 --- VERSION 0.15
 
-- a way to grow stronger through the village
- - takes time (time resource)
- - requires progressing either as Sara or Isabel (get to level 30 to unlock this, which unlocks a tree of upgrades)
- - requires / can be enhanced by the systems in the game 
+- upgrade system needs preview of what increases when upgrading
+- showing hover of equipping information when hovering over it
+- remove monster stat info when hovering over region buttons
+- fix fake "buttons" issue, like the logo having a square thingy
+- region buttons and area buttons look confusing and part of the same thing (right side tabs...?! :O :O)
+- show HP on every screen (mock this up and think about it). Can also show if currently fighting or if resting, etc. Can also show MP.
+--- VERSION 0.16
+
+- Battle dynamic speed
+--- VERSION 0.17
+
 - one extra chapter of story
 --- EARLY ACCESS (TENTATIVE)
 

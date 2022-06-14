@@ -238,3 +238,12 @@
 - why you only have broad sword... for talnet practice
 - can practice broad sword but doesn't have broad sword... (might be okay?)
 - broad sword getting sword in place of tree trunk (sucks)
+
+2022/06/13
+- Practice Experimental is the name of a tab that takes player to Acre
+- Level is 99999
+- Talking about getting out here in Acre log :/
+- Don't know why but unlocking Mind to Sahi I unlocked wya too much stuff
+- (Level NEED instead of require is not working)
+- Obscure moon and stuff too is unlocking too early
+- Obscure Moon is way too expensive

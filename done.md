@@ -1,5 +1,8 @@
 # TODO
 ```
+- fix current problems with Saci mind I and II
+- creativity to unlock flower ornament resource making
+- flower ornament resource
 - Higher Esoterism
 - Spirit Bless
 - Bless of Flesh

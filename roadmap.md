@@ -2,22 +2,23 @@
 Current Goal: release on Steam early access
 Concurrent Goal: remake Crystal League?
 
-- write down Arcanum-based system you want to have more or less 
-
 Focus: Turn-based combat where you manage multiple builds instead of just one
 
 Quality game with a focus => Good Reviews => Console Release
 
 Current Priority List:
- - polish the demo
- - add last minute content to the demo
+- keep adding content for early access
 
 After demo:
+- decide more or less what you want to put in early access
  - think up content of the full version (some areas / skills that are full version only) VS the demo
  - continue story mode
 
  ### GRI from now on (June / 3rd thoughts)
  I am still considering launching this game on console. To do that this version of GRI needs to find some love lol. I got burned with the weapon practice system, so I kinda want to play it safer. Persona-like system is nice and dandy but it needs a lot of text to work. It is hard to know if a system without all the text would work well. It would probably need a lot of tweaking :( I think I'm better off focusing on more Arcanum (very fantasy / lore-strong / curiosity) & Spark (very procedural like and potential for infinite content) related systems, which are proven to work. After I get a good game structure working, then I can either remake the battle system or add more social link related mechanics on top of a better base. 
+
+ # Persona-like is a possibility
+ If you are worried about having to build hundred of social links, create the social links first as proof of concept before making the game. Shouldn't take that long. Then you can dive more into development.
 
 **___TAKE IT EASY, A GOOD DEVELOPER IS A HAPPY DEVELOPER____**
 
