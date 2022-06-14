@@ -1,8 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
 
-- feature request: support for actions which have COST, RUN, and MODs. This means that it's an upgrade that takes time to make, has a COST to start and a cost to RUN. 
-
 add duration to some of the actions like esotericdreams
 Functional and attainable Mind to Sahi III
 

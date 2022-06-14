@@ -1,5 +1,6 @@
 # TODO
 ```
+- feature request: support for actions which have COST, RUN, and MODs. This means that it's an upgrade that takes time to make, has a COST to start and a cost to RUN. 
 - feed level from battlemanager
 - content: define more subsystems to increase max esoterism
 - change tab name for village
