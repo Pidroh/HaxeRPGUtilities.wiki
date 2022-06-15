@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- create method to check if action wants to be holdPress
 - have hold press fields in UI elements
 
 - consider changing mind of sahi elvel requirement to a NEED requirement that shows the action but doesn't enable it (and make it visible) (possibly for 0.16 version?)
