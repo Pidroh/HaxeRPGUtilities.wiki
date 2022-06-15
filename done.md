@@ -1,5 +1,6 @@
 # TODO
 ```
+- write test for mindofsahi I requirement (player level)
 - make sure cost is only reduced once
 - add duration to some of the actions like esotericdreams
 - feature request: support for actions which have COST, RUN, and MODs. This means that it's an upgrade that takes time to make, has a COST to start and a cost to RUN. 

@@ -1,22 +1,16 @@
  # GOAL: Steam beta with test achievements
 ```
-Functional and attainable Mind to Sahi III
-
+- fix mind of sahi problem
+- consider changing mind of sahi elvel requirement to a NEED requirement that shows the action but doesn't enable it
+- test on fresh file if everything is fine
 --- VERSION 0.15
-- 
+--- VERSION 0.15 BROWSER
+--- VERSION 0.15 STEAM 
 
-- Mind to Sahi III (costs esoterism & level > 50), raises max of all unlocked stat upgrades
-  - unlocks "Smile of Sahi", which  increases max of bless of flesh and spirit bless
-    - unlocks expensive "Touch of Sahi", which increases smile of Sahi max, and also unlocks percent-based life increase, percent based attack increase, percent based magic attack increase
-  - unlocks Higher Esoterism upgrade to increase max esoterism
 - Mind to Sahi IV (costs esoterism & level > 70), raises a bunch of maxes
   - unlocks percent based speed & defense
 - Further Minds to Sahi mainly increase various maxes
-
-
-
-
-
+- flower ornament resource -> craft from flowers, imagination & a bit of esoterism, gets max esoterism (unnecessary for now?)
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
