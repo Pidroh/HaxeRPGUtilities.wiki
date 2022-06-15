@@ -2,21 +2,17 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # GENERIC RPG IDLE - VERSIONS AND ROADMAP
 
-# CURRENT    2022 / 06 / 01
+# CURRENT    2022 / 06 / 16
 
-- still selling broad sword for tree trunk wtf man write a test for that and fix it
-- auto repeat toggle
---- VERSION 0.14 
-
+- New Unknown tab bringing some resource management incremental stuff
+--- VERSION 0.15
 
 
 # IDLE ROADMAP
 
 ## NEXT VERSIONS
  
-- grow stronger through the village
-- Functional and attainable Mind to Sahi III
---- VERSION 0.15
+
 
 - keyboard support for village
 - upgrade system needs preview of what increases when upgrading
@@ -119,6 +115,11 @@ THINGS TO FIX
 - cursor image KH style that moves around
 
 ## PAST VERSIONS
+
+
+- still selling broad sword for tree trunk wtf man write a test for that and fix it
+- auto repeat toggle
+--- VERSION 0.14 2022 / 06 / 01
 
 - equipment filters
 - small polish changes

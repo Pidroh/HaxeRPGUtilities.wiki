@@ -1,9 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-https://github.com/Pidroh/HaxeRPGUtilities/issues/28
-
---- VERSION 0.15
---- VERSION 0.15 BROWSER
 --- VERSION 0.15 STEAM 
 
 - Thursday
