@@ -1,5 +1,6 @@
 # TODO
 ```
+- have hold press fields in UI elements
 - create method to check if action wants to be holdPress
 - check if fix mind of sahi problem
 - write test for mindofsahi I requirement (player level)
