@@ -1,5 +1,6 @@
 # TODO
 ```
+- allow arcania access in bin build
 - do rest action
 - have hold press fields in UI elements
 - create method to check if action wants to be holdPress

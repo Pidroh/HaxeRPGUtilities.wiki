@@ -1,10 +1,13 @@
  # GOAL: Steam beta with test achievements
 ```
-- consider changing mind of sahi elvel requirement to a NEED requirement that shows the action but doesn't enable it (and make it visible) (possibly for 0.16 version?)
-- test on fresh file if everything is fine
+https://github.com/Pidroh/HaxeRPGUtilities/issues/28
+
 --- VERSION 0.15
 --- VERSION 0.15 BROWSER
 --- VERSION 0.15 STEAM 
+
+- Thursday
+
 
 - Mind to Sahi IV (costs esoterism & level > 70), raises a bunch of maxes
   - unlocks percent based speed & defense
