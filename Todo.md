@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-
 - consider changing mind of sahi elvel requirement to a NEED requirement that shows the action but doesn't enable it (and make it visible) (possibly for 0.16 version?)
 - test on fresh file if everything is fine
 --- VERSION 0.15
