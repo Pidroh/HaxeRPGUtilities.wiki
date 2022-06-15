@@ -1,5 +1,6 @@
 # TODO
 ```
+- check if fix mind of sahi problem
 - write test for mindofsahi I requirement (player level)
 - make sure cost is only reduced once
 - add duration to some of the actions like esotericdreams

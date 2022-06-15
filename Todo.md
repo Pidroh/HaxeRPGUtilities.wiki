@@ -1,7 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix mind of sahi problem
-- consider changing mind of sahi elvel requirement to a NEED requirement that shows the action but doesn't enable it
+- create method to check if action wants to be holdPress
+- have hold press fields in UI elements
+
+- consider changing mind of sahi elvel requirement to a NEED requirement that shows the action but doesn't enable it (and make it visible) (possibly for 0.16 version?)
 - test on fresh file if everything is fine
 --- VERSION 0.15
 --- VERSION 0.15 BROWSER
