@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- change application name to Generic RPG Idle
 - Try this system
  - pre-release.sh
  - buildcs.hxml

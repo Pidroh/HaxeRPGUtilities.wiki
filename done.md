@@ -1,5 +1,6 @@
 # TODO
 ```
+- change application name to Generic RPG Idle
 - see if you can automate Unity build from command line
 - add - full to build just for testing AND remove it after
 - write 'demo' some where if demo
