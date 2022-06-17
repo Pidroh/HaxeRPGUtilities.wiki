@@ -1,5 +1,6 @@
 # TODO
 ```
+- add - full to build just for testing AND remove it after
 - write 'demo' some where if demo
 - write check in code to not have wishlist button if # if demoversion
 --- VERSION 0.15 BROWSER

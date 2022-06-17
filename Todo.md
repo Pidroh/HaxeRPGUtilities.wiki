@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- add - full to build just for testing AND remove it after
 - see if you can automate Unity build from command line
 - Try this system
  - pre-release.sh
