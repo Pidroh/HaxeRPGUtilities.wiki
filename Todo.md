@@ -1,19 +1,16 @@
  # GOAL: Steam beta with test achievements
 ```
-- see if you can automate Unity build from command line
+- change application name to Generic RPG Idle
 - Try this system
  - pre-release.sh
  - buildcs.hxml
  - buildunity to demo
  - buildcsfull.hxml
  - buildunity to full
-make full version not have Wishlist button
 
 Fully integrated Haxe Unity build system for demo and full version
 
 upload full version
-
-Send full version to Steam
 
 Write support for non-xml FNT reading
 

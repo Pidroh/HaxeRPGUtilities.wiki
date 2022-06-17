@@ -1,5 +1,6 @@
 # TODO
 ```
+- see if you can automate Unity build from command line
 - add - full to build just for testing AND remove it after
 - write 'demo' some where if demo
 - write check in code to not have wishlist button if # if demoversion
