@@ -1,5 +1,6 @@
 # TODO
 ```
+- write check in code to not have wishlist button if # if demoversion
 --- VERSION 0.15 BROWSER
 --- VERSION 0.15
 - allow arcania access in bin build

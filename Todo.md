@@ -1,10 +1,37 @@
  # GOAL: Steam beta with test achievements
 ```
---- VERSION 0.15 STEAM 
+- write 'demo' some where if demo
+- add - full to build just for testing AND remove it after
+- see if you can automate Unity build from command line
+- Try this system
+ - pre-release.sh
+ - buildcs.hxml
+ - buildunity to demo
+ - buildcsfull.hxml
+ - buildunity to full
+make full version not have Wishlist button
 
-- Thursday
+Fully integrated Haxe Unity build system for demo and full version
+
+upload full version
+
+Send full version to Steam
+
+Write support for non-xml FNT reading
+
+Feedback: investigate making game maximized from the start
+"First starting up the game, I thought the game had froze. It wasn't until I maximized the window that I could see other elements further down, where I could not scroll to. If I did not maximize the window, this game would be unplayable."
+
+--- VERSION 0.16 CONTINUE or make monster?
+
+- try main game before sending it through another account - waiting for Steam answer
+--- VERSION 0.15 STEAM DEMO PLAYTEST REAL
 
 
+
+
+- Mind to Sahi III
+ - smile to sahi  that gets percent increases to magic attack, attack and life, while also raising some maxes
 - Mind to Sahi IV (costs esoterism & level > 70), raises a bunch of maxes
   - unlocks percent based speed & defense
 - Further Minds to Sahi mainly increase various maxes
