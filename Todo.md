@@ -1,7 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- show HP on every screen (mock this up and think about it). Can also show if currently fighting or if resting, etc. Can also show MP.
+- create layout for mini UI
+- show MP in little battle UI
+- show HP on every screen. Can also show if currently fighting or if resting, etc. Can also show MP.
 - highlight advance button (some players are getting stuck, maybe even make it a main action)
 
 

@@ -1,5 +1,7 @@
 # TODO
 ```
+- show HP in little battle UI
+- Mock up little battle ui
 - region buttons and area buttons look confusing and part of the same thing (right side tabs...?! :O :O)
 - create mockup for right side tabs
 - fix fake "buttons" issue, like the logo having a square thingy
