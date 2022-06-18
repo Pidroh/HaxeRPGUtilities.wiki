@@ -1,7 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- create layout for mini UI
+- feed HP to mini widget
 - show MP in little battle UI
+- feed MP in mini widget
+- feed battle status in mini widget
 - show HP on every screen. Can also show if currently fighting or if resting, etc. Can also show MP.
 - highlight advance button (some players are getting stuck, maybe even make it a main action)
 
