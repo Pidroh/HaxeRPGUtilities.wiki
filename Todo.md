@@ -1,9 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-- make little widget be in every tab (except during story cutscenes)
+- move story buttons a bit up and little battle a bit down
+- when starting story auto rest if has enemy
 - add icon
 - make sure icon is correct image depending on character
-- show HP on every screen. Can also show if currently fighting or if resting, etc. Can also show MP.
+- decide on graphic for highlighted button
+- animation for highlighted button?
 - highlight advance button (some players are getting stuck, maybe even make it a main action)
 
 

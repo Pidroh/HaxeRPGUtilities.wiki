@@ -1,5 +1,6 @@
 # TODO
 ```
+- make little widget be in every tab
 - feed charge mp information if charging
 - mp bar charging difference
 - mp bar image
