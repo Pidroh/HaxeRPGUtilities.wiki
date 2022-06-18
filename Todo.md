@@ -1,8 +1,14 @@
  # GOAL: Steam beta with test achievements
 ```
-"First starting up the game, I thought the game had froze. It wasn't until I maximized the window that I could see other elements further down, where I could not scroll to. If I did not maximize the window, this game would be unplayable."
 
-
+- upgrade system needs preview of what increases when upgrading
+- showing hover of equipping information when hovering over it
+- remove monster stat info when hovering over region buttons
+- fix fake "buttons" issue, like the logo having a square thingy
+- region buttons and area buttons look confusing and part of the same thing (right side tabs...?! :O :O)
+- show HP on every screen (mock this up and think about it). Can also show if currently fighting or if resting, etc. Can also show MP.
+- highlight advance button (some players are getting stuck, maybe even make it a main action)
+--- VERSION 0.16
 
 - Mind to Sahi III
  - smile to sahi  that gets percent increases to magic attack, attack and life, while also raising some maxes

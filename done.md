@@ -1,5 +1,6 @@
 # TODO
 ```
+- keyboard support for village
 Feedback: investigate making game maximized from the start
 Write support for non-xml FNT reading
 upload full version
