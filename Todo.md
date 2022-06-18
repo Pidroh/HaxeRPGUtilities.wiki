@@ -1,15 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- Try this system
- - pre-release.sh
- - buildcs.hxml
- - buildunity to demo
- - buildcsfull.hxml
- - buildunity to full
-
-Fully integrated Haxe Unity build system for demo and full version
-
-upload full version
 
 Write support for non-xml FNT reading
 

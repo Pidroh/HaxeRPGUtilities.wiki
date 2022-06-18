@@ -1,5 +1,7 @@
 # TODO
 ```
+upload full version
+Fully integrated Haxe Unity build system for demo and full version
 - change application name to Generic RPG Idle
 - see if you can automate Unity build from command line
 - add - full to build just for testing AND remove it after
