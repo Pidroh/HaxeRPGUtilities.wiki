@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- create vectors for text and color in battle status
 - feed battle status in mini widget
 - mp bar image
 - mp bar charging difference
@@ -124,6 +123,11 @@ Can use commune to unlock stat upgrades for both girls
 
 # TO DISCUSS
 - IF speeding up battles can make the game fun and exciting, ONLY then you can consider remaking the game with better graphics
+- remake the game with
+  - still character full body portrait during battle VS monsters (potentially pixel art battle)
+  - cutscenes as visual novel
+  - very simple job system where you get five jobs (can pick which ones you get first), then change them into specialization jobs (mage, guard/counter-attacker, fast-attacker, slow-attacker, buffer-debuffer)
+  - everything else the same kinda
 
 
 # skill system
