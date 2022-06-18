@@ -1,5 +1,7 @@
 # TODO
 ```
+- region buttons and area buttons look confusing and part of the same thing (right side tabs...?! :O :O)
+- create mockup for right side tabs
 - fix fake "buttons" issue, like the logo having a square thingy
 - remove monster stat info when hovering over region buttons
 - showing hover of equipping information when hovering over it
