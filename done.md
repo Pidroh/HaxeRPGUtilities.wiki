@@ -1,5 +1,8 @@
 # TODO
 ```
+- feed MP in mini widget
+- show MP in little battle UI
+- feed HP to mini widget
 - create layout for mini UI
 - show HP in little battle UI
 - Mock up little battle ui

@@ -1,9 +1,13 @@
  # GOAL: Steam beta with test achievements
 ```
-- feed HP to mini widget
-- show MP in little battle UI
-- feed MP in mini widget
+- create vectors for text and color in battle status
 - feed battle status in mini widget
+- mp bar image
+- mp bar charging difference
+- feed charge mp information if charging
+- make little widget be in every tab (except during story cutscenes)
+- add icon
+- make sure icon is correct image depending on character
 - show HP on every screen. Can also show if currently fighting or if resting, etc. Can also show MP.
 - highlight advance button (some players are getting stuck, maybe even make it a main action)
 
