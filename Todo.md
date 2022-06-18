@@ -1,14 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-
-Feedback: investigate making game maximized from the start
 "First starting up the game, I thought the game had froze. It wasn't until I maximized the window that I could see other elements further down, where I could not scroll to. If I did not maximize the window, this game would be unplayable."
-
---- VERSION 0.16 CONTINUE or make monster?
-
-- try main game before sending it through another account - waiting for Steam answer
---- VERSION 0.15 STEAM DEMO PLAYTEST REAL
-
 
 
 

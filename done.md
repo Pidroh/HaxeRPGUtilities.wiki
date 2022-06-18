@@ -1,5 +1,6 @@
 # TODO
 ```
+Feedback: investigate making game maximized from the start
 Write support for non-xml FNT reading
 upload full version
 Fully integrated Haxe Unity build system for demo and full version
