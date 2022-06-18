@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix fake "buttons" issue, like the logo having a square thingy
 - create mockup for right side tabs
 - region buttons and area buttons look confusing and part of the same thing (right side tabs...?! :O :O)
 

@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix fake "buttons" issue, like the logo having a square thingy
 - remove monster stat info when hovering over region buttons
 - showing hover of equipping information when hovering over it
 - keyboard support for village
