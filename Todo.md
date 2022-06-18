@@ -1,8 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
 
-Write support for non-xml FNT reading
-
 Feedback: investigate making game maximized from the start
 "First starting up the game, I thought the game had froze. It wasn't until I maximized the window that I could see other elements further down, where I could not scroll to. If I did not maximize the window, this game would be unplayable."
 

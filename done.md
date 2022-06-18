@@ -1,5 +1,6 @@
 # TODO
 ```
+Write support for non-xml FNT reading
 upload full version
 Fully integrated Haxe Unity build system for demo and full version
 - change application name to Generic RPG Idle
