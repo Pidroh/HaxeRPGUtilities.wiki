@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- feed battle status in mini widget
 - mp bar image
 - mp bar charging difference
 - feed charge mp information if charging

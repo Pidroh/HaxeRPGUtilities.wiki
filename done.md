@@ -1,5 +1,6 @@
 # TODO
 ```
+- feed battle status in mini widget
 - create vectors for text and color in battle status
 - feed MP in mini widget
 - show MP in little battle UI
