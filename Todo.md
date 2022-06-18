@@ -1,8 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- mp bar image
-- mp bar charging difference
-- feed charge mp information if charging
 - make little widget be in every tab (except during story cutscenes)
 - add icon
 - make sure icon is correct image depending on character

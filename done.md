@@ -1,5 +1,8 @@
 # TODO
 ```
+- feed charge mp information if charging
+- mp bar charging difference
+- mp bar image
 - feed battle status in mini widget
 - create vectors for text and color in battle status
 - feed MP in mini widget
