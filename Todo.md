@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- move story buttons a bit up and little battle a bit down
-- when starting story auto rest if has enemy
 - add icon
 - make sure icon is correct image depending on character
 - decide on graphic for highlighted button

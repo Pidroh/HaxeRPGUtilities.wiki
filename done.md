@@ -1,5 +1,7 @@
 # TODO
 ```
+- when starting story auto rest if has enemy
+- move story buttons a bit up and little battle a bit down
 - make little widget be in every tab
 - feed charge mp information if charging
 - mp bar charging difference
