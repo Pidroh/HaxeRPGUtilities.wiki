@@ -1,5 +1,6 @@
 # TODO
 ```
+- showing hover of equipping information when hovering over it
 - keyboard support for village
 Feedback: investigate making game maximized from the start
 Write support for non-xml FNT reading

@@ -1,11 +1,14 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- upgrade system needs preview of what increases when upgrading
-- showing hover of equipping information when hovering over it
 - remove monster stat info when hovering over region buttons
 - fix fake "buttons" issue, like the logo having a square thingy
+- create mockup for right side tabs
 - region buttons and area buttons look confusing and part of the same thing (right side tabs...?! :O :O)
+
+- save for upgrade system rebalance?
+  - upgrade system needs preview of what increases when upgrading
+
+
 - show HP on every screen (mock this up and think about it). Can also show if currently fighting or if resting, etc. Can also show MP.
 - highlight advance button (some players are getting stuck, maybe even make it a main action)
 --- VERSION 0.16
