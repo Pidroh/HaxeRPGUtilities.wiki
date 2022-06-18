@@ -1,5 +1,7 @@
 # TODO
 ```
+- make sure icon is correct image depending on character
+- add icon
 - when starting story auto rest if has enemy
 - move story buttons a bit up and little battle a bit down
 - make little widget be in every tab
