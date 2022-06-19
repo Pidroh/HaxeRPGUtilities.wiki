@@ -1,5 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
+- make sure arcania log doesn't get in the way of the UIs below
+- increase space for enemy stats (red flan defense going to next line in actor view)
+- dynamic system design?
+ - 
+- tomorrow do the reddit post about Steam Next Fest
 
 - save for upgrade system rebalance?
   - upgrade system needs preview of what increases when upgrading
@@ -114,6 +119,7 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
+- save up time every week to start working on artwork and mockup for GRI graphics (RISK IT!! TAKES TIME, CANNOT WAIT TO MAKE GRI MEET WHATEVER CRAZY GOALS YOU HAVE FOR IT LOL), while finishing up GRI & making Kanto League
 - IF speeding up battles can make the game fun and exciting, ONLY then you can consider remaking the game with better graphics
 - remake the game with
   - still character full body portrait during battle VS monsters (potentially pixel art battle)
