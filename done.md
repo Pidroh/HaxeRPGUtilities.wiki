@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix blocked action go back to resting even if both are blocked
 - fix never stop sitting down
 - implement showing running action everywhere
 - enforce need when doing check enable
