@@ -1,11 +1,15 @@
  # GOAL: Steam beta with test achievements
 ```
+- render need on UI
+- enforce need when doing 
+- NEED separated from REQUIRE
 
 
 - save for upgrade system rebalance?
   - upgrade system needs preview of what increases when upgrading
 
-
+- FOR CONTENT
+  - slow down everything? More duration on tasks, higher maxes and costs
 
 --- VERSION 0.16
 
