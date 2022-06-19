@@ -1,5 +1,6 @@
 # TODO
 ```
+- increase space for enemy stats (red flan defense going to next line in actor view)
 - make sure arcania log doesn't get in the way of the UIs below
 - do not hovers on arcania if not on arcania tab village tab
 - draw a rectangle for progress on currently running action (or just show percent?)

@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- increase space for enemy stats (red flan defense going to next line in actor view)
 - dynamic system design?
  - 
 - tomorrow do the reddit post about Steam Next Fest
