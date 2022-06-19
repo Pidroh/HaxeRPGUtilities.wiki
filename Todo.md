@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- make sure arcania log doesn't get in the way of the UIs below
 - increase space for enemy stats (red flan defense going to next line in actor view)
 - dynamic system design?
  - 
