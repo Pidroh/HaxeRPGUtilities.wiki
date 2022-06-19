@@ -1,7 +1,22 @@
  # GOAL: Steam beta with test achievements
 ```
+- dot typedefs 
+- read battle only in action
+- dot implementation
+- enforce battle-only dots (do not reduce duration if not battle)
+- implement cooldown
+- implement battle only actions
+- create icon for time accel in inkscape
+- support for actions to have icon
+- look up buffs in Arcanum
+
+
+- use a buff related system for speeding up time in general? (smart time up system doesn't feel that good... and a bit confusing for new players too)
+ - about the game feeling good, rely on sounds and effects instead, possibly also making the game require pressing attack at first (with an auto attack option becoming available at level 3)
 - dynamic system design?
- - 
+ - if not in danger mode
+  - if same actor act multiple times in a row, speed up next action
+ - danger mode calculation: estimate damage in the next 3 turns, if the player will likely die then it is danger mode
 - tomorrow do the reddit post about Steam Next Fest
 
 - save for upgrade system rebalance?
@@ -10,6 +25,7 @@
 - FOR CONTENT
   - slow down everything? More duration on tasks, higher maxes and costs
   - separate need from require in sahi minds 
+  - Soul crush activate at level 75 (visible at level 60 and cutscene at level 60)
 
 --- VERSION 0.16
 
@@ -23,6 +39,13 @@
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
 ```
+
+## TIME UP SPECIFICATION:
+- have a button on the upper screen (or to the left of the main buttons)
+  - this button has a bar similar to MP, where it fills up (cool down) and then runs out (in effect)
+  - While this is active, time is sped up (probably by 40%?)
+  - after it runs out, there is the cool down
+  - can reduce cool down and increase effect time through arcania (Arani, God of Time)
 
 # cooking systems
 
