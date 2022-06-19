@@ -1,5 +1,6 @@
 # TODO
 ```
+- implement showing running action everywhere
 - enforce need when doing check enable
 - render need on UI
 - read need
