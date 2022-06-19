@@ -1,8 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- render need on UI
-- enforce need when doing 
-- NEED separated from REQUIRE
+- enforce need when doing check enable
 
 
 - save for upgrade system rebalance?
@@ -10,6 +8,7 @@
 
 - FOR CONTENT
   - slow down everything? More duration on tasks, higher maxes and costs
+  - separate need from require in sahi minds 
 
 --- VERSION 0.16
 
