@@ -1,7 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix never stop sitting down
-- draw a rectangle for progress on currently running action
+- draw a rectangle for progress on currently running action (or just show percent?)
 
 - save for upgrade system rebalance?
   - upgrade system needs preview of what increases when upgrading
