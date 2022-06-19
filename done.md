@@ -1,5 +1,6 @@
 # TODO
 ```
+- decide on graphic for highlighted button
 - make sure icon is correct image depending on character
 - add icon
 - when starting story auto rest if has enemy

@@ -1,7 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- decide on graphic for highlighted button
-- animation for highlighted button?
+
 - highlight advance button (some players are getting stuck, maybe even make it a main action)
 
 

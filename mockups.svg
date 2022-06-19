@@ -21,6 +21,18 @@
   <defs
      id="defs2">
     <linearGradient
+       inkscape:collect="always"
+       id="linearGradient52547">
+      <stop
+         style="stop-color:#55121f;stop-opacity:1"
+         offset="0"
+         id="stop52543" />
+      <stop
+         style="stop-color:#251e46;stop-opacity:1"
+         offset="1"
+         id="stop52545" />
+    </linearGradient>
+    <linearGradient
        id="linearGradient16308"
        inkscape:swatch="solid"
        gradientTransform="matrix(1.0000127,0,0,1.0000127,8491.6186,4130.4136)">
@@ -3904,16 +3916,6 @@
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient1426"
-       id="linearGradient4137"
-       gradientUnits="userSpaceOnUse"
-       x1="2.5316758"
-       y1="17.957668"
-       x2="2.5316758"
-       y2="5.940598"
-       gradientTransform="matrix(1,0,0,1.0000254,1097.5509,425.26251)" />
-    <linearGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient1426"
        id="linearGradient4141"
        gradientUnits="userSpaceOnUse"
        x1="2.5316758"
@@ -6725,6 +6727,32 @@
          cx="1742.8859"
          cy="-131.74094" />
     </clipPath>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient52547"
+       id="linearGradient52097"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.85740777,0,0,2.3066697,1036.8875,323.00904)"
+       x1="37.267841"
+       y1="45.480839"
+       x2="37.267841"
+       y2="41.430267" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1900"
+       id="linearGradient52885"
+       gradientTransform="matrix(0,0,0,0,13848.734,-6177.0165)"
+       gradientUnits="userSpaceOnUse" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient104589"
+       id="linearGradient58925"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.98822011,0,0,0.95476475,-70.477298,19.744938)"
+       x1="1199.9738"
+       y1="442.36441"
+       x2="1199.9738"
+       y2="432.6398" />
   </defs>
   <sodipodi:namedview
      id="base"
@@ -6733,9 +6761,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0"
      inkscape:pageshadow="2"
-     inkscape:zoom="3.3596462"
-     inkscape:cx="12068.979"
-     inkscape:cy="-16.370772"
+     inkscape:zoom="1"
+     inkscape:cx="4161.5"
+     inkscape:cy="1657"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -14895,7 +14923,7 @@
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:12px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP Bold';letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect80062);fill:#0096ff;fill-opacity:1"><tspan
            x="4235.8145"
            y="1474.3295"
-           id="tspan51811">8</tspan></text>
+           id="tspan63910">8</tspan></text>
     </g>
     <text
        transform="scale(0.9999873,1.0000127)"
@@ -15270,7 +15298,7 @@
        x="1311.0289"
        y="403.32635" />
     <rect
-       style="opacity:1;fill:#0f1522;fill-opacity:1;stroke:url(#linearGradient4137);stroke-width:0.52917343;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       style="opacity:1;fill:#ff1d93;fill-opacity:1;stroke:#ff1d93;stroke-width:0.52917343;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect3901"
        width="38.018219"
        height="12.317679"
@@ -15294,11 +15322,31 @@
        height="10.893273"
        width="37.25531"
        id="rect3909"
-       style="opacity:1;fill:#0f1522;fill-opacity:1;stroke:url(#linearGradient1930);stroke-width:0.52917337;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+       style="opacity:1;fill:#0f1522;fill-opacity:1;stroke:url(#linearGradient1210);stroke-width:0.52917337;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <rect
+       style="fill:url(#linearGradient58925);fill-opacity:1;stroke:none;stroke-width:0.154202;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect58923"
+       width="36.64262"
+       height="10.687431"
+       x="1097.3165"
+       y="432.01257"
+       inkscape:export-filename="C:\Users\user\gamedev\_haxe\gri_canvas\commons\Assets\buttonback_h.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <rect
+       inkscape:export-ydpi="95.896111"
+       inkscape:export-xdpi="95.896111"
+       inkscape:export-filename="C:\Users\user\gamedev\_haxe\gri_canvas\commons\Assets\buttonback_h.png"
+       style="fill:url(#linearGradient52097);fill-opacity:1;stroke:none;stroke-width:0.948554;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect52095"
+       width="36.471794"
+       height="9.7692299"
+       x="1047.4246"
+       y="417.85345" />
     <text
        transform="scale(0.9999873,1.0000127)"
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.70421px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP';letter-spacing:0px;word-spacing:0px;fill:url(#linearGradient1216);fill-opacity:1;stroke:none;stroke-width:0.0529173;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.70421px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP';letter-spacing:0px;word-spacing:0px;fill:#ff1d93;fill-opacity:1;stroke:none;stroke-width:0.0529173;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        x="1115.9067"
        y="438.50388"
        id="text3913"><tspan
@@ -15306,7 +15354,7 @@
          id="tspan3911"
          x="1115.9067"
          y="438.50388"
-         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.70421px;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP';text-align:center;text-anchor:middle;fill:url(#linearGradient1216);fill-opacity:1;stroke:none;stroke-width:0.0529173;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">Nap</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:600;font-stretch:normal;font-size:3.70421px;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP';text-align:center;text-anchor:middle;fill:#ff1d93;fill-opacity:1;stroke:none;stroke-width:0.0529173;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1">Nap</tspan></text>
     <g
        id="g107564"
        transform="translate(36.5125,-31.75)">
@@ -18327,7 +18375,7 @@
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:12px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP Bold';letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect67672);fill:url(#linearGradient83990);fill-opacity:1"><tspan
          x="4235.8145"
          y="1474.3295"
-         id="tspan51813">12</tspan></text>
+         id="tspan63912">12</tspan></text>
     <text
        transform="matrix(0,0.9999873,-1.0000127,0,0,0)"
        id="text40527-2"
@@ -18350,7 +18398,7 @@
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:12px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP Bold';letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect72390);fill:#0096ff;fill-opacity:1"><tspan
          x="4235.8145"
          y="1474.3295"
-         id="tspan51815">8</tspan></text>
+         id="tspan63914">8</tspan></text>
     <g
        id="g79856">
       <rect
@@ -18382,7 +18430,7 @@
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:12px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP Bold';letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect79849);fill:#0096ff;fill-opacity:1"><tspan
            x="4235.8145"
            y="1474.3295"
-           id="tspan51817">8</tspan></text>
+           id="tspan63916">8</tspan></text>
     </g>
     <g
        id="g79974"
@@ -18416,7 +18464,7 @@
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:12px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP Bold';letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect79976);fill:#0096ff;fill-opacity:1"><tspan
            x="4235.8145"
            y="1474.3295"
-           id="tspan51819">8</tspan></text>
+           id="tspan63918">8</tspan></text>
     </g>
     <g
        id="g79988"
@@ -18450,7 +18498,7 @@
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:12px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP Bold';letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect79990);fill:#0096ff;fill-opacity:1"><tspan
            x="4235.8145"
            y="1474.3295"
-           id="tspan51821">8</tspan></text>
+           id="tspan63920">8</tspan></text>
     </g>
     <rect
        style="opacity:1;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.370398;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
@@ -18491,7 +18539,7 @@
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:12px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP Bold';letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect80042);fill:#0096ff;fill-opacity:1"><tspan
            x="4235.8145"
            y="1474.3295"
-           id="tspan51823">8</tspan></text>
+           id="tspan63922">8</tspan></text>
     </g>
     <g
        id="g80016"
@@ -18525,7 +18573,7 @@
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:12px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP Bold';letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect80044);fill:#0096ff;fill-opacity:1"><tspan
            x="4235.8145"
            y="1474.3295"
-           id="tspan51825">8</tspan></text>
+           id="tspan63924">8</tspan></text>
     </g>
     <g
        id="g80028"
@@ -18559,7 +18607,7 @@
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:12px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP Bold';letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect80046);fill:#0096ff;fill-opacity:1"><tspan
            x="4235.8145"
            y="1474.3295"
-           id="tspan51827">8</tspan></text>
+           id="tspan63926">8</tspan></text>
     </g>
     <g
        id="g80040"
@@ -18593,7 +18641,7 @@
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:12px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP Bold';letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect80048);fill:#0096ff;fill-opacity:1"><tspan
            x="4235.8145"
            y="1474.3295"
-           id="tspan51829">8</tspan></text>
+           id="tspan63928">8</tspan></text>
     </g>
     <text
        transform="scale(0.9999873,1.0000127)"
@@ -22384,7 +22432,7 @@
          style="font-weight:bold;font-size:12px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP Bold';letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect102923);fill:url(#linearGradient1216);stroke:none"><tspan
            x="4352.1719"
            y="1959.058"
-           id="tspan51831">W</tspan></text>
+           id="tspan63930">W</tspan></text>
       <rect
          style="opacity:1;fill:#0f1522;fill-opacity:1;stroke:#02080f;stroke-width:0.529167;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect103647"
@@ -22401,7 +22449,7 @@
          y="0"><tspan
            x="4355.6017"
            y="1959.058"
-           id="tspan51833">1</tspan></text>
+           id="tspan63932">1</tspan></text>
     </g>
     <image
        inkscape:export-ydpi="95.999908"
@@ -22468,7 +22516,7 @@
          style="font-weight:bold;font-size:12px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP Bold';letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect114168);fill:url(#linearGradient1216);stroke:none"><tspan
            x="4352.1719"
            y="1959.058"
-           id="tspan51835">T</tspan></text>
+           id="tspan63934">T</tspan></text>
       <rect
          style="opacity:1;fill:#0f1522;fill-opacity:1;stroke:#02080f;stroke-width:0.529167;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect114162"
@@ -22485,7 +22533,7 @@
          y="0"><tspan
            x="4355.6017"
            y="1959.058"
-           id="tspan51837">1</tspan></text>
+           id="tspan63936">1</tspan></text>
     </g>
     <g
        id="g127368">
@@ -22538,7 +22586,7 @@
          style="font-weight:bold;font-size:12px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP Bold';letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect115452);fill:url(#linearGradient1216);stroke:none"><tspan
            x="4352.1719"
            y="1959.058"
-           id="tspan51839">A</tspan></text>
+           id="tspan63938">A</tspan></text>
       <rect
          style="opacity:1;fill:#0f1522;fill-opacity:1;stroke:#02080f;stroke-width:0.529167;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect115446"
@@ -22555,7 +22603,7 @@
          y="0"><tspan
            x="4355.6017"
            y="1959.058"
-           id="tspan51841">1</tspan></text>
+           id="tspan63940">1</tspan></text>
     </g>
     <g
        id="g127380"
@@ -22603,7 +22651,7 @@
          style="font-weight:bold;font-size:12px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP Bold';letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect120412);fill:url(#linearGradient1216);stroke:none"><tspan
            x="4352.1719"
            y="1959.058"
-           id="tspan51843">1</tspan></text>
+           id="tspan63942">1</tspan></text>
       <rect
          style="opacity:1;fill:#0f1522;fill-opacity:1;stroke:#02080f;stroke-width:0.529167;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect120406"
@@ -22620,7 +22668,7 @@
          y="0"><tspan
            x="4355.6017"
            y="1959.058"
-           id="tspan51845">1</tspan></text>
+           id="tspan63944">1</tspan></text>
     </g>
     <g
        id="g127392"
@@ -22668,7 +22716,7 @@
          style="font-weight:bold;font-size:12px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP Bold';letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect122027);fill:url(#linearGradient1216);stroke:none"><tspan
            x="4352.1719"
            y="1959.058"
-           id="tspan51847">1</tspan></text>
+           id="tspan63946">1</tspan></text>
       <rect
          style="opacity:1;fill:#0f1522;fill-opacity:1;stroke:#02080f;stroke-width:0.529167;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect122021"
@@ -22685,7 +22733,7 @@
          y="0"><tspan
            x="4355.6017"
            y="1959.058"
-           id="tspan51849">2</tspan></text>
+           id="tspan63948">2</tspan></text>
     </g>
     <g
        id="g127404"
@@ -22733,7 +22781,7 @@
          style="font-weight:bold;font-size:12px;line-height:1.25;font-family:'Noto Sans JP';-inkscape-font-specification:'Noto Sans JP Bold';letter-spacing:0px;word-spacing:0px;white-space:pre;shape-inside:url(#rect122951);fill:url(#linearGradient1216);stroke:none"><tspan
            x="4352.1719"
            y="1959.058"
-           id="tspan51851">1</tspan></text>
+           id="tspan63950">1</tspan></text>
       <rect
          style="opacity:1;fill:#0f1522;fill-opacity:1;stroke:#02080f;stroke-width:0.529167;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          id="rect122945"
@@ -22750,7 +22798,7 @@
          y="0"><tspan
            x="4355.6017"
            y="1959.058"
-           id="tspan51853">3</tspan></text>
+           id="tspan63952">3</tspan></text>
     </g>
     <path
        id="text8309"
@@ -26995,26 +27043,5 @@ bz78Z1rDv+8547L98P//ARmePIUVRhSmAAAAAElFTkSuQmCC
            x="1525.1554"
            y="-36.777084">Fighting</tspan></text>
     </g>
-    <rect
-       style="fill:url(#linearGradient7792);fill-opacity:1;stroke:none;stroke-width:0.185208"
-       id="rect46501"
-       width="1.8933585"
-       height="1.4478624"
-       x="3178.5034"
-       y="-8.3530521" />
-    <rect
-       style="fill:url(#linearGradient7792);fill-opacity:1;stroke:none;stroke-width:0.185208"
-       id="rect47185"
-       width="1.2845207"
-       height="3.0750651"
-       x="3187.3242"
-       y="-6.928627" />
-    <rect
-       style="fill:url(#linearGradient7792);fill-opacity:1;stroke:none;stroke-width:0.159324"
-       id="rect47567"
-       width="31.7328"
-       height="0.63002717"
-       x="3178.5632"
-       y="-8.3478527" />
   </g>
 </svg>
