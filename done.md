@@ -1,5 +1,6 @@
 # TODO
 ```
+- enforce need when doing check enable
 - render need on UI
 - read need
 - highlight advance button (some players are getting stuck, maybe even make it a main action)

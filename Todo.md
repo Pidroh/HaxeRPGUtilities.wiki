@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- enforce need when doing check enable
 
 
 - save for upgrade system rebalance?
