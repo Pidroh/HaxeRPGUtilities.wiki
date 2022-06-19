@@ -12,20 +12,20 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ## NEXT VERSIONS
  
-
-
 - keyboard support for village
-- upgrade system needs preview of what increases when upgrading
 - showing hover of equipping information when hovering over it
 - remove monster stat info when hovering over region buttons
 - fix fake "buttons" issue, like the logo having a square thingy
 - region buttons and area buttons look confusing and part of the same thing (right side tabs...?! :O :O)
 - show HP on every screen (mock this up and think about it). Can also show if currently fighting or if resting, etc. Can also show MP.
 - highlight advance button (some players are getting stuck, maybe even make it a main action)
+- UI for current action
 --- VERSION 0.16
 
 - Battle dynamic speed
 --- VERSION 0.17
+
+- upgrade system needs preview of what increases when upgrading
 
 - one extra chapter of story
 --- EARLY ACCESS (TENTATIVE)

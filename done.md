@@ -1,5 +1,6 @@
 # TODO
 ```
+- draw a rectangle for progress on currently running action (or just show percent?)
 - fix blocked action go back to resting even if both are blocked
 - fix never stop sitting down
 - implement showing running action everywhere

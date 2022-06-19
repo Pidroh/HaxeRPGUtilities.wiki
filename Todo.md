@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- draw a rectangle for progress on currently running action (or just show percent?)
 
 - save for upgrade system rebalance?
   - upgrade system needs preview of what increases when upgrading
