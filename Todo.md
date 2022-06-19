@@ -1,8 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
 
-- highlight advance button (some players are getting stuck, maybe even make it a main action)
-
 
 - save for upgrade system rebalance?
   - upgrade system needs preview of what increases when upgrading
