@@ -1,5 +1,6 @@
 # TODO
 ```
+- write final cutscene of ch2
 - continue summary of chapter 2
 
 - create data for time casting action

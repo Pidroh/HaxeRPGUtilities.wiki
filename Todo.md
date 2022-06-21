@@ -1,6 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-
+- write first
+- write cutscenes
 - once you get bored, go do texture doubling
 
 - FOR CONTENT
@@ -120,6 +121,7 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
+- warning on advance button that pressing it will trigger the story
 
 
 # skill system
