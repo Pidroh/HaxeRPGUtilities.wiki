@@ -14,8 +14,23 @@ After demo:
  - think up content of the full version (some areas / skills that are full version only) VS the demo
  - continue story mode
 
+## Minimum Full Version of GRI
+- 4 chapters
+- updated capsule art (to get experience in that)
+- sounds & effects (to get experience and enhance the engine)
+- hopefully I can do one full visibility round with this update before launching
+#### minimum schedule:
+ - August 11 - September 11 (visiblity round update with new capsule)
+ - October 11 (full version) 
+
  ### GRI from now on (June / 3rd thoughts)
  I am still considering launching this game on console. To do that this version of GRI needs to find some love lol. I got burned with the weapon practice system, so I kinda want to play it safer. Persona-like system is nice and dandy but it needs a lot of text to work. It is hard to know if a system without all the text would work well. It would probably need a lot of tweaking :( I think I'm better off focusing on more Arcanum (very fantasy / lore-strong / curiosity) & Spark (very procedural like and potential for infinite content) related systems, which are proven to work. After I get a good game structure working, then I can either remake the battle system or add more social link related mechanics on top of a better base. 
+
+ ### GRI with Graphics (added 2022/06/21 )
+  - still character full body portrait during battle VS monsters (potentially pixel art battle? Or similar to dungeon game square enix, or even similar to Darkest Dungeon)
+  - cutscenes as visual novel
+  - Keep the job system OR very simple job system with five jobs (can pick which ones you get first), then change them into specialization jobs (mage, guard/counter-attacker, fast-attacker, slow-attacker, buffer-debuffer)  **job reusable in later games, but current system is also ok**
+  - everything else the same kinda (remove risk and reduce time, increase learning)
 
  # Persona-like is a possibility
  If you are worried about having to build hundred of social links, create the social links first as proof of concept before making the game. Shouldn't take that long. Then you can dive more into development.
@@ -30,13 +45,12 @@ After demo:
 
 Keep going with small updates instead of trying to go for a bigger update, because it is easier on you psychologically
 
-PATH 1)
-EA GRI => GRI => reconsider going with GRI graphics or not => Market Research for GRI Graphics => GRI with Graphics => Market Research for new project
+PATH 1) EA GRI => GRI => GRI Graphics => Console
 
-PATH 2)
-EA GRI => GRI => NEO GRI with 2D dungeons and multiple party members => Market research for NEO GRI graphics => NEO GRI with graphics
+PATH 2) EA GRI => GRI => GRI 2 (2d gungeons and party members) => GRI1&2 Graphics => Console
 
-Path 2 takes longer but fixes the main issues with GRI being an idle game and is more likely to get on Switch. Path doesn't necessarily need to continue the story since you can make it a different 'franchise'.
+Path 1 allows you to learn more about the business side of things as you try to make GRI a commercial success earlier. It also allows you to distance yourself from GRI if needed (the idea has low commercial potential compared to deck builders or persona-likes)
+Path 2 allows you to learn more about game design and advance the engine earlier
 
 ### Launch game on Console kouryaku
 - To launch game on console it is better to already have good results on Steam
@@ -46,5 +60,4 @@ Path 2 takes longer but fixes the main issues with GRI being an idle game and is
  - How long and how deep though, is a hard question 
   - average play time of reviewers should be longer than Daily Espada (three times higher)
   - number of reviews shuold also be higher than Daily Espada (three times higher)
-
 - Idle games have been on the Switch but even those are a bit more sophisticated graphically. They also have some action gameplay elements OR are use big IPs

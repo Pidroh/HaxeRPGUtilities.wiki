@@ -22,13 +22,31 @@ Welcome to the HaxeRPGUtilities wiki!
 - UI for current action
 --- VERSION 0.16
 
-- Battle dynamic speed
+
+- time boosting action
+- dot typedefs 
+- read battle only in action
+- dot implementation
+- enforce battle-only dots (do not reduce duration if not battle)
+- implement cooldown
+- implement battle only actions
+- create icon for time accel in inkscape
+- support for actions to have icon
+- look up buffs in Arcanum
+- use a buff related system for speeding up time in general? (smart time up system doesn't feel that good... and a bit confusing for new players too)
 --- VERSION 0.17
+
+- render texture doubling support
+- one extra chapter of story
+--- EARLY ACCESS (TENTATIVE)
+
+- find a way to buy new capsule artwork for GRI EA (but only use it when you get a VRound update)
+- sounds and effects
+--- EA VR UPDATE 1 (August 11 but maybe later)
 
 - upgrade system needs preview of what increases when upgrading
 
-- one extra chapter of story
---- EARLY ACCESS (TENTATIVE)
+--- 
 
 DONE BUT UNRELEASED:
 - talent should start at level 0, with practice unlocking at level 1
@@ -39,9 +57,6 @@ roll system remake (see below)
 --- VERSION WEAPON TALENT (not sure when)
 
 - remake the roll system to be better (roll forms without comitting to them, also accumulate around 5 or so in a buffer, then choose the ones you want to learn and assign to the Sets. Have only one practice level instead of multiple per set. )
-
-
-
 
 
 THINGS TO FIX
@@ -56,20 +71,15 @@ THINGS TO FIX
 - if you ohld enter while fighting challenge areas, it kinda skips the dialog for attribute permanent
   - buffer time where there is no input
 
-
-### FOR STEAM DEMO RELEASE
- - Enough features are present
-
 ### FOR STEAM EA RELEASE
 - high priority
  - UNITY: Steam cloud save
   - Steam cloud save
   - https://partner.steamgames.com/doc/api/ISteamRemoteStorage
- - fix keyboard / mouse usability issues
  - remapable keyboard controls? (could be unnecessary)
  - no found bugs and usability issues
 - Medium priority
- - decent save system
+ - decent save system ?
    - save on tab transitions and dialog showings
  - remove limits to equipment (? maybe not... Maybe just a dialog?)
  - New official achievements for danger areas & normal areas

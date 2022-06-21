@@ -1,31 +1,12 @@
  # GOAL: Steam beta with test achievements
 ```
-- dot typedefs 
-- read battle only in action
-- dot implementation
-- enforce battle-only dots (do not reduce duration if not battle)
-- implement cooldown
-- implement battle only actions
-- create icon for time accel in inkscape
-- support for actions to have icon
-- look up buffs in Arcanum
 
-
-- use a buff related system for speeding up time in general? (smart time up system doesn't feel that good... and a bit confusing for new players too)
- - about the game feeling good, rely on sounds and effects instead, possibly also making the game require pressing attack at first (with an auto attack option becoming available at level 3)
-- dynamic system design?
- - if not in danger mode
-  - if same actor act multiple times in a row, speed up next action
- - danger mode calculation: estimate damage in the next 3 turns, if the player will likely die then it is danger mode
-- tomorrow do the reddit post about Steam Next Fest
-
-- save for upgrade system rebalance?
-  - upgrade system needs preview of what increases when upgrading
+- once you get bored, go do texture doubling
 
 - FOR CONTENT
   - slow down everything? More duration on tasks, higher maxes and costs
   - separate need from require in sahi minds 
-  - Soul crush activate at level 75 (visible at level 60 and cutscene at level 60)
+  - Soul crush activate at level 75 (visible at level 60 and cutscene at level 60?) then activate once every 100 levels?
 
 --- VERSION 0.16
 
@@ -55,7 +36,6 @@
  - Persona 3 2009-2010
  - Persona 4 2011-2012
  - Persona 5 2016
-- look up trailer for Persona 5
 - list systems you could have for Fansona Akihiko
  - Cooking - 5 / 7 / 
  - Gardening
@@ -140,13 +120,6 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
-- save up time every week to start working on artwork and mockup for GRI graphics (RISK IT!! TAKES TIME, CANNOT WAIT TO MAKE GRI MEET WHATEVER CRAZY GOALS YOU HAVE FOR IT LOL), while finishing up GRI & making Kanto League
-- IF speeding up battles can make the game fun and exciting, ONLY then you can consider remaking the game with better graphics
-- remake the game with
-  - still character full body portrait during battle VS monsters (potentially pixel art battle)
-  - cutscenes as visual novel
-  - very simple job system where you get five jobs (can pick which ones you get first), then change them into specialization jobs (mage, guard/counter-attacker, fast-attacker, slow-attacker, buffer-debuffer)
-  - everything else the same kinda
 
 
 # skill system
@@ -270,6 +243,42 @@ WINNER: Battle Result button
 - Children of Sahi => people 2
 - Lusitani => people 3
 ## EXTRA NOTES END
+
+
+### Chapter 2 notes
+
+- Sara, Iracema, Victor head back, through a different way. Iracema tells Sara that she isn't the king's real daughter, but instead his mistress. Victor intervenes, saying Iracema is "the half princess of hope", meant to unite the Lusitani and the Tayra. Iracema laughs, "I'm not even half-lusitani. I'm 100% Tayra"
+- Victor goes off to do something, leaving the girls alone. Iracema tells Sara that if they become allies, she'll make sure to reward Sara accordingly. THat she thinks differently from Marino. Sara says that she wants to kill the king. Iracema asks her when does Marino plan to have the king killed. Sara says Marino's plan should take 4 to 5 years. Iracema says she can have the King killed in less than six months. 
+- Iracema, Sara and Victor talk small talk.
+- Sara presents Iracema to the King. Iracema is really sweet towards the king. 
+- Marino stops Sara before he leaves the castle, saying he wants to talk to her at home. Sara says she has to go somewhere beforehand and might be late.
+- Sara summons the evil spirit Saci (needs arcania progress to summon Saci, maybe can summon him from Arcania and then trigger the story with him through there too, after seeing the story can advance in the story) and tells him to spy on Iracema
+- Sara goes home. Marino welcomes her back. They talk. Isabel doesn't say much about Iracema's proposal but Marino still says Iracema is dangerous. Isabel says she is too tired to discuss and goes to bed. In her bed, Isabel thinks: "Less than six months. I can kill that king in less than six months. That would be my paradise. My ybymara eyma"
+- On the way, Sara receives a letter from Iracema asking her and Marino to meet at the Caxambu waterfalls. They accept. 
+- On the way Isabel tells Marino that she doesn't trust Iracema, but she is willing to use her. Marino says Isabel is being reckless and naive. Isabel says Marino is too cautious.
+- They fight many battles and then they arrive. Iracema says that Pedro the IV is immortal. Isabel says she knows. Because he has the crystal of Ice. Iracema then goes further ahead. They fight more battles
+- Iracema says she supposes Marino's plan is to have Tayra's leader use his crystal against Pedro kill him. Iracema says that, instead, Isabel should steal the crystal and use it to kill the opponent, if she has the determination and courage. Iracema goes further ahead
+- A powerful monster appears, Marino says that Iracema plans to have them killed. Isabel asks that he is wrong, that she is testing her. 
+- Marino can no longer advance because of a force field, Isabel goes meet Iracema by herself
+- Iracema says that Isabel is "the real thing". That she really might be able to kill Pedro and also fulfill Iracema's wish. Isabel asks Iracema what her wish is, she says it is not yet time she knows.
+- they all return home (after some battles in an area called 'way home'?), when she gets home, Saci tells her he heard Iracema and Pedro talk about manipulating Isabel for their wishes and that they plan to make Isabel "The Knight of 1" for her deeds. Pedro says she will have to prove her loyalty, Iracema leaves him to think of how. Pedro, when alone, then says the tests for Isabel to prove her loyalty will be really extreme. (END CHAPTER HERE?)
+- Isabel goes off to meet the king, he says he plans to promote her to Knight of One. He says it is the most loyal position to the king. He then says that she must spend the night in celebration for accepting and there will be a party in 7 days. She says it would be her pleasure. 
+- At night, the king calls her to his bedroom. before she goes, she talks to Saci, Saci asks her if she's ok, she says she's fine. Saci says her body is shaking. She says the mind will surpass the body. That everything is for the sake of her goals.
+- The King takes of his robe to show off the crystal shard on his left chest. He says that this crystal gives him imense power and that usually such power would reduce a man's life. But he says that the real crystal is inside the castle and that he is one with the castle. He will never leave the castle but he will forever be immortal inside it. He tells her this means that he is the eternal king and that joining him is doing God's will, for God has chosen him to rule forever over Brasil. Isabel says she is touched that she is able to serve such a God. Pedro smiles at her and tells her to get ready for bed. She gets ready to leave, then he says she can sleep with him today.
+- The next day Sara is told to go to a nearby village to invite people for her coronation ceremony. It is a village full of children of Sahi. She goes with Victor. (they should have some conversations along the way with Victor potentially being angry)
+- Sara meets her old friends (it's not her hometown though, but her parents used to come visit as they were good friends) and invites them to the party
+- Sara goes back to her home after reporting to the castle (summary cutscene). 
+- Marino tells Sara he understands she wanting to move fast, but that both Iracema and pedro should not be underestimated as they are dangerous people trying to use her. She says Marino is also trying to use her. He says he is sorry to drag her into his plans, but he also does it to fulfill Isabel's own goals. Isabel says she is sorry and that he shouldnt worry about her. That it is Pedro and Iracema that have to be careful with Isabel and that she has things under control.
+- Comes the day of the coronation party. Isabel tells Saci to go near one of her good friends and protect her if necessary, just in case
+- Isabel talks to everyone in the castle. She tells the good friend to go to Isabel's house and find a purple bag. The king tells her to kill all of them. Isabel says she must have misunderstood, he repeats he must kill them all. She asks him why. "Why must I give a reason?". He then asks if he has made a mistake in making her the Knight of One. She stops for a second and says she will do it. She then kills all of the children of Sahi present. 
+- The king congratulates her. Asks Iracema if he sees what kind of wild monster she is. Iracema agrees she is disgusting, but that she is glad such a monster can serve the King. The King hen tells everyone except for the princess and Isabel to leave as he wishes to speak. He tells her she plans to have her steal the crystal. Isabel then says it would be best as a false visit for peace. Pedro then laughs and says that a child of Sahi could never be a missionary for peace, then iSabel suggests Iracema tags along.
+
+
+
+### Chapter 3?
+- Character fights 
+- Somewhere along the line Isabel gives Iracema and Victor something to bury in the middle of the city. He records a memory of it of it using Iara's magic ball
+- Character kills little boy to show that he can kill the son of the guard. He does this because he says that the Children of Sahi are proud people and they wouldn't hurt a child. He had to do this because the only other way to cross the gate would be by force, which would ruin the plan. 
 
 - character wakes up and goes off to battle
 - Character thinks about chancellor and if he is doing a job - scene cuts off to chancellor telling the king he knows just the one to save the princess

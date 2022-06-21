@@ -247,3 +247,8 @@
 - (Level NEED instead of require is not working)
 - Obscure moon and stuff too is unlocking too early
 - Obscure Moon is way too expensive
+
+2022/06/21
+- story text feels sliglty hard to read... but it could be ki nosei
+- time accell is there but shouldn't be
+- time bars on unknown feel very nice
