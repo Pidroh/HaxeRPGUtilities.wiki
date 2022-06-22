@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix problem with unity and biggest font not showing
 - create new steam build and test it a bit
 - see if achievements are working
 
