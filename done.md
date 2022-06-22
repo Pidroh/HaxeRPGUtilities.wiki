@@ -1,5 +1,8 @@
 # TODO
 ```
+- add achievements inside of steam with updated ids
+- re-read achievements documentation lightly
+- take a look at what is happening in achievements Steam side
 - write final cutscene of ch2
 - continue summary of chapter 2
 

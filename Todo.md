@@ -1,5 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
+- take a look at what is happening in unity
+- 
+
+- Make your UI readable from several feet away. Our rule of thumb: when your game is running at 1920x1080, your fonts should be a minimum of 24px in size.
+
 - write first
 - write cutscenes
 - once you get bored, go do texture doubling
@@ -8,6 +13,7 @@
   - slow down everything? More duration on tasks, higher maxes and costs
   - separate need from require in sahi minds 
   - Soul crush activate at level 75 (visible at level 60 and cutscene at level 60?) then activate once every 100 levels?
+  - nerf all mods? magic items
 
 --- VERSION 0.16
 
