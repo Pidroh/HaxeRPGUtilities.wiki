@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- create new steam build and test it a bit
-- see if achievements are working
 
 - Make your UI readable from several feet away. Our rule of thumb: when your game is running at 1920x1080, your fonts should be a minimum of 24px in size.
 
@@ -128,6 +126,7 @@ Can use commune to unlock stat upgrades for both girls
 
 # TO DISCUSS
 - warning on advance button that pressing it will trigger the story
+- Should have a really hard Steam achievement on early access so that players don't get satisfied at full achievements
 
 
 # skill system

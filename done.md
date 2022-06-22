@@ -1,5 +1,7 @@
 # TODO
 ```
+- see if achievements are working
+- create new steam build and test it a bit
 - fix problem with unity and biggest font not showing
 - fix layout of "lowerbuttons" to be a bit higher and not overlap
 - commit bin git without pushing (leave it at 0.15 for now)
