@@ -5,13 +5,8 @@ Welcome to the HaxeRPGUtilities wiki!
 # CURRENT    2022 / 06 / 16
 
 - New Unknown tab bringing some resource management incremental stuff
---- VERSION 0.15
+--- VERSION 0.15 BROWSER
 
-
-# IDLE ROADMAP
-
-## NEXT VERSIONS
- 
 - keyboard support for village
 - showing hover of equipping information when hovering over it
 - remove monster stat info when hovering over region buttons
@@ -20,7 +15,14 @@ Welcome to the HaxeRPGUtilities wiki!
 - show HP on every screen (mock this up and think about it). Can also show if currently fighting or if resting, etc. Can also show MP.
 - highlight advance button (some players are getting stuck, maybe even make it a main action)
 - UI for current action
---- VERSION 0.16
+--- VERSION 0.16 STEAM
+
+
+# IDLE ROADMAP
+
+## NEXT VERSIONS
+ 
+
 
 
 - time boosting action

@@ -1,7 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- take a look at what is happening in unity
-- 
+- commit bin git without pushing (leave it at 0.15 for now)
+- create new steam build and test it a bit
+- see if achievements are working
 
 - Make your UI readable from several feet away. Our rule of thumb: when your game is running at 1920x1080, your fonts should be a minimum of 24px in size.
 
