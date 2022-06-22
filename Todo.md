@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- commit bin git without pushing (leave it at 0.15 for now)
 - create new steam build and test it a bit
 - see if achievements are working
 

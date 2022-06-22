@@ -1,5 +1,6 @@
 # TODO
 ```
+- commit bin git without pushing (leave it at 0.15 for now)
 - continue https://github.com/Pidroh/HaxeRPGUtilities/issues/29
 - take a look at what is happening in unity
 - add achievements inside of steam with updated ids
