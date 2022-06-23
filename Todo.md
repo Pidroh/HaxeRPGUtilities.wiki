@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix left hover
+- bring stats up  in equip
 - use minimum resolution in browser for testing
 - take a look at what is happening in unknown tab when all is unlocked (too many buttons...?)
 - break line between pedro gabriel and fonteles furtado

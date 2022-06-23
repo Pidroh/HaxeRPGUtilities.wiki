@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix left hover
 - add scroll and extend height to action buttons
 - extend filter buttons layout to max width
 - extend set button layout to max width
