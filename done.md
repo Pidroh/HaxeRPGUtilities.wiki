@@ -1,5 +1,6 @@
 # TODO
 ```
+- bring stats up  in equip
 - fix left hover
 - add scroll and extend height to action buttons
 - extend filter buttons layout to max width

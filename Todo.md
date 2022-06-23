@@ -1,6 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- bring stats up  in equip
+- hide stats when upgrading 
+- hide actor view
 - use minimum resolution in browser for testing
 - take a look at what is happening in unknown tab when all is unlocked (too many buttons...?)
 - break line between pedro gabriel and fonteles furtado
