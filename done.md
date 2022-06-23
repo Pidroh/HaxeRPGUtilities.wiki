@@ -1,5 +1,7 @@
 # TODO
 ```
+- hide resources when equipping
+- hide stats when upgrading 
 - bring stats up  in equip
 - fix left hover
 - add scroll and extend height to action buttons
