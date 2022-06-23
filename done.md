@@ -1,5 +1,6 @@
 # TODO
 ```
+- add scroll and extend height to action buttons
 - extend filter buttons layout to max width
 - extend set button layout to max width
 - move drop log left and down (possibly will have to move everybody to the left...? Or make it only 3 items...? With lower max width...?)
