@@ -1,8 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- tab buttons adjust width
-- take currencies further down (make them be tied to bottom of the screen?)
-- move drop log left and down (possibly will have to move everybody to the left...? Or make it only 3 items...? With lower max width...?)
+- use minimum resolution in browser for testing
 - take a look at what is happening in unknown tab when all is unlocked (too many buttons...?)
 - break line between pedro gabriel and fonteles furtado
 

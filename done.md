@@ -1,5 +1,10 @@
 # TODO
 ```
+- extend filter buttons layout to max width
+- extend set button layout to max width
+- move drop log left and down (possibly will have to move everybody to the left...? Or make it only 3 items...? With lower max width...?)
+- take currencies further down (make them be tied to bottom of the screen?)
+- tab buttons adjust width
 - bring turn order further up, battle buttons, set buttons also go up
 - see if achievements are working
 - create new steam build and test it a bit
