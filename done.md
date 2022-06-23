@@ -1,5 +1,6 @@
 # TODO
 ```
+- bring turn order further up, battle buttons, set buttons also go up
 - see if achievements are working
 - create new steam build and test it a bit
 - fix problem with unity and biggest font not showing

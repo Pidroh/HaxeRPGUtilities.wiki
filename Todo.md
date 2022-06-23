@@ -1,5 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
+- tab buttons adjust width
+- take currencies further down (make them be tied to bottom of the screen?)
+- move drop log left and down (possibly will have to move everybody to the left...? Or make it only 3 items...? With lower max width...?)
+- take a look at what is happening in unknown tab when all is unlocked (too many buttons...?)
+- break line between pedro gabriel and fonteles furtado
 
 - Make your UI readable from several feet away. Our rule of thumb: when your game is running at 1920x1080, your fonts should be a minimum of 24px in size.
 
@@ -127,6 +132,7 @@ Can use commune to unlock stat upgrades for both girls
 # TO DISCUSS
 - warning on advance button that pressing it will trigger the story
 - Should have a really hard Steam achievement on early access so that players don't get satisfied at full achievements
+- prepare a x20 mode to speed up game and levelling up so you can get to hard areas and debug them...? Or maybe see if you do generate some kind of super save and see how far you are pushing it
 
 
 # skill system
