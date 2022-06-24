@@ -1,14 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- use minimum resolution in browser for testing
-- take a look at what is happening in unknown tab when all is unlocked (too many buttons...?)
-- break line between pedro gabriel and fonteles furtado
-
-- Make your UI readable from several feet away. Our rule of thumb: when your game is running at 1920x1080, your fonts should be a minimum of 24px in size.
 
 - write first
 - write cutscenes
-- once you get bored, go do texture doubling
+- once you get bored, go center the layouts in battle view
 
 - FOR CONTENT
   - slow down everything? More duration on tasks, higher maxes and costs

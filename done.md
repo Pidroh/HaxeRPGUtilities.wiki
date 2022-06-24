@@ -1,5 +1,7 @@
 # TODO
 ```
+- Make your UI readable from several feet away. Our rule of thumb: when your game is running at 1920x1080, your fonts should be a minimum of 24px in size.
+- break line between pedro gabriel and fonteles furtado
 - hide resources when equipping
 - hide stats when upgrading 
 - bring stats up  in equip
