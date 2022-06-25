@@ -254,13 +254,13 @@ WINNER: Battle Result button
 
 - Isabel, Iracema, Victor head back, through a different way. Iracema tells Isabel that she isn't the king's real daughter, but instead his mistress. Victor intervenes, saying Iracema is "the half princess of hope", meant to unite the Lusitani and the Tayra. Iracema laughs, "I'm not even half-lusitani. I'm 100% Tayra"
 - Victor goes off to do something, leaving the girls alone. Iracema tells Isabel that if they become allies, she'll make sure to reward Isabel accordingly. THat she thinks differently from Marino. Isabel says that she wants to kill the king.
-CONTINUE HERE
 - Iracema, Isabel and Victor talk small talk.
 - Isabel presents Iracema to the King. Iracema is really sweet towards the king. 
-- Marino stops Isabel before he leaves the castle, saying he wants to talk to her at home. Isabel says she has to go somewhere beforehand and might be late.
+- Marino stops Isabel before he leaves the castle, saying he wants to talk to her at home. Isabel says she has to go somewhere beforehand and might be late.  
 - Isabel summons the evil spirit Saci (needs arcania progress to summon Saci, maybe can summon him from Arcania and then trigger the story with him through there too, after seeing the story can advance in the story) and tells him to spy on Iracema
-- Isabel goes home. Marino welcomes her back. They talk. Isabel doesn't say much about Iracema's proposal but Marino still says Iracema is dangerous. Isabel says she is too tired to discuss and goes to bed. In her bed, Isabel thinks: "Less than six months. I can kill that king in less than six months. That would be my paradise. My ybymara eyma"
-- On the way, Isabel receives a letter from Iracema asking her and Marino to meet at the Caxambu waterfalls. They accept. 
+- Isabel goes home. Marino welcomes her back. They talk. Isabel doesn't say much about Iracema's proposal but Marino still says Iracema is dangerous. Isabel says she is too tired to discuss and goes to bed. 
+- FROM HERE: In her bed, Isabel thinks: "Less than six months. I can kill that king in less than six months. That would be my paradise. My ybymara eyma"
+- Isabel receives a letter from Iracema asking her and Marino to meet at the Caxambu waterfalls. They accept. 
 - On the way Isabel tells Marino that she doesn't trust Iracema, but she is willing to use her. Marino says Isabel is being reckless and naive. Isabel says Marino is too cautious.
 - They fight many battles and then they arrive. Iracema says that Pedro the IV is immortal. Isabel says she knows. Because he has the crystal of Ice. Iracema then goes further ahead. They fight more battles
 - Iracema says she supposes Marino's plan is to have Tayra's leader use his crystal against Pedro kill him. Iracema says that, instead, Isabel should steal the crystal and use it to kill the opponent, if she has the determination and courage. Iracema goes further ahead
