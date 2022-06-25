@@ -1,5 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
+- support for full screen notification style messages
+ - shows on screen for 10 seconds
+ - has a buffer if multiple messages end up getting shown
+- clear soul crush support of older versions
+- write message 
 - write cutscenes
 - sunday 12:00 clean up kitchen
 - once you get bored, go center the layouts in battle view
