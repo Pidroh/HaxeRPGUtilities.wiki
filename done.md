@@ -1,5 +1,6 @@
 # TODO
 ```
+- change cutscene trigger soul crush and soul crush visibility requirement
 - increase difficulty of unlock soul crush
 - fix test
 - fix showing of message (lower in the screen, dark background)

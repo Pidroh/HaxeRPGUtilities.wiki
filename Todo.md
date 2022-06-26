@@ -1,6 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- change cutscene trigger soul crush and soul crush visibility requirement
+- investigate how to get input from javascript browser
+- create custom debug command to change level
+- test current soul crush configuration
 - create chapter 2 content that is only in the full game
 
 - write cutscenes
