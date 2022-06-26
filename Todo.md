@@ -1,19 +1,23 @@
  # GOAL: Steam beta with test achievements
 ```
-- support for full screen notification style messages
- - shows on screen for 10 seconds
- - has a buffer if multiple messages end up getting shown
-- clear soul crush support of older versions
+- add new veteran to wdata
+- put veteran into player stats
+- throw event if clearing soul crush
 - write message 
 - write cutscenes
 - sunday 12:00 clean up kitchen
 - once you get bored, go center the layouts in battle view
 
+- reason why you are not allowing old players to get the stats back is because if you do reset soul crush stats later, it'll be met with even more negative player opinions
+- not a must to reset soul crush now, but if you ever add leaderboards to Rift-like dungeons, you'll need it
+
+
 - FOR CONTENT
   - slow down everything? More duration on tasks, higher maxes and costs
   - separate need from require in sahi minds 
-  - Soul crush activate at level 75 (visible at level 60 and cutscene at level 60?) then activate once every 100 levels?
-  - nerf all mods? magic items
+  - Soul crush activate at level 75 (visible at level 60 and cutscene at level 60?) then activate once every 100+(soulcrush)*100 level?
+  - nerf all mods? magic items (or not...)
+  - nerf noblesse
 
 --- VERSION 0.16
 

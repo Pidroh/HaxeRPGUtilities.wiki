@@ -1,5 +1,10 @@
 # TODO
 ```
+- commit: notification system & clear soul crush support of older versions
+- fix tests
+ - has a buffer if multiple messages end up getting shown
+ - shows on screen for 10 seconds
+- support for full screen notification style messages
 - fix mouse in scaled mode
 - write first
 - Make your UI readable from several feet away. Our rule of thumb: when your game is running at 1920x1080, your fonts should be a minimum of 24px in size.
