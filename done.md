@@ -1,5 +1,6 @@
 # TODO
 ```
+- test current soul crush configuration
 - create custom debug command to change level
 - hold PO and press J to open debug prompt (reusable class only used if #dev)
 - continue developing DebugCommandGeneric

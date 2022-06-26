@@ -23,7 +23,11 @@ Welcome to the HaxeRPGUtilities wiki!
 ## NEXT VERSIONS
  
 
-
+- Rebalanced soul crush (since balance changed so much I have reset progress on all challenge areas and permanent stat boosts. Affected player will get a 10 bonus to a new special stat called "Veteran")
+- Nerfed Noblesse
+- UI updated for easier to read text
+- Double resolution support for big screens (around 1920x1080)
+--- VERSION 0.17
 
 - time boosting action
 - dot typedefs 
@@ -36,7 +40,7 @@ Welcome to the HaxeRPGUtilities wiki!
 - support for actions to have icon
 - look up buffs in Arcanum
 - use a buff related system for speeding up time in general? (smart time up system doesn't feel that good... and a bit confusing for new players too)
---- VERSION 0.17
+--- VERSION 0.18
 
 - render texture doubling support
 - one extra chapter of story
