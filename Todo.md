@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- increase difficulty of unlock soul crush
 - change cutscene trigger soul crush and soul crush visibility requirement
 - create chapter 2 content that is only in the full game
 

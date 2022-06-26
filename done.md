@@ -1,5 +1,6 @@
 # TODO
 ```
+- increase difficulty of unlock soul crush
 - fix test
 - fix showing of message (lower in the screen, dark background)
 - veteran stat increase damage multiplier
