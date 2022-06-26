@@ -1,9 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- add new veteran to wdata
-- put veteran into player stats
-- throw event if clearing soul crush
-- write message 
+- increase difficulty of unlock soul crush
+- change cutscene trigger soul crush and soul crush visibility requirement
+- create chapter 2 content that is only in the full game
+
 - write cutscenes
 - sunday 12:00 clean up kitchen
 - once you get bored, go center the layouts in battle view

@@ -1,5 +1,12 @@
 # TODO
 ```
+- fix test
+- fix showing of message (lower in the screen, dark background)
+- veteran stat increase damage multiplier
+- put veteran into player stats
+- throw event if clearing soul crush
+- add new veteran to wdata
+- when soul crush wiping, find out why it doesn't change region
 - commit: notification system & clear soul crush support of older versions
 - fix tests
  - has a buffer if multiple messages end up getting shown
