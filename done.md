@@ -1,5 +1,6 @@
 # TODO
 ```
+- investigate how to get input from javascript browser
 - change cutscene trigger soul crush and soul crush visibility requirement
 - increase difficulty of unlock soul crush
 - fix test
