@@ -1,5 +1,8 @@
 # TODO
 ```
+- create custom debug command to change level
+- hold PO and press J to open debug prompt (reusable class only used if #dev)
+- continue developing DebugCommandGeneric
 - investigate how to get input from javascript browser
 - change cutscene trigger soul crush and soul crush visibility requirement
 - increase difficulty of unlock soul crush
