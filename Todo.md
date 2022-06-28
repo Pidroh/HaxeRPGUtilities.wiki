@@ -1,10 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-- no keyboard support for Start & Accept on browser
-- very weird bug of memory tab having an upper button near the tabs that you can press UP to get to
-  - feels as if there is either another cursor group OR some stray element being added to the story, it's opsition is weird (can also be accessed from left and right, so maybe not a different cursor group...??)
-- sell worse equipment hover might give further details that would stop some "bug reports" and misconceptions by saying it doesn't sell items equipped to different sets
+- customize story generation code to generate all files
+- add ids to existing story 
 - bunch of story cutscenes play out as soon as you begin isabel (urgent)
+- MIGHT DISAPPEAR ONCE STORY STOP AUTO PLAY??? very weird bug of memory tab having an upper button near the tabs that you can press UP to get to
+  - feels as if there is either another cursor group OR some stray element being added to the story, it's opsition is weird (can also be accessed from left and right, so maybe not a different cursor group...??)
 
 
 
