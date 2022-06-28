@@ -1,5 +1,6 @@
 # TODO
 ```
+- customize story generation code to generate all files
 - separate story into multiple files
 - sell worse equipment hover might give further details that would stop some "bug reports" and misconceptions by saying it doesn't sell items equipped to different sets
 - main14 text distance between letters is too large, looks weird

@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- customize story generation code to generate all files
 - add ids to existing story 
 - bunch of story cutscenes play out as soon as you begin isabel (urgent)
 - MIGHT DISAPPEAR ONCE STORY STOP AUTO PLAY??? very weird bug of memory tab having an upper button near the tabs that you can press UP to get to
