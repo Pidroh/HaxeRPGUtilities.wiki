@@ -27,30 +27,35 @@ Welcome to the HaxeRPGUtilities wiki!
 - Nerfed Noblesse
 - UI updated for easier to read text
 - Double resolution support for big screens (around 1920x1080)
+- no keyboard support for Start & Accept on browser
 --- VERSION 0.17
 
-- time boosting action
-- dot typedefs 
-- read battle only in action
-- dot implementation
-- enforce battle-only dots (do not reduce duration if not battle)
-- implement cooldown
-- implement battle only actions
-- create icon for time accel in inkscape
-- support for actions to have icon
-- look up buffs in Arcanum
-- use a buff related system for speeding up time in general? (smart time up system doesn't feel that good... and a bit confusing for new players too)
+ - time boost button system
+    - time boosting action
+    - dot typedefs 
+    - read battle only in action
+    - dot implementation
+    - enforce battle-only dots (do not reduce duration if not battle)
+    - implement cooldown
+    - implement battle only actions
+    - create icon for time accel in inkscape
+    - support for actions to have icon
+    - look up buffs in Arcanum
+    - use a buff related system for speeding up time in general? (smart time up system doesn't feel that good... and a bit confusing for new players too)
 --- VERSION 0.18
 
-- render texture doubling support
-- one extra chapter of story
+- one extra chapter of story (might not manage to put all of it in the game)
 --- EARLY ACCESS (TENTATIVE)
 
+- center battle UI and region UI (might do it earlier)
 - find a way to buy new capsule artwork for GRI EA (but only use it when you get a VRound update)
 - sounds and effects
 --- EA VR UPDATE 1 (August 11 but maybe later)
 
+### UNDECIDED
 - upgrade system needs preview of what increases when upgrading
+- warning on advance button that pressing it will trigger the story
+##### UNDECIDED
 
 --- 
 
@@ -103,7 +108,6 @@ THINGS TO FIX
 
 ## TO ASSIGN PRIORITY
 - it's a bit weird when the enemy dies (death animation...?)
-- high attention on next area button
 - hard to know which region you are browsing in (either animate the buttons or add the header on area buttons or both)
 - red thing on HP bar
 - effect when taking damage

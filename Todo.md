@@ -1,6 +1,15 @@
  # GOAL: Steam beta with test achievements
 ```
+- no keyboard support for Start & Accept on browser
+- very weird bug of memory tab having an upper button near the tabs that you can press UP to get to
+  - feels as if there is either another cursor group OR some stray element being added to the story, it's opsition is weird (can also be accessed from left and right, so maybe not a different cursor group...??)
+- sell worse equipment hover might give further details that would stop some "bug reports" and misconceptions by saying it doesn't sell items equipped to different sets
+- bunch of story cutscenes play out as soon as you begin isabel (urgent)
+
+
+
 - create chapter 2 content that is only in the full game
+- add level offset to empower chapter two enemies
 
 - write cutscenes
 - once you get bored, go center the layouts in battle view
@@ -123,7 +132,10 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
-- 
+- things I want to learn from this project
+  - localization to chinese / japanese
+  - improving a Steam page
+  - Visibility rounds effectiveness
 - one way to clearly define Generic RPG Idle (Gods of Brazil?) as a 1 player fighter game is by adding timing elements and bring the game closer to a reimagination of Shadow Hearts
 - warning on advance button that pressing it will trigger the story
 - Should have a really hard Steam achievement on early access so that players don't get satisfied at full achievements

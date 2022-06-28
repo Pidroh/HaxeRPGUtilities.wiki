@@ -1,5 +1,6 @@
 # TODO
 ```
+- main14 text distance between letters is too large, looks weird
 - test current soul crush configuration
 - create custom debug command to change level
 - hold PO and press J to open debug prompt (reusable class only used if #dev)

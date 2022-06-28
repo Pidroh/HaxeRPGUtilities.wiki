@@ -252,3 +252,12 @@
 - story text feels sliglty hard to read... but it could be ki nosei
 - time accell is there but shouldn't be
 - time bars on unknown feel very nice
+
+2022/06/28
+- no keyboard support for Start & Accept on browser
+- main14 text distance between letters is too large, looks weird
+- bunch of story cutscenes play out as soon as you begin isabel (urgent)
+- very weird bug of memory tab having an upper button near the tabs that you can press UP to get to
+  - feels as if there is either another cursor group OR some stray element being added to the story, it's opsition is weird (can also be accessed from left and right, so maybe not a different cursor group...??)
+- for the perfect UI in battle, you would need to center the battle UI (not urgent, I think)
+- sell worse equipment hover might give further details that would stop some "bug reports" and misconceptions by saying it doesn't sell items equipped to different sets
