@@ -1,8 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
 
-- create chapter 2 content that is only in the full game
 - add level offset to empower chapter two enemies
+- add enemies to enemies areas in chapter 2
+
+
 
 - write cutscenes
 - once you get bored, go center the layouts in battle view
