@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-
+- chapter 2 unlock condition
 
 
 - write cutscenes
