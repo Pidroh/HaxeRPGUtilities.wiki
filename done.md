@@ -1,5 +1,6 @@
 # TODO
 ```
+- add level offset to empower chapter two enemies
 - make chapter 2 only exist in full version
   - feels as if there is either another cursor group OR some stray element being added to the story, it's opsition is weird (can also be accessed from left and right, so maybe not a different cursor group...??)
 - MIGHT DISAPPEAR ONCE STORY STOP AUTO PLAY??? very weird bug of memory tab having an upper button near the tabs that you can press UP to get to

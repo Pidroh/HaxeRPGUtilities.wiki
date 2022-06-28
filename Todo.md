@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- add level offset to empower chapter two enemies
 - add enemies to enemies areas in chapter 2
 
 
