@@ -1,5 +1,6 @@
 # TODO
 ```
+- chapter 2 unlock condition
 - add enemies to enemies areas in chapter 2
 - add level offset to empower chapter two enemies
 - make chapter 2 only exist in full version
