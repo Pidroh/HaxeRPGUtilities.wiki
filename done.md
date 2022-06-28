@@ -1,5 +1,8 @@
 # TODO
 ```
+  - feels as if there is either another cursor group OR some stray element being added to the story, it's opsition is weird (can also be accessed from left and right, so maybe not a different cursor group...??)
+- MIGHT DISAPPEAR ONCE STORY STOP AUTO PLAY??? very weird bug of memory tab having an upper button near the tabs that you can press UP to get to
+- bunch of story cutscenes play out as soon as you begin isabel (urgent)
 - add ids to existing story 
 - customize story generation code to generate all files
 - separate story into multiple files
