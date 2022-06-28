@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- add enemies to enemies areas in chapter 2
 
 
 
