@@ -1,7 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-
-
+- test chapter 2
+https://github.com/Pidroh/HaxeRPGUtilities/issues/30
+- 0.17 issue continue
+- 0.17 demo
+- 0.17 browser
+- 0.17 full
 - write cutscenes
 - once you get bored, go center the layouts in battle view
 

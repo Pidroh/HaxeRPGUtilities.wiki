@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix some stories showing up wrong timing in full version
 - chapter 2 unlock condition
 - add enemies to enemies areas in chapter 2
 - add level offset to empower chapter two enemies
