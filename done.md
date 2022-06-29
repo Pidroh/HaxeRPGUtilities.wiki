@@ -1,5 +1,7 @@
 # TODO
 ```
+- test chapter 2
+- if full version, isabel max level 40
 - fix some stories showing up wrong timing in full version
 - chapter 2 unlock condition
 - add enemies to enemies areas in chapter 2

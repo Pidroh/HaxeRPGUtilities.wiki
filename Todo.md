@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- test chapter 2
 https://github.com/Pidroh/HaxeRPGUtilities/issues/30
 - 0.17 issue continue
 - 0.17 demo
