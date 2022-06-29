@@ -1,5 +1,8 @@
 # TODO
 ```
+- 0.17 browser
+- 0.17 issue continue
+https://github.com/Pidroh/HaxeRPGUtilities/issues/30
 - test chapter 2
 - if full version, isabel max level 40
 - fix some stories showing up wrong timing in full version

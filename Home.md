@@ -4,8 +4,13 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # CURRENT    2022 / 06 / 16
 
-- New Unknown tab bringing some resource management incremental stuff
---- VERSION 0.15 BROWSER
+
+- Rebalanced soul crush (since balance changed so much I have reset progress on all challenge areas and permanent stat boosts. Affected player will get a 10 bonus to a new special stat called "Veteran")
+- Nerfed Noblesse
+- UI updated for easier to read text
+- Double resolution support for big screens (around 1920x1080)
+- no keyboard support for Start & Accept on browser
+--- VERSION 0.17 browser
 
 - keyboard support for village
 - showing hover of equipping information when hovering over it
@@ -23,12 +28,6 @@ Welcome to the HaxeRPGUtilities wiki!
 ## NEXT VERSIONS
  
 
-- Rebalanced soul crush (since balance changed so much I have reset progress on all challenge areas and permanent stat boosts. Affected player will get a 10 bonus to a new special stat called "Veteran")
-- Nerfed Noblesse
-- UI updated for easier to read text
-- Double resolution support for big screens (around 1920x1080)
-- no keyboard support for Start & Accept on browser
---- VERSION 0.17
 
  - time boost button system
     - time boosting action
