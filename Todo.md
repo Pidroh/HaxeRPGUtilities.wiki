@@ -1,9 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- FOR CONTENT
-  - slow down everything? More duration on tasks, higher maxes and costs
   - separate need from require in sahi minds 
-  
+
 - do content or do story? I thnk I'll do content... - or maybe I should do a quick trailer
 - write cutscenes
 - once you get bored, go center the layouts in battle view
