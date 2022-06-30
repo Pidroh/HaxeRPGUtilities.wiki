@@ -1,5 +1,6 @@
 # TODO
 ```
+  - separate need from require in sahi minds 
   - slow down everything? More duration on tasks, higher maxes and costs
 - 0.17 full
 - 0.17 demo

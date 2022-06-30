@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-  - separate need from require in sahi minds 
 
 - do content or do story? I thnk I'll do content... - or maybe I should do a quick trailer
 - write cutscenes
