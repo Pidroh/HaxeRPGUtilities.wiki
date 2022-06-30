@@ -1,7 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-- 0.17 demo
-- 0.17 full
+- FOR CONTENT
+  - slow down everything? More duration on tasks, higher maxes and costs
+  - separate need from require in sahi minds 
+  
+- do content or do story? I thnk I'll do content... - or maybe I should do a quick trailer
 - write cutscenes
 - once you get bored, go center the layouts in battle view
 
@@ -9,9 +12,7 @@
 - FOR CONTENT
   - slow down everything? More duration on tasks, higher maxes and costs
   - separate need from require in sahi minds 
-  - nerf all mods? magic items (or not...)
 
---- VERSION 0.16
 
 - Mind to Sahi III
  - smile to sahi  that gets percent increases to magic attack, attack and life, while also raising some maxes
@@ -123,14 +124,15 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
-- things I want to learn from this project
-  - localization to chinese / japanese
-  - improving a Steam page
-  - Visibility rounds effectiveness
-- one way to clearly define Generic RPG Idle (Gods of Brazil?) as a 1 player fighter game is by adding timing elements and bring the game closer to a reimagination of Shadow Hearts
-- warning on advance button that pressing it will trigger the story
-- Should have a really hard Steam achievement on early access so that players don't get satisfied at full achievements
-- prepare a x20 mode to speed up game and levelling up so you can get to hard areas and debug them...? Or maybe see if you do generate some kind of super save and see how far you are pushing it
+
+PROJECT DIRECTION :
+ - add story
+ - add unknown tab content
+ - add effects (2D)
+ - redo Steam page
+ - THAT IS ALL: the structure of the game isn't solid enough (battle system is bad, level progression is boring) to warrant further development. Better off copying structure of another long-term playing game
+
+- warning on advance button that pressing it will trigger the story (did I add this anywhere???)
 
 
 # skill system

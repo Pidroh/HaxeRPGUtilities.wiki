@@ -1,5 +1,7 @@
 # TODO
 ```
+- 0.17 full
+- 0.17 demo
 - 0.17 browser
 - 0.17 issue continue
 https://github.com/Pidroh/HaxeRPGUtilities/issues/30
