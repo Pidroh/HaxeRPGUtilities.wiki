@@ -1,5 +1,6 @@
 # TODO
 ```
+- skill runtime class
 - have skill data class have only the IDs for the resources & actions
 - have an attribute in action / resource base data that links to a skill with an int
   - separate need from require in sahi minds 
