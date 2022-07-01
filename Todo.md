@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
--  have skill data 
+- generate skill runtime which will resolve resources & actions, keeping it inside the class
 - when processing skills, create the following
   - have an invisible resource for skill XP
   - have an invisible resource for skill Level
