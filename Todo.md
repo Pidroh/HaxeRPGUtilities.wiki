@@ -1,5 +1,29 @@
  # GOAL: Steam beta with test achievements
 ```
+-  have skill data 
+- when processing skills, create the following
+  - have an invisible resource for skill XP
+  - have an invisible resource for skill Level
+  - create an action to buy skill
+  - create an action to study skill
+  - in skill runtime data, keep track of both buy and study actions, along side both resources
+- how to model skill data?
+- make skills functional (buyable & studyable)
+- Clear Mist actions (require level, esoterism, mystic flowers, lots of time)
+ - each of those actions adds more of the village to explore (story-wise), and then you can explore the village to unlock actions & skills
+ - Clear Mist I -> explore lively parts of the city -> explore large building -> unlock selling
+   - if possible, have clear mist I also unlock something else, maybe something simple which can get stat bonuses (help villager to get attack bonus and some coin)
+ - Clear Mist II -> explore abandoned village -> explore the dead oca -> talk to Paje -> Comprehend the Paje -> unlock Ritualism
+
+- what content do you want to add?
+
+- create data for skill
+- add skill system
+
+- continue the story
+- add content (no new features. No grand ideas though...)
+- rendering rotation support (okay chance of reusability)
+- 
 
 - do content or do story? I thnk I'll do content... - or maybe I should do a quick trailer
 - write cutscenes

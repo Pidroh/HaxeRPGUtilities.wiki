@@ -1,5 +1,6 @@
 # TODO
 ```
+- have an attribute in action / resource base data that links to a skill with an int
   - separate need from require in sahi minds 
   - slow down everything? More duration on tasks, higher maxes and costs
 - 0.17 full
