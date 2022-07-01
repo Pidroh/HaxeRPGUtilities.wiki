@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- skill runtime array
 - feed skill runtime array which will resolve resources & actions, keeping it inside the class
 - when processing skills, create the following
   - have an invisible resource for skill XP
