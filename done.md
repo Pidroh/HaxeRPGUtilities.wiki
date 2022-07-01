@@ -1,5 +1,6 @@
 # TODO
 ```
+- feed skill runtime array which will resolve resources & actions, keeping it inside the class
 - skill runtime array
 - skill runtime class
 - have skill data class have only the IDs for the resources & actions

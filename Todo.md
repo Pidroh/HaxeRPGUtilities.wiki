@@ -1,12 +1,12 @@
  # GOAL: Steam beta with test achievements
 ```
-- feed skill runtime array which will resolve resources & actions, keeping it inside the class
-- when processing skills, create the following
-  - have an invisible resource for skill XP
+- have an invisible resource for skill XP
   - have an invisible resource for skill Level
   - create an action to buy skill
   - create an action to study skill
-  - in skill runtime data, keep track of both buy and study actions, along side both resources
+
+- read skills from json method
+- when processing skills, create the following
 - how to model skill data?
 - make skills functional (buyable & studyable)
 - Clear Mist actions (require level, esoterism, mystic flowers, lots of time)
