@@ -1,5 +1,6 @@
 # TODO
 ```
+- study hover have skill level and skill xp
 - study get XP 
 - study have requirement on acquire
   - feed skill data with the four targets
