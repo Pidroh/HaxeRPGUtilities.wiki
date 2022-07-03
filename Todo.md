@@ -1,15 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- have an invisible resource for skill XP
-  - have an invisible resource for skill Level
   - create an action to buy skill
   - create an action to study skill
 
 - read skills from json method
-- when processing skills, create the following
-- how to model skill data?
 - make skills functional (buyable & studyable)
+
 - Clear Mist actions (require level, esoterism, mystic flowers, lots of time)
  - each of those actions adds more of the village to explore (story-wise), and then you can explore the village to unlock actions & skills
  - Clear Mist I -> explore lively parts of the city -> explore large building -> unlock selling

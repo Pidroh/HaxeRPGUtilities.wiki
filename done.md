@@ -1,5 +1,7 @@
 # TODO
 ```
+  - have an invisible resource for skill Level
+- have an invisible resource for skill XP
 - fix game analytics to differentiate between Sara and Isabel
 - feed skill runtime array which will resolve resources & actions, keeping it inside the class
 - skill runtime array
