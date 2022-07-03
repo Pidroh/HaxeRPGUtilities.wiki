@@ -1,5 +1,6 @@
 # TODO
 ```
+- adjust max XP based on current level
 - study hover have skill level and skill xp
 - study get XP 
 - study have requirement on acquire

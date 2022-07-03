@@ -1,7 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
 - once XP full, level up 
-- adjust max XP based on current level
 - make skills functional (buyable & studyable)
 
 - Clear Mist actions (require level, esoterism, mystic flowers, lots of time)
