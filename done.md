@@ -1,5 +1,6 @@
 # TODO
 ```
+- study get XP 
 - study have requirement on acquire
   - feed skill data with the four targets
   - create an action to study skill

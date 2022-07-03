@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- study get XP 
 - study hover have skill level and skill xp
 - once XP full, level up 
 - adjust max XP based on current level
