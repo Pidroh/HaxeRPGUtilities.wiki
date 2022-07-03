@@ -1,5 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
+
 - have an invisible resource for skill XP
   - have an invisible resource for skill Level
   - create an action to buy skill
@@ -145,6 +146,14 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
+- THE CURRENT BATTLE SYSTEM IS BORING, NO CHOICES
+ - add choices to the battle system Slay the Spire style
+   - show enemy current defense
+   - show enemy next attack
+   - have basic weapon attacks
+    - they directly influence your next damage AND your defense
+    - they are weapon bound, not job bound
+    - fix amount of uses (recovers with enemy dead)
 
 PROJECT DIRECTION :
  - add story

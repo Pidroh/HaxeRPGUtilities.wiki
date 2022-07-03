@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix game analytics to differentiate between Sara and Isabel
 - feed skill runtime array which will resolve resources & actions, keeping it inside the class
 - skill runtime array
 - skill runtime class
