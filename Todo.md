@@ -1,8 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-
+- study get XP 
+- study hover have skill level and skill xp
+- once XP full, level up 
+- adjust max XP based on current level
 - make skills functional (buyable & studyable)
-- study skill hover with 
 
 - Clear Mist actions (require level, esoterism, mystic flowers, lots of time)
  - each of those actions adds more of the village to explore (story-wise), and then you can explore the village to unlock actions & skills

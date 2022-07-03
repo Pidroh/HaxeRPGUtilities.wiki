@@ -1,5 +1,6 @@
 # TODO
 ```
+- study have requirement on acquire
   - feed skill data with the four targets
   - create an action to study skill
   - create an action to buy skill
