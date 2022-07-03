@@ -1,5 +1,8 @@
 # TODO
 ```
+  - feed skill data with the four targets
+  - create an action to study skill
+  - create an action to buy skill
   - have an invisible resource for skill Level
 - have an invisible resource for skill XP
 - fix game analytics to differentiate between Sara and Isabel
