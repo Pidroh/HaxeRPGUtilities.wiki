@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- if level is full, disable study
 - make skills functional (buyable & studyable)
 - once skills level up, throw event
 
@@ -145,6 +144,7 @@ Can use commune to unlock stat upgrades for both girls
   - Arcania
     - 3 skills (spiritology, selling, cooking)
   - redone Steam page
+    - pay for artwork
 - THE CURRENT BATTLE SYSTEM IS BORING, NO CHOICES
  - add choices to the battle system Slay the Spire style
    - If this battle system really works well, 
