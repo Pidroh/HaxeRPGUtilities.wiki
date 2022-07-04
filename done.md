@@ -1,5 +1,7 @@
 # TODO
 ```
+- once XP full, level up 
+- do not increase level if full
 - adjust max XP based on current level
 - study hover have skill level and skill xp
 - study get XP 

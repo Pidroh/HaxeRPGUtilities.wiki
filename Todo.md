@@ -1,7 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- once XP full, level up 
+- if level is full, disable study
 - make skills functional (buyable & studyable)
+- once skills level up, throw event
 
 - Clear Mist actions (require level, esoterism, mystic flowers, lots of time)
  - each of those actions adds more of the village to explore (story-wise), and then you can explore the village to unlock actions & skills
@@ -22,11 +23,6 @@
 - do content or do story? I thnk I'll do content... - or maybe I should do a quick trailer
 - write cutscenes
 - once you get bored, go center the layouts in battle view
-
-
-- FOR CONTENT
-  - slow down everything? More duration on tasks, higher maxes and costs
-  - separate need from require in sahi minds 
 
 
 - Mind to Sahi III
@@ -139,20 +135,35 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
+
+- final content of the game
+  - four chapters of story
+  - chinese localization
+  - japanese localization
+  - visual effects
+  - sound effects
+  - Arcania
+    - 3 skills (spiritology, selling, cooking)
+  - redone Steam page
 - THE CURRENT BATTLE SYSTEM IS BORING, NO CHOICES
  - add choices to the battle system Slay the Spire style
+   - If this battle system really works well, 
+     no need to make party-based break-oriented battle system
    - show enemy current defense
    - show enemy next attack
    - have basic weapon attacks
     - they directly influence your next damage AND your defense
     - they are weapon bound, not job bound
     - fix amount of uses (recovers with enemy dead)
+  
 
 PROJECT DIRECTION :
  - add story
  - add unknown tab content
+  - this is a bit out of control, need to decide on scope?
  - add effects (2D)
  - redo Steam page
+ - localize?
  - THAT IS ALL: the structure of the game isn't solid enough (battle system is bad, level progression is boring) to warrant further development. Better off copying structure of another long-term playing game
 
 - warning on advance button that pressing it will trigger the story (did I add this anywhere???)

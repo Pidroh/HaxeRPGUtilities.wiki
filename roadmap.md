@@ -31,8 +31,7 @@ Current Priority List:
   - one problem with GRI is the simplicitity of 1x1 fights
   - One way to remedy this is by adding Shadow Hearts QTE (that affects multiple turns at once)
   - Then you can also add demonic transformations and bam Brazilian Shadow Hearts (with jobs?)
-  - Shadow Hearts QTE is EASIER to add than party-based combat, but then you might aswell just bite the bullet
-   - and create your new break battle system with party members instead of being so timid
+  - Shadow Hearts QTE is EASIER to add than party-based combat, but then you might aswell just bite the bullet and create your new break battle system with party members instead of being so timid
 
  ### GRI with Graphics (added 2022/06/21 )
   - still character full body portrait during battle VS monsters (potentially pixel art battle? Or similar to dungeon game square enix, or even similar to Darkest Dungeon)
@@ -58,7 +57,7 @@ Keep going with small updates instead of trying to go for a bigger update, becau
 
 PATH 1) EA GRI => GRI => GRI Graphics => Console
 
-PATH 2) EA GRI => GRI => GRI 2 (2d gungeons and party members) => GRI1&2 Graphics => Console
+PATH 2) EA GRI => GRI => GRI 2 (2d dungeons and party members) => GRI1&2 Graphics => Console
 
 Path 1 allows you to learn more about the business side of things as you try to make GRI a commercial success earlier. It also allows you to distance yourself from GRI if needed (the idea has low commercial potential compared to deck builders or persona-likes)
 Path 2 allows you to learn more about game design and advance the engine earlier
