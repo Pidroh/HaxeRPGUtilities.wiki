@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- make skills functional (buyable & studyable)
-- once skills level up, throw event
 
 - Clear Mist actions (require level, esoterism, mystic flowers, lots of time)
  - each of those actions adds more of the village to explore (story-wise), and then you can explore the village to unlock actions & skills

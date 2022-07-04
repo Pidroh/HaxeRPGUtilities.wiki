@@ -1,5 +1,7 @@
 # TODO
 ```
+- once skills level up, throw event
+- make skills functional (buyable & studyable)
 - if level is full, disable study
 - once XP full, level up 
 - do not increase level if full
