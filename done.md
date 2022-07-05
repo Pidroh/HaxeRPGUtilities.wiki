@@ -1,5 +1,6 @@
 # TODO
 ```
+ - buy copper stone action
  - copper stone with mod for max esoterism
  - coin resource
 - once skills level up, throw event

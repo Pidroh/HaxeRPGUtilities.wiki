@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
- - buy copper stone action
  - dark leave resource
  - buy dark leaves (no effect, material only)
  - buy wallet (increases max coin) (upgrade)
