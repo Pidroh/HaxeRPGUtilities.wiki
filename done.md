@@ -1,5 +1,6 @@
 # TODO
 ```
+- make unlock selling need explore large building
 - explore large building
 - explore city action
 - clear mist action

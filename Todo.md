@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- make unlock selling need explore large building
 - selling unlock actions
 - help out kid cutting out plants (increases life, stamina and gives you some coins)
  - requires explore city
