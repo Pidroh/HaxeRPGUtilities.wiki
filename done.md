@@ -1,5 +1,10 @@
 # TODO
 ```
+ - selling basic actions
+ - buy sword statue (expensive) (upgrade)
+ - buy wallet (increases max coin) (upgrade)
+ - buy dark leaves (no effect, material only)
+ - dark leave resource
  - buy copper stone action
  - copper stone with mod for max esoterism
  - coin resource

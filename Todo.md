@@ -1,11 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
- - dark leave resource
- - buy dark leaves (no effect, material only)
- - buy wallet (increases max coin) (upgrade)
- - buy sword statue (expensive) (upgrade)
-
- - selling basic actions
  - selling unlock actions
 
  - consider doing only selling first lol and completing that first
