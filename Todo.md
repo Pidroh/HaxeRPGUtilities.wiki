@@ -1,9 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
- - buy copper stone (increases max esoterism)
+ - buy copper stone action
+ - dark leave resource
  - buy dark leaves (no effect, material only)
- - buy wallet (increases max coin)
- - buy sword statue (expensive)
+ - buy wallet (increases max coin) (upgrade)
+ - buy sword statue (expensive) (upgrade)
 
  - selling basic actions
  - selling unlock actions
