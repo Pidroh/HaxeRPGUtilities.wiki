@@ -1,29 +1,22 @@
  # GOAL: Steam beta with test achievements
 ```
- - selling unlock actions
+- make unlock selling need explore large building
+- selling unlock actions
+- help out kid cutting out plants (increases life, stamina and gives you some coins)
+ - requires explore city
+
+- feature request: event text in action (shown when complete)
+- 
 
  - consider doing only selling first lol and completing that first
 
 - implement initial actions
 - implement all arcanum content below
-
-- get the contract straight before contacting people (look for vlambeer contract thing) https://docontract.com/
-
-- candidates
- - https://www.artstation.com/minhanhnh
- - https://www.reddit.com/r/HungryArtists/comments/vr5r68/comment/iet4ttg/?utm_source=reddit&utm_medium=web2x&context=3
- - https://www.reddit.com/r/HungryArtists/comments/vr5r68/comment/iet73bf/?utm_source=reddit&utm_medium=web2x&context=3
- - https://www.artstation.com/caiusaugustus
  
 
 
 - start working on expanding rendering system for effects (think about what tasks you will need), download eff program thing, possibly buy the slash one on itch io
 
-Selling (change to commerce?)
-- sell flower for coin
-- unlock buy copper stone
-- unlock buy wallet
-- unlock buy dark leaves & sword statue
 
 Rituals
 - Ritual for Sahi -> increases some limits or whatever
@@ -162,27 +155,12 @@ Can use commune to unlock stat upgrades for both girls
 
 # TO DISCUSS
 
-- final content of the game
-  - four chapters of story
-  - chinese localization
-  - japanese localization
-  - visual effects
-  - sound effects
-  - Arcania
-    - 3 skills (spiritology, selling, cooking)
-  - redone Steam page
-    - pay for artwork
-- THE CURRENT BATTLE SYSTEM IS BORING, NO CHOICES
- - add choices to the battle system Slay the Spire style
-   - If this battle system really works well, 
-     no need to make party-based break-oriented battle system
-   - show enemy current defense
-   - show enemy next attack
-   - have basic weapon attacks
-    - they directly influence your next damage AND your defense
-    - they are weapon bound, not job bound
-    - fix amount of uses (recovers with enemy dead)
-- warning on advance button that pressing it will trigger the story (did I add this anywhere???)
+- solid artists put list somewhere
+ - https://www.artstation.com/minhanhnh
+ - https://www.reddit.com/r/HungryArtists/comments/vr5r68/comment/iet4ttg/?utm_source=reddit&utm_medium=web2x&context=3
+ - https://www.reddit.com/r/HungryArtists/comments/vr5r68/comment/iet73bf/?utm_source=reddit&utm_medium=web2x&context=3
+ - https://www.artstation.com/caiusaugustus
+
 
 
 # skill system

@@ -1,5 +1,8 @@
 # TODO
 ```
+- explore large building
+- explore city action
+- clear mist action
  - selling basic actions
  - buy sword statue (expensive) (upgrade)
  - buy wallet (increases max coin) (upgrade)
