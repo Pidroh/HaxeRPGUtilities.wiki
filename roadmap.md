@@ -23,9 +23,14 @@ Current Priority List:
 - updated capsule art (to get experience in that)
 - sounds & effects (to get experience and enhance the engine)
 - hopefully I can do one full visibility round with this update before launching
-#### minimum schedule:
+- home.md has further info
+#### initial schedule
  - August 11 - September 11 (visiblity round update with new capsule)
  - October 11 (full version) 
+
+ ### GRI expanded battle system (2022/07/05)
+ - look at designer.md for further details
+ - if you can have an advanced battle system with one party member, that puts less strain on assets. You can keep that battle system for persona too
 
  ### GRI Shadow Hearts (added 2022/06/28)
   - one problem with GRI is the simplicitity of 1x1 fights

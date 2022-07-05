@@ -25,9 +25,12 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ## NEXT VERSIONS
  
+- selling skill
+- ritual skill
+--- VERSION 0.18
 
-
- - time boost button system
+- warning on advance button that pressing it will trigger the story or go to boss
+- time boost button system
     - time boosting action
     - dot typedefs 
     - read battle only in action
@@ -39,7 +42,7 @@ Welcome to the HaxeRPGUtilities wiki!
     - support for actions to have icon
     - look up buffs in Arcanum
     - use a buff related system for speeding up time in general? (smart time up system doesn't feel that good... and a bit confusing for new players too)
---- VERSION 0.18
+--- VERSION 0.19
 
 - one extra chapter of story (might not manage to put all of it in the game)
 --- EARLY ACCESS (TENTATIVE)
@@ -47,7 +50,27 @@ Welcome to the HaxeRPGUtilities wiki!
 - center battle UI and region UI (might do it earlier)
 - find a way to buy new capsule artwork for GRI EA (but only use it when you get a VRound update)
 - sounds and effects
+- new trailer and screens
+- Chapter 2 done
+- Selling and Ritualism as functional skills
 --- EA VR UPDATE 1 (August 11 but maybe later)
+
+- Extra story and more skills
+- localization in Japanese or chinese (pick only one at first if possible)
+--- EA VR UPDATE 2
+
+
+- final content of the game
+  - four chapters of story
+  - chinese localization
+  - japanese localization
+  - visual effects
+  - sound effects
+  - Arcania
+    - 3 skills (spiritology, selling, cooking)
+  - redone Steam page
+    - pay for artwork
+--- OFFICIAL RELEASE
 
 ### UNDECIDED
 - upgrade system needs preview of what increases when upgrading

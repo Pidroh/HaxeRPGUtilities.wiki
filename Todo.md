@@ -1,21 +1,56 @@
  # GOAL: Steam beta with test achievements
 ```
+ - buy copper stone (increases max esoterism)
+ - buy dark leaves (no effect, material only)
+ - buy wallet (increases max coin)
+ - buy sword statue (expensive)
+
+ - selling basic actions
+ - selling unlock actions
+
+ - consider doing only selling first lol and completing that first
+
+- implement initial actions
+- implement all arcanum content below
+
+- get the contract straight before contacting people (look for vlambeer contract thing) https://docontract.com/
+
+- candidates
+ - https://www.artstation.com/minhanhnh
+ - https://www.reddit.com/r/HungryArtists/comments/vr5r68/comment/iet4ttg/?utm_source=reddit&utm_medium=web2x&context=3
+ - https://www.reddit.com/r/HungryArtists/comments/vr5r68/comment/iet73bf/?utm_source=reddit&utm_medium=web2x&context=3
+ - https://www.artstation.com/caiusaugustus
+ 
+
+
+- start working on expanding rendering system for effects (think about what tasks you will need), download eff program thing, possibly buy the slash one on itch io
+
+Selling (change to commerce?)
+- sell flower for coin
+- unlock buy copper stone
+- unlock buy wallet
+- unlock buy dark leaves & sword statue
+
+Rituals
+- Ritual for Sahi -> increases some limits or whatever
+- Ritual for sahi II
+- Ritual for sahi III
+- Lunar Ritual -> unlocks Lunar Energy
+- use lunar energy to embed stone and increase stat (permanent upgrade)
+- embed stone with esoterism
+- Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves)
+
+
+
+
 
 - Clear Mist actions (require level, esoterism, mystic flowers, lots of time)
  - each of those actions adds more of the village to explore (story-wise), and then you can explore the village to unlock actions & skills
  - Clear Mist I -> explore lively parts of the city -> explore large building -> unlock selling
    - if possible, have clear mist I also unlock something else, maybe something simple which can get stat bonuses (help villager to get attack bonus and some coin)
  - Clear Mist II -> explore abandoned village -> explore the dead oca -> talk to Paje -> Comprehend the Paje -> unlock Ritualism
+--END OF ARCANUM CONTENT----------------------------------------------
 
-- what content do you want to add?
-
-- create data for skill
-- add skill system
-
-- continue the story
-- add content (no new features. No grand ideas though...)
-- rendering rotation support (okay chance of reusability)
-- 
 
 - do content or do story? I thnk I'll do content... - or maybe I should do a quick trailer
 - write cutscenes
@@ -153,17 +188,6 @@ Can use commune to unlock stat upgrades for both girls
     - they directly influence your next damage AND your defense
     - they are weapon bound, not job bound
     - fix amount of uses (recovers with enemy dead)
-  
-
-PROJECT DIRECTION :
- - add story
- - add unknown tab content
-  - this is a bit out of control, need to decide on scope?
- - add effects (2D)
- - redo Steam page
- - localize?
- - THAT IS ALL: the structure of the game isn't solid enough (battle system is bad, level progression is boring) to warrant further development. Better off copying structure of another long-term playing game
-
 - warning on advance button that pressing it will trigger the story (did I add this anywhere???)
 
 

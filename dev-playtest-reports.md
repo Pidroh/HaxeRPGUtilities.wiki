@@ -261,3 +261,7 @@
   - feels as if there is either another cursor group OR some stray element being added to the story, it's opsition is weird (can also be accessed from left and right, so maybe not a different cursor group...??)
 - for the perfect UI in battle, you would need to center the battle UI (not urgent, I think)
 - sell worse equipment hover might give further details that would stop some "bug reports" and misconceptions by saying it doesn't sell items equipped to different sets
+
+2022/07/05
+- not always obvious you got a new equipment (hard to notice)
+- the battle system isn't boring...  maybe it is because I'm on Isabel mode where a  lot happens fast, lots of cutscenes and stuff
