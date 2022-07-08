@@ -1,5 +1,9 @@
 # TODO
 ```
+- create story
+ - requires explore city
+- help out kid cutting out plants (increases life, stamina and gives you some coins)
+- selling unlock actions
 - make unlock selling need explore large building
 - explore large building
 - explore city action

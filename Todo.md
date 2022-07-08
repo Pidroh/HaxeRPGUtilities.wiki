@@ -1,17 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- selling unlock actions
-- help out kid cutting out plants (increases life, stamina and gives you some coins)
- - requires explore city
-
-- feature request: event text in action (shown when complete)
-- 
-
- - consider doing only selling first lol and completing that first
-
-- implement initial actions
-- implement all arcanum content below
- 
+- implement new chapter two stages inside an if (true) that will become false
+- make sure to turn if (true) into false, just in case
+- implement rituals 
 
 
 - start working on expanding rendering system for effects (think about what tasks you will need), download eff program thing, possibly buy the slash one on itch io
@@ -153,7 +144,10 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
-
+- the story ends (maybe not the first game, but to second or so) with everybody dying lol except that Isabel transfers all her powers to a pendant made up of a piece of the crystal. Then she sends that pendant to the past, in hope of it changing everything, she then picks up the pendant as a child in the past, ending the series
+- Then an alternative universe is born where Isabel has friends lol so she can kill her friends and have some drama and all, but the story doesn't deviate that much
+- https://www.instagram.com/tv/CfrYuMLoLV6/?utm_source=ig_web_copy_link
+- get suggestions on Discord channel, also bugs (some good stuff there, don't miss it)
 - solid artists put list somewhere
  - https://www.artstation.com/minhanhnh
  - https://www.reddit.com/r/HungryArtists/comments/vr5r68/comment/iet4ttg/?utm_source=reddit&utm_medium=web2x&context=3
@@ -298,7 +292,7 @@ WINNER: Battle Result button
 - Isabel receives a letter from Iracema asking her and Marino to meet at the Caxambu waterfalls. They accept. 
 - On the way Isabel tells Marino that she doesn't trust Iracema, but she is willing to use her. Marino says Isabel is being reckless and naive. Isabel says Marino is too cautious.
 - They fight many battles and then they arrive. Iracema says that Pedro the IV is immortal. Isabel says she knows. Because he has the crystal of Ice. Iracema then goes further ahead. They fight more battles
-- Iracema says she supposes Marino's plan is to have Tayra's leader use his crystal against Pedro kill him. Iracema says that, instead, Isabel should steal the crystal and use it to kill the opponent, if she has the determination and courage. Iracema goes further ahead
+- Iracema says she supposes Marino's plan is to have Tayra's leader use his crystal against Pedro to kill him. Iracema says that, instead, Isabel should steal the crystal and use it to kill the opponent, if she has the determination and courage. Iracema goes further ahead
 - A powerful monster appears, Marino says that Iracema plans to have them killed. Isabel asks that he is wrong, that she is testing her. 
 - Marino can no longer advance because of a force field, Isabel goes meet Iracema by herself
 - Iracema says that Isabel is "the real thing". That she really might be able to kill Pedro and also fulfill Iracema's wish. Isabel asks Iracema what her wish is, she says it is not yet time she knows.
