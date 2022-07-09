@@ -1,7 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- how am I gonna get the image size :(  :( :(  guess I'll use another haxe external tool...
-- macro class that will read through all sprites in the game and automatically load them
+- make autogen sprite class use sprite class instead of typedef (possibly have an option or whatever)
+- make autogen sprite class also have a map of all sprites
+
 - create class for spriteregion instead of sprite (has a subregion of a sprite)
 - try out mechanism for drawing animations on spine
 - decide on texture for slash

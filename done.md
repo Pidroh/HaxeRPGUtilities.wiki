@@ -1,5 +1,6 @@
 # TODO
 ```
+- delete old macro class for sprites
 - investigate eff
 - create story
  - requires explore city
