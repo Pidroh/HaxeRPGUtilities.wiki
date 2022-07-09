@@ -1,5 +1,6 @@
 # TODO
 ```
+- slots with "-m" do not get autoloaded
 - continue automatic spine sprite loading 
 - make autogen sprite class also have a map of all sprites
 - make autogen sprite class use sprite class instead of typedef (possibly have an option or whatever)

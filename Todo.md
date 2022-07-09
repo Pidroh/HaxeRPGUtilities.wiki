@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- slots with "-m" do not get autoloaded
 - create slash animation after rewatching ludumd are winner games
 
 - try out mechanism for drawing animations on spine
