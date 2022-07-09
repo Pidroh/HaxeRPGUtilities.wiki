@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- make autogen sprite class use sprite class instead of typedef (possibly have an option or whatever)
 - make autogen sprite class also have a map of all sprites
 
 - create class for spriteregion instead of sprite (has a subregion of a sprite)
