@@ -1,5 +1,13 @@
  # GOAL: Steam beta with test achievements
 ```
+- how am I gonna get the image size :(  :( :(  guess I'll use another haxe external tool...
+- macro class that will read through all sprites in the game and automatically load them
+- create class for spriteregion instead of sprite (has a subregion of a sprite)
+- try out mechanism for drawing animations on spine
+- decide on texture for slash
+- white circle texture for the overlay effect
+- think up on how to draw the animations automatically (without sprite binding)
+
 - implement new chapter two stages inside an if (true) that will become false
 - make sure to turn if (true) into false, just in case
 - implement rituals 

@@ -1,5 +1,6 @@
 # TODO
 ```
+- investigate eff
 - create story
  - requires explore city
 - help out kid cutting out plants (increases life, stamina and gives you some coins)
