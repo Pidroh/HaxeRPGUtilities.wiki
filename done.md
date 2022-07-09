@@ -1,5 +1,6 @@
 # TODO
 ```
+- move actions json to own file and load with macro
 - slots with "-m" do not get autoloaded
 - continue automatic spine sprite loading 
 - make autogen sprite class also have a map of all sprites
