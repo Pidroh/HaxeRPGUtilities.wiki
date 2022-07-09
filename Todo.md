@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- continue automatic spine sprite loading 
 - slots with "-m" do not get autoloaded
 - create slash animation after rewatching ludumd are winner games
 
