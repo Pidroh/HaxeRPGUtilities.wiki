@@ -1,8 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-- make autogen sprite class also have a map of all sprites
 
-- create class for spriteregion instead of sprite (has a subregion of a sprite)
+- continue automatic spine sprite loading 
+- slots with "-m" do not get autoloaded
+- create slash animation after rewatching ludumd are winner games
+
 - try out mechanism for drawing animations on spine
 - decide on texture for slash
 - white circle texture for the overlay effect
