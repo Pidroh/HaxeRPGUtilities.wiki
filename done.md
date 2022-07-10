@@ -1,5 +1,6 @@
 # TODO
 ```
+- create autogen class that generates a class with all text files using fileembedder macro (nodeJS + macro separately)
 - make sure current mechanism for loading json is safe in unity
 - actual render of spine sprite binding
 - create slash animation after rewatching ludumd are winner games
