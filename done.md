@@ -1,5 +1,6 @@
 # TODO
 ```
+- actual render of spine sprite binding
 - create slash animation after rewatching ludumd are winner games
 - white circle texture for the overlay effect
 - decide on texture for slash
