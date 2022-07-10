@@ -1,5 +1,8 @@
 # TODO
 ```
+- create slash animation after rewatching ludumd are winner games
+- white circle texture for the overlay effect
+- decide on texture for slash
 - move actions json to own file and load with macro
 - slots with "-m" do not get autoloaded
 - continue automatic spine sprite loading 

@@ -1,11 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- create slash animation after rewatching ludumd are winner games
-
+- actual render of spine sprite binding
 - try out mechanism for drawing animations on spine
-- decide on texture for slash
-- white circle texture for the overlay effect
-- think up on how to draw the animations automatically (without sprite binding)
 
 - implement new chapter two stages inside an if (true) that will become false
 - make sure to turn if (true) into false, just in case
