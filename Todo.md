@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
+- create autogen class that generates a class with all text files using fileembedder macro (nodeJS + macro separately)
 - try out mechanism for drawing animations on spine
-
 - implement new chapter two stages inside an if (true) that will become false
 - make sure to turn if (true) into false, just in case
 - implement rituals 
