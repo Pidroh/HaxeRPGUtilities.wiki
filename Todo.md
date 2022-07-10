@@ -1,5 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
+- get scaling from bone too
 - try out mechanism for drawing animations on spine
 - implement new chapter two stages inside an if (true) that will become false
 - make sure to turn if (true) into false, just in case
