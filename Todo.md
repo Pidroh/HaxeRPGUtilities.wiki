@@ -1,9 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
-
-- get scaling from bone too
+- get color from slot
 - try out mechanism for drawing animations on spine
 - fix problems (green)
 
@@ -11,7 +8,7 @@
 
 - after release, maybe I should revert the repository to that point in time and create a new branch, to export to itch io...? And possibly fix bugs... Not sure at all :( :( :( 
 
-
+- selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
 - mystic elf bug
 - noblesse bugs
 

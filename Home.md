@@ -28,6 +28,7 @@ Welcome to the HaxeRPGUtilities wiki!
 - selling skill
 - mystic elf bug
 - noblesse bugs
+- selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
 --- VERSION 0.18
 
 - ritual skill

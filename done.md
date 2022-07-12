@@ -1,5 +1,6 @@
 # TODO
 ```
+- get scaling from bone too
 - reply to review
 - update steam build with fixed build
 - fix turnRecharge not check null bug
