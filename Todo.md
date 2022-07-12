@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- update steam photos
+- update steam build with fixed build
 - reply to review
 
 - selling icon of resource is wrong sometimes (probably after needing stones to upgrade)

@@ -1,5 +1,7 @@
 # TODO
 ```
+- fix turnRecharge not check null bug
+- update steam photos
 - reduce unlock level for auto-advance
 - create new branch for Steam release
 - release
