@@ -265,3 +265,10 @@
 2022/07/05
 - not always obvious you got a new equipment (hard to notice)
 - the battle system isn't boring...  maybe it is because I'm on Isabel mode where a  lot happens fast, lots of cutscenes and stuff
+
+2022/07/12
+- story images for Isabel and Sara missing
+- lots of green everywhere lol
+- all story images are missing
+- not always obvious you got a new equipment (hard to notice) 
+- I feel like the first stage you fight in, you are killing enemies before they can attack, which makes it hard to understand that it's a battle, maybe

@@ -7,9 +7,7 @@ Focus: Turn-based combat where you manage multiple builds instead of just one
 Quality game with a focus => Good Reviews => Console Release
 
 Current Priority List:
-- keep adding content for early access
-- for early access
- - continue story mode
+- get early access update 1 ready
 
 - for full version (tentative)
  - learning experiences
@@ -22,10 +20,10 @@ Current Priority List:
 - 4 chapters
 - updated capsule art (to get experience in that)
 - sounds & effects (to get experience and enhance the engine)
-- hopefully I can do one full visibility round with this update before launching
+- hopefully I can do one full visibility round with an update before launching
 - home.md has further info
 #### initial schedule
- - August 11 - September 11 (visiblity round update with new capsule)
+ - August 11 ~ September 11 (visiblity round update with new capsule)
  - October 11 (full version) 
 
  ### GRI expanded battle system (2022/07/05)

@@ -1,5 +1,8 @@
 # TODO
 ```
+- reduce unlock level for auto-advance
+- create new branch for Steam release
+- release
 - enforce auto sprite scaling
 - create scaling for skeleton autoSprites ONLY
 - apply pivot to draw sprite method

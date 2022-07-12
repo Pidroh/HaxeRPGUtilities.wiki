@@ -1,14 +1,25 @@
  # GOAL: Steam beta with test achievements
 ```
+- update steam photos
+- reply to review
+
+- selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
+
 - get scaling from bone too
 - try out mechanism for drawing animations on spine
+- fix problems (green)
+
+- unity release checklist with resolution checks
+
+- after release, maybe I should revert the repository to that point in time and create a new branch, to export to itch io...? And possibly fix bugs... Not sure at all :( :( :( 
+
+
+- mystic elf bug
+- noblesse bugs
+
 - implement new chapter two stages inside an if (true) that will become false
 - make sure to turn if (true) into false, just in case
 - implement rituals 
-
-
-- start working on expanding rendering system for effects (think about what tasks you will need), download eff program thing, possibly buy the slash one on itch io
-
 
 Rituals
 - Ritual for Sahi -> increases some limits or whatever
@@ -19,22 +30,12 @@ Rituals
 - embed stone with esoterism
 - Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves)
 
-
-
-
-
 - Clear Mist actions (require level, esoterism, mystic flowers, lots of time)
  - each of those actions adds more of the village to explore (story-wise), and then you can explore the village to unlock actions & skills
  - Clear Mist I -> explore lively parts of the city -> explore large building -> unlock selling
    - if possible, have clear mist I also unlock something else, maybe something simple which can get stat bonuses (help villager to get attack bonus and some coin)
  - Clear Mist II -> explore abandoned village -> explore the dead oca -> talk to Paje -> Comprehend the Paje -> unlock Ritualism
 --END OF ARCANUM CONTENT----------------------------------------------
-
-
-- do content or do story? I thnk I'll do content... - or maybe I should do a quick trailer
-- write cutscenes
-- once you get bored, go center the layouts in battle view
-
 
 - Mind to Sahi III
  - smile to sahi  that gets percent increases to magic attack, attack and life, while also raising some maxes
@@ -146,15 +147,6 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
-- the story ends (maybe not the first game, but to second or so) with everybody dying lol except that Isabel transfers all her powers to a pendant made up of a piece of the crystal. Then she sends that pendant to the past, in hope of it changing everything, she then picks up the pendant as a child in the past, ending the series
-- Then an alternative universe is born where Isabel has friends lol so she can kill her friends and have some drama and all, but the story doesn't deviate that much
-- https://www.instagram.com/tv/CfrYuMLoLV6/?utm_source=ig_web_copy_link
-- get suggestions on Discord channel, also bugs (some good stuff there, don't miss it)
-- solid artists put list somewhere
- - https://www.artstation.com/minhanhnh
- - https://www.reddit.com/r/HungryArtists/comments/vr5r68/comment/iet4ttg/?utm_source=reddit&utm_medium=web2x&context=3
- - https://www.reddit.com/r/HungryArtists/comments/vr5r68/comment/iet73bf/?utm_source=reddit&utm_medium=web2x&context=3
- - https://www.artstation.com/caiusaugustus
 
 
 

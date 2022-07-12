@@ -26,9 +26,13 @@ Welcome to the HaxeRPGUtilities wiki!
 ## NEXT VERSIONS
  
 - selling skill
-- ritual skill
+- mystic elf bug
+- noblesse bugs
 --- VERSION 0.18
 
+- ritual skill
+- change equipment set without changing equipment
+- more sets to use instead of just 5
 - warning on advance button that pressing it will trigger the story or go to boss
 - time boost button system
     - time boosting action
