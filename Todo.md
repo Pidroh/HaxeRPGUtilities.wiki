@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- get color from slot
 - try out mechanism for drawing animations on spine
 - fix problems (green)
 

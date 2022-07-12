@@ -1,5 +1,6 @@
 # TODO
 ```
+- get color from slot
 - get scaling from bone too
 - reply to review
 - update steam build with fixed build
