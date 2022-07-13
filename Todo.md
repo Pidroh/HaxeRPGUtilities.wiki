@@ -1,11 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- try out mechanism for drawing animations on spine
-- fix problems (green)
-
-- unity release checklist with resolution checks
-
-- after release, maybe I should revert the repository to that point in time and create a new branch, to export to itch io...? And possibly fix bugs... Not sure at all :( :( :( 
 
 - selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
 - mystic elf bug
@@ -141,6 +135,20 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
+- unity release checklist with resolution checks
+- ways to enhance player experience
+ - give meaningful choices
+  - give meaningful choices when the player succeeds
+    - triple choices when clear normal area 
+       - get XP, get equipment, get lagrima, etc
+       - easiest to make
+    - triple choices when level up 
+       - add augment system so you can get augments which are similar to equips when you 
+       level up, while also being possible to level up existing augments
+       - most complicated to make
+    - triple choice when clear challenge area 
+       - complicated because of how the game is balanced, what would you give, only some separate new resource progression system would make sense I think)
+       - if those new resources only get you arcania upgrades it shouldn't be as complicated as the augment system but it would need to have extra development to make it sustainable
 
 
 

@@ -1,5 +1,10 @@
 # TODO
 ```
+- problem story images not showing up because jpg
+- change png loader to include the entire file name in the path
+- add file path to sprite
+- fix problems (green)
+- try out mechanism for drawing animations on spine
 - get color from slot
 - get scaling from bone too
 - reply to review
