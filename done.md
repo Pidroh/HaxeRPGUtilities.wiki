@@ -1,5 +1,7 @@
 # TODO
 ```
+- level up effect on character made in Spine
+- choose texture for level up come down
 - show animation only once
 - correctly position hit effect during hit
 - problem story images not showing up because jpg

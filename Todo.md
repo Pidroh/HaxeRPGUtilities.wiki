@@ -1,5 +1,19 @@
  # GOAL: Steam beta with test achievements
 ```
+- level up effect for text
+  - take a quick look again at the effect in diablo immortal
+
+- POSSIBLE ANIMATIONS:
+ LEVEL UP
+ AREA COMPLETE
+ - get diablo immortal reference
+ - get houshi shoujo 
+   - https://www.youtube.com/watch?v=DTLk5IbKShk
+   - 
+ - get ludum dare games (might be simpler)
+   - darksoil overgame overdisk and others
+
+
 
 - selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
 - mystic elf bug
@@ -135,6 +149,12 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
+- button to play as Yuu as soon as you finish Isabel
+- Yuu have procedural side dungeons that require a certain progress in lagrima continent
+  - have around 50 of those, shown in region tab. They have a fixed number of areas and harsher enemy scaling on boss areas. There is variety, some of those regions are very low on enemy count but have stronger enemies, while some might have a ridiculous amount of enemies. Completing those regions unlocks an upgrade in Unknown tab (also procedurally generated) based on the regions. Completing one of those regions make it disappear from the list.
+- monsters drop Tau essence in multiple colors. To raise max tau, you need to use upgrades (different colors can upgrade different color maxes). You can use tau to get various upgrades (up to a max level though). You will also be able to refine Tau into higher forms for costly upgrades. That will require Tau knowledge, which is a skill unlocked after Ritualism.
+  - with this, you will have something for enemies to drop, also variety of battle prizes for triple choices
+
 - unity release checklist with resolution checks
 - ways to enhance player experience
  - give meaningful choices
