@@ -1,5 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
+- add to discuss some solution for Unity testing (have a long checklist of things to check?)
 - level up effect for text
   - take a quick look again at the effect in diablo immortal
 
