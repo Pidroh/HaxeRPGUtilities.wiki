@@ -1,5 +1,7 @@
 # TODO
 ```
+- show animation only once
+- correctly position hit effect during hit
 - problem story images not showing up because jpg
 - change png loader to include the entire file name in the path
 - add file path to sprite
