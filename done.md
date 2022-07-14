@@ -1,5 +1,7 @@
 # TODO
 ```
+- create spine text parsing and data format
+- rename effect textures to have e_ before them
 - level up effect added to spine
 - level up effect on character made in Spine
 - choose texture for level up come down

@@ -1,7 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-
-  - add to discuss some solution for Unity testing (have a long checklist of things to check?)
+- create text rendering on top of sprite rendering (might have to change eventually)
+- add an extra animation (possibly on a different animation) for extra text
+  - the image: a little ball drops down and then explodes and some text comes out
+    - the text would be for level up "Attack+1" "Magic Attack+1" etc
+    - for area clear it would be XP + NNNN
+- add to discuss some solution for Unity testing (have a long checklist of things to check?)
 
 - POSSIBLE ANIMATIONS:
  LEVEL UP
