@@ -1,5 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
+-  separate 
+- add ints for spine filtering
+- add filter to bones
+- only render skeleton if correct filter
+
+
 - add an extra animation (possibly on a different animation) for extra text
   - the image: a little ball drops down and then explodes and some text comes out
     - the text would be for level up "Attack+1" "Magic Attack+1" etc

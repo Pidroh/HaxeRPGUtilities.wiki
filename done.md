@@ -1,5 +1,6 @@
 # TODO
 ```
+- create gri view constants
 - create text rendering on top of sprite rendering (might have to change eventually)
 - create spine text parsing and data format
 - rename effect textures to have e_ before them
