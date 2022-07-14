@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- create text rendering on top of sprite rendering (might have to change eventually)
 - add an extra animation (possibly on a different animation) for extra text
   - the image: a little ball drops down and then explodes and some text comes out
     - the text would be for level up "Attack+1" "Magic Attack+1" etc
