@@ -9,7 +9,7 @@
   - get XP animation with progressive bar
   - item upgrade animation
   - item equip animation on slot
-  - 
+  - change tab little transition
 - low frequency
   - add animation for new feature unlock in unknown tab
   - skill unlock animation
