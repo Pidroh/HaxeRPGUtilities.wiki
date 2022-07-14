@@ -1,6 +1,18 @@
  # GOAL: Steam beta with test achievements
 ```
-
+- high frequency
+  - add level up animation to game
+  - area clear animation in spine
+  - add area clear animation to game
+  - tab modified system with red dot
+  - new button with red dot
+  - get XP animation with progressive bar
+  - item upgrade animation
+  - item equip animation on slot
+  - 
+- low frequency
+  - add animation for new feature unlock in unknown tab
+  - skill unlock animation
 
 - add an extra animation (possibly on a different animation) for extra text
   - the image: a little ball drops down and then explodes and some text comes out
