@@ -1,5 +1,6 @@
 # TODO
 ```
+- separate spinemanager from spinegroup
 - create gri view constants
 - create text rendering on top of sprite rendering (might have to change eventually)
 - create spine text parsing and data format

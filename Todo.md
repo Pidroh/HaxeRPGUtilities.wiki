@@ -1,9 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
--  separate 
-- add ints for spine filtering
-- add filter to bones
-- only render skeleton if correct filter
 
 
 - add an extra animation (possibly on a different animation) for extra text
