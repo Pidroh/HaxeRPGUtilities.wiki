@@ -1,12 +1,14 @@
  # GOAL: Steam beta with test achievements
 ```
-- add player level up animatino using the hit bone (might create a new bone...)
-- add level up animation to game
+- area complete animation to game
+- mystic elf should have really high magic attack not just attack
+
 
 
 - I think I have to reduce my anxiety towards this game
  - learn what I can and try out the things I want to try out
  - move on without thinking too much about it
+ - just make the game look better without thinking about it
 
 
 - high frequency
