@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
 - area complete animation to game
-- mystic elf should have really high magic attack not just attack
+
 
 
 

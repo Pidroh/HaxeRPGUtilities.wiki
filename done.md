@@ -1,5 +1,7 @@
 # TODO
 ```
+- mystic elf max life fix
+- mystic elf should have really high magic attack not just attack
 - add level up animation to game
 - separate spinemanager from spinegroup
 - create gri view constants
