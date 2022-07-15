@@ -1,5 +1,14 @@
  # GOAL: Steam beta with test achievements
 ```
+- add player level up animatino using the hit bone (might create a new bone...)
+- add level up animation to game
+
+
+- I think I have to reduce my anxiety towards this game
+ - learn what I can and try out the things I want to try out
+ - move on without thinking too much about it
+
+
 - high frequency
   - add level up animation to game
   - area clear animation in spine
@@ -9,7 +18,8 @@
   - get XP animation with progressive bar
   - item upgrade animation
   - item equip animation on slot
-  - change tab little transition
+  - change tab little transition (even just transparency is nice but any sort of animation would be cool)
+    - one idea is to have an offset based on your Y and X, that way the screen will come together faster up and slower down, creating the cool classic UI transition effect
 - low frequency
   - add animation for new feature unlock in unknown tab
   - skill unlock animation
