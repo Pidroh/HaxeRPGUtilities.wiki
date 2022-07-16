@@ -1,5 +1,9 @@
 # TODO
 ```
+- upload steam full
+- upload steam demo
+- export steam
+- export browser
 - mystic elf max life fix
 - mystic elf should have really high magic attack not just attack
 - add level up animation to game
