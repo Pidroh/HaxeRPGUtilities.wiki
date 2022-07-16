@@ -1,8 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
+
 - area complete animation to game
-
-
 
 
 - I think I have to reduce my anxiety towards this game
@@ -178,6 +177,10 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
+- add events sooner so you can get active XP for players
+- remove XP limits (or greatly increase them, x25 or something)
+- nerf max area XP and nerf enemy XP on higher stages 
+
 - button to play as Yuu as soon as you finish Isabel
 - Yuu have procedural side dungeons that require a certain progress in lagrima continent
   - have around 50 of those, shown in region tab. They have a fixed number of areas and harsher enemy scaling on boss areas. There is variety, some of those regions are very low on enemy count but have stronger enemies, while some might have a ridiculous amount of enemies. Completing those regions unlocks an upgrade in Unknown tab (also procedurally generated) based on the regions. Completing one of those regions make it disappear from the list.
