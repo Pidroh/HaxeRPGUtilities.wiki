@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- area complete animation to game
 - aggressive moon / agressive moon
 - beserker - berserker
 - selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
