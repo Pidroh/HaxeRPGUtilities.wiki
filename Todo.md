@@ -1,13 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- animation on spine
-- area complete
-  - panel goes from left to right (around equipment drop)
-    - fade in
-  - circle appears fast and then solid checking appears, large-to-normal
-  - text appears
-  
-
 - area complete animation to game
 - aggressive moon / agressive moon
 - beserker - berserker

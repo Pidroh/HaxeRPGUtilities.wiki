@@ -1,5 +1,6 @@
 # TODO
 ```
+- animation on spine
 - change branch back
 - upload steam full
 - upload steam demo
