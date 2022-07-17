@@ -1,8 +1,17 @@
  # GOAL: Steam beta with test achievements
 ```
-- change branch back
-- area complete animation to game
+- animation on spine
+- area complete
+  - panel goes from left to right (around equipment drop)
+    - fade in
+  - circle appears fast and then solid checking appears, large-to-normal
+  - text appears
+  
 
+- area complete animation to game
+- aggressive moon / agressive moon
+- beserker - berserker
+- selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
 
 - I think I have to reduce my anxiety towards this game
  - learn what I can and try out the things I want to try out
@@ -10,7 +19,7 @@
  - just make the game look better without thinking about it
 
 
-- high frequency
+- high frequency polish
   - add level up animation to game
   - area clear animation in spine
   - add area clear animation to game
@@ -21,7 +30,7 @@
   - item equip animation on slot
   - change tab little transition (even just transparency is nice but any sort of animation would be cool)
     - one idea is to have an offset based on your Y and X, that way the screen will come together faster up and slower down, creating the cool classic UI transition effect
-- low frequency
+- low frequency polish
   - add animation for new feature unlock in unknown tab
   - skill unlock animation
 
@@ -31,21 +40,6 @@
     - for area clear it would be XP + NNNN
 - add to discuss some solution for Unity testing (have a long checklist of things to check?)
 
-- POSSIBLE ANIMATIONS:
- LEVEL UP
- AREA COMPLETE
- - get diablo immortal reference
- - get houshi shoujo 
-   - https://www.youtube.com/watch?v=DTLk5IbKShk
-   - 
- - get ludum dare games (might be simpler)
-   - darksoil overgame overdisk and others
-
-
-
-- selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
-- mystic elf bug
-- noblesse bugs
 
 - implement new chapter two stages inside an if (true) that will become false
 - make sure to turn if (true) into false, just in case
@@ -177,6 +171,19 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
+- decide minimum date for update
+- decide new tentative update content (limited scope or change it to have a bit more balance of polish / content / marketingness)
+- each update should have:
+ - marketingness
+ - sustainable content (infinite or potentially infinite)
+ - polish / ease of use (at least until satisfied)
+- consider launching an update without updated trailer
+  - new capsule
+  - new effects
+  - new content
+  - no sound yet
+
+
 - add events sooner so you can get active XP for players
 - remove XP limits (or greatly increase them, x25 or something)
 - nerf max area XP and nerf enemy XP on higher stages 
