@@ -1,5 +1,7 @@
 # TODO
 ```
+- call update method of gri control settings
+- instantiate gri control settings in gricontroltitle
 - make settings control change betweeen modes correctly
 - store wheel visibility somewhere
 - add settings label showing current settings (possibly to same layout)

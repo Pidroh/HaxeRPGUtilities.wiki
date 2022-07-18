@@ -1,8 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- instantiate gri control settings in gricontroltitle
-- call update method of gri control settings
-
+- 
 - settings menu
 - write specification of event system
 
