@@ -1,5 +1,6 @@
 # TODO
 ```
+- add settings button for increasing and decreasing mouse wheel power
 - tag settings
 - settings control class
 - area complete animation to game
