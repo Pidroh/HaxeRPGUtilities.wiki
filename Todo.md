@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- 
-- settings menu
 - write specification of event system
 
 - decide next tasks
@@ -171,6 +169,7 @@ Can use commune to unlock stat upgrades for both girls
 - have greater bonuses for practice level which are not random and you can assign per set
 
 # TO DISCUSS
+- skill filter
 - decide minimum date for update
 - decide new tentative update content (limited scope or change it to have a bit more balance of polish / content / marketingness)
 - each update should have:

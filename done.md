@@ -1,5 +1,8 @@
 # TODO
 ```
+- settings menu
+- make buttons change value
+- show current value in label
 - call update method of gri control settings
 - instantiate gri control settings in gricontroltitle
 - make settings control change betweeen modes correctly
