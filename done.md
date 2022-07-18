@@ -1,5 +1,7 @@
 # TODO
 ```
+- tag settings
+- settings control class
 - area complete animation to game
 - test capsule to reply to Caio
 - animation on spine

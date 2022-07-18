@@ -1,5 +1,15 @@
  # GOAL: Steam beta with test achievements
 ```
+- add settings button for increasing and decreasing mouse wheel power
+- add settings label showing current settings
+- settings menu
+- write specification of event system
+
+- decide next tasks
+  - chapter 2 later half in-game integration?
+  - side quest system (not side quest but event system)
+  - rituals
+
 - aggressive moon / agressive moon
 - beserker - berserker
 - selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
