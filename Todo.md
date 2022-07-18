@@ -1,9 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
+- store wheel visibility somewhere
 - make settings control change betweeen modes correctly
 - instantiate gri control settings in gricontroltitle
 - call update method of gri control settings
-- add settings label showing current settings
+
 - settings menu
 - write specification of event system
 
