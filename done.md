@@ -1,5 +1,6 @@
 # TODO
 ```
+- store wheel visibility somewhere
 - add settings label showing current settings (possibly to same layout)
 - add settings button for increasing and decreasing mouse wheel power
 - tag settings
