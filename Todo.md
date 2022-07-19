@@ -1,5 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
+- bool to stop enemy generation in battlemanager
+- create 3 exploration buttons in view
+- clicking an exploration button resumes battle and you fight one enemy normally
+- 
+- milestone 1: fight enemy, upgrade equipment, get free money
 
 - fight an enemy
 - fight a slightly stronger enemy

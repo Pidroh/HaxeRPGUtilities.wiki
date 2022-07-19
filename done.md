@@ -1,5 +1,6 @@
 # TODO
 ```
+- control & view class
 - create data structure for option
 - change branch
 - fix repository
