@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix repository
 
 - fight an enemy
 - fight a slightly stronger enemy

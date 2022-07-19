@@ -1,5 +1,8 @@
 # TODO
 ```
+- create data structure for option
+- change branch
+- fix repository
 - settings menu
 - make buttons change value
 - show current value in label
