@@ -1,6 +1,6 @@
 # ROADMAP
-Current Goal: release on Steam early access
-Concurrent Goal: remake Crystal League?
+Current Goal: release update 1 of GRI
+Concurrent Goal: Monster Card prototype
 
 Focus: Turn-based combat where you manage multiple builds instead of just one
 
@@ -8,11 +8,11 @@ Quality game with a focus => Good Reviews => Console Release
 
 Current Priority List:
 - get early access update 1 ready
-
+- after update 1: monster card life sim steam page setup
 - for full version (tentative)
  - learning experiences
   - localization to chinese / japanese
-  - improving a Steam page
+  - improving Steam page
   - Visibility rounds effectiveness
 
 
@@ -22,31 +22,25 @@ Current Priority List:
 - sounds & effects (to get experience and enhance the engine)
 - hopefully I can do one full visibility round with an update before launching
 - home.md has further info
-#### initial schedule
- - August 11 ~ September 11 (visiblity round update with new capsule)
- - October 11 (full version) 
+#### simplest minimum schedule
+ - August 11 ~ September 11 
+   - visibility round update with new capsule
+   - start working on Monster Card Lifesim steam page
+ - October 11 : full version
+
+ ### Why next Steam page will be Monster Card life sim and not GRI graphics (2022/07/19) 
+ - I just launched GRI in early access. Not sure if people would be happy that a new steam page for a remake thingy is already up while I'm still finishing up the game. And then, I'm not sure if it even matters in the first place because the game is not getting a whole lot of sales in the first place.
+ - GRI didn't do well so spending too much time on it isn't the best idea ever lol
+    - if you want to invest in incremental / idle games, you need to have more than combat since that is done to death and not so popular
+       - Feartress isn't exactly a best seller either so aiming for that genre and graphics level isn't so good either I think
+ - The card game system is already battle proven (ingress / crystal league), can just add my own spin
+ - I wanna make a game in present times lol
 
  ### GRI expanded battle system (2022/07/05)
  - look at designer.md for further details
- - if you can have an advanced battle system with one party member, that puts less strain on assets. You can keep that battle system for persona too
+ - if you can have an advanced battle system with one party member, that puts less strain on assets. You can keep that battle system for persona-like too
 
- ### GRI Shadow Hearts (added 2022/06/28)
-  - one problem with GRI is the simplicitity of 1x1 fights
-  - One way to remedy this is by adding Shadow Hearts QTE (that affects multiple turns at once)
-  - Then you can also add demonic transformations and bam Brazilian Shadow Hearts (with jobs?)
-  - Shadow Hearts QTE is EASIER to add than party-based combat, but then you might aswell just bite the bullet and create your new break battle system with party members instead of being so timid
-
- ### GRI with Graphics (added 2022/06/21 )
-  - still character full body portrait during battle VS monsters (potentially pixel art battle? Or similar to dungeon game square enix, or even similar to Darkest Dungeon)
-  - cutscenes as visual novel
-  - Keep the skillset system OR very simple job system with five jobs (can pick which ones you get first), then change them into specialization jobs (mage, guard/counter-attacker, fast-attacker, slow-attacker, buffer-debuffer)  **job reusable in later games, but current system is also ok**
-  - everything else the same kinda (remove risk and reduce time, increase learning)
-
-### GRI from now on (2022/06/03)
- I am still considering launching this game on console. To do that this version of GRI needs to find some love lol. I got burned with the weapon practice system, so I kinda want to play it safer. Persona-like system is nice and dandy but it needs a lot of text to work. It is hard to know if a system without all the text would work well. It would probably need a lot of tweaking :( I think I'm better off focusing on more Arcanum (very fantasy / lore-strong / curiosity) & Spark (very procedural like and potential for infinite content) related systems, which are proven to work. After I get a good game structure working, then I can either remake the battle system or add more social link related mechanics on top of a better base. 
-
- # Persona-like is a possibility
- If you are worried about having to build hundred of social links, create the social links first as proof of concept before making the game. Shouldn't take that long. Then you can dive more into development.
+ 
 
 **___TAKE IT EASY, A GOOD DEVELOPER IS A HAPPY DEVELOPER____**
 
@@ -65,7 +59,12 @@ PATH 2) EA GRI => GRI => GRI 2 (2d dungeons and party members) => GRI1&2 Graphic
 Path 1 allows you to learn more about the business side of things as you try to make GRI a commercial success earlier. It also allows you to distance yourself from GRI if needed (the idea has low commercial potential compared to deck builders or persona-likes)
 Path 2 allows you to learn more about game design and advance the engine earlier
 
-### Launch game on Console kouryaku
+### Launch game on console - plan
+- 1: polished GRI pitch to Nintendo
+- 2: Monster Card Quest pitch to Nintendo
+- 3: Monster Card Lifesim pitch to Nintendo
+
+### Launch game on Console kouryaku notes
 - To launch game on console it is better to already have good results on Steam
   - best way to get good results on Steam is to release many times on Steam
 - Good amount of reviews is desirable to show good results on Steam

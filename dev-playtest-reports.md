@@ -272,3 +272,16 @@
 - all story images are missing
 - not always obvious you got a new equipment (hard to notice) 
 - I feel like the first stage you fight in, you are killing enemies before they can attack, which makes it hard to understand that it's a battle, maybe
+
+2022/07/19
+- wtf is a girl named You
+  - mom calls her she though
+- first seconds of the game are boring
+- character is resting after cutscene AFTER clearing the area but doesn't really need to be
+  - maybe only rest IF enemy is not null
+- Effect is below hover but still plays during full screen pop ups 
+    (stop rendering if in popup mode? or increase pop up mode render order..?) maybe also increase the layer of it
+- I wish the area clear thing would fade
+- hard to remember to check the other tabs
+- there is a message saying you unlocked region, but I kinda wish there was a red mark on the new regions and shit
+- finishing a challenge region feels a bit off compared to finishing a normal area

@@ -8,34 +8,32 @@ Welcome to the HaxeRPGUtilities wiki!
 - Nerfed Noblesse
 - UI updated for easier to read text
 - Double resolution support for big screens (around 1920x1080)
---- VERSION 0.17 browser
-
-- keyboard support for village
-- showing hover of equipping information when hovering over it
-- remove monster stat info when hovering over region buttons
-- fix fake "buttons" issue, like the logo having a square thingy
-- region buttons and area buttons look confusing and part of the same thing (right side tabs...?! :O :O)
-- show HP on every screen (mock this up and think about it). Can also show if currently fighting or if resting, etc. Can also show MP.
-- highlight advance button (some players are getting stuck, maybe even make it a main action)
-- UI for current action
---- VERSION 0.16 STEAM
-
+- PATCHED: 
+  - mystic elf bug
+  - mouse bugs
+--- VERSION 0.17 browser & steam
 
 # IDLE ROADMAP
 
 ## NEXT VERSIONS
  
-- selling skill
-- mystic elf bug
-- noblesse bugs
+- selling arcania skill
+- graphic effects
 - selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
---- VERSION 0.18
+- center battle UI and region UI (might do it earlier)
+- new capsule
+- Chapter 2 done
+- typo fixes: beserker, agressive
+--- EA VR UPDATE 1 (August 11 but maybe later)
+
+- get from backlog
+--- EA VR UPDATE 1 STRETCH CANDIDATES
 
 - ritual skill
 - change equipment set without changing equipment
 - more sets to use instead of just 5
 - warning on advance button that pressing it will trigger the story or go to boss
-- time boost button system
+- time boost button system ???
     - time boosting action
     - dot typedefs 
     - read battle only in action
@@ -49,18 +47,8 @@ Welcome to the HaxeRPGUtilities wiki!
     - use a buff related system for speeding up time in general? (smart time up system doesn't feel that good... and a bit confusing for new players too)
 --- VERSION 0.19
 
-- one extra chapter of story (might not manage to put all of it in the game)
---- EARLY ACCESS (TENTATIVE)
-
-- center battle UI and region UI (might do it earlier)
-- find a way to buy new capsule artwork for GRI EA (but only use it when you get a VRound update)
-- sounds and effects
-- new trailer and screens
-- Chapter 2 done
-- Selling and Ritualism as functional skills
---- EA VR UPDATE 1 (August 11 but maybe later)
-
 - Extra story and more skills
+- offline progress?
 - localization in Japanese or chinese (pick only one at first if possible)
 --- EA VR UPDATE 2
 
@@ -80,6 +68,9 @@ Welcome to the HaxeRPGUtilities wiki!
 ### UNDECIDED
 - upgrade system needs preview of what increases when upgrading
 - warning on advance button that pressing it will trigger the story
+- offline progress
+- new 3 prize system?
+- event system? 
 ##### UNDECIDED
 
 --- 
@@ -160,6 +151,17 @@ THINGS TO FIX
 - cursor image KH style that moves around
 
 ## PAST VERSIONS
+
+
+- keyboard support for village
+- showing hover of equipping information when hovering over it
+- remove monster stat info when hovering over region buttons
+- fix fake "buttons" issue, like the logo having a square thingy
+- region buttons and area buttons look confusing and part of the same thing (right side tabs...?! :O :O)
+- show HP on every screen (mock this up and think about it). Can also show if currently fighting or if resting, etc. Can also show MP.
+- highlight advance button (some players are getting stuck, maybe even make it a main action)
+- UI for current action
+--- VERSION 0.16 ????
 
 - New Unknown tab bringing some brand new resource management incremental stuff
 --- VERSION 0.15  2022/ 06 / 16

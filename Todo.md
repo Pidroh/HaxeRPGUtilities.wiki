@@ -1,56 +1,70 @@
  # GOAL: Steam beta with test achievements
 ```
-- write specification of event system
+- fix repository
 
-- decide next tasks
-  - chapter 2 later half in-game integration?
-  - side quest system (not side quest but event system)
-  - rituals
+- fight an enemy
+- fight a slightly stronger enemy
+- fight a stronger enemy carrying extra gold
+- fight a string of enemies (normal / extra XP / extra gold)
+- skip areas
+- upgrade equipment using gold
+- fight elite enemy (if you die, you can no longer fight it)
+- start an "event" (fight a string of enemies, over if you die)
+- get gold
+- add special bonus to equipment (need rare resource)
+- increase equipment rarity -> add mod (need rare resource)
+
+- list out possible 3choice actions
+
+- possibly stop making the story (weird self satisfaction that nobody wants right now) and focus on adding systems you can reuse in MonCa, while also being able to improve player experience.
+
+
+----- OLD TASKS lol -----
+
+- create new enemies
+ - Curupira's Minion
+ - Caipora's minion
+ - Saci's Kin
+ - Taira Warrior
+ - Taira Brute
+ - Knife Taira
+ - Taira Archer 
+
+- create bosses
+ - blue tiger (go get name)
+
+- keep adding enemy areas
+- chapter 2 integration
 
 - aggressive moon / agressive moon
 - beserker - berserker
 - selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
 
-- I think I have to reduce my anxiety towards this game
- - learn what I can and try out the things I want to try out
- - move on without thinking too much about it
- - just make the game look better without thinking about it
+- magic items
+- fix UI positioning
+- do something about the repository situation
+    - main.js getting commited
+    - unity generated code getting commited (unity should be it's own repository...? Or not?)
+    - Maybe just make auto generated code a part of git ignore and remove it from the repository, leaving everything else in the unity project
+    - Maybe just make all main.js ignored files?
+- get patches from stable version into master
+- upload new build on Steam without releasing (developer branch somehow?)
+
+- decide release date for update
+- unity release checklist with resolution checks
+- release update 1
+
+- ########################################################
 
 
-- high frequency polish
-  - add level up animation to game
-  - area clear animation in spine
-  - add area clear animation to game
-  - tab modified system with red dot
-  - new button with red dot
-  - get XP animation with progressive bar
-  - item upgrade animation
-  - item equip animation on slot
-  - change tab little transition (even just transparency is nice but any sort of animation would be cool)
-    - one idea is to have an offset based on your Y and X, that way the screen will come together faster up and slower down, creating the cool classic UI transition effect
-- low frequency polish
-  - add animation for new feature unlock in unknown tab
-  - skill unlock animation
 
-- add an extra animation (possibly on a different animation) for extra text
-  - the image: a little ball drops down and then explodes and some text comes out
-    - the text would be for level up "Attack+1" "Magic Attack+1" etc
-    - for area clear it would be XP + NNNN
-- add to discuss some solution for Unity testing (have a long checklist of things to check?)
+- you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
+```
 
-- implement new chapter two stages inside an if (true) that will become false
-- make sure to turn if (true) into false, just in case
-- implement rituals 
+###
 
-Rituals
-- Ritual for Sahi -> increases some limits or whatever
-- Ritual for sahi II
-- Ritual for sahi III
-- Lunar Ritual -> unlocks Lunar Energy
-- use lunar energy to embed stone and increase stat (permanent upgrade)
-- embed stone with esoterism
-- Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves)
+## Sahi backlog
 
 - Clear Mist actions (require level, esoterism, mystic flowers, lots of time)
  - each of those actions adds more of the village to explore (story-wise), and then you can explore the village to unlock actions & skills
@@ -66,9 +80,35 @@ Rituals
 - Further Minds to Sahi mainly increase various maxes
 - flower ornament resource -> craft from flowers, imagination & a bit of esoterism, gets max esoterism (unnecessary for now?)
 
-- you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
+## Rituals skill
+- Ritual for Sahi -> increases some limits or whatever
+- Ritual for sahi II
+- Ritual for sahi III
+- Lunar Ritual -> unlocks Lunar Energy
+- use lunar energy to embed stone and increase stat (permanent upgrade)
+- embed stone with esoterism
+- Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves)
 
-```
+
+
+## polish backlog
+  - add level up animation to game
+  - area clear animation in spine
+  - add area clear animation to game
+  - tab modified system with red dot
+  - new button with red dot
+  - get XP animation with progressive bar
+  - item upgrade animation
+  - item equip animation on slot
+  - change tab little transition (even just transparency is nice but any sort of animation would be cool)
+    - one idea is to have an offset based on your Y and X, that way the screen will come together faster up and slower down, creating the cool classic UI transition effect
+- low frequency polish
+  - add animation for new feature unlock in unknown tab
+  - skill unlock animation
+- add an extra animation (possibly on a different animation) for extra text
+- the image: a little ball drops down and then explodes and some text comes out
+    - the text would be for level up "Attack+1" "Magic Attack+1" etc
+    - for area clear it would be XP + NNNN
 
 ## TIME UP SPECIFICATION:
 - have a button on the upper screen (or to the left of the main buttons)
@@ -119,95 +159,7 @@ Can use commune to unlock stat upgrades for both girls
  - Next upgrades on level 15, 35, 50, etc
  - After level 50 or so also unlock percent upgrades. Violently increase level unlock requirements.
 
-# Arcania OLD
-- initial actions: collect flowers & rest
-- rest recovers both stamina and Mental
-- 5 flowers to "Throw flowers in the wind", which unlocks
-  - 10 flowers to "Make contemplation area"
-    - unlocks Mental resource (similar to stamina)
-    - unlocks "Think up" action which gives Imagination per Second on the cost of Mental
-  - 10 flowers to "Give flower to old man"
-    - unlocks 50 flowers to "Prayers of time for Sahi"
-      - this unlocks the passage of time (time resource starts to accumulate)
-    - unlock "Buy old bottle" -> old bottles 
-- having mental unlocks
-  - introduce yourself to the old man (gets you 1 affection & he tells you you are in Acre (changing the name of the place to Acre))
-- having imagination unlocks
-  - Create space for flowers -> increase max flowers
-  - Improve bottle usage -> improves bottle increase of max flowers
-  - The Depth of a Bottle -> uses mental and imagination to unlock bottles increasing imagination
-- every 100 time accumulation will make a flower become a dead flower if you have space for dead flowers. Can use mental to waste a dead flower to think about death (give both imagination & mortality type thoughts)
-
-# VILLAGE SYSTEM 1
-- Can study talents to gain XP and level up the talent
-- Can practice talents on each set
-- leveled up talents give more practice points when studying
-- talent capped at level 3
-- talent for Broad Sword only
-- interface understandable
-
-# VILLAGE SYSTEM 2A
-- support for rarer form bonuses
-- make it so the rarity / rank of the Form bonus you get is random and based on a distribution
-
-# VILLAGE SYSTEM 3
-- there are villagers, which have memory level and friendship level
-- can hang out, which raises both levels
-- on level up will give max level of a talent OR an item which raises max attribute
-- can increase social talents ()
-- some levels of affection require a certain attribute
-- some people need a certain attribute to level up
-
-# VILLAGE SYSTEM 4
-- can do activities together to raise talents
-
-# VILLAGE SYSTEM 4B
-- Weapon talent give +1% increase to weapon damage
-- can see the bonus that talent gives through a hover, alongside the button explanation (below it?)
-
-# VILLAGE SYSTEM ??
-- have greater bonuses for practice level which are not random and you can assign per set
-
 # TO DISCUSS
-- skill filter
-- decide minimum date for update
-- decide new tentative update content (limited scope or change it to have a bit more balance of polish / content / marketingness)
-- each update should have:
- - marketingness
- - sustainable content (infinite or potentially infinite)
- - polish / ease of use (at least until satisfied)
-- consider launching an update without updated trailer
-  - new capsule
-  - new effects
-  - new content
-  - no sound yet
-
-
-- add events sooner so you can get active XP for players
-- remove XP limits (or greatly increase them, x25 or something)
-- nerf max area XP and nerf enemy XP on higher stages 
-
-- button to play as Yuu as soon as you finish Isabel
-- Yuu have procedural side dungeons that require a certain progress in lagrima continent
-  - have around 50 of those, shown in region tab. They have a fixed number of areas and harsher enemy scaling on boss areas. There is variety, some of those regions are very low on enemy count but have stronger enemies, while some might have a ridiculous amount of enemies. Completing those regions unlocks an upgrade in Unknown tab (also procedurally generated) based on the regions. Completing one of those regions make it disappear from the list.
-- monsters drop Tau essence in multiple colors. To raise max tau, you need to use upgrades (different colors can upgrade different color maxes). You can use tau to get various upgrades (up to a max level though). You will also be able to refine Tau into higher forms for costly upgrades. That will require Tau knowledge, which is a skill unlocked after Ritualism.
-  - with this, you will have something for enemies to drop, also variety of battle prizes for triple choices
-
-- unity release checklist with resolution checks
-- ways to enhance player experience
- - give meaningful choices
-  - give meaningful choices when the player succeeds
-    - triple choices when clear normal area 
-       - get XP, get equipment, get lagrima, etc
-       - easiest to make
-    - triple choices when level up 
-       - add augment system so you can get augments which are similar to equips when you 
-       level up, while also being possible to level up existing augments
-       - most complicated to make
-    - triple choice when clear challenge area 
-       - complicated because of how the game is balanced, what would you give, only some separate new resource progression system would make sense I think)
-       - if those new resources only get you arcania upgrades it shouldn't be as complicated as the augment system but it would need to have extra development to make it sustainable
-
 
 
 # skill system
