@@ -1,5 +1,6 @@
 # TODO
 ```
+- investigate buff bug
 - control & view class
 - create data structure for option
 - change branch
