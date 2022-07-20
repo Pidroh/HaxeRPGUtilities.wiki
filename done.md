@@ -1,5 +1,6 @@
 # TODO
 ```
+- make enemy drop brazilian coins (fixed amoutn for now)
 - create new resource for brazilian coins 
 - arcania battle integration know when enemy died
 - correctly change between modes
