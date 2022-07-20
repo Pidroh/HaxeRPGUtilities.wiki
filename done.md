@@ -1,5 +1,6 @@
 # TODO
 ```
+- bool to stop enemy generation in battlemanager
 - investigate buff bug
 - control & view class
 - create data structure for option
