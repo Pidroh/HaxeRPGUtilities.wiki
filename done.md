@@ -1,5 +1,6 @@
 # TODO
 ```
+- arcania battle integration know when enemy died
 - correctly change between modes
 - hide exploration buttons if battle mode
 - hide battle buttons if exploration mode

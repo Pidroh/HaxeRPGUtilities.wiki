@@ -1,7 +1,16 @@
  # GOAL: Steam beta with test achievements
 ```
-- design how you are going to get money drops from enemies
+- create new resource for brazilian coins 
+- make enemy drop brazilian coins (fixed amoutn for now)
+- create method for new upgrading equipment similar to the method for old upgrading equipment
+- have upgrade button show gold cost and disable if not enough gold
+- have upgrade buttons be fully functional
+
+- create a class that checks exactly when enemy defeated (you can use battlemanager events or create some new bool 'enemy-died-this-frame'), use that information to reward Arcania resources
+
 - milestone 1: fight enemy, upgrade equipment, get free money
+
+- milestone 2: sustainable money curve
 
 - fight an enemy
 - fight a slightly stronger enemy
