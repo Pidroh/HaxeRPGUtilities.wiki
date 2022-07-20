@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- create new resource for brazilian coins 
 - make enemy drop brazilian coins (fixed amoutn for now)
 - create method for new upgrading equipment similar to the method for old upgrading equipment
 - have upgrade button show gold cost and disable if not enough gold
