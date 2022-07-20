@@ -1,5 +1,6 @@
 # TODO
 ```
+- hide battle buttons if exploration mode
 - have modes in griAreaControl
 - clicking an exploration button resumes battle and you fight one enemy normally 
 - create 3 exploration buttons in view
