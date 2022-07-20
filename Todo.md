@@ -1,7 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- clicking an exploration button resumes battle and you fight one enemy normally
-- 
+- have modes in griAreaControl
+- hide battle buttons if exploration mode
+- hide exploration buttons if battle mode
+- correctly change between modes
 - milestone 1: fight enemy, upgrade equipment, get free money
 
 - fight an enemy

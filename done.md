@@ -1,5 +1,6 @@
 # TODO
 ```
+- clicking an exploration button resumes battle and you fight one enemy normally 
 - create 3 exploration buttons in view
 - bool to stop enemy generation in battlemanager
 - investigate buff bug
