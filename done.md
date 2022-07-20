@@ -1,5 +1,7 @@
 # TODO
 ```
+- correctly change between modes
+- hide exploration buttons if battle mode
 - hide battle buttons if exploration mode
 - have modes in griAreaControl
 - clicking an exploration button resumes battle and you fight one enemy normally 

@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- hide exploration buttons if battle mode
-- correctly change between modes
 - design how you are going to get money drops from enemies
 - milestone 1: fight enemy, upgrade equipment, get free money
 
