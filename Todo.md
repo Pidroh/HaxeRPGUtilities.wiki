@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- have modes in griAreaControl
 - hide battle buttons if exploration mode
 - hide exploration buttons if battle mode
 - correctly change between modes
