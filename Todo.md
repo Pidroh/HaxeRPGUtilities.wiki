@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- create method for new upgrading equipment similar to the method for old upgrading equipment
 - have upgrade button show gold cost and disable if not enough gold
 - have upgrade buttons be fully functional
 

@@ -1,5 +1,6 @@
 # TODO
 ```
+- create method for new upgrading equipment similar to the method for old upgrading equipment
 - make enemy drop brazilian coins (fixed amoutn for now)
 - create new resource for brazilian coins 
 - arcania battle integration know when enemy died
