@@ -1,5 +1,6 @@
 # TODO
 ```
+- disable upgrade button if not enough gold
 - create method for new upgrading equipment similar to the method for old upgrading equipment
 - make enemy drop brazilian coins (fixed amoutn for now)
 - create new resource for brazilian coins 

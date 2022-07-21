@@ -1,6 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-- have upgrade button show gold cost and disable if not enough gold
+- improve equipment and spend gold if upgrade pressed
+- show cost when upgrading in hover
+- if not enough gold, say NOT ENOUGH MONEY in hover
+- show equipment name, this level and next level
+- enforce max level (cannot upgrade)
+- show max level in hover
 - have upgrade buttons be fully functional
 
 - create a class that checks exactly when enemy defeated (you can use battlemanager events or create some new bool 'enemy-died-this-frame'), use that information to reward Arcania resources
@@ -96,8 +101,6 @@
 - embed stone with esoterism
 - Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves)
 
-
-
 ## polish backlog
   - add level up animation to game
   - area clear animation in spine
@@ -149,24 +152,16 @@
  - Recipes give a temporary buff (that lasts quite some time)
  - the more different food you eat, the more bonuses you get (with harder and harder threesholds? similar to Proto23 skill/proficiency system or Arcanum action improvement thingy)
 
-
-
  RATING = ease to develop / marketing value / gameplay richness
 
-# Arcania 
-## Basics System
-- Rest recover Stamina and Mental
-- Flower upgrade line => imagination upgrade line
-- mental => Esoterism generation (Commune)
-- mental => Imagination generation (think up)
-## Upgrade System
-Can use commune to unlock Isabel&You
-Can use commune to unlock stat upgrades for both girls
- - Reaching level 3 in-game allows you to get first Speak with Sahi, which unlocks one upgrade for each stat, with different quantities and costs in esoterism
- - Next upgrades on level 15, 35, 50, etc
- - After level 50 or so also unlock percent upgrades. Violently increase level unlock requirements.
 
 # TO DISCUSS
+- update UI to have 1920x1080
+- copy Discord's UI as a possible skin
+- Yuu be genderless and have gender choice at first
+- make yuu story be more optional somehow
+- nerf mods of new items (too strong)
+- make soul crush nerf mods
 
 
 # skill system
