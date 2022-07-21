@@ -1,5 +1,6 @@
 # TODO
 ```
+- show cost when upgrading in hover
 - improve equipment and spend gold if upgrade pressed
 - fix battle events accumulating forever
 - disable upgrade button if not enough gold
