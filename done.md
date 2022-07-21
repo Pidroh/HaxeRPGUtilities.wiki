@@ -1,5 +1,7 @@
 # TODO
 ```
+- improve equipment and spend gold if upgrade pressed
+- fix battle events accumulating forever
 - disable upgrade button if not enough gold
 - create method for new upgrading equipment similar to the method for old upgrading equipment
 - make enemy drop brazilian coins (fixed amoutn for now)

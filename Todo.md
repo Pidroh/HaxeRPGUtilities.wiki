@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- improve equipment and spend gold if upgrade pressed
 - show cost when upgrading in hover
 - if not enough gold, say NOT ENOUGH MONEY in hover
 - show equipment name, this level and next level
@@ -156,6 +155,7 @@
 
 
 # TO DISCUSS
+- current game event model never clears the events, have to do something about that... it is not sustainable memory wise
 - update UI to have 1920x1080
 - copy Discord's UI as a possible skin
 - Yuu be genderless and have gender choice at first
