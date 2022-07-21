@@ -1,5 +1,6 @@
 # TODO
 ```
+- if not enough gold, say NOT ENOUGH MONEY in hover
 - show cost when upgrading in hover
 - improve equipment and spend gold if upgrade pressed
 - fix battle events accumulating forever

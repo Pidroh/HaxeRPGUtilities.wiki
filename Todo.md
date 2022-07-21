@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- if not enough gold, say NOT ENOUGH MONEY in hover
 - show equipment name, this level and next level
 - enforce max level (cannot upgrade)
 - show max level in hover
