@@ -156,11 +156,10 @@
 
 
 # TO DISCUSS
-- current game event model never clears the events, have to do something about that... it is not sustainable memory wise
-- update UI to have 1920x1080
+- increase priority of Isabel mode needing Yuu mode to proceed
 - copy Discord's UI as a possible skin
-- Yuu be genderless and have gender choice at first
-- make yuu story be more optional somehow
+- Yuu could be genderless and have gender choice at first
+- make yuu story be more optional somehow => not so necessary
 - nerf mods of new items (too strong)
 - make soul crush nerf mods
 
