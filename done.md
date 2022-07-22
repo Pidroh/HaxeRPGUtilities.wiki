@@ -1,5 +1,6 @@
 # TODO
 ```
+- show calculated level in equipment name in general
 - fix hover change without updating
 - if not enough gold, say NOT ENOUGH MONEY in hover
 - show cost when upgrading in hover

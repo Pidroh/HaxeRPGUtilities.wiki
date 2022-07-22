@@ -2,7 +2,6 @@
 ```
 - show equipment name, this level and next level
 - enforce max level (cannot upgrade)
-- show calculated level in equipment name in general
 - show max level in equipment hover
 - soul crush remove equipment upgrades
 - change initial max money
