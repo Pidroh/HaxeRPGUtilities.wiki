@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- recalculate attributes after upgrading
 - enforce max level (cannot upgrade)
 - show max level in equipment hover
 - soul crush remove equipment upgrades

@@ -1,5 +1,6 @@
 # TODO
 ```
+- recalculate attributes after upgrading
 - show equipment name, this level and next level
 - show calculated level in equipment name in general
 - fix hover change without updating
