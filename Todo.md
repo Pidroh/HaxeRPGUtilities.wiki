@@ -2,7 +2,12 @@
 ```
 - show equipment name, this level and next level
 - enforce max level (cannot upgrade)
-- show max level in hover
+- show calculated level in equipment name in general
+- show max level in equipment hover
+- soul crush remove equipment upgrades
+- change initial max money
+- enforce max and min when rewarding and spending
+
 - have upgrade buttons be fully functional
 
 - create a class that checks exactly when enemy defeated (you can use battlemanager events or create some new bool 'enemy-died-this-frame'), use that information to reward Arcania resources
