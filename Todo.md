@@ -1,12 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- change initial max money
 - enforce max and min when rewarding and spending
 
-
 - have upgrade buttons be fully functional
-
-- create a class that checks exactly when enemy defeated (you can use battlemanager events or create some new bool 'enemy-died-this-frame'), use that information to reward Arcania resources
 
 - milestone 1: fight enemy, upgrade equipment, get free money
 

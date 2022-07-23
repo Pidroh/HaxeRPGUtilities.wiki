@@ -1,5 +1,6 @@
 # TODO
 ```
+- change initial max money
 - make soul crush nerf multipliers
 - soul crush remove equipment upgrades
 - show max level in equipment hover
