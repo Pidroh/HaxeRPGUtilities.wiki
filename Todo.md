@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- show max level in equipment hover
 - soul crush remove equipment upgrades
 - change initial max money
 - enforce max and min when rewarding and spending
@@ -155,6 +154,7 @@
 
 
 # TO DISCUSS
+- create a new version of the game with limited content for trying out new mechanics on feedback friday?
 - increase priority of Isabel mode needing Yuu mode to proceed
 - copy Discord's UI as a possible skin
 - Yuu could be genderless and have gender choice at first
