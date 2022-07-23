@@ -1,5 +1,6 @@
 # TODO
 ```
+- soul crush remove equipment upgrades
 - show max level in equipment hover
 - enforce max level (cannot upgrade)
 - recalculate attributes after upgrading

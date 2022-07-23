@@ -1,8 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- soul crush remove equipment upgrades
+- make soul crush nerf mods
 - change initial max money
 - enforce max and min when rewarding and spending
+
 
 - have upgrade buttons be fully functional
 
@@ -160,7 +161,7 @@
 - Yuu could be genderless and have gender choice at first
 - make yuu story be more optional somehow => not so necessary
 - nerf mods of new items (too strong)
-- make soul crush nerf mods
+
 
 
 # skill system
