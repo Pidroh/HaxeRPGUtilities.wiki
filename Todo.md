@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- make soul crush nerf mods
 - change initial max money
 - enforce max and min when rewarding and spending
 
