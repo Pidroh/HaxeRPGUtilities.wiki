@@ -1,5 +1,6 @@
 # TODO
 ```
+- enforce max and min when rewarding and spending
 - change initial max money
 - make soul crush nerf multipliers
 - soul crush remove equipment upgrades

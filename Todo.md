@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- enforce max and min when rewarding and spending
 
 - have upgrade buttons be fully functional
 
