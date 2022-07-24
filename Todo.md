@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- generate distributions when instantiate control area
 - get option 1 event from distribution
+- get option 2 event from distribution
 - make decision if two or three events too
 - make choices not repeat
 - change exploration button name based on choice

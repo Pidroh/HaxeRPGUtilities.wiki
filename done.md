@@ -1,5 +1,6 @@
 # TODO
 ```
+- generate distributions when instantiate control area
 - method in option model to feed distribution and feed option data at the same time
 - method in OptionModel to generate an option position based on a given distribution position
 - inside of OptionGen, add weighted distribution information from randomdistributiondrop
