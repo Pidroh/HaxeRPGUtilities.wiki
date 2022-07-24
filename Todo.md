@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- method in OptionModel to generate an option position based on a given distribution position
+- method in option model 
 - generate distributions when instantiate control area
 - get option 1 event from distribution
 - make decision if two or three events too

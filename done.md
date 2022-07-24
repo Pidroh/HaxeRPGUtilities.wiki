@@ -1,5 +1,6 @@
 # TODO
 ```
+- method in OptionModel to generate an option position based on a given distribution position
 - inside of OptionGen, add weighted distribution information from randomdistributiondrop
 - milestone 1: fight enemy, upgrade equipment, get free money
 - add something about probability
