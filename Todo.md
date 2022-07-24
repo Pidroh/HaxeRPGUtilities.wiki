@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- method in option model 
 - generate distributions when instantiate control area
 - get option 1 event from distribution
 - make decision if two or three events too
