@@ -1,9 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- get option 1 event from distribution
-- get option 2 event from distribution
-- make decision if two or three events too
-- make choices not repeat
 - change exploration button name based on choice
 - change exploration button functionality based on choice
 - # mile stone: coin+ option have a probability to them

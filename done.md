@@ -1,5 +1,8 @@
 # TODO
 ```
+- make decision if two or three events too
+- get option 2 event from distribution
+- get option 1 event from distribution
 - generate distributions when instantiate control area
 - method in option model to feed distribution and feed option data at the same time
 - method in OptionModel to generate an option position based on a given distribution position
