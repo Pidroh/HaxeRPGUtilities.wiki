@@ -1,5 +1,7 @@
 # TODO
 ```
+- tag method and tagging of get money action
+- create a tag class 
 - define tag arrays in basic arcania data - bool array
 - investigate noblesse with counter attack enemy
 - # mile stone: coin+ option have a probability to them

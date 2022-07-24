@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- create a tag class 
+- system to ignore certain tags in certain views
 - port upgrade equipment to arcania invisible action (feed values manually at GRI side), max equip level thing also do enforce manually
 - bind triple choice to arcania action
 - upgrade wallet action similar to upgrade equipment action
