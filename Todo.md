@@ -1,9 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- investigate noblesse with counter attack enemy
-
-
+- create a tag class 
 - port upgrade equipment to arcania invisible action (feed values manually at GRI side), max equip level thing also do enforce manually
 - bind triple choice to arcania action
 - upgrade wallet action similar to upgrade equipment action
@@ -19,7 +16,7 @@
 
 - define milestone 2 and 3
 
-
+- selling worse equipment take into accoutn bonus level x.x
 
 
 - fight an enemy

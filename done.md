@@ -1,5 +1,7 @@
 # TODO
 ```
+- define tag arrays in basic arcania data - bool array
+- investigate noblesse with counter attack enemy
 - # mile stone: coin+ option have a probability to them
 - change exploration button functionality based on choice
 - change exploration button name based on choice
