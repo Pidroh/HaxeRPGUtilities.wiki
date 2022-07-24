@@ -1,11 +1,12 @@
  # GOAL: Steam beta with test achievements
 ```
 
-- have upgrade buttons be fully functional
+- mile stone 2: 
 
-- milestone 1: fight enemy, upgrade equipment, get free money
+- define milestone 2 and 3
 
-- milestone 2: sustainable money curve
+
+
 
 - fight an enemy
 - fight a slightly stronger enemy

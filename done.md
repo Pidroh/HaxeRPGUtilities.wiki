@@ -1,5 +1,8 @@
 # TODO
 ```
+- milestone 1: fight enemy, upgrade equipment, get free money
+- add something about probability
+- create a design document for three choice document
 - enforce max and min when rewarding and spending
 - change initial max money
 - make soul crush nerf multipliers
