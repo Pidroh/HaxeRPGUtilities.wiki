@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- change exploration button name based on choice
 - change exploration button functionality based on choice
 - # mile stone: coin+ option have a probability to them
 

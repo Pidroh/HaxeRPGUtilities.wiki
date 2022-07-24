@@ -1,5 +1,6 @@
 # TODO
 ```
+- change exploration button name based on choice
 - make decision if two or three events too
 - get option 2 event from distribution
 - get option 1 event from distribution
