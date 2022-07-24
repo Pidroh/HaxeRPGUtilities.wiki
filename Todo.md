@@ -1,7 +1,27 @@
  # GOAL: Steam beta with test achievements
 ```
+- method in OptionModel to generate an option position based on a given distribution position
+- generate distributions when instantiate control area
+- get option 1 event from distribution
+- make decision if two or three events too
+- make choices not repeat
+- change exploration button name based on choice
+- change exploration button functionality based on choice
+- # mile stone: coin+ option have a probability to them
 
-- mile stone 2: 
+
+- port upgrade equipment to arcania invisible action (feed values manually at GRI side), max equip level thing also do enforce manually
+- bind triple choice to arcania action
+- upgrade wallet action similar to upgrade equipment action
+- # mile stone: upgrade wallet
+
+- mile stone: get lagrima choice
+
+- mile stone: get a random equipment choice 
+
+- mile stone: option to fight enemies with a bonus level
+
+- mile stone: fighting stronger enemies and dying resulting in advancing one area
 
 - define milestone 2 and 3
 

@@ -1,5 +1,6 @@
 # TODO
 ```
+- inside of OptionGen, add weighted distribution information from randomdistributiondrop
 - milestone 1: fight enemy, upgrade equipment, get free money
 - add something about probability
 - create a design document for three choice document
