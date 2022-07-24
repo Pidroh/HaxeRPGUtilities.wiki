@@ -1,7 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- change exploration button functionality based on choice
-- # mile stone: coin+ option have a probability to them
+
+- investigate noblesse with counter attack enemy
 
 
 - port upgrade equipment to arcania invisible action (feed values manually at GRI side), max equip level thing also do enforce manually

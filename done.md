@@ -1,5 +1,7 @@
 # TODO
 ```
+- # mile stone: coin+ option have a probability to them
+- change exploration button functionality based on choice
 - change exploration button name based on choice
 - make decision if two or three events too
 - get option 2 event from distribution
