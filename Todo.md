@@ -1,5 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
+- 
+- create method to refresh gri action data based on TC action type (written by hand for now I guess)
 - port upgrade equipment to arcania invisible action (feed values manually at GRI side), max equip level thing also do enforce manually
 - bind triple choice to arcania action
 - upgrade wallet action similar to upgrade equipment action

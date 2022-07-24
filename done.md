@@ -1,5 +1,6 @@
 # TODO
 ```
+- continue bind method to feed a button with arcania info
 - tag method and tagging of get money action
 - create a tag class 
 - define tag arrays in basic arcania data - bool array
