@@ -1,8 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- show wallet upgrade mod on arcania hover
-- see if upgrade wallet is functional
-- # mile stone: upgrade wallet
 
 - get stuff from the playtest report
 - # mile stone: bug free exploration mode

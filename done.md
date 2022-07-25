@@ -1,5 +1,8 @@
 # TODO
 ```
+- # mile stone: upgrade wallet
+- see if upgrade wallet is functional
+- show wallet upgrade mod on arcania hover
 - stop forcing button 1 to upgrading
 - upgrade wallet action similar to get coin
 - feed wallet upgrading (takes a full wallet but doubles max amount)
