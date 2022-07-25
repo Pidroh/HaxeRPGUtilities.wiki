@@ -1,5 +1,6 @@
 # TODO
 ```
+- stop forcing button 1 to upgrading
 - upgrade wallet action similar to get coin
 - feed wallet upgrading (takes a full wallet but doubles max amount)
 - bind .json to option type

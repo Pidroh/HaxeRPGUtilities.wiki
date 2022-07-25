@@ -19,14 +19,19 @@ Welcome to the HaxeRPGUtilities wiki!
  
 - selling arcania skill
 - graphic effects
-- selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
-- center battle UI and region UI (might do it earlier)
-- new capsule
-- Chapter 2 done
+TODO:
+- New battle exploration system
 - typo fixes: beserker, agressive
+- selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
+- add full screen settings button
 --- EA VR UPDATE 1 (August 11 but maybe later)
 
 - get from backlog
+- center battle UI and region UI (might do it earlier)
+- new capsule
+- Chapter 2 done
+- nerf mods of new items (too strong)
+- HIGH PRIORITY: have Isabel need Lara level to proceed ()
 --- EA VR UPDATE 1 STRETCH CANDIDATES
 
 - ritual skill

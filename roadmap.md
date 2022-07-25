@@ -8,7 +8,7 @@ Quality game with a focus => Good Reviews => Console Release
 
 Current Priority List:
 - get early access update 1 ready
-- after update 1: monster card life sim steam page setup
+- after update 1: monster card "beautiful" / "life sim" steam page setup
 - for full version (tentative)
  - learning experiences
   - localization to chinese / japanese
@@ -27,6 +27,15 @@ Current Priority List:
    - visibility round update with new capsule
    - start working on Monster Card Lifesim steam page
  - October 11 : full version
+
+ ### Instead of next Steam page being monster card life sim, maybe just Monster Card Beautiful (2022/07/26)
+ - Monster card life sim will take a long time to develop
+ - A simpler gameplay-oriented version can be created in the meantime
+ - but I want to aim HIGHER for my games. So a highly produced simpler gameplay version might be the best shot
+  - Can launch a prologue beforehand too to gather visibility
+- original text: Instead of doing persona right away, focus first on creating an AMAZING version of Crystal League, with 7 amazing leaders (Guardians?) and 3 elite (Miten-ou or Sanbagarasu)
+   - Art direction: https://store.steampowered.com/app/774171/Muse_Dash/ this but pixel art
+   - Male characters: https://www.reddit.com/r/anime/comments/4692bq/whos_the_hottest_male_anime_character_youve_ever/
 
  ### Why next Steam page will be Monster Card life sim and not GRI graphics (2022/07/19) 
  - I just launched GRI in early access. Not sure if people would be happy that a new steam page for a remake thingy is already up while I'm still finishing up the game. And then, I'm not sure if it even matters in the first place because the game is not getting a whole lot of sales in the first place.

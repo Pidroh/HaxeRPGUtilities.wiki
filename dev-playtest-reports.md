@@ -285,3 +285,19 @@
 - hard to remember to check the other tabs
 - there is a message saying you unlocked region, but I kinda wish there was a red mark on the new regions and shit
 - finishing a challenge region feels a bit off compared to finishing a normal area
+
+2022/07/26
+- the game starts and I have a bunch of options, kinda weird
+- can keep looking for coins and get rich
+- clicking battle bugs the game on safe area
+- upgrading equipmen wihtout equipment looks messed up
+- enemy UI remains after killing enemy
+- can kill enemies after area completes
+- kinda hard to know what the fuck is going between battle and exploration (could really use a transition)
+- Isabel no story...?
+- upgrading advances area but nothing tells you that
+- upgrading is always there
+- level up effects not working
+- no way to check amount of coins during exploration
+- can upgrade items during challenge areas and skip them  
+- advancing area does not result in refreshing the options
