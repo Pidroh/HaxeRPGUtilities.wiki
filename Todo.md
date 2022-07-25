@@ -1,9 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- bind .json to option type
-- feed wallet upgrading (takes a full wallet but doubles max amount)
-- upgrade wallet action similar to get coin
+- see if upgrade wallet is functional
 - # mile stone: upgrade wallet
+
 
 - mile stone: get lagrima option
 
@@ -11,7 +10,7 @@
 
 - mile stone: option to fight enemies with a bonus level
 
-- mile stone: fighting stronger enemies and dying resulting in advancing one area
+- mile stone: fighting stronger different enemies and dying resulting in advancing one area
 
 - selling worse equipment take into accoutn bonus level x.x
 
@@ -160,10 +159,13 @@
 # TO DISCUSS
 - create a new version of the game with limited content for trying out new mechanics on feedback friday?
 - increase priority of Isabel mode needing Yuu mode to proceed
-- copy Discord's UI as a possible skin
+- copy Discord's UI as a possible skin (or just improve the LOL inspired UI more)
 - Yuu could be genderless and have gender choice at first
 - make yuu story be more optional somehow => not so necessary
 - nerf mods of new items (too strong)
+- Instead of doing persona right away, focus first on creating an AMAZING version of Crystal League, with 7 amazing leaders (Guardians?) and 3 elite (Miten-ou or Sanbagarasu)
+   - Art direction: https://store.steampowered.com/app/774171/Muse_Dash/ this but pixel art
+   - Male characters: https://www.reddit.com/r/anime/comments/4692bq/whos_the_hottest_male_anime_character_youve_ever/
 
 
 

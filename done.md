@@ -1,5 +1,8 @@
 # TODO
 ```
+- upgrade wallet action similar to get coin
+- feed wallet upgrading (takes a full wallet but doubles max amount)
+- bind .json to option type
 - read and enforce exponential_max_multiply mod
 - create action in .json file for wallet
 - bind triple choice to arcania action
