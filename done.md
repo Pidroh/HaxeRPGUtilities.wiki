@@ -1,5 +1,6 @@
 # TODO
 ```
+- create method to refresh gri action data based on TC option type (written by hand for now I guess)
 - call updatebuttonwithoption from gri area control
 - updateButtonWithOption continue
 - arrays of runtime unit and option type
