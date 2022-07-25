@@ -1,8 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- updateButtonWithOption continue
-- call updatebuttonwithoption from gri area control
 - create method to refresh gri action data based on TC option type (written by hand for now I guess)
+- manually enter hover information in case of fight
 - port upgrade equipment to arcania invisible action (feed values manually at GRI side), max equip level thing also do enforce manually
 - bind triple choice to arcania action
 - upgrade wallet action similar to upgrade equipment action
