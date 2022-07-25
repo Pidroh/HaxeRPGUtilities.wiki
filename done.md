@@ -1,5 +1,9 @@
 # TODO
 ```
+- read and enforce exponential_max_multiply mod
+- create action in .json file for wallet
+- bind triple choice to arcania action
+- port upgrade equipment to arcania invisible action (feed values manually at GRI side), max equip level thing also do enforce manually
 - manually enter hover information in case of fight
 - create method to refresh gri action data based on TC option type (written by hand for now I guess)
 - call updatebuttonwithoption from gri area control

@@ -1,19 +1,17 @@
  # GOAL: Steam beta with test achievements
 ```
-- port upgrade equipment to arcania invisible action (feed values manually at GRI side), max equip level thing also do enforce manually
-- bind triple choice to arcania action
-- upgrade wallet action similar to upgrade equipment action
+- bind .json to option type
+- feed wallet upgrading (takes a full wallet but doubles max amount)
+- upgrade wallet action similar to get coin
 - # mile stone: upgrade wallet
 
-- mile stone: get lagrima choice
+- mile stone: get lagrima option
 
 - mile stone: get a random equipment choice 
 
 - mile stone: option to fight enemies with a bonus level
 
 - mile stone: fighting stronger enemies and dying resulting in advancing one area
-
-- define milestone 2 and 3
 
 - selling worse equipment take into accoutn bonus level x.x
 
