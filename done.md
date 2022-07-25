@@ -1,5 +1,6 @@
 # TODO
 ```
+- arrays of runtime unit and option type
 - continue bind method to feed a button with arcania info
 - tag method and tagging of get money action
 - create a tag class 
