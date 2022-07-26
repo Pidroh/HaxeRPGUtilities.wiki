@@ -1,5 +1,8 @@
 # TODO
 ```
+- consider having a different text color just for attack buttons
+- tone down main text color
+- move mockup of 3 ZzZ buttons to main texture thingy in mockup
 - mockup the ideal battle UI with grouped smaller function buttons (move level up, decide what to do with sleep, move soul crush to upper place)  
 - enemy UI remains after killing enemy
 - upgrading equipmen wihtout equipment looks messed up

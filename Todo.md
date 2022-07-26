@@ -1,9 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- consider redoing equips and sets button
-- only battle buttons have redi-sh button
-- tone down main text color
-- consider having a different text color just for attack buttons
 - kinda hard to know what the fuck is going between battle and exploration (could really use a transition or different button colors or something...)
 - no way to check amount of coins during exploration
 - hide max level from skill set
