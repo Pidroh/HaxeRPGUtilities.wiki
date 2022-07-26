@@ -1,5 +1,6 @@
 # TODO
 ```
+- enemy UI remains after killing enemy
 - upgrading equipmen wihtout equipment looks messed up
 - fix story not playing Isabel
 - investigate issues caused by events getting cleared :( :(

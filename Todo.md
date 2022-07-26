@@ -1,10 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-- enemy UI remains after killing enemy
 - kinda hard to know what the fuck is going between battle and exploration (could really use a transition or different button colors or something...)
-- upgrading advances area but nothing makes that clear
 - no way to check amount of coins during exploration
 - hide max level from skill set
+- changing area does not refresh current fighting enemy
+- changing area keeps same exploration options
+  - changing area always results in a fight?
 - # mile stone: bug free exploration mode
 
 - # mile stone: playable prototype in browser
