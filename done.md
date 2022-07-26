@@ -1,5 +1,6 @@
 # TODO
 ```
+- stop exploring areas challenge areas
 - stop exploring areas without enemies
 - stop exploring areas after they are cleared
 - # mile stone: upgrade wallet
