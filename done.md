@@ -1,5 +1,6 @@
 # TODO
 ```
+- upgrading equipmen wihtout equipment looks messed up
 - fix story not playing Isabel
 - investigate issues caused by events getting cleared :( :(
 - stop exploring areas challenge areas
