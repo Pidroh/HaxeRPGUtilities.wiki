@@ -1,5 +1,7 @@
 # TODO
 ```
+- fix story not playing Isabel
+- investigate issues caused by events getting cleared :( :(
 - stop exploring areas challenge areas
 - stop exploring areas without enemies
 - stop exploring areas after they are cleared

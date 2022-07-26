@@ -1,7 +1,21 @@
  # GOAL: Steam beta with test achievements
 ```
-
+- the game starts and I have a bunch of options, kinda weird
+- can keep looking for coins and get rich
+- clicking battle bugs the game on safe area
+- upgrading equipmen wihtout equipment looks messed up
+- enemy UI remains after killing enemy
+- can kill enemies after area completes
+- kinda hard to know what the fuck is going between battle and exploration (could really use a transition)
+- Isabel no story...?
+- upgrading advances area but nothing tells you that
+- upgrading is always there
+- level up effects not working
+- no way to check amount of coins during exploration
+- can upgrade items during challenge areas and skip them  
+- advancing area does not result in refreshing the options
 - get stuff from the playtest report
+- hide max level from skill set
 - # mile stone: bug free exploration mode
 
 - # mile stone: playable prototype in browser
