@@ -1,5 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
+- stop exploring areas challenge areas
 
 - get stuff from the playtest report
 - # mile stone: bug free exploration mode

@@ -1,5 +1,7 @@
 # TODO
 ```
+- stop exploring areas without enemies
+- stop exploring areas after they are cleared
 - # mile stone: upgrade wallet
 - see if upgrade wallet is functional
 - show wallet upgrade mod on arcania hover
