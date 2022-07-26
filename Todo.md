@@ -1,5 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
+- move level up to button misc group
+- move nap to button misc group
+- 
 - kinda hard to know what the fuck is going between battle and exploration (could really use a transition or different button colors or something...)
 - no way to check amount of coins during exploration
 - hide max level from skill set
@@ -163,7 +166,7 @@
 
 
 # TO DISCUSS
-
+- somewhere down the line write an announcement about new generic RPG idle version AND change the capsule 
 
 
 # skill system

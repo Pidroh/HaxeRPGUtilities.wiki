@@ -1,5 +1,8 @@
 # TODO
 ```
+- new centered position for new layout
+- new centered position for set buttons
+- new centered position for main buttons
 - consider having a different text color just for attack buttons
 - tone down main text color
 - move mockup of 3 ZzZ buttons to main texture thingy in mockup
