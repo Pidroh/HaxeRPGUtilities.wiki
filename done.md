@@ -1,5 +1,7 @@
 # TODO
 ```
+- move soul crush to upper misc button
+- move nap to button misc group
 - move level up to button misc group
 - new centered position for new layout
 - new centered position for set buttons

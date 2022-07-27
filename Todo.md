@@ -1,8 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- move nap to button misc group
-- move soul crush to upper misc button
 - wtf happened to EQUIPMENT SETS thingy
+- add exploration buttons to main cursor group
 - center dropped equipment layout
 - center battle actor hero UI
 - center battle monster UI
