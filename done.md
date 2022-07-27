@@ -1,5 +1,6 @@
 # TODO
 ```
+- add upper bar to tab buttons
 - fix monster view
 - center turn order
 - center upper misc area buttons

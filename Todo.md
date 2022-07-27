@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- add upper bar to tab buttons
 - cursor group separated for lower misc buttons 
 - kinda hard to know what the fuck is going between battle and exploration (could really use a transition or different button colors or something...)
 - area message centering
