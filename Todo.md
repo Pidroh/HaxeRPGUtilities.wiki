@@ -1,8 +1,13 @@
  # GOAL: Steam beta with test achievements
 ```
-- move level up to button misc group
 - move nap to button misc group
-- 
+- move soul crush to upper misc button
+- wtf happened to EQUIPMENT SETS thingy
+- center dropped equipment layout
+- center battle actor hero UI
+- center battle monster UI
+- center upper misc area buttons
+- add upper bar to tab buttons
 - kinda hard to know what the fuck is going between battle and exploration (could really use a transition or different button colors or something...)
 - no way to check amount of coins during exploration
 - hide max level from skill set

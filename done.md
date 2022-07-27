@@ -1,5 +1,6 @@
 # TODO
 ```
+- move level up to button misc group
 - new centered position for new layout
 - new centered position for set buttons
 - new centered position for main buttons
