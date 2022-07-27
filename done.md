@@ -1,5 +1,6 @@
 # TODO
 ```
+- center turn order
 - center upper misc area buttons
 - center battle monster UI
 - center battle actor hero level label XP label

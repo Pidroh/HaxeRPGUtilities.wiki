@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- 
+- fix monster view
 - add upper bar to tab buttons
 - cursor group separated for lower misc buttons 
 - kinda hard to know what the fuck is going between battle and exploration (could really use a transition or different button colors or something...)
@@ -8,9 +8,10 @@
 - no way to check amount of coins during exploration
 - hide max level from skill set
 - changing area does not refresh current fighting enemy
+- auto explore button
 - changing area keeps same exploration options
   - changing area always results in a fight?
-- piercing is still give 100 bonus to pierce, lower that to around 50~70  
+
 - # mile stone: bug free exploration mode
 
 - # mile stone: playable prototype in browser
@@ -24,6 +25,8 @@
 - mile stone: fighting stronger different enemies and dying resulting in advancing one area
 
 - selling worse equipment take into accoutn bonus level x.x
+
+- piercing is still give 100 bonus to pierce, lower that to around 50~70  
 
 
 - fight an enemy
