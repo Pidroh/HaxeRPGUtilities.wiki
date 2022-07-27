@@ -1,5 +1,6 @@
 # TODO
 ```
+- center battle actor hero bars, name, icon
 - center dropped equipment layout
 - add exploration buttons to main cursor group
 - wtf happened to EQUIPMENT SETS thingy
