@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix monster view
 - center turn order
 - center upper misc area buttons
 - center battle monster UI
