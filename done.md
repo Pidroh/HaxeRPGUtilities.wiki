@@ -1,5 +1,6 @@
 # TODO
 ```
+- center dropped equipment layout
 - add exploration buttons to main cursor group
 - wtf happened to EQUIPMENT SETS thingy
 - move soul crush to upper misc button

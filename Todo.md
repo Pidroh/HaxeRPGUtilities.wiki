@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- center dropped equipment layout
 - center battle actor hero UI
 - center battle monster UI
 - center upper misc area buttons
