@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- center battle monster UI
 - center upper misc area buttons
 - add upper bar to tab buttons
 - cursor group separated for lower misc buttons 

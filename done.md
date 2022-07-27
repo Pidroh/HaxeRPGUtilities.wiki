@@ -1,5 +1,6 @@
 # TODO
 ```
+- center battle monster UI
 - center battle actor hero level label XP label
 - center battle actor hero bars, name, icon
 - center dropped equipment layout
