@@ -1,5 +1,6 @@
 # TODO
 ```
+- add exploration buttons to main cursor group
 - wtf happened to EQUIPMENT SETS thingy
 - move soul crush to upper misc button
 - move nap to button misc group

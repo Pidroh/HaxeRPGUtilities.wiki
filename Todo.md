@@ -1,11 +1,11 @@
  # GOAL: Steam beta with test achievements
 ```
-- add exploration buttons to main cursor group
 - center dropped equipment layout
 - center battle actor hero UI
 - center battle monster UI
 - center upper misc area buttons
 - add upper bar to tab buttons
+- cursor group separated for lower misc buttons 
 - kinda hard to know what the fuck is going between battle and exploration (could really use a transition or different button colors or something...)
 - no way to check amount of coins during exploration
 - hide max level from skill set
