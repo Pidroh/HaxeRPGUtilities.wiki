@@ -1,5 +1,7 @@
 # TODO
 ```
+- possibly refactor current view code a bit
+- check the way current resource view is established and think about how you should design the system
 - area message centering
 - cursor group separated for lower misc buttons 
 - add upper bar to tab buttons

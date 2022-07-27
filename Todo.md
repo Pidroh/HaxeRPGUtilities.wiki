@@ -1,5 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
+- have a exploration view in battle
 - no way to check amount of coins during exploration
 - hide max level from skill set
 - changing area does not refresh current fighting enemy
