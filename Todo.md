@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- wtf happened to EQUIPMENT SETS thingy
 - add exploration buttons to main cursor group
 - center dropped equipment layout
 - center battle actor hero UI
@@ -13,6 +12,7 @@
 - changing area does not refresh current fighting enemy
 - changing area keeps same exploration options
   - changing area always results in a fight?
+- piercing is still give 100 bonus to pierce, lower that to around 50~70  
 - # mile stone: bug free exploration mode
 
 - # mile stone: playable prototype in browser

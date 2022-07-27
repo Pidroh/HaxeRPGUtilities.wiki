@@ -1,5 +1,6 @@
 # TODO
 ```
+- wtf happened to EQUIPMENT SETS thingy
 - move soul crush to upper misc button
 - move nap to button misc group
 - move level up to button misc group
