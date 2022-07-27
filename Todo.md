@@ -1,17 +1,16 @@
  # GOAL: Steam beta with test achievements
 ```
-- kinda hard to know what the fuck is going between battle and exploration (could really use a transition or different button colors or something...)
-- area message centering
 - no way to check amount of coins during exploration
 - hide max level from skill set
 - changing area does not refresh current fighting enemy
-- auto explore toggle from beginning
 - changing area keeps same exploration options
   - changing area always results in a fight?
+- kinda hard to know what the fuck is going between battle and exploration (could really use a transition or different button colors or something...)  
+- auto explore toggle from beginning
 - battles have more meat to them (no single fights against weak enemies, at least 3)
 - boss areas have no exploration
 
-- # mile stone: bug free exploration mode
+- # mile stone: bug free reasonable exploration mode
 
 - # mile stone: playable prototype in browser
 
