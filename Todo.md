@@ -1,9 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-- center upper misc area buttons
+- 
 - add upper bar to tab buttons
 - cursor group separated for lower misc buttons 
 - kinda hard to know what the fuck is going between battle and exploration (could really use a transition or different button colors or something...)
+- area message centering
 - no way to check amount of coins during exploration
 - hide max level from skill set
 - changing area does not refresh current fighting enemy
@@ -167,6 +168,7 @@
 
 
 # TO DISCUSS
+- automatize building and executing layout generation code
 - somewhere down the line write an announcement about new generic RPG idle version AND change the capsule 
 
 
