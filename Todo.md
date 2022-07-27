@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- center battle actor hero level label XP label
 - center battle monster UI
 - center upper misc area buttons
 - add upper bar to tab buttons
