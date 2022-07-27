@@ -1,5 +1,6 @@
 # TODO
 ```
+- cursor group separated for lower misc buttons 
 - add upper bar to tab buttons
 - fix monster view
 - center turn order
