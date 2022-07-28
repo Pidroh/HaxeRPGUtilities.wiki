@@ -1,5 +1,6 @@
 # TODO
 ```
+- add subsetmanager to control and integrate
 - possibly refactor current view code a bit
 - check the way current resource view is established and think about how you should design the system
 - area message centering

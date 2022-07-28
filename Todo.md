@@ -1,5 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
+- add code to manually create layout (?)
+- create subset from inside area control
+- bind money to subset
 - have a exploration view in battle
 - no way to check amount of coins during exploration
 - hide max level from skill set
