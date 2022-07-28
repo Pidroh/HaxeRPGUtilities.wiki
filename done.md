@@ -1,5 +1,6 @@
 # TODO
 ```
+- hide money when fighting 
 - no way to check amount of coins during exploration
 - have a exploration view in battle
 - fix tags when binding to subset

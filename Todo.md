@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- hide money when fighting 
 - hide max level from skill set
 - changing area does not refresh current fighting enemy
 - changing area keeps same exploration options
