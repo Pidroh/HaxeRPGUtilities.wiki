@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- create subset from inside area control
 - bind money to subset
 - have a exploration view in battle
 - no way to check amount of coins during exploration
