@@ -1,5 +1,7 @@
 # TODO
 ```
+- boss areas have no exploration
+
 - enforce EXP button toggling and turning on auto-exploration 
 - add button next to nap button called EXP that toggles auto exploration (from gri control area)
 - change color of hovered button text

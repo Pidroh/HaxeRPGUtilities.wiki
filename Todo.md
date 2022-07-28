@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-
-- boss areas have no exploration
 - restore equipment upgrading and rebalance exploration options
 
 - test a bit to see if reasonable (both end game save and early game save)
