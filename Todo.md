@@ -1,8 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- fix tags when binding to subset
-- have a exploration view in battle
-- no way to check amount of coins during exploration
+- hide money when fighting 
 - hide max level from skill set
 - changing area does not refresh current fighting enemy
 - changing area keeps same exploration options

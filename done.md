@@ -1,5 +1,8 @@
 # TODO
 ```
+- no way to check amount of coins during exploration
+- have a exploration view in battle
+- fix tags when binding to subset
 - bind money to subset
 - create subset from inside area control
 - add code to manually create layout (?)
