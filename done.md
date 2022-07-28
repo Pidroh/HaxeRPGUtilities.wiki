@@ -1,5 +1,6 @@
 # TODO
 ```
+- hide max level from skill set
 - hide money when fighting 
 - no way to check amount of coins during exploration
 - have a exploration view in battle
