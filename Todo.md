@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- restore equipment upgrading and rebalance exploration options
-- reduce distance in lower misc buttons and in set buttons
 - test a bit to see if reasonable (both end game save and early game save)
  - if it's unplayable because of lack of content, add some more content (more fight options?)
  - if it's too hard to understand, go watch some crystal league videos and consider using the same fade in - fade out

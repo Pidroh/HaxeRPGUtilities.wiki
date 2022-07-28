@@ -1,5 +1,7 @@
 # TODO
 ```
+- reduce distance in lower misc buttons and in set buttons
+- restore equipment upgrading and rebalance exploration options
 - boss areas have no exploration
 
 - enforce EXP button toggling and turning on auto-exploration 
