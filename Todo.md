@@ -1,8 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- add button next to nap button called EXP that toggles auto exploration (from gri control area)
-- enforce EXP button
-- auto explore toggle from beginning
+
 - boss areas have no exploration
 - restore equipment upgrading and rebalance exploration options
 

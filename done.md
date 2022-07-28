@@ -1,5 +1,7 @@
 # TODO
 ```
+- enforce EXP button toggling and turning on auto-exploration 
+- add button next to nap button called EXP that toggles auto exploration (from gri control area)
 - change color of hovered button text
   - changing area always results in a fight?
 - changing area keeps same exploration options
