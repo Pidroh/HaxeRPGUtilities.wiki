@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- changing area does not refresh current fighting enemy
 - changing area keeps same exploration options
   - changing area always results in a fight?
 - kinda hard to know what the fuck is going between battle and exploration (could really use a transition or different button colors or something...)  

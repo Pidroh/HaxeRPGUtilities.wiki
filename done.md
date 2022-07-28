@@ -1,5 +1,7 @@
 # TODO
 ```
+- can fight enemies while recovering
+- changing area does not refresh current fighting enemy
 - hide max level from skill set
 - hide money when fighting 
 - no way to check amount of coins during exploration
