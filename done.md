@@ -1,5 +1,6 @@
 # TODO
 ```
+- add code to manually create layout (?)
 - add subsetmanager to control and integrate
 - possibly refactor current view code a bit
 - check the way current resource view is established and think about how you should design the system

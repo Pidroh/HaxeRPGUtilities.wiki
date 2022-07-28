@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- add code to manually create layout (?)
 - create subset from inside area control
 - bind money to subset
 - have a exploration view in battle
