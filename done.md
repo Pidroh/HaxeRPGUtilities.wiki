@@ -1,5 +1,8 @@
 # TODO
 ```
+- change color of hovered button text
+  - changing area always results in a fight?
+- changing area keeps same exploration options
 - can fight enemies while recovering
 - changing area does not refresh current fighting enemy
 - hide max level from skill set

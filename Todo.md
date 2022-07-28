@@ -1,11 +1,20 @@
  # GOAL: Steam beta with test achievements
 ```
-- changing area keeps same exploration options
-  - changing area always results in a fight?
-- kinda hard to know what the fuck is going between battle and exploration (could really use a transition or different button colors or something...)  
+- add button next to nap button called EXP that toggles auto exploration (from gri control area)
+- enforce EXP button
 - auto explore toggle from beginning
-- battles have more meat to them (no single fights against weak enemies, at least 3)
 - boss areas have no exploration
+- restore equipment upgrading and rebalance exploration options
+
+- test a bit to see if reasonable (both end game save and early game save)
+ - if it's unplayable because of lack of content, add some more content (more fight options?)
+ - if it's too hard to understand, go watch some crystal league videos and consider using the same fade in - fade out
+
+- kinda hard to know what the fuck is going between battle and exploration (could really use a transition or different button colors or something...)  
+
+
+- battles have more meat to them (no single fights against weak enemies, at least 3)
+
 
 - # mile stone: bug free reasonable exploration mode
 
