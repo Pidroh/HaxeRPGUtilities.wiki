@@ -1,5 +1,24 @@
  # GOAL: Steam beta with test achievements
 ```
+- investigate how to do buffed battles
+
+- battle duration should be in battle choice
+- enforce battle duration from battle choice
+
+
+
+- buffed battle support 
+  - add invisible buff or something? write specification for this
+  - those battles don't scale with player power
+    - or maybe they do but only the intensity of the buff? Like attack + 200% life +300% could become attack + 400% if the difference is too large? 
+- Elite enemy support
+  - try to scale them with player strength
+  - use brahskas formula...? To create an enemy with higher DPS/TTD
+    - you are using DPS but this should actually be Time to Defeat. By having a higher time to defeat, the enemy will definitely be challenging (not idlea-ble). Unlike DPS, time to defeat takes into accoutn the ratio between damage and life. You can also equate the TTF and give a life+ or an attack+ buff
+
+- need more content to work
+
+
 - test a bit to see if reasonable (both end game save and early game save)
  - if it's unplayable because of lack of content, add some more content (more fight options?)
  - if it's too hard to understand, go watch some crystal league videos and consider using the same fade in - fade out
