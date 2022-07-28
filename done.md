@@ -1,5 +1,6 @@
 # TODO
 ```
+- bind money to subset
 - create subset from inside area control
 - add code to manually create layout (?)
 - add subsetmanager to control and integrate

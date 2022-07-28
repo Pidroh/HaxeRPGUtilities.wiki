@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- bind money to subset
+- fix tags when binding to subset
 - have a exploration view in battle
 - no way to check amount of coins during exploration
 - hide max level from skill set
