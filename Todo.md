@@ -1,13 +1,21 @@
  # GOAL: Steam beta with test achievements
 ```
-- investigate how to do buffed battles
+- enemy area information overwrite support in battle manager
+- make battle argument 1 be simple buff (elite enemy) of life+200% attack+100% speed+50%
+- if level > 20, make the buff life + 300% and attack+200% and speed+100%
+- if fighting buffed battle and lose, go back to exploration mode
+- if fighting buffed battle and nap, go back to exploration mode
+- if fighting buffed battle, change nap name to Run
+- might have to automatically wake up before the battle
+- if change area, cancel special battle
+- change fight button name if special battle 'Fight elite enemy'
 
-- battle duration should be in battle choice
-- enforce battle duration from battle choice
-
+- consider making upgrade equipment take you to another screen where you can choose from 3 equipments to upgrade instead (with all of them being below max bonus level), with also a cancel button OR just have a big selection screen with all your equipments (would rather not have all of them, it would make adding new stuff to the game harder in general)
+  - array of sub options inside option, always including the current equipment
 
 
 - buffed battle support 
+  - use enemy area information overwrite for this
   - add invisible buff or something? write specification for this
   - those battles don't scale with player power
     - or maybe they do but only the intensity of the buff? Like attack + 200% life +300% could become attack + 400% if the difference is too large? 
@@ -16,8 +24,12 @@
   - use brahskas formula...? To create an enemy with higher DPS/TTD
     - you are using DPS but this should actually be Time to Defeat. By having a higher time to defeat, the enemy will definitely be challenging (not idlea-ble). Unlike DPS, time to defeat takes into accoutn the ratio between damage and life. You can also equate the TTF and give a life+ or an attack+ buff
 
+- create support for hover being above the UI element instead of to the right, optionally
+
 - need more content to work
 
+- battle duration should be in battle choice
+- enforce battle duration from battle choice
 
 - test a bit to see if reasonable (both end game save and early game save)
  - if it's unplayable because of lack of content, add some more content (more fight options?)

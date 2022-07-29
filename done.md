@@ -1,5 +1,7 @@
 # TODO
 ```
+- create method to summon enemy from battle area information
+- investigate how to do buffed battles
 - reduce distance in lower misc buttons and in set buttons
 - restore equipment upgrading and rebalance exploration options
 - boss areas have no exploration
