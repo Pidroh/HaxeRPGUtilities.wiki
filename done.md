@@ -1,5 +1,6 @@
 # TODO
 ```
+- get current enemy sheet from bm if no enemy sheet overwrite
 - feed all possible equipments to enemy area info in battle special, and just choose which one to equip by using the modifier in hand (make default value -1? Or have first equip be null and thus make it not equip null stuff by making it -1?)
 - create enemyareainformation in battle special 
 - enemy area information overwrite support in battle manager
