@@ -1,11 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-- make battle argument 1 be simple buff (elite enemy) of life+200% attack+100% speed+50%
-- if level > 20, make the buff life + 300% and attack+200% and speed+100%
 - if fighting buffed battle and lose, go back to exploration mode
 - if fighting buffed battle and nap, go back to exploration mode
 - if fighting buffed battle, change nap name to Run
 - might have to automatically wake up before the battle
+- if level > 20, make the buff life + 300% and attack+200% and speed+100%
 - if change area, cancel special battle
 - change fight button name if special battle 'Fight elite enemy'
 

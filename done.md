@@ -1,5 +1,6 @@
 # TODO
 ```
+- make battle argument 1 be simple buff (elite enemy) of life+200% attack+100% speed+50%
 - get current enemy sheet from bm if no enemy sheet overwrite
 - feed all possible equipments to enemy area info in battle special, and just choose which one to equip by using the modifier in hand (make default value -1? Or have first equip be null and thus make it not equip null stuff by making it -1?)
 - create enemyareainformation in battle special 
