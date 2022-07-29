@@ -1,6 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- 
+- get current enemy sheet from bm if no enemy sheet overwrite
 - make battle argument 1 be simple buff (elite enemy) of life+200% attack+100% speed+50%
 - if level > 20, make the buff life + 300% and attack+200% and speed+100%
 - if fighting buffed battle and lose, go back to exploration mode

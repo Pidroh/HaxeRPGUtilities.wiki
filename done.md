@@ -1,5 +1,6 @@
 # TODO
 ```
+- create enemyareainformation in battle special 
 - enemy area information overwrite support in battle manager
 - create method to summon enemy from battle area information
 - investigate how to do buffed battles
