@@ -1,5 +1,6 @@
 # TODO
 ```
+- enemy defeat bonus XP support
 - gold bonus support in arcana battle integration
 - change fight button name if special battle 'Fight elite enemy'
 - rebalance options using the new battle options
