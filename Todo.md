@@ -1,5 +1,18 @@
  # GOAL: Steam beta with test achievements
 ```
+- show max level on upgrade equip
+- if on max level, say cannot upgrade because of max level
+- changing areas needs to stop elite enemy battle - just stopping the battle should stop it really :(  as soon as enemy becomes null
+- maybe I should just add the special battle object to the battle manager and let it tell it when to stop (smartest decision ever? stop decoupling)
+- making it auto explore should also turn off special battle
+- area clear effect position fix (above loot message?)
+- make level up button back into main action button
+- stop adding level up button to any layouts
+- add levle up button as a screen offset right above the main action buttons
+- make the level up button one pixel to the left though lol and add it to the cursor group
+- test the new level up button position and adjust
+- consider increasing size of nap button because it is hard to miss. Or maybe add some text some where in the screen saying "press the wake up button below to wake up", maybe in the area text?
+- do not sell during sell worse if the better item has less of a starting level than the worse item
 
 
 - test a bit to see if reasonable (both end game save and early game save)
