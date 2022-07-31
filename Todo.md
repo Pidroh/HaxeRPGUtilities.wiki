@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- use random modifier in option to decide between extra XP or extra gold 
 - show which buff you get when writing on option
 
 
