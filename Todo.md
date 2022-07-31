@@ -1,9 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- if elite enemy, automatically give x9 XP bonus and X9 gold bonus
 - create support for random modifier in option
 - use random modifier in option to decide between extra XP or extra gold 
-- make elite enemies inhenrently have the buffs described above
+- show which buff you get when writing on option
 - if possible make this magic item buff only apply to ONE mod items
 
 
