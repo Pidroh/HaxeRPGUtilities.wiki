@@ -1,5 +1,6 @@
 # TODO
 ```
+- gold bonus support in arcana battle integration
 - change fight button name if special battle 'Fight elite enemy'
 - rebalance options using the new battle options
 - add elite enemy option to all 3 options (?) or just make it fairly high as a second option?
