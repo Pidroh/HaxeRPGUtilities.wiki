@@ -1,5 +1,7 @@
 # TODO
 ```
+- add elite enemy option to all 3 options (?) or just make it fairly high as a second option?
+- if change area, cancel special battle
 - if fighting buffed battle and nap, go back to exploration mode
 - if fighting buffed battle and lose, go back to exploration mode
 - make battle argument 1 be simple buff (elite enemy) of life+200% attack+100% speed+50%

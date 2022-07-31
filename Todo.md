@@ -1,18 +1,14 @@
  # GOAL: Steam beta with test achievements
 ```
-- if level > 20, make the buff life + 300% and attack+200% and speed+100%
-- if change area, cancel special battle
+- rebalance options using the new battle options
 - change fight button name if special battle 'Fight elite enemy'
 
+- THINK ABOUT THE ISSUE BELOW
 - consider making upgrade equipment take you to another screen where you can choose from 3 equipments to upgrade instead (with all of them being below max bonus level), with also a cancel button OR just have a big selection screen with all your equipments (would rather not have all of them, it would make adding new stuff to the game harder in general)
   - array of sub options inside option, always including the current equipment
 
 
-- buffed battle support 
-  - use enemy area information overwrite for this
-  - add invisible buff or something? write specification for this
-  - those battles don't scale with player power
-    - or maybe they do but only the intensity of the buff? Like attack + 200% life +300% could become attack + 400% if the difference is too large? 
+
 - Elite enemy support
   - try to scale them with player strength
   - use brahskas formula...? To create an enemy with higher DPS/TTD
@@ -194,8 +190,16 @@
 
 
 # TO DISCUSS
-- automatize building and executing layout generation code
+- retention is nice and dandy but you need to finish up what you started in triple choice
+- If your end goal is retention: create a huge goal system
+  - mission system gives early game goals which then changes into procedural alternating goals
+   - this encourages players to interact with all the systems
+  - have a place to see missions, achievements, best stats, etc instead of the achievement tab
+  - Things give currencies which feed into power up building which follows fibonnaci progression
+    - similar to cat game, very steep unlock rate which results in bigger and bigger upgrades
+
 - somewhere down the line write an announcement about new generic RPG idle version AND change the capsule 
+- create new lagrima harder (make challenge areas be unlocked by level so you don't have to worry about it so much). Lagrima harder should have a different area clear prize instead of XP though.
 
 
 # skill system
