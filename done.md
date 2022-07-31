@@ -1,5 +1,6 @@
 # TODO
 ```
+- create support for random modifier in option
 - if elite enemy, automatically give x9 XP bonus and X9 gold bonus
 - enemy defeat bonus XP support
 - gold bonus support in arcana battle integration

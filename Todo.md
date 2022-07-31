@@ -1,34 +1,33 @@
  # GOAL: Steam beta with test achievements
 ```
-- create support for random modifier in option
 - use random modifier in option to decide between extra XP or extra gold 
 - show which buff you get when writing on option
-- if possible make this magic item buff only apply to ONE mod items
 
-
-- (extra XP, extra gold, extra chance to drop magic equipment) (maybe by adding some random number from 1 to 1000 to each option when generated)
-
-- TO DISCUSS?
-- consider making upgrade equipment take you to another screen where you can choose from 3 equipments to upgrade instead (with all of them being below max bonus level), with also a cancel button OR just have a big selection screen with all your equipments (would rather not have all of them, it would make adding new stuff to the game harder in general)
-  - array of sub options inside option, always including the current equipment
-
-- 
-
-- Elite enemy support
-  - try to scale them with player strength (maybe not for this version and for future versions?)
-  - use brahskas formula...? To create an enemy with higher DPS/TTD
-    - you are using DPS but this should actually be Time to Defeat. By having a higher time to defeat, the enemy will definitely be challenging (not idlea-ble). Unlike DPS, time to defeat takes into accoutn the ratio between damage and life. You can also equate the TTF and give a life+ or an attack+ buff
-
-- create support for hover being above the UI element instead of to the right, optionally
-
-- need more content to work
-
-- battle duration should be in battle choice
-- enforce battle duration from battle choice
 
 - test a bit to see if reasonable (both end game save and early game save)
  - if it's unplayable because of lack of content, add some more content (more fight options?)
  - if it's too hard to understand, go watch some crystal league videos and consider using the same fade in - fade out
+ - in any case, if there is a problem, check the info below and analyze if they help solve the problem
+
+NEXT ACTION POSSIBITLIEIS
+- support for enemy name 
+- support for item drop bonus?
+- multiple choices of equipment upgrade
+- screen hover with pause and special call back
+- create support for hover being above the UI element instead of to the right, optionally
+
+
+- TO DISCUSS?
+- consider making upgrade equipment take you to another screen where you can choose from 3 equipments to upgrade instead (with all of them being below max bonus level), with also a cancel button OR just have a big selection screen with all your equipments (would rather not have all of them, it would make adding new stuff to the game harder in general)
+  - array of sub options inside option, always including the current equipment
+- Elite enemy support (I think this is a bad idea because it is hard to balance in the current system and does not scale well with balance changes to the battle system)
+  - try to scale them with player strength (maybe not for this version and for future versions?)
+  - use brahskas formula...? To create an enemy with higher DPS/TTD
+    - you are using DPS but this should actually be Time to Defeat. By having a higher time to defeat, the enemy will definitely be challenging (not idlea-ble). Unlike DPS, time to defeat takes into accoutn the ratio between damage and life. You can also equate the TTF and give a life+ or an attack+ buff
+
+- need more content to work
+
+- enforce battle duration from battle choice
 
 - kinda hard to know what the fuck is going between battle and exploration (could really use a transition or different button colors or something...)  
 
