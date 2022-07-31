@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- rebalance options using the new battle options
-- change fight button name if special battle 'Fight elite enemy'
 
 - THINK ABOUT THE ISSUE BELOW
 - consider making upgrade equipment take you to another screen where you can choose from 3 equipments to upgrade instead (with all of them being below max bonus level), with also a cancel button OR just have a big selection screen with all your equipments (would rather not have all of them, it would make adding new stuff to the game harder in general)

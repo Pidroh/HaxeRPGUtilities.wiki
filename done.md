@@ -1,5 +1,7 @@
 # TODO
 ```
+- change fight button name if special battle 'Fight elite enemy'
+- rebalance options using the new battle options
 - add elite enemy option to all 3 options (?) or just make it fairly high as a second option?
 - if change area, cancel special battle
 - if fighting buffed battle and nap, go back to exploration mode
