@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- show which buff you get when writing on option
 
 
 - test a bit to see if reasonable (both end game save and early game save)
