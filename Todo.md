@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
 - add full screen settings button
 
 - give elite enemies piercing (not 100%)

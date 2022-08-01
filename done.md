@@ -1,5 +1,6 @@
 # TODO
 ```
+- selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
 - typo fixes: beserker, agressive
 - remove XP cap
 - remove softCap on XP(divide by two), item level (just divide item level by 4), and area XP bonus (double current soft cap)
