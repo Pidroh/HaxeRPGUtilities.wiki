@@ -1,7 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- show max level on upgrade equip
-- if on max level, say cannot upgrade because of max level
 - changing areas needs to stop elite enemy battle - just stopping the battle should stop it really :(  as soon as enemy becomes null
 - maybe I should just add the special battle object to the battle manager and let it tell it when to stop (smartest decision ever? stop decoupling)
 - making it auto explore should also turn off special battle
@@ -13,6 +11,9 @@
 - test the new level up button position and adjust
 - consider increasing size of nap button because it is hard to miss. Or maybe add some text some where in the screen saying "press the wake up button below to wake up", maybe in the area text?
 - do not sell during sell worse if the better item has less of a starting level than the worse item
+- reduce normal XP scaling 
+- reduce equipment level scaling
+- reduce area XP scaling 
 
 
 - test a bit to see if reasonable (both end game save and early game save)
@@ -205,6 +206,7 @@ NEXT ACTION POSSIBITLIEIS
 
 
 # TO DISCUSS
+- schedule post on gamedev
 - retention is nice and dandy but you need to finish up what you started in triple choice
 - If your end goal is retention: create a huge goal system
   - mission system gives early game goals which then changes into procedural alternating goals

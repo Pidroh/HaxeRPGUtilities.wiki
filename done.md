@@ -1,5 +1,7 @@
 # TODO
 ```
+- if on max level, say cannot upgrade because of max level
+- show max level on upgrade equip
 - show which buff you get when writing on option
 - use random modifier in option to decide between extra XP or extra gold 
 - create support for random modifier in option
