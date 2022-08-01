@@ -1,5 +1,6 @@
 # TODO
 ```
+- make level up button back into main action button
 - area clear effect position fix (above loot message?)
 - making it auto explore should also turn off special battle
 - maybe I should just add the special battle object to the battle manager and let it tell it when to stop (smartest decision ever? stop decoupling)

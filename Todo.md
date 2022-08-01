@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- make level up button back into main action button
 - stop adding level up button to any layouts
 - add levle up button as a screen offset right above the main action buttons
 - make the level up button one pixel to the left though lol and add it to the cursor group
