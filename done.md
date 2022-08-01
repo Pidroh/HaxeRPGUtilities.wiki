@@ -1,5 +1,6 @@
 # TODO
 ```
+- make the button NOT be the first element in the cursor group SOMEHOW (it is bugged when starting the battle... Or maybe figure out another way to solve this whole issue)
 - make the level up button one pixel to the left though lol and add it to the cursor group
 - add levle up button as a screen offset right above the main action buttons
 - stop adding level up button to any layouts
