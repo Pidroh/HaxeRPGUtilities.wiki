@@ -1,10 +1,18 @@
  # GOAL: Steam beta with test achievements
 ```
+- plan arcania content
+ - 
+- add red balls on tabs whenever something happens
+  - battle is idle
+  - arcania has something
+  - got new equipment
+
+- upgrade armor in explore
 - show money dropped
 - test full screen on unity
 
 NEXT ACTION POSSIBITLIEIS
-- support for enemy name 
+- support for enemy name in button
 - support for item drop bonus?
 - multiple choices of equipment upgrade
 - screen hover with pause and special call back

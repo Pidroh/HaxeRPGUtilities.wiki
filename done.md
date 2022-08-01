@@ -1,5 +1,6 @@
 # TODO
 ```
+- hover below main battle button
 - rebalance challenge areas
 - give elite enemies piercing bonus (not 100%)
 - add full screen settings button
