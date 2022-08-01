@@ -19,16 +19,18 @@ Welcome to the HaxeRPGUtilities wiki!
  
 - selling arcania skill
 - graphic effects
-TODO:
 - New battle exploration system
+- center battle UI and region UI
+- new capsule
+- game rebalance
+TODO:
+- remove XP cap
 - typo fixes: beserker, agressive
 - selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
 - add full screen settings button
 --- EA VR UPDATE 1 (August 11 but maybe later)
 
 - get from backlog
-- center battle UI and region UI (might do it earlier)
-- new capsule
 - Chapter 2 done
 - nerf mods of new items (too strong)
 - HIGH PRIORITY: have Isabel need Lara level to proceed ()

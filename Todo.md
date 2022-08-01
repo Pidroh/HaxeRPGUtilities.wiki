@@ -1,10 +1,16 @@
  # GOAL: Steam beta with test achievements
 ```
+- decrease item drop rate
+- increase item drop rate of elite enemies
 
-- test a bit to see if reasonable (both end game save and early game save)
- - if it's unplayable because of lack of content, add some more content (more fight options?)
- - if it's too hard to understand, go watch some crystal league videos and consider using the same fade in - fade out
- - in any case, if there is a problem, check the info below and analyze if they help solve the problem
+- remove XP cap
+- typo fixes: beserker, agressive
+- selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
+- add full screen settings button
+
+- give elite enemies piercing (not 100%)
+- create item rate random bonus
+- show money dropped
 
 NEXT ACTION POSSIBITLIEIS
 - support for enemy name 
@@ -15,6 +21,10 @@ NEXT ACTION POSSIBITLIEIS
 
 
 - TO DISCUSS?
+- need to look again at development priorities (prioritize arcanum after exploration system rebalance calms down)
+- balance changes for the update
+ - more enemies with piercing
+ - more enemies with elemental resistances and weaknesses
 - consider making upgrade equipment take you to another screen where you can choose from 3 equipments to upgrade instead (with all of them being below max bonus level), with also a cancel button OR just have a big selection screen with all your equipments (would rather not have all of them, it would make adding new stuff to the game harder in general)
   - array of sub options inside option, always including the current equipment
 - Elite enemy support (I think this is a bad idea because it is hard to balance in the current system and does not scale well with balance changes to the battle system)
