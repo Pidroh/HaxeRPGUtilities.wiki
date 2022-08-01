@@ -1,14 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
-- test the new level up button position and adjust
-- consider increasing size of nap button because it is hard to miss. Or maybe add some text some where in the screen saying "press the wake up button below to wake up", maybe in the area text?
-- isabel bosses are borken
 - do not sell during sell worse if the better item has less of a starting level than the worse item
 - Isabel not have exploration mode OR rebalance isabel mode to have more battles... :(
 - reduce normal XP scaling 
 - reduce equipment level scaling
 - reduce area XP scaling 
-
 
 
 - test a bit to see if reasonable (both end game save and early game save)
