@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- give elite enemies piercing bonus (not 100%)
 - show money dropped
 - test full screen on unity
 

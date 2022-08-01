@@ -26,8 +26,9 @@ Welcome to the HaxeRPGUtilities wiki!
 - remove XP cap
 - typo fixes: beserker, agressive
 - selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
-TODO:
 - add full screen settings button
+TODO:
+- test full screen button
 --- EA VR UPDATE 1 (August 11 but maybe later)
 
 - get from backlog

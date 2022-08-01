@@ -1,5 +1,7 @@
 # TODO
 ```
+- rebalance challenge areas
+- give elite enemies piercing bonus (not 100%)
 - add full screen settings button
 - selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
 - typo fixes: beserker, agressive
