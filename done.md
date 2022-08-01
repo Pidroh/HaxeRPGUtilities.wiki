@@ -1,5 +1,7 @@
 # TODO
 ```
+- maybe I should just add the special battle object to the battle manager and let it tell it when to stop (smartest decision ever? stop decoupling)
+- changing areas needs to stop elite enemy battle - just stopping the battle should stop it really :(  as soon as enemy becomes null
 - if on max level, say cannot upgrade because of max level
 - show max level on upgrade equip
 - show which buff you get when writing on option
