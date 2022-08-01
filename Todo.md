@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- decrease item drop rate
 - increase item drop rate of elite enemies
 
 - remove XP cap

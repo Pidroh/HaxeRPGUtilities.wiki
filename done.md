@@ -1,5 +1,6 @@
 # TODO
 ```
+- decrease item drop rate
 - increase XP / gold bonus of higher elite levels
 - reduce equipment level scaling
 - reduce area XP scaling 
