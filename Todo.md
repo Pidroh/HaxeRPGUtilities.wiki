@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- remove XP cap
 - typo fixes: beserker, agressive
 - selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
 - add full screen settings button
