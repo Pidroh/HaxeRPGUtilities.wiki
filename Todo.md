@@ -1,9 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- reduce normal XP scaling 
 - reduce equipment level scaling
-- reduce area XP scaling 
-
 
 - test a bit to see if reasonable (both end game save and early game save)
  - if it's unplayable because of lack of content, add some more content (more fight options?)

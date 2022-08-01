@@ -1,5 +1,7 @@
 # TODO
 ```
+- reduce area XP scaling 
+- reduce normal XP scaling 
 - Isabel not have exploration mode OR rebalance isabel mode to have more battles... :(
 - do not sell during sell worse if the better item has less of a starting level than the worse item
 - bosses level bonus are somehow broken 
