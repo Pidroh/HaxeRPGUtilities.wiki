@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- making it auto explore should also turn off special battle
 - area clear effect position fix (above loot message?)
 - make level up button back into main action button
 - stop adding level up button to any layouts
@@ -204,6 +203,7 @@ NEXT ACTION POSSIBITLIEIS
 
 
 # TO DISCUSS
+- post announcement on steam page about the new capsule and how the new update is coming
 - schedule post on gamedev
 - retention is nice and dandy but you need to finish up what you started in triple choice
 - If your end goal is retention: create a huge goal system
