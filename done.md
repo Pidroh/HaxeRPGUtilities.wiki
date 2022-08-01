@@ -1,5 +1,6 @@
 # TODO
 ```
+- add full screen settings button
 - selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
 - typo fixes: beserker, agressive
 - remove XP cap

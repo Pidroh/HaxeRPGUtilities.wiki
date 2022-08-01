@@ -23,10 +23,10 @@ Welcome to the HaxeRPGUtilities wiki!
 - center battle UI and region UI
 - new capsule
 - game rebalance
-TODO:
 - remove XP cap
 - typo fixes: beserker, agressive
 - selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
+TODO:
 - add full screen settings button
 --- EA VR UPDATE 1 (August 11 but maybe later)
 

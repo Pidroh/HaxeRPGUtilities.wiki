@@ -1,10 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- add full screen settings button
-
-- give elite enemies piercing (not 100%)
-- create item rate random bonus
+- give elite enemies piercing bonus (not 100%)
 - show money dropped
+- test full screen on unity
 
 NEXT ACTION POSSIBITLIEIS
 - support for enemy name 
