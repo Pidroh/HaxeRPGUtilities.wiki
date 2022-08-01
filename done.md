@@ -1,5 +1,8 @@
 # TODO
 ```
+- make the level up button one pixel to the left though lol and add it to the cursor group
+- add levle up button as a screen offset right above the main action buttons
+- stop adding level up button to any layouts
 - make level up button back into main action button
 - area clear effect position fix (above loot message?)
 - making it auto explore should also turn off special battle

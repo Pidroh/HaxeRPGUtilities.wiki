@@ -1,8 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- stop adding level up button to any layouts
-- add levle up button as a screen offset right above the main action buttons
-- make the level up button one pixel to the left though lol and add it to the cursor group
+- make the button NOT be the first element in the cursor group
 - test the new level up button position and adjust
 - consider increasing size of nap button because it is hard to miss. Or maybe add some text some where in the screen saying "press the wake up button below to wake up", maybe in the area text?
 - do not sell during sell worse if the better item has less of a starting level than the worse item
