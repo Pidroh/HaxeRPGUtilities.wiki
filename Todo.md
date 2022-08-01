@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- Isabel not have exploration mode OR rebalance isabel mode to have more battles... :(
 - reduce normal XP scaling 
 - reduce equipment level scaling
 - reduce area XP scaling 
