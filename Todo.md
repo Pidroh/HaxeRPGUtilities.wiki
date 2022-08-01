@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- remove softCap on XP(divide by two), item level (just divide item level by 4), and area XP bonus (double current soft cap)
 - remove XP cap
 - typo fixes: beserker, agressive
 - selling icon of resource is wrong sometimes (probably after needing stones to upgrade)

@@ -1,5 +1,6 @@
 # TODO
 ```
+- remove softCap on XP(divide by two), item level (just divide item level by 4), and area XP bonus (double current soft cap)
 - increase item drop rate of elite enemies
 - decrease item drop rate
 - increase XP / gold bonus of higher elite levels
