@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- reduce equipment level scaling
 
 - test a bit to see if reasonable (both end game save and early game save)
  - if it's unplayable because of lack of content, add some more content (more fight options?)

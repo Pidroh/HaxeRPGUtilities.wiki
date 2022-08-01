@@ -1,5 +1,6 @@
 # TODO
 ```
+- reduce equipment level scaling
 - reduce area XP scaling 
 - reduce normal XP scaling 
 - Isabel not have exploration mode OR rebalance isabel mode to have more battles... :(
