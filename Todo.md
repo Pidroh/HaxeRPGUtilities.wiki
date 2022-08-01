@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- do not sell during sell worse if the better item has less of a starting level than the worse item
 - Isabel not have exploration mode OR rebalance isabel mode to have more battles... :(
 - reduce normal XP scaling 
 - reduce equipment level scaling

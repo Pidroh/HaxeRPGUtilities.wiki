@@ -1,5 +1,6 @@
 # TODO
 ```
+- do not sell during sell worse if the better item has less of a starting level than the worse item
 - bosses level bonus are somehow broken 
 - make the button NOT be the first element in the cursor group SOMEHOW (it is bugged when starting the battle... Or maybe figure out another way to solve this whole issue)
 - make the level up button one pixel to the left though lol and add it to the cursor group
