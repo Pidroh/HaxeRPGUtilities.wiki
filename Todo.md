@@ -5,12 +5,16 @@
 - Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves and esoteric stones)
 - embed stone with esoterism
 
+
 - design procedural arcania system
 - add procedural actions for arcania
 - add ritual content
 - rebalance nonprocedural content taking into mind procedural content
 
+- stop too strong elite enemies from appearing too early
 
+- linking Isabel to Yuu
+- fix problem of story nap
 
 - add red balls on tabs whenever something happens
   - battle is idle
