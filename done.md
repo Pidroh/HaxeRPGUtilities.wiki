@@ -1,5 +1,7 @@
 # TODO
 ```
+- mysticstone resource (increases max esoterism even more)
+- embed stone with esoterism action
 - basic ritual fill resource actions
 - Ritual for sahi III
 - Ritual for sahi II
