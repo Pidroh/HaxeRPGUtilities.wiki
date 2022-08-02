@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- 
 - create reader method for procedural action
 - add procedural actions for arcania
 - add the other ritual action for arcania in procedural json

@@ -1,5 +1,6 @@
 # TODO
 ```
+- add procedural action json to the arcania control
 - add the one ritual actions for arcania in procedural json
 - Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves and esoteric stones)
 - use lunar energy to embed stone and increase stat (permanent upgrade)
