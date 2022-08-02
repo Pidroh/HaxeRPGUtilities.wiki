@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves and esoteric stones)
 
 - design/think up procedural arcania system
   - use json or hard code?
@@ -60,12 +59,6 @@ NEXT ACTION POSSIBITLIEIS
 - mile stone: get a random equipment choice 
 
 - mile stone: option to fight enemies with a bonus level
-
-- mile stone: fighting stronger different enemies and dying resulting in advancing one area
-
-- selling worse equipment take into accoutn bonus level x.x
-
-- piercing is still give 100 bonus to pierce, lower that to around 50~70  
 
 
 - fight an enemy

@@ -1,5 +1,6 @@
 # TODO
 ```
+- Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves and esoteric stones)
 - use lunar energy to embed stone and increase stat (permanent upgrade)
 - mysticstone resource (increases max esoterism even more)
 - embed stone with esoterism action
