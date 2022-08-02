@@ -1,6 +1,7 @@
  # GOAL: Steam beta with test achievements
 ```
-- auto-sell toggle two actions in arcania
+- auto sell resource
+- integrate between arcania autosell and battle manager
 - test auto-sell (show text auto-sell in the drop item tab)
 - add red balls on tabs whenever something happens
   - battle is idle
