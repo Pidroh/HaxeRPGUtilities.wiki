@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- add ritual resources
 - add basic Sahi Ritual I
 - add ritual unlock chain
 - basic ritual fill resource actions

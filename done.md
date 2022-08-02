@@ -1,5 +1,6 @@
 # TODO
 ```
+- add ritual resources
 - unlock chain for commerce skill
 - move resource to own file
 - click on character icon also toggle napping when napping possible
