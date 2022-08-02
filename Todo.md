@@ -1,7 +1,6 @@
  # GOAL: Steam beta with test achievements
 ```
-- move resource to own file
-- make sure commerce skill has unlock chain
+- unlock chain for commerce skill
 - add ritual resources
 - add basic Sahi Ritual I
 - add ritual unlock chain
