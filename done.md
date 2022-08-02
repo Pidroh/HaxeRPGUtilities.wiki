@@ -1,5 +1,6 @@
 # TODO
 ```
+- unlock chain for commerce skill
 - move resource to own file
 - click on character icon also toggle napping when napping possible
 - test auto-sell (show text auto-sell in the drop item tab)
