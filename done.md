@@ -1,5 +1,6 @@
 # TODO
 ```
+- add auto-sell support of normal item in battle manager
 - plan arcania content
 - hover below main battle button
 - rebalance challenge areas

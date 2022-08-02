@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- add auto-sell support of normal item in battle manager
 - auto-sell toggle two actions in arcania
 - test auto-sell (show text auto-sell in the drop item tab)
 - add red balls on tabs whenever something happens
