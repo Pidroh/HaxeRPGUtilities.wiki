@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- basic ritual fill resource actions
 - use lunar energy to embed stone and increase stat (permanent upgrade)
 - Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves and esoteric stones)
 - embed stone with esoterism
@@ -11,8 +10,7 @@
 - add ritual content
 - rebalance nonprocedural content taking into mind procedural content
 
-- stop too strong elite enemies from appearing too early
-
+- stop too strong elite enemies from appearing too early (thus allowing simple elites to appear more often, which is the intended experience)
 - linking Isabel to Yuu
 - fix problem of story nap
 

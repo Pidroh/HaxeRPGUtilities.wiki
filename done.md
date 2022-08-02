@@ -1,5 +1,6 @@
 # TODO
 ```
+- basic ritual fill resource actions
 - Ritual for sahi III
 - Ritual for sahi II
 - add ritual unlock chain
