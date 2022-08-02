@@ -1,5 +1,6 @@
 # TODO
 ```
+- add basic Sahi Ritual I
 - add ritual resources
 - unlock chain for commerce skill
 - move resource to own file
