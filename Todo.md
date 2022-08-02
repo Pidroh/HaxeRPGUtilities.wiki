@@ -1,7 +1,8 @@
  # GOAL: Steam beta with test achievements
 ```
-- plan arcania content
- - 
+- add auto-sell support of normal item in battle manager
+- auto-sell toggle two actions in arcania
+- test auto-sell (show text auto-sell in the drop item tab)
 - add red balls on tabs whenever something happens
   - battle is idle
   - arcania has something
@@ -137,13 +138,23 @@ NEXT ACTION POSSIBITLIEIS
 - flower ornament resource -> craft from flowers, imagination & a bit of esoterism, gets max esoterism (unnecessary for now?)
 
 ## Rituals skill
+- Ritual resources
+  - Rite hope
+  - Rite faith
+  - Rite trust
+  - Rite belief
+- Lunar Resources
+  - Lunar energy (needs hope and faith)
+  - Lunar power
+  - Lunar force
 - Ritual for Sahi -> increases some limits or whatever
 - Ritual for sahi II
-- Ritual for sahi III
-- Lunar Ritual -> unlocks Lunar Energy
+- Ritual for sahi III 
+- Ritual da Lua (procedurally generated)  -> first time unlocks Lunar Energy
+- Solenidade da Lua 
 - use lunar energy to embed stone and increase stat (permanent upgrade)
 - embed stone with esoterism
-- Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves)
+- Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves and esoteric stones)
 
 ## polish backlog
   - add level up animation to game
