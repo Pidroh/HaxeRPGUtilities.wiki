@@ -1,5 +1,6 @@
 # TODO
 ```
+- auto sell resource
 - auto-sell toggle two actions in arcania
 - add auto-sell support of normal item in battle manager
 - plan arcania content
