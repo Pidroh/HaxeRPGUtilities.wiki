@@ -1,8 +1,10 @@
  # GOAL: Steam beta with test achievements
 ```
+- embed stone with esoterism action
+- mysticstone resource (increases max esoterism even more)
 - use lunar energy to embed stone and increase stat (permanent upgrade)
 - Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves and esoteric stones)
-- embed stone with esoterism
+
 
 
 - design procedural arcania system
