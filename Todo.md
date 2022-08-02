@@ -1,6 +1,5 @@
  # GOAL: Steam beta with test achievements
 ```
-- click on character icon also toggle napping when napping possible
 - add red balls on tabs whenever something happens
   - battle is idle
   - arcania has something

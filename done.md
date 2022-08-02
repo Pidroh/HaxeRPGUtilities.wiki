@@ -1,5 +1,6 @@
 # TODO
 ```
+- click on character icon also toggle napping when napping possible
 - test auto-sell (show text auto-sell in the drop item tab)
 - integrate between arcania autosell and battle manager
 - auto sell resource
