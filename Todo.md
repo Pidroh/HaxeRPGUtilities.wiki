@@ -1,5 +1,18 @@
  # GOAL: Steam beta with test achievements
 ```
+- move resource to own file
+- make sure commerce skill has unlock chain
+- add ritual resources
+- add basic Sahi Ritual I
+- add ritual unlock chain
+- basic ritual fill resource actions
+- non-procedural ritual upgrades
+
+- design procedural arcania system
+- add procedural actions for arcania
+- add ritual content
+
+
 - add red balls on tabs whenever something happens
   - battle is idle
   - arcania has something
@@ -148,7 +161,7 @@ NEXT ACTION POSSIBITLIEIS
 - Ritual for sahi II
 - Ritual for sahi III 
 - Ritual da Lua (procedurally generated)  -> first time unlocks Lunar Energy
-- Solenidade da Lua 
+- Solenidade da Lua (procedurally generated, same costs as above but different stat)
 - use lunar energy to embed stone and increase stat (permanent upgrade)
 - embed stone with esoterism
 - Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves and esoteric stones)
