@@ -1,11 +1,9 @@
  # GOAL: Steam beta with test achievements
 ```
-- use lunar energy to embed stone and increase stat (permanent upgrade)
 - Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves and esoteric stones)
 
-
-
-- design procedural arcania system
+- design/think up procedural arcania system
+  - use json or hard code?
 - add procedural actions for arcania
 - add ritual content
 - rebalance nonprocedural content taking into mind procedural content
