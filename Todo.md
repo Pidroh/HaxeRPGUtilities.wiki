@@ -1,12 +1,15 @@
  # GOAL: Steam beta with test achievements
 ```
-- add ritual unlock chain
 - basic ritual fill resource actions
-- non-procedural ritual upgrades
+- use lunar energy to embed stone and increase stat (permanent upgrade)
+- Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves and esoteric stones)
+- embed stone with esoterism
 
 - design procedural arcania system
 - add procedural actions for arcania
 - add ritual content
+- rebalance nonprocedural content taking into mind procedural content
+
 
 
 - add red balls on tabs whenever something happens
@@ -155,12 +158,13 @@ NEXT ACTION POSSIBITLIEIS
   - Lunar force
 - Ritual for Sahi -> increases some limits or whatever
 - Ritual for sahi II
-- Ritual for sahi III 
+- Ritual for sahi III
+- use lunar energy to embed stone and increase stat (permanent upgrade)
+- Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves and esoteric stones)
+- embed stone with esoterism
 - Ritual da Lua (procedurally generated)  -> first time unlocks Lunar Energy
 - Solenidade da Lua (procedurally generated, same costs as above but different stat)
-- use lunar energy to embed stone and increase stat (permanent upgrade)
-- embed stone with esoterism
-- Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves and esoteric stones)
+
 
 ## polish backlog
   - add level up animation to game

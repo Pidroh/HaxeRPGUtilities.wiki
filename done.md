@@ -1,5 +1,8 @@
 # TODO
 ```
+- Ritual for sahi III
+- Ritual for sahi II
+- add ritual unlock chain
 - add basic Sahi Ritual I
 - add ritual resources
 - unlock chain for commerce skill
