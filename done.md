@@ -1,5 +1,6 @@
 # TODO
 ```
+- integrate between arcania autosell and battle manager
 - auto sell resource
 - auto-sell toggle two actions in arcania
 - add auto-sell support of normal item in battle manager
