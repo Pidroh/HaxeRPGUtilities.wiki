@@ -1,16 +1,22 @@
- # GOAL: Steam beta with test achievements
+# GOAL: Steam beta with test achievements
 ```
-
-- design/think up procedural arcania system
-  - use json or hard code?
+- 
+- create reader method for procedural action
 - add procedural actions for arcania
-- add ritual content
+- add the other ritual action for arcania in procedural json
+- ritual skill unlock chain
+- add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
+
+- HIGH LEVEL REQUIREMENTS FOR PROCEDURAL ARCANIA
+ - it has to take a long time to get all the things
+   - we are talking about one month
+
+
 
 - stop too strong elite enemies from appearing too early (thus allowing simple elites to appear more often, which is the intended experience)
 - linking Isabel to Yuu
 - fix problem of story nap
-
 - add red balls on tabs whenever something happens
   - battle is idle
   - arcania has something
