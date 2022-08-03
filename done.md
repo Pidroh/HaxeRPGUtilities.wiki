@@ -1,5 +1,7 @@
 # TODO
 ```
+- every level of lunology increases all 3 lunar maxes (5, 3, 1)
+- lunology require ritual for sahi
 - add lunology skill
 - ritual skill unlock chain
 - add the other ritual action for arcania in procedural json

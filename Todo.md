@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- lunology require ritual for sahi
-- every level of lunology increases all 3 lunar maxes (5, 3, 1)
 - lunology level 1 unlock lunarenergy
 - lunology unlock lunar energy generation action
 - lunology level 2 unlock "Moonwatching", which increases max
@@ -39,17 +37,6 @@ NEXT ACTION POSSIBITLIEIS
 - create support for hover being above the UI element instead of to the right, optionally
 
 
-- TO DISCUSS?
-- need to look again at development priorities (prioritize arcanum after exploration system rebalance calms down)
-- balance changes for the update
- - more enemies with piercing
- - more enemies with elemental resistances and weaknesses
-- consider making upgrade equipment take you to another screen where you can choose from 3 equipments to upgrade instead (with all of them being below max bonus level), with also a cancel button OR just have a big selection screen with all your equipments (would rather not have all of them, it would make adding new stuff to the game harder in general)
-  - array of sub options inside option, always including the current equipment
-- Elite enemy support (I think this is a bad idea because it is hard to balance in the current system and does not scale well with balance changes to the battle system)
-  - try to scale them with player strength (maybe not for this version and for future versions?)
-  - use brahskas formula...? To create an enemy with higher DPS/TTD
-    - you are using DPS but this should actually be Time to Defeat. By having a higher time to defeat, the enemy will definitely be challenging (not idlea-ble). Unlike DPS, time to defeat takes into accoutn the ratio between damage and life. You can also equate the TTF and give a life+ or an attack+ buff
 
 - need more content to work
 
@@ -225,6 +212,13 @@ NEXT ACTION POSSIBITLIEIS
 
 
 # TO DISCUSS
+- for screenshots of the game
+   - zoom in on the battle so it's easier to understand 
+   - zoom in on equipment choosing
+   - story
+   - zoom in on skill learning and unknown tab in general
+   - zoomed out battle screen
+  
 - post announcement on steam page about the new capsule and how the new update is coming
 - schedule post on gamedev
 - retention is nice and dandy but you need to finish up what you started in triple choice
