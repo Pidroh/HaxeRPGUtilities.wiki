@@ -1,5 +1,6 @@
 # TODO
 ```
+- gen of res 3
 - gen of res 2
 - lunology unlock lunar energy generation action
 - lunology level 1 unlock lunarenergy

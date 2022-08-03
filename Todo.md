@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- gen of res 3
 - lunology level 2 unlock "Moonwatching", which increases max
 - completing notice the moon 3 times clears requirement for moongazing (max+)
 - Moonwishing unlocks at level 3 and also moongazing > 3
