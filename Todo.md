@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add the other ritual action for arcania in procedural json
 - ritual skill unlock chain
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
