@@ -1,5 +1,7 @@
 # TODO
 ```
+- add procedural actions for arcania
+- create reader method for procedural action
 - add procedural action json to the arcania control
 - add the one ritual actions for arcania in procedural json
 - Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves and esoteric stones)
