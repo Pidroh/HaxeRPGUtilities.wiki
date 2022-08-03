@@ -1,5 +1,14 @@
 # GOAL: Steam beta with test achievements
 ```
+- lunology require ritual for sahi
+- every level of lunology increases all 3 lunar maxes (5, 3, 1)
+- lunology level 1 unlock lunarenergy
+- lunology unlock lunar energy generation action
+- lunology level 2 unlock "Moonwatching", which increases max
+- completing notice the moon 3 times clears requirement for moongazing (max+)
+- Moonwishing unlocks at level 3 and also moongazing > 3
+- Moonbathing unlocks at level 4 and moonwishing > 3
+- Moon-adoring unlocks at level 5 and moonbathing > 3
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
   - Lunology skill to increase maximum of lunar resources

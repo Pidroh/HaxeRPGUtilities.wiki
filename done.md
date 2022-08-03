@@ -1,5 +1,6 @@
 # TODO
 ```
+- add lunology skill
 - ritual skill unlock chain
 - add the other ritual action for arcania in procedural json
 - other actions should just have previous action as req
