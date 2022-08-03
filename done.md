@@ -1,5 +1,7 @@
 # TODO
 ```
+- Moon-adoring unlocks at level 5 and moonbathing > 3
+- Moonbathing unlocks at level 4 and moonwishing > 3
 - Moonwishing unlocks at level 3 and also moongazing > 3
 - completing notice the moon 3 times clears requirement for moongazing (max+)
 - lunology level 2 unlock "Moonwatching", which increases max

@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- Moonbathing unlocks at level 4 and moonwishing > 3
-- Moon-adoring unlocks at level 5 and moonbathing > 3
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
   - Lunology skill to increase maximum of lunar resources
