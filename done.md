@@ -1,5 +1,8 @@
 # TODO
 ```
+- other actions should just have previous action as req
+- requirement of procedural be first action req
+- add requirement in procedural
 - add procedural actions for arcania
 - create reader method for procedural action
 - add procedural action json to the arcania control

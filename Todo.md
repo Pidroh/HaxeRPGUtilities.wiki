@@ -1,8 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add requirement in procedural
-- requirement of procedural be first action req
-- other actions should just have previous action as req
 - add the other ritual action for arcania in procedural json
 - ritual skill unlock chain
 - add nonprocedural content to support procedural content
