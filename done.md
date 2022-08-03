@@ -1,5 +1,6 @@
 # TODO
 ```
+- Lunology skill to increase maximum of lunar resources
 - Moon-adoring unlocks at level 5 and moonbathing > 3
 - Moonbathing unlocks at level 4 and moonwishing > 3
 - Moonwishing unlocks at level 3 and also moongazing > 3

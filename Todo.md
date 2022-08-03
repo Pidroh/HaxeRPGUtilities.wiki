@@ -2,11 +2,6 @@
 ```
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
-  - Lunology skill to increase maximum of lunar resources
-
-- HIGH LEVEL REQUIREMENTS FOR PROCEDURAL ARCANIA
- - it has to take a long time to get all the things
-   - we are talking about one month
 
 
 
