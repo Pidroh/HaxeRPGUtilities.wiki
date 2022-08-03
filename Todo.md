@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- lunology level 1 unlock lunarenergy
 - lunology unlock lunar energy generation action
 - lunology level 2 unlock "Moonwatching", which increases max
 - completing notice the moon 3 times clears requirement for moongazing (max+)
