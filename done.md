@@ -1,5 +1,6 @@
 # TODO
 ```
+- lunology unlock lunar energy generation action
 - lunology level 1 unlock lunarenergy
 - every level of lunology increases all 3 lunar maxes (5, 3, 1)
 - lunology require ritual for sahi
