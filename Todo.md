@@ -1,8 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- lunology level 2 unlock "Moonwatching", which increases max
-- completing notice the moon 3 times clears requirement for moongazing (max+)
-- Moonwishing unlocks at level 3 and also moongazing > 3
 - Moonbathing unlocks at level 4 and moonwishing > 3
 - Moon-adoring unlocks at level 5 and moonbathing > 3
 - add nonprocedural content to support procedural content

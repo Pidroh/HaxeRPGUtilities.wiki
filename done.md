@@ -1,5 +1,8 @@
 # TODO
 ```
+- Moonwishing unlocks at level 3 and also moongazing > 3
+- completing notice the moon 3 times clears requirement for moongazing (max+)
+- lunology level 2 unlock "Moonwatching", which increases max
 - gen of res 3
 - gen of res 2
 - lunology unlock lunar energy generation action
