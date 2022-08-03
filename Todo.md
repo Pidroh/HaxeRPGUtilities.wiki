@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- reduce number of resource costs for moon stone and bapu
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
 
