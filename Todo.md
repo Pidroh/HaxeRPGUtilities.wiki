@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- ritual skill unlock chain
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
   - Lunology skill to increase maximum of lunar resources
