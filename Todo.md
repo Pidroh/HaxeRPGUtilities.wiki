@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- support for having a button that links to Yuu in a given Isabel area
 - support for having a button to full version
 - support for having a Isabel area that needs a certain Yuu level 
 
