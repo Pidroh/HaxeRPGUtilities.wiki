@@ -1,5 +1,6 @@
 # TODO
 ```
+- scroll on resources
 - investigate bug of not automatically resting sometimes when studying (it's probably related to the change you made regarding performAction on persistent actions maybe...)
 - add new lunar action json to arcania
 - fix lunarres requires
