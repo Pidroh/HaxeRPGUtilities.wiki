@@ -1,9 +1,14 @@
 # GOAL: Steam beta with test achievements
 ```
+- buy flower vase action (similar to current flower vase)
+- buy bottle bin (max bottle + 5, max mystic bottle + 5) can be done 10 times
+- support for passive generation of resources 
+- 120 flowers + a lot of Mystic Flower => Lunar Flower which gives esoterism at 2 every 10 seconds
+- way to increase max skill level of lunology
 - continue playing game to unlock everything and find problems
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
-
+### Arcaniaaa
 
 
 - stop too strong elite enemies from appearing too early (thus allowing simple elites to appear more often, which is the intended experience)
