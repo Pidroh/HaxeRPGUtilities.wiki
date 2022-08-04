@@ -1,5 +1,6 @@
 # TODO
 ```
+- add new lunar action json to arcania
 - fix lunarres requires
 - fix riteres requires
 - reduce number of resource costs for moon stone and bapu
