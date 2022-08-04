@@ -1,5 +1,6 @@
 # TODO
 ```
+- render correct area text in gri control based on progress possible
 - add external requirement system for area not clearing in battle manager
 - support for having a button to full version
 - support for having a button that links to Yuu in a given Isabel area

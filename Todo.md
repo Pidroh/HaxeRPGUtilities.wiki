@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- have two texts (cleared and uncleared text) in area render
 - save Lu level in Arcania
 - create support for arcania external requirement
 - create area where you have to level up Lu in Isabel mode
