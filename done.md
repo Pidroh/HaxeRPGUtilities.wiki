@@ -1,5 +1,6 @@
 # TODO
 ```
+- investigate rite res gen for res2 and res3
 - can still see XP even after level is maxed (and can continue studying even though there is no higher level)
 - show duration of action
 - show max and value of actions which have max above 1
