@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- make arcania_speed stronger (increase multiplier and do it x times)
 - continue playing game to unlock everything and find problems
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
