@@ -1,5 +1,7 @@
 # TODO
 ```
+- fix lunarres requires
+- fix riteres requires
 - reduce number of resource costs for moon stone and bapu
 - fix hover going below screen
 - Lunology skill to increase maximum of lunar resources
