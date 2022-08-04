@@ -1,5 +1,6 @@
 # TODO
 ```
+- support for having a button to full version
 - support for having a button that links to Yuu in a given Isabel area
 - functionality for new Yuu button (loading the other character)
 - added two new buttons to main control view

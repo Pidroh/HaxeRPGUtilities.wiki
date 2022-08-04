@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- support for having a button to full version
 - support for having a Isabel area that needs a certain Yuu level 
 
 - buy flower vase action (similar to current flower vase)
