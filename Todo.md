@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- create support for arcania external requirement
 - create area where you have to level up Lu in Isabel mode
 - write new cutscene for having to play as Yuu
 - add cutscene to new locked area
