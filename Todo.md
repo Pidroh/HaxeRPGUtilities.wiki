@@ -1,6 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
-- can still see XP even after level is maxed (and can continue studying even though there is no higher level)
+- investigate rite res gen for res2 and res3
+- make arcania_speed stronger
+- continue playing game to unlock everything and find problems
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
 

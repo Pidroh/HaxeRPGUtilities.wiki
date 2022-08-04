@@ -1,5 +1,6 @@
 # TODO
 ```
+- can still see XP even after level is maxed (and can continue studying even though there is no higher level)
 - show duration of action
 - show max and value of actions which have max above 1
 - you can buy stuff but not sell stuff lol
