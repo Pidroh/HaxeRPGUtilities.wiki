@@ -1,6 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- you can buy stuff but not sell stuff lol
+- show max and value of actions which have max above 1
+- show duration of action
 - can still see XP even after level is maxed (and can continue studying even though there is no higher level)
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
