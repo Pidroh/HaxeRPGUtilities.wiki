@@ -1,10 +1,17 @@
 # GOAL: Steam beta with test achievements
 ```
+- support for having a button that links to Yuu in a given Isabel area
+- support for having a button to full version
+- support for having a Isabel area that needs a certain Yuu level 
+
 - buy flower vase action (similar to current flower vase)
 - buy bottle bin (max bottle + 5, max mystic bottle + 5) can be done 10 times
 - support for passive generation of resources 
 - 120 flowers + a lot of Mystic Flower => Lunar Flower which gives esoterism at 2 every 10 seconds
 - way to increase max skill level of lunology
+  - buy merchant book, increases max skill level
+  - after increasing it, can buy lunology book
+  - you can read lunology book twice and it each time you read gives skill level max+1
 - continue playing game to unlock everything and find problems
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
@@ -12,7 +19,6 @@
 
 
 - stop too strong elite enemies from appearing too early (thus allowing simple elites to appear more often, which is the intended experience)
-- linking Isabel to Yuu
 - fix problem of story nap
 - add red balls on tabs whenever something happens
   - battle is idle
@@ -212,24 +218,15 @@ NEXT ACTION POSSIBITLIEIS
    - story
    - zoom in on skill learning and unknown tab in general
    - zoomed out battle screen
-  
 - post announcement on steam page about the new capsule and how the new update is coming
 - schedule post on gamedev
-- retention is nice and dandy but you need to finish up what you started in triple choice
-- If your end goal is retention: create a huge goal system
+- If your end goal is retention: create a huge goal system (?)
   - mission system gives early game goals which then changes into procedural alternating goals
    - this encourages players to interact with all the systems
   - have a place to see missions, achievements, best stats, etc instead of the achievement tab
   - Things give currencies which feed into power up building which follows fibonnaci progression
     - similar to cat game, very steep unlock rate which results in bigger and bigger upgrades
-
-- somewhere down the line write an announcement about new generic RPG idle version AND change the capsule 
-- create new lagrima harder (make challenge areas be unlocked by level so you don't have to worry about it so much). Lagrima harder should have a different area clear prize instead of XP though.
-
-
-# skill system
- - persistent data: XP and level
- - recalculate max level in real time
+- somewhere down the line write an announcement about new generic RPG idle version AND announce the change the capsule 
 
  # TIME SYSTEM
 - time is a resource

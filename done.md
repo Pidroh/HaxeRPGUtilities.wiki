@@ -1,5 +1,7 @@
 # TODO
 ```
+- functionality for new Yuu button (loading the other character)
+- added two new buttons to main control view
 - make arcania_speed stronger (increase multiplier and do it x times)
 - investigate rite res gen for res2 and res3
 - can still see XP even after level is maxed (and can continue studying even though there is no higher level)
