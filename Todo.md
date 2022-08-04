@@ -1,6 +1,18 @@
 # GOAL: Steam beta with test achievements
 ```
+- have two texts (cleared and uncleared text) in area render
+- save Lu level in Arcania
+- create support for arcania external requirement
+- create area where you have to level up Lu in Isabel mode
+- write new cutscene for having to play as Yuu
+- add cutscene to new locked area
 - support for having a Isabel area that needs a certain Yuu level 
+
+- make sure item drop rate is fine (low normally, high in elite)
+
+- play test the game (do tuesday tasks?)
+- prepare beta build for paid version
+- prepare play test for Steam version
 
 - buy flower vase action (similar to current flower vase)
 - buy bottle bin (max bottle + 5, max mystic bottle + 5) can be done 10 times
