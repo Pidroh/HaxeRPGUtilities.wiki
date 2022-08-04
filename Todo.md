@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- show duration of action
 - can still see XP even after level is maxed (and can continue studying even though there is no higher level)
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content

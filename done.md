@@ -1,5 +1,6 @@
 # TODO
 ```
+- show duration of action
 - show max and value of actions which have max above 1
 - you can buy stuff but not sell stuff lol
 - scroll on resources
