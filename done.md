@@ -1,5 +1,6 @@
 # TODO
 ```
+- test support for having a Isabel area that needs a certain Yuu level 
 - add cutscene to new locked area
 - rexport story through sh
 - write new cutscene for having to play as Yuu in yarn

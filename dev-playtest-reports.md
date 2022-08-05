@@ -301,3 +301,15 @@
 - no way to check amount of coins during exploration
 - can upgrade items during challenge areas and skip them  
 - advancing area does not result in refreshing the options
+
+2022/08/05
+- First area as Isabel too easy? Enemies take just one blow to die and doesn't hit back.
+  - maybe I should remove initial attribute bonus from initial skill set?
+- bunch of tabs unlock, have no idea
+- recover is a bit hard to notice, maybe should flash?
+- Initial boss too weak? Bosses not having HP bonuses does feel like a bit of an annoying issue
+- could maybe add some really slow animation to slash button? battle buttons in general
+- nap and auto explore are a bit hard to notice
+  - maybe I should put nap near HP bar and auto explore in the upper UI?
+- auto explore button should not appear in Isabel
+- drop rate too low for Isabel
