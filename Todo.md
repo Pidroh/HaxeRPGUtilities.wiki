@@ -1,7 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- add cutscene to new locked area
-- support for having a Isabel area that needs a certain Yuu level 
+- test support for having a Isabel area that needs a certain Yuu level 
 
 - make sure item drop rate is fine (low normally, high in elite)
 
