@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- make sure item drop rate is fine (low normally, high in elite)
-
 - play test the game (do tuesday tasks?)
 - prepare beta build for paid version
 - prepare play test for Steam version
