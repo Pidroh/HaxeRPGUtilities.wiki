@@ -1,5 +1,6 @@
 # TODO
 ```
+- create area where you have to level up Lu in Isabel mode
 - create support for arcania external requirement
 - save Lu level in Arcania
 - render correct area text in gri control based on progress possible

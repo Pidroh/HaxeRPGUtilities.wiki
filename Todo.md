@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- create area where you have to level up Lu in Isabel mode
 - write new cutscene for having to play as Yuu
 - add cutscene to new locked area
 - support for having a Isabel area that needs a certain Yuu level 
