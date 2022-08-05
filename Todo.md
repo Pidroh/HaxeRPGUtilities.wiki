@@ -1,12 +1,13 @@
 # GOAL: Steam beta with test achievements
 ```
-- play test the game (do tuesday tasks?)
+- fix feedback button position so it doesn't hit the set buttons (can also fix set button position) because feedback button will also have error buttons...
+- test game on unity
 - prepare beta build for paid version
 - prepare play test for Steam version
 
+- support for passive generation of resources 
 - buy flower vase action (similar to current flower vase)
 - buy bottle bin (max bottle + 5, max mystic bottle + 5) can be done 10 times
-- support for passive generation of resources 
 - 120 flowers + a lot of Mystic Flower => Lunar Flower which gives esoterism at 2 every 10 seconds
 - way to increase max skill level of lunology
   - buy merchant book, increases max skill level
@@ -27,28 +28,13 @@
 
 - upgrade armor in explore
 - show money dropped
-- test full screen on unity
+- test full screen setting on unity
 
 NEXT ACTION POSSIBITLIEIS
 - support for enemy name in button
-- support for item drop bonus?
-- multiple choices of equipment upgrade
-- screen hover with pause and special call back
-- create support for hover being above the UI element instead of to the right, optionally
-
-
-
-- need more content to work
-
-- enforce battle duration from battle choice
-
+- multiple choices of equipment upgrade (or repeatable upgrading)
+- screen fade out with pause and special call back
 - kinda hard to know what the fuck is going between battle and exploration (could really use a transition or different button colors or something...)  
-
-
-- battles have more meat to them (no single fights against weak enemies, at least 3)
-
-
-- # mile stone: bug free reasonable exploration mode
 
 - # mile stone: playable prototype in browser
 
@@ -70,8 +56,6 @@ NEXT ACTION POSSIBITLIEIS
 - get gold
 - add special bonus to equipment (need rare resource)
 - increase equipment rarity -> add mod (need rare resource)
-
-- list out possible 3choice actions
 
 - possibly stop making the story (weird self satisfaction that nobody wants right now) and focus on adding systems you can reuse in MonCa, while also being able to improve player experience.
 
@@ -123,12 +107,6 @@ NEXT ACTION POSSIBITLIEIS
 
 ## Sahi backlog
 
-- Clear Mist actions (require level, esoterism, mystic flowers, lots of time)
- - each of those actions adds more of the village to explore (story-wise), and then you can explore the village to unlock actions & skills
- - Clear Mist I -> explore lively parts of the city -> explore large building -> unlock selling
-   - if possible, have clear mist I also unlock something else, maybe something simple which can get stat bonuses (help villager to get attack bonus and some coin)
- - Clear Mist II -> explore abandoned village -> explore the dead oca -> talk to Paje -> Comprehend the Paje -> unlock Ritualism
---END OF ARCANUM CONTENT----------------------------------------------
 
 - Mind to Sahi III
  - smile to sahi  that gets percent increases to magic attack, attack and life, while also raising some maxes
@@ -138,29 +116,9 @@ NEXT ACTION POSSIBITLIEIS
 - flower ornament resource -> craft from flowers, imagination & a bit of esoterism, gets max esoterism (unnecessary for now?)
 
 ## Rituals skill
-- Ritual resources
-  - Rite hope
-  - Rite faith
-  - Rite trust
-  - Rite belief
-- Lunar Resources
-  - Lunar energy (needs hope and faith)
-  - Lunar power
-  - Lunar force
-- Ritual for Sahi -> increases some limits or whatever
-- Ritual for sahi II
-- Ritual for sahi III
-- use lunar energy to embed stone and increase stat (permanent upgrade)
-- Lunar Sword Ritual (upgrade, need lunar energy, sword statue, lots of everything, including dark leaves and esoteric stones)
 - embed stone with esoterism
-- Ritual da Lua (procedurally generated)  -> first time unlocks Lunar Energy
-- Solenidade da Lua (procedurally generated, same costs as above but different stat)
-
 
 ## polish backlog
-  - add level up animation to game
-  - area clear animation in spine
-  - add area clear animation to game
   - tab modified system with red dot
   - new button with red dot
   - get XP animation with progressive bar
@@ -172,7 +130,7 @@ NEXT ACTION POSSIBITLIEIS
   - add animation for new feature unlock in unknown tab
   - skill unlock animation
 - add an extra animation (possibly on a different animation) for extra text
-- the image: a little ball drops down and then explodes and some text comes out
+   - rought idea: a little ball drops down and then explodes and some text comes out
     - the text would be for level up "Attack+1" "Magic Attack+1" etc
     - for area clear it would be XP + NNNN
 
@@ -226,7 +184,6 @@ NEXT ACTION POSSIBITLIEIS
   - have a place to see missions, achievements, best stats, etc instead of the achievement tab
   - Things give currencies which feed into power up building which follows fibonnaci progression
     - similar to cat game, very steep unlock rate which results in bigger and bigger upgrades
-- somewhere down the line write an announcement about new generic RPG idle version AND announce the change the capsule 
 
  # TIME SYSTEM
 - time is a resource
