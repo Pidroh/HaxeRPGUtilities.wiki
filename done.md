@@ -1,5 +1,6 @@
 # TODO
 ```
+- rexport story through sh
 - write new cutscene for having to play as Yuu in yarn
 - rename You as Lu
 - create area where you have to level up Lu in Isabel mode

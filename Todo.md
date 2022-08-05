@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- rexport story through sh
 - add cutscene to new locked area
 - support for having a Isabel area that needs a certain Yuu level 
 
