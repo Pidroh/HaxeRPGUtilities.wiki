@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- return set button cursor group to below battle group
 - fix mask in story cutscene to be the same height as equipment limit in story
 - add hover to auto explore
 - test game on unity
@@ -11,6 +10,8 @@
 
 - add hover to sleep 
 - nap button high light when resting only
+- when battle begins, cursor battle button
+- first battle action button should be first action in cursor
 
 - support for passive generation of resources 
 - buy flower vase action (similar to current flower vase)
