@@ -1,5 +1,7 @@
 # TODO
 ```
+- move auto exp to upper bar
+- implement auto exp icon
 - create auto exp icon
 - write method for unity full screen 
 - play test the game (do tuesday tasks?)
