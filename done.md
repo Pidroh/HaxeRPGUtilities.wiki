@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix feedback button position so it doesn't hit the set buttons (can also fix set button position) because feedback button will also have error buttons...
 - disable auto exp in Isabel mode
 - move auto exp to upper bar
 - implement auto exp icon

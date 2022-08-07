@@ -1,14 +1,16 @@
 # GOAL: Steam beta with test achievements
 ```
-
-- fix feedback button position so it doesn't hit the set buttons (can also fix set button position) because feedback button will also have error buttons...
+- return set button cursor group to below battle group
 - fix mask in story cutscene to be the same height as equipment limit in story
+- add hover to auto explore
 - test game on unity
 - prepare beta build for paid version
 - prepare play test for Steam version
 
 - https://store.steampowered.com/app/490280/Realms_of_Magic/ the crafting UI might be a good UI for the upgrades
 
+- add hover to sleep 
+- nap button high light when resting only
 
 - support for passive generation of resources 
 - buy flower vase action (similar to current flower vase)
