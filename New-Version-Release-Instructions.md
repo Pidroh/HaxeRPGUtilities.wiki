@@ -1,4 +1,5 @@
 # Title: v0.n
+- [ ] make sure you are using the correct save file (beta / not beta)
 - [ ] add a save from the in-dev version to the save list
 - [ ] Run tests
 - [ ] play test game to find problems and fix them

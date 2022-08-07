@@ -1,5 +1,11 @@
 # TODO
 ```
+- commit bug fixes (keyboard and settings)
+- fix tests
+- fix Steam Unity button bug
+- prepare play test for Steam version
+- prepare beta build for paid version
+- remake unity build with new save slot
 - [ ] Manually test old save (will automate later I guess)
 - [ ] add a save from the in-dev version to the save list
 - test game on unity

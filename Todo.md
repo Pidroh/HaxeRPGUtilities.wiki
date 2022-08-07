@@ -1,15 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- [ ] Go to currently running version and export a valid save file to the node "saves" folder
-- [ ] update Home.md
-- [ ] check that release.hxml has text resources set up
-- [ ] create release build
-- [ ] play test release build a little
-
-
-- release checlist
-- prepare beta build for paid version
-- prepare play test for Steam version
+- remake Steam builds
+- let discord users know about new beta accessible in two ways and say that browser users who want can also request access
 
 - after release, merge triple choice into main branch
 - create new branch for the beta (just in case you need to fix a bug in there or something)
@@ -19,9 +11,12 @@
 
 - add hover to sleep 
 - nap button high light when resting only
+- fix weird bug of button highlight in unity
 - when battle begins, cursor battle button
 - first battle action button should be first action in cursor
 - fix setting buttons not disappearing
+
+- if the playtest seems to be going fine, create steam update announcement
 
 - support for passive generation of resources 
 - buy flower vase action (similar to current flower vase)

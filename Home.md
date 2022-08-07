@@ -16,6 +16,9 @@ Welcome to the HaxeRPGUtilities wiki!
 # IDLE ROADMAP
 
 ## NEXT VERSIONS
+
+- preview features on browser and mobile
+0.18 UNSTABLE
  
 - new arcania content!
 - graphic effects

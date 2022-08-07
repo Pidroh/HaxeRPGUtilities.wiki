@@ -835,9 +835,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.125"
-     inkscape:cx="6364"
-     inkscape:cy="1184"
+     inkscape:zoom="0.19883879"
+     inkscape:cx="2366.2385"
+     inkscape:cy="3424.8851"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -2860,5 +2860,152 @@
          x="1244.5546"
          y="378.27985" />
     </g>
+    <use
+       x="0"
+       y="0"
+       xlink:href="#rect25273"
+       id="use1583"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#g25303"
+       id="use1585"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#path39667"
+       id="use1587"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#path25275-7"
+       id="use1589"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#text25281-0"
+       id="use1591"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#path25285-6"
+       id="use1593"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#text25289-5"
+       id="use1595"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#g25299-5"
+       id="use1597"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#g60757-1"
+       id="use1599"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#path25275-7-8"
+       id="use1601"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#text25281-0-8"
+       id="use1603"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#text25289-5-7"
+       id="use1605"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#g25299-5-0"
+       id="use1607"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#g81370"
+       id="use1609"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#image141360-4"
+       id="use1611"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#rect101203-8"
+       id="use1613"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%"
+       inkscape:export-filename="C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\largelogo.png"
+       inkscape:export-xdpi="141.76744"
+       inkscape:export-ydpi="141.76744" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#use1405"
+       id="use1617"
+       transform="matrix(0.88801809,0,0,0.88801809,-772.72796,544.22422)"
+       width="100%"
+       height="100%" />
+    <use
+       x="0"
+       y="0"
+       xlink:href="#g19877"
+       id="use1615"
+       transform="translate(-939.93347,538.81537)"
+       width="100%"
+       height="100%" />
   </g>
 </svg>
