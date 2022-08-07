@@ -1,7 +1,27 @@
 # GOAL: Steam beta with test achievements
 ```
+- [ ] Run tests
+- [ ] play test game to find problems and fix them
+- [ ] Try soul crush
+- [ ] Manually test old save (will automate later I guess)
+- [ ] Run tests 2
+- [ ] Update version name on GRIViewTitle.hx
+- [ ] Update world version on WorldData
+- [ ] Update version name on analytics
+- [ ] Go to currently running version and export a valid save file to the node "saves" folder
+- [ ] update Home.md
+- [ ] check that release.hxml has text resources set up
+- [ ] create release build
+- [ ] play test release build a little
+
+
+- release checlist
 - prepare beta build for paid version
 - prepare play test for Steam version
+
+- after release, merge triple choice into main branch
+- create new branch for the beta (just in case you need to fix a bug in there or something)
+- change back to main before doing development
 
 - https://store.steampowered.com/app/490280/Realms_of_Magic/ the crafting UI might be a good UI for the upgrades
 

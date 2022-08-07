@@ -1,5 +1,6 @@
 # TODO
 ```
+- [ ] add a save from the in-dev version to the save list
 - test game on unity
 - special battles are having wrong image for enemies
 - add hover to auto explore
