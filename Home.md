@@ -17,15 +17,15 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ## NEXT VERSIONS
  
-- selling arcania skill
+- new arcania content!
 - graphic effects
 - New battle exploration system
 - center battle UI and region UI
-- new capsule
+- new capsule on Steam
 - game rebalance
-- remove XP cap
+- removed XP cap
 - typo fixes: beserker, agressive
-- selling icon of resource is wrong sometimes (probably after needing stones to upgrade)
+- fixed selling icon bug
 - add full screen settings button
 TODO:
 - test full screen button
@@ -34,7 +34,6 @@ TODO:
 - get from backlog
 - Chapter 2 done
 - nerf mods of new items (too strong)
-- HIGH PRIORITY: have Isabel need Lara level to proceed ()
 --- EA VR UPDATE 1 STRETCH CANDIDATES
 
 - ritual skill

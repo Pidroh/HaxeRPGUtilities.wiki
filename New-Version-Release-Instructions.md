@@ -13,3 +13,16 @@
 - [ ] check that release.hxml has text resources set up
 - [ ] create release build
 - [ ] play test release build a little
+
+### Unity check list
+- [ ] try import save in-unity
+- [ ] soul crush
+- [ ] discord link and steam link
+- [ ] try battling foes
+- [ ] try scrolling with mouse wheel
+- [ ] try scrolling with mouse button
+- [ ] try keyboard
+- [ ] play Isabel a little
+- [ ] play Lu a little
+- [ ] try all settings (outside editor)
+- [ ] quit button (outside editor)

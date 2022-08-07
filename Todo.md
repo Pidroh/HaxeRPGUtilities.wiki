@@ -1,5 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
+- special battles are having wrong image for enemies
 - test game on unity
 - prepare beta build for paid version
 - prepare play test for Steam version
@@ -10,6 +11,7 @@
 - nap button high light when resting only
 - when battle begins, cursor battle button
 - first battle action button should be first action in cursor
+- fix setting buttons not disappearing
 
 - support for passive generation of resources 
 - buy flower vase action (similar to current flower vase)
