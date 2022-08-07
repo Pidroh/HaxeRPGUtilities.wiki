@@ -1,5 +1,7 @@
 # TODO
 ```
+- test game on unity
+- special battles are having wrong image for enemies
 - add hover to auto explore
 - fix mask in story cutscene to be the same height as equipment limit in story
 - return set button cursor group to below battle group

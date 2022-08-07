@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- special battles are having wrong image for enemies
-- test game on unity
 - prepare beta build for paid version
 - prepare play test for Steam version
 
