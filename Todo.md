@@ -1,9 +1,17 @@
 # GOAL: Steam beta with test achievements
 ```
+- implement auto exp icon
+- move auto exp to upper bar
+- disable auto exp in Isabel mode
+
 - fix feedback button position so it doesn't hit the set buttons (can also fix set button position) because feedback button will also have error buttons...
+- fix mask in story cutscene to be the same height as equipment limit in story
 - test game on unity
 - prepare beta build for paid version
 - prepare play test for Steam version
+
+- https://store.steampowered.com/app/490280/Realms_of_Magic/ the crafting UI might be a good UI for the upgrades
+
 
 - support for passive generation of resources 
 - buy flower vase action (similar to current flower vase)
@@ -18,6 +26,10 @@
 - rebalance nonprocedural content taking into mind procedural content
 ### Arcaniaaa
 
+- upgrade armor in explore
+- show money dropped
+- redo equipment UI? (priority is a thing) with bars
+- make it clear that things are scrollable with a bar below and a short shadow coming out
 
 - stop too strong elite enemies from appearing too early (thus allowing simple elites to appear more often, which is the intended experience)
 - fix problem of story nap
@@ -26,9 +38,7 @@
   - arcania has something
   - got new equipment
 
-- upgrade armor in explore
-- show money dropped
-- test full screen setting on unity
+
 
 NEXT ACTION POSSIBITLIEIS
 - support for enemy name in button
@@ -170,6 +180,15 @@ NEXT ACTION POSSIBITLIEIS
 
 
 # TO DISCUSS
+- Chapter 3 notes
+ - Isabel finds out about a test of loyalty from saci but doesn't know what it is. She plans to prepare for it though. King lets her know of the party and that he will invite Sahi people. She then tells Saci to gather monsters to attack the town, create a distraction, make herself and her friends look like heroes and avoid whatever the King is planning. On the day of the party, though, after they defeat the monsters, the King tells Isabel that it was the children of Sahi who must have summoned the monsters and orders Isabel to kill them all. She struggles for a second but kills them for the mission, and takes their dead corpses to the king. The king says he wasn't expecting her to ACTUALLY bring the corpses. 
+- consider adding a cutscene in chapter 2 to introduce one of Isabel's sahi friends, to setup chapter 3
+- add some drop shadows to the game in the UI background, from below the screen? might give it a visual boost and separate background from not background (not sure if a good idea)
+- improving marketability of the game - switch appeal
+  - if you are thinkinking about mainly switch appeal, adding background (could be very simple ones just on hero and enemy? with fades) and battlers would be the best bet
+    - since adding new content to the game would become much harder with this, only Isabel could have the new battle UI, with Lu having the old UI and enemies
+  - if you are thinking about Steam too, not only battlers but the UI needs to be eye catching and give foresight to the experiences entailed (just increasing polish of the equipment screen and improving something about arcania might increase marketability a lot)
+- consider adding special effects - filters in Unity? like auras behind the player or something
 - for screenshots of the game
    - zoom in on the battle so it's easier to understand 
    - zoom in on equipment choosing

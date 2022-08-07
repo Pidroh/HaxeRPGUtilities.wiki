@@ -1,5 +1,6 @@
 # TODO
 ```
+- create auto exp icon
 - write method for unity full screen 
 - play test the game (do tuesday tasks?)
 - test support for having a Isabel area that needs a certain Yuu level 

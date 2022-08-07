@@ -28,6 +28,9 @@ Current Priority List:
    - start working on Monster Card Lifesim steam page
  - October 11 : full version
 
+### Instead of Hyper Card Beautiful maybe Hypercard Lofi?
+- instead of focusing on pretty people lol focus on lofi (?)
+
  ### Instead of next Steam page being monster card life sim, maybe just Monster Card Beautiful (2022/07/26)
  - Monster card life sim will take a long time to develop
  - A simpler gameplay-oriented version can be created in the meantime
