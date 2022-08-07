@@ -1,5 +1,6 @@
 # TODO
 ```
+- disable auto exp in Isabel mode
 - move auto exp to upper bar
 - implement auto exp icon
 - create auto exp icon

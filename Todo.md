@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- disable auto exp in Isabel mode
 
 - fix feedback button position so it doesn't hit the set buttons (can also fix set button position) because feedback button will also have error buttons...
 - fix mask in story cutscene to be the same height as equipment limit in story
