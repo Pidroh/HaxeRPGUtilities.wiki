@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- fix mask in story cutscene to be the same height as equipment limit in story
 - add hover to auto explore
 - test game on unity
 - prepare beta build for paid version
