@@ -1,5 +1,6 @@
 # TODO
 ```
+- add hover to auto explore
 - fix mask in story cutscene to be the same height as equipment limit in story
 - return set button cursor group to below battle group
 - fix feedback button position so it doesn't hit the set buttons (can also fix set button position) because feedback button will also have error buttons...

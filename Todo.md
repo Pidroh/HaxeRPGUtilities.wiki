@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add hover to auto explore
 - test game on unity
 - prepare beta build for paid version
 - prepare play test for Steam version
