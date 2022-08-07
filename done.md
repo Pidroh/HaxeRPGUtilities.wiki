@@ -1,5 +1,6 @@
 # TODO
 ```
+- [ ] Manually test old save (will automate later I guess)
 - [ ] add a save from the in-dev version to the save list
 - test game on unity
 - special battles are having wrong image for enemies
