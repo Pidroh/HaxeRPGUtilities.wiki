@@ -1,5 +1,7 @@
 # TODO
 ```
+- let discord users know about new beta accessible in two ways and say that browser users who want can also request access
+- remake Steam builds
 - commit bug fixes (keyboard and settings)
 - fix tests
 - fix Steam Unity button bug

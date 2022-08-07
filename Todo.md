@@ -1,12 +1,10 @@
 # GOAL: Steam beta with test achievements
 ```
-- remake Steam builds
-- let discord users know about new beta accessible in two ways and say that browser users who want can also request access
 
 - after release, merge triple choice into main branch
 - create new branch for the beta (just in case you need to fix a bug in there or something)
 - change back to main before doing development
-
+                                          
 - https://store.steampowered.com/app/490280/Realms_of_Magic/ the crafting UI might be a good UI for the upgrades
 
 - add hover to sleep 
