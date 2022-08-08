@@ -1,13 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-
-- after release, merge triple choice into main branch
-- create new branch for the beta (just in case you need to fix a bug in there or something)
-- change back to main before doing development
-                                          
-- https://store.steampowered.com/app/490280/Realms_of_Magic/ the crafting UI might be a good UI for the upgrades
-
-- add hover to sleep 
 - nap button high light when resting only
 - fix weird bug of button highlight in unity
 - when battle begins, cursor battle button
@@ -183,6 +175,7 @@ NEXT ACTION POSSIBITLIEIS
 
 
 # TO DISCUSS
+- make sure you revise chara archetypes for guys because you need strong dude (who plays basketball?)
 - Chapter 3 notes
  - Isabel finds out about a test of loyalty from saci but doesn't know what it is. She plans to prepare for it though. King lets her know of the party and that he will invite Sahi people. She then tells Saci to gather monsters to attack the town, create a distraction, make herself and her friends look like heroes and avoid whatever the King is planning. On the day of the party, though, after they defeat the monsters, the King tells Isabel that it was the children of Sahi who must have summoned the monsters and orders Isabel to kill them all. She struggles for a second but kills them for the mission, and takes their dead corpses to the king. The king says he wasn't expecting her to ACTUALLY bring the corpses. 
 - consider adding a cutscene in chapter 2 to introduce one of Isabel's sahi friends, to setup chapter 3
