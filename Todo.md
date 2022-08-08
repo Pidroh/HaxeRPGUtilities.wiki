@@ -1,5 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
+- create lunar flower creation action (require lunar energy)
+ - costs 60 mystic flowers and 240 flowers seems fine lol
+- create another earlier way to get passive esoterism
 - 120 flowers + a lot of Mystic Flower + lunar energy => Lunar Flower which gives esoterism at 2 every 10 seconds
 - way to increase max skill level of lunology
   - buy merchant book, increases max skill level
@@ -19,7 +22,7 @@
 - redo equipment UI? (priority is a thing) with bars
 - make it clear that things are scrollable with a bar below and a short shadow coming out
 
-- stop too strong elite enemies from appearing too early (thus allowing simple elites to appear more often, which is the intended experience)
+- stop too strong elite enemies from appearing too early (thus allowing simple elites to appear more often, which is the intended experience) ??
 - fix problem of story nap
 - add red balls on tabs whenever something happens
   - battle is idle

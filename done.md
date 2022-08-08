@@ -1,5 +1,6 @@
 # TODO
 ```
+- create lunar flower resource
 - buy bottle bin (max bottle + 5, max mystic bottle + 5) can be done 10 times
 - buy flower vase action (similar to current flower vase)
 - support for passive generation of resources 
