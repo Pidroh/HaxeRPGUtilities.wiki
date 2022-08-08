@@ -1,10 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- when battle begins, cursor battle button
-- first battle action button should be first action in cursor
-- fix setting buttons not disappearing
 
-- if the playtest seems to be going fine, create steam update announcement
 
 - support for passive generation of resources 
 - buy flower vase action (similar to current flower vase)
@@ -18,6 +14,8 @@
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
 ### Arcaniaaa
+
+- if the playtest seems to be going fine, create steam update announcement
 
 - upgrade armor in explore
 - show money dropped

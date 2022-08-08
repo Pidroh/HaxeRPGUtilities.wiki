@@ -1,5 +1,6 @@
 # TODO
 ```
+- when battle begins, cursor battle button
 - nap button high light when resting only
 - add hover to sleep 
 - change back to main before doing development
