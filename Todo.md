@@ -1,9 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- way to increase max skill level of lunology
-  - buy merchant book, increases max skill level
-  - after increasing it, can buy lunology book
-  - you can read lunology book twice and it each time you read gives skill level max+1
+- after increasing it, can buy lunology book
+- you can read lunology book twice and it each time you read gives skill level max+1
 - continue playing game to unlock everything and find problems
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
