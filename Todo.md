@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-
-
 - support for passive generation of resources 
 - buy flower vase action (similar to current flower vase)
 - buy bottle bin (max bottle + 5, max mystic bottle + 5) can be done 10 times
