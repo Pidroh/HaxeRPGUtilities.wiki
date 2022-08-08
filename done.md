@@ -1,5 +1,6 @@
 # TODO
 ```
+- create steam announcement
 - buy merchant book, increases max skill level
 - create lunar flower creation action (require lunar energy)
 - create lunar flower resource

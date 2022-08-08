@@ -1,5 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
+- do monday tasks
+
+
 - after increasing it, can buy lunology book
 - you can read lunology book twice and it each time you read gives skill level max+1
 - continue playing game to unlock everything and find problems
