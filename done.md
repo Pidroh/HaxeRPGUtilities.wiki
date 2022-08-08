@@ -1,5 +1,6 @@
 # TODO
 ```
+- support for passive generation of resources 
 - actually update value if rateProgressMicro above 1000000
 - when battle begins, cursor battle button
 - nap button high light when resting only
