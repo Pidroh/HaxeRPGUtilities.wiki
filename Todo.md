@@ -1,8 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- buy flower vase action (similar to current flower vase)
-- buy bottle bin (max bottle + 5, max mystic bottle + 5) can be done 10 times
-- 120 flowers + a lot of Mystic Flower => Lunar Flower which gives esoterism at 2 every 10 seconds
+- 120 flowers + a lot of Mystic Flower + lunar energy => Lunar Flower which gives esoterism at 2 every 10 seconds
 - way to increase max skill level of lunology
   - buy merchant book, increases max skill level
   - after increasing it, can buy lunology book
@@ -11,6 +9,8 @@
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
 ### Arcaniaaa
+
+- wash dishes
 
 - if the playtest seems to be going fine, create steam update announcement
 

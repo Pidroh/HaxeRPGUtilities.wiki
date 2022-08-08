@@ -1,5 +1,7 @@
 # TODO
 ```
+- buy bottle bin (max bottle + 5, max mystic bottle + 5) can be done 10 times
+- buy flower vase action (similar to current flower vase)
 - support for passive generation of resources 
 - actually update value if rateProgressMicro above 1000000
 - when battle begins, cursor battle button
