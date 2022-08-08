@@ -1,5 +1,6 @@
 # TODO
 ```
+- nap button high light when resting only
 - add hover to sleep 
 - change back to main before doing development
 - create new branch for the beta (just in case you need to fix a bug in there or something)

@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- nap button high light when resting only
-- fix weird bug of button highlight in unity
 - when battle begins, cursor battle button
 - first battle action button should be first action in cursor
 - fix setting buttons not disappearing
