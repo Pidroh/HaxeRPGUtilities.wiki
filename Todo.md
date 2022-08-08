@@ -1,9 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- create lunar flower creation action (require lunar energy)
- - costs 60 mystic flowers and 240 flowers seems fine lol
-- create another earlier way to get passive esoterism
-- 120 flowers + a lot of Mystic Flower + lunar energy => Lunar Flower which gives esoterism at 2 every 10 seconds
 - way to increase max skill level of lunology
   - buy merchant book, increases max skill level
   - after increasing it, can buy lunology book
@@ -14,6 +10,7 @@
 ### Arcaniaaa
 
 - wash dishes
+
 
 - if the playtest seems to be going fine, create steam update announcement
 
