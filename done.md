@@ -1,5 +1,6 @@
 # TODO
 ```
+- check if passive generation is fine - fix test
 - if completing actions will give mod bonuses, do not disable even if result gives something above max (reinforce max though...)
 - show lunar flower
 - show result rate of increase in attribute rate

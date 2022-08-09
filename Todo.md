@@ -1,5 +1,12 @@
 # GOAL: Steam beta with test achievements
 ```
+- prepare plan for monster capsule
+- add candle resource
+- add buy candle
+- add lunar candle UPGRADE (not resource)
+- add lunar candelabra UPGRADE (not resource)
+- add lunar chandelier UPGRADE (not resource)
+- passive generation of all 3 lunar things
 - continue playing game to unlock everything and find problems
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
