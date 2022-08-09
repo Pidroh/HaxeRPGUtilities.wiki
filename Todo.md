@@ -1,10 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- do monday tasks
-
-
-- after increasing it, can buy lunology book
-- you can read lunology book twice and it each time you read gives skill level max+1
 - continue playing game to unlock everything and find problems
 - add nonprocedural content to support procedural content
 - rebalance nonprocedural content taking into mind procedural content
@@ -12,13 +7,13 @@
 
 - wash dishes
 
-
 - if the playtest seems to be going fine, create steam update announcement
 
 - upgrade armor in explore
+- make it clear that things are scrollable with a bar below and a short shadow coming out
 - show money dropped
 - redo equipment UI? (priority is a thing) with bars
-- make it clear that things are scrollable with a bar below and a short shadow coming out
+
 
 - stop too strong elite enemies from appearing too early (thus allowing simple elites to appear more often, which is the intended experience) ??
 - fix problem of story nap
@@ -169,7 +164,9 @@ NEXT ACTION POSSIBITLIEIS
 
 
 # TO DISCUSS
-- make sure you revise chara archetypes for guys because you need strong dude (who plays basketball?)
+- MONSTER 
+   - make sure you revise chara archetypes for guys because you need strong dude (who plays basketball?)
+   - hyper mode where you become half naked
 - Chapter 3 notes
  - Isabel finds out about a test of loyalty from saci but doesn't know what it is. She plans to prepare for it though. King lets her know of the party and that he will invite Sahi people. She then tells Saci to gather monsters to attack the town, create a distraction, make herself and her friends look like heroes and avoid whatever the King is planning. On the day of the party, though, after they defeat the monsters, the King tells Isabel that it was the children of Sahi who must have summoned the monsters and orders Isabel to kill them all. She struggles for a second but kills them for the mission, and takes their dead corpses to the king. The king says he wasn't expecting her to ACTUALLY bring the corpses. 
 - consider adding a cutscene in chapter 2 to introduce one of Isabel's sahi friends, to setup chapter 3

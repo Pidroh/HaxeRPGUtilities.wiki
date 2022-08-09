@@ -1,5 +1,7 @@
 # TODO
 ```
+- you can read lunology book twice and it each time you read gives skill level max+1
+- after increasing it, can buy lunology book
 - create steam announcement
 - buy merchant book, increases max skill level
 - create lunar flower creation action (require lunar energy)
