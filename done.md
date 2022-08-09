@@ -1,5 +1,7 @@
 # TODO
 ```
+- show lunar flower
+- show result rate of increase in attribute rate
 - you can read lunology book twice and it each time you read gives skill level max+1
 - after increasing it, can buy lunology book
 - create steam announcement
