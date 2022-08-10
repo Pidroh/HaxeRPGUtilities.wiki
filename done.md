@@ -1,5 +1,14 @@
 # TODO
 ```
+### Arcaniaaa
+- rebalance nonprocedural content taking into mind procedural content
+- add nonprocedural content to support procedural content
+- continue playing game to unlock everything and find problems
+- mystic candle upgrade that when completely made gets 0.6 esoterism
+- passive generation of all 3 lunar things
+- add lunar chandelier UPGRADE (not resource)
+- add lunar candelabra UPGRADE (not resource)
+- add lunar candle UPGRADE (not resource)
 - add buy candle
 - add candle resource
 - make sure buy action cannot be used if you don't have something to sell

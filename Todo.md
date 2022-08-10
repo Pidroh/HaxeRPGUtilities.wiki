@@ -1,17 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add lunar candle UPGRADE (not resource)
-- add lunar candelabra UPGRADE (not resource)
-- add lunar chandelier UPGRADE (not resource)
-- passive generation of all 3 lunar things
-- continue playing game to unlock everything and find problems
-- add nonprocedural content to support procedural content
-- rebalance nonprocedural content taking into mind procedural content
-### Arcaniaaa
-
-- wash dishes
-
-- if the playtest seems to be going fine, create steam update announcement
 
 - upgrade armor in explore
 - make it clear that things are scrollable with a bar below and a short shadow coming out
