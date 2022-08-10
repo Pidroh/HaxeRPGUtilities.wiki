@@ -1,8 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- make sure buy action cannot be used if you don't have something to sell
-- add candle resource
-- add buy candle
 - add lunar candle UPGRADE (not resource)
 - add lunar candelabra UPGRADE (not resource)
 - add lunar chandelier UPGRADE (not resource)

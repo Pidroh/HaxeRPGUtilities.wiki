@@ -1,5 +1,8 @@
 # TODO
 ```
+- add buy candle
+- add candle resource
+- make sure buy action cannot be used if you don't have something to sell
 - add debug command to modify resource
 - ask for girl and say you plan to ask for the capsule art next 
 - prepare artist brief for monster 
