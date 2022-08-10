@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- upgrade armor in explore
 - find money icon
 - write down specification for money dropping mouse hover thingy
 - show money dropped 
@@ -9,6 +8,11 @@
 - redo equipment UI? (priority is a thing <- don't know what this means) with bars
 
 - stop too strong elite enemies from appearing too early (thus allowing simple elites to appear more often, which is the intended experience) ??
+
+===> POSSIBLY CUT HERE?
+
+
+
 - add red balls on tabs whenever something happens
   - battle is idle
   - arcania has something

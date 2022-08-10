@@ -1,5 +1,6 @@
 # TODO
 ```
+- upgrade armor in explore
 - apply patches
 ### Arcaniaaa
 - rebalance nonprocedural content taking into mind procedural content
