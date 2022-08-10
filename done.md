@@ -1,5 +1,8 @@
 # TODO
 ```
+- add debug command to modify resource
+- ask for girl and say you plan to ask for the capsule art next 
+- prepare artist brief for monster 
 - check if passive generation is fine - fix test
 - if completing actions will give mod bonuses, do not disable even if result gives something above max (reinforce max though...)
 - show lunar flower
