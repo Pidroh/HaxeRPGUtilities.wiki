@@ -1,5 +1,6 @@
 # TODO
 ```
+- apply patches
 ### Arcaniaaa
 - rebalance nonprocedural content taking into mind procedural content
 - add nonprocedural content to support procedural content
