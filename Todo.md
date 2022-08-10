@@ -1,7 +1,13 @@
 # GOAL: Steam beta with test achievements
 ```
-- find money icon
 - write down specification for money dropping mouse hover thingy
+ - VIEW:
+  - icon appears when enemy dead
+  - if you mouse over it, a text comes up saying coin+x and fades slowly
+  - 
+- add money icon to game
+- have to credit Kyrise somewhere
+
 - show money dropped 
 - make it clear that things are scrollable with a bar below and a short shadow coming out
 

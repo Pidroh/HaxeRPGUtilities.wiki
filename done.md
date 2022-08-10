@@ -1,5 +1,7 @@
 # TODO
 ```
+- add money asset in folder
+- find money icon
 - upgrade armor in explore
 - apply patches
 ### Arcaniaaa
