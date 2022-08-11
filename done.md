@@ -1,5 +1,6 @@
 # TODO
 ```
+- make player stop dropping money directly and start dropping a prize
 - create persistent array of prizes in BM
 - write down specification for money dropping mouse hover thingy
 - add money asset in folder

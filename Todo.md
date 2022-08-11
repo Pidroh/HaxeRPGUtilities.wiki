@@ -1,7 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- make player stop dropping money directly and start dropping a prize
-
+- start researching how movement should be done in money by looking at some games
 
  - VIEW:
   - icon appears when enemy dead
