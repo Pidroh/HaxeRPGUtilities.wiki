@@ -1,6 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
-- 
+- at arcania battle integration look for request process battle prizes, consume them, mark them as consumed
+- test to verify that player is getting money
+- test to verify that the view is disappearing
 - create movement class
 
  - VIEW:
