@@ -1,8 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
-- update method inside battle prize
 - 
 
+- from 19:00 go print / copy
 
  - VIEW:
   - icon appears when enemy dead

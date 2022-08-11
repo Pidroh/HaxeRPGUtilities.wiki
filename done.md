@@ -1,5 +1,6 @@
 # TODO
 ```
+- update method inside battle prize
 - initialize battle prize control with GRIControl
 - create battle folder and add both view and control inside
 - make player stop dropping money directly and start dropping a prize
