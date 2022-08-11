@@ -1,8 +1,9 @@
 # GOAL: Steam beta with test achievements
 ```
+- if battle prize is new, tell it it has been seen by the view
+- if battle prize is new, add it in the enemies position
 - 
-
-- from 19:00 go print / copy
+- create movement class
 
  - VIEW:
   - icon appears when enemy dead

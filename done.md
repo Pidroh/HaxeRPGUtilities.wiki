@@ -1,5 +1,6 @@
 # TODO
 ```
+- add update method for each control unit
 - update method inside battle prize
 - initialize battle prize control with GRIControl
 - create battle folder and add both view and control inside
