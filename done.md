@@ -1,5 +1,7 @@
 # TODO
 ```
+- if battle prize is new, add it in the enemies position
+- if battle prize is new, tell it it has been seen by the view
 - add update method for each control unit
 - update method inside battle prize
 - initialize battle prize control with GRIControl

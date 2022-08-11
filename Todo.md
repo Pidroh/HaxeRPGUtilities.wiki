@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- if battle prize is new, tell it it has been seen by the view
-- if battle prize is new, add it in the enemies position
 - 
 - create movement class
 
