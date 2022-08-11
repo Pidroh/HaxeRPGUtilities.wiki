@@ -1,6 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
-- start researching how movement should be done in money by looking at some games
+- update method inside battle prize
+- 
+
 
  - VIEW:
   - icon appears when enemy dead
