@@ -1,5 +1,7 @@
 # TODO
 ```
+- create persistent array of prizes in BM
+- write down specification for money dropping mouse hover thingy
 - add money asset in folder
 - find money icon
 - upgrade armor in explore

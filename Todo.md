@@ -1,11 +1,22 @@
 # GOAL: Steam beta with test achievements
 ```
-- write down specification for money dropping mouse hover thingy
+- make player stop dropping money directly and start dropping a prize
+
+
  - VIEW:
   - icon appears when enemy dead
   - if you mouse over it, a text comes up saying coin+x and fades slowly
-  - 
-- add money icon to game
+  - after hovering, the money gets sucked into the player
+  - if too many prizes appear, they will automatically get sucked into the player (no text shows up)
+  - if there are too many prizes active, it will automatically turn to a text thing without money showing up
+ - IMPLEMENTATION:
+  - Battle manager should have a list of persistent battle prizes
+  - you should stop directly adding money
+  - add money AFTER hover
+  - IF no hover add money on absorption
+  - remove the prize from the list once the view has disappeared (make it null, actually)
+- add money icon to game by updating GriPngs
+- start writing data classes for prizes
 - have to credit Kyrise somewhere
 
 - show money dropped 
@@ -166,6 +177,7 @@ NEXT ACTION POSSIBITLIEIS
 
 
 # TO DISCUSS
+- Vampire game bullshit using arcania and the same battle system with some differences?
 - MONSTER 
    - make sure you revise chara archetypes for guys because you need strong dude (who plays basketball?)
    - hyper mode where you become half naked
