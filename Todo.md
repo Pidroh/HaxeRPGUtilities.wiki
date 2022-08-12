@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- update method to make the movement happen
 - make resource move to a random direction from enemy on spawn
 
 - design animation system

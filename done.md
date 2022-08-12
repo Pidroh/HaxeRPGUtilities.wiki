@@ -1,5 +1,6 @@
 # TODO
 ```
+- update method to make the movement happen
 - move utility setting up movement in the control
 - create movement class
 - call the methods you will need from the future movement class in the gold spawner
