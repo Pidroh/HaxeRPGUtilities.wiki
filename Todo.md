@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- test to verify that player is getting money
-- test to verify that the view is disappearing
 - create movement class
 - STOP LOOKING AT ASSETS AND DAYDREAMING
 

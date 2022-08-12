@@ -1,5 +1,7 @@
 # TODO
 ```
+- test to verify that the view is disappearing
+- test to verify that player is getting money
 - at arcania battle integration look for request process battle prizes, consume them, mark them as consumed
 - after hovering, change state to request process
 - if battle prize is new, add it in the enemies position
