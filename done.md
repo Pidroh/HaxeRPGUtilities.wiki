@@ -1,5 +1,6 @@
 # TODO
 ```
+- make resource move to a random direction from enemy on spawn
 - update method to make the movement happen
 - move utility setting up movement in the control
 - create movement class

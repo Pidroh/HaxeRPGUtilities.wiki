@@ -1,19 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- make resource move to a random direction from enemy on spawn
-
-- design animation system
-
-AnimationUnit (has uielement and array of AnimationFrame)
-AnimationFrame (has keys similar to spine)
-
-
-- restrictions 
-  - pooling
-
-
-
-
+- make resource be absorbed by player
 
 - show money dropped 
 - make it clear that things are scrollable with a bar below and a short shadow coming out
