@@ -1,9 +1,27 @@
 # GOAL: Steam beta with test achievements
 ```
+- update method to make the movement happen
 - make resource move to a random direction from enemy on spawn
 
+- design animation system
 
-- STOP LOOKING AT ASSETS AND DAYDREAMING
+AnimationUnit (has uielement and array of AnimationFrame)
+AnimationFrame (has keys similar to spine)
+
+
+- restrictions 
+  - pooling
+
+
+
+
+
+- show money dropped 
+- make it clear that things are scrollable with a bar below and a short shadow coming out
+- stop too strong elite enemies from appearing too early (thus allowing simple elites to appear more often, which is the intended experience) ??
+- add one more restricted area for Lu level in Isabel (level 35 somewhere in chapter 2)
+
+# CLOSE HERE AND PREPARE FOR TRAILER
 
 
  - VIEW:
@@ -22,12 +40,11 @@
 - start writing data classes for prizes
 - have to credit Kyrise somewhere
 
-- show money dropped 
-- make it clear that things are scrollable with a bar below and a short shadow coming out
+
 
 - redo equipment UI? (priority is a thing <- don't know what this means) with bars
 
-- stop too strong elite enemies from appearing too early (thus allowing simple elites to appear more often, which is the intended experience) ??
+
 
 ===> POSSIBLY CUT HERE?
 
@@ -181,6 +198,12 @@ NEXT ACTION POSSIBITLIEIS
 
 # TO DISCUSS
 - Vampire game bullshit using arcania and the same battle system with some differences?
+- List of game ideas to talk with Chris with:
+  - Vampire clan simulator (managing + crafting) + turn based RPG
+  - battle oriented 4X
+  - Blacksmith simulator (managing + crafting) + turn based RPG
+  - King's Elite Squad - City builder + turn based RPG
+  - Sweeties shop + turn based RPG
 - MONSTER 
    - make sure you revise chara archetypes for guys because you need strong dude (who plays basketball?)
    - hyper mode where you become half naked
