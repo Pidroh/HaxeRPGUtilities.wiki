@@ -1,5 +1,7 @@
 # TODO
 ```
+- create mock up for prize text OR just try with pure text
+- look at reference from orb of creation for the prize text (possibly record it)
 - test to verify that the view is disappearing
 - test to verify that player is getting money
 - at arcania battle integration look for request process battle prizes, consume them, mark them as consumed
