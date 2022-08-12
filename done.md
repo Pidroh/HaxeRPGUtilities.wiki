@@ -1,5 +1,6 @@
 # TODO
 ```
+- at arcania battle integration look for request process battle prizes, consume them, mark them as consumed
 - after hovering, change state to request process
 - if battle prize is new, add it in the enemies position
 - if battle prize is new, tell it it has been seen by the view
