@@ -1,5 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
+- add moving text for resource gain
+- 
 - create movement class
 - STOP LOOKING AT ASSETS AND DAYDREAMING
 

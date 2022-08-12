@@ -1,5 +1,6 @@
 # TODO
 ```
+- see if you can delete the old way of loading skeletons and migrate everybody to the new way
 - create mock up for prize text OR just try with pure text
 - look at reference from orb of creation for the prize text (possibly record it)
 - test to verify that the view is disappearing
