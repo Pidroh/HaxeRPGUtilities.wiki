@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- call the methods you will need from the future movement class in the gold spawner
-- create movement class
 - make resource move to a random direction from enemy on spawn
 
 

@@ -1,5 +1,7 @@
 # TODO
 ```
+- create movement class
+- call the methods you will need from the future movement class in the gold spawner
 - add moving text for resource gain
 - see if you can delete the old way of loading skeletons and migrate everybody to the new way
 - create mock up for prize text OR just try with pure text
