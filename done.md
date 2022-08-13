@@ -1,5 +1,7 @@
 # TODO
 ```
+- give hover radius buff to prize views
+- support for hover radius buff
 - make resource be absorbed by player
 - make resource move to a random direction from enemy on spawn
 - update method to make the movement happen

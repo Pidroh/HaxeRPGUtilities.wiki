@@ -1,7 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- support for hover radius buff
-- give hover radius buff to prize views
+- automatically collect money if has over 7 prizes
+- automatically collect money if enters exploration mode
 - logic for automatically collecting money
 
 - show money dropped 
