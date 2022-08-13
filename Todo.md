@@ -1,9 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- automatically collect money if enters exploration mode
-- logic for automatically collecting money
-
-- show money dropped 
 - make it clear that things are scrollable with a bar below and a short shadow coming out
 - stop too strong elite enemies from appearing too early (thus allowing simple elites to appear more often, which is the intended experience) ??
 - add one more restricted area for Lu level in Isabel (level 35 somewhere in chapter 2)

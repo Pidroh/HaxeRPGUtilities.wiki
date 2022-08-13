@@ -1,5 +1,8 @@
 # TODO
 ```
+- show money dropped 
+- automatically collect prize once you clear the area
+- automatically collect money if enters exploration mode
 - automatically collect money if has over 7 prizes
 - give hover radius buff to prize views
 - support for hover radius buff
