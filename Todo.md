@@ -1,6 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
-- make resource be absorbed by player
+- support for hover radius buff
+- give hover radius buff to prize views
+- logic for automatically collecting money
 
 - show money dropped 
 - make it clear that things are scrollable with a bar below and a short shadow coming out
