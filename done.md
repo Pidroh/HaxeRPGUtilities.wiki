@@ -1,5 +1,6 @@
 # TODO
 ```
+- automatically collect money if has over 7 prizes
 - give hover radius buff to prize views
 - support for hover radius buff
 - make resource be absorbed by player
