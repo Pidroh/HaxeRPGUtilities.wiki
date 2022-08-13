@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add time delay when auto getting money
 - make it clear that things are scrollable with a bar below and a short shadow coming out
 - stop too strong elite enemies from appearing too early (thus allowing simple elites to appear more often, which is the intended experience) ??
 - add one more restricted area for Lu level in Isabel (level 35 somewhere in chapter 2)

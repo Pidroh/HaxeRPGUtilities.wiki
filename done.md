@@ -1,5 +1,6 @@
 # TODO
 ```
+- add time delay when auto getting money
 - text fade in text effect spine
 - show money dropped 
 - automatically collect prize once you clear the area
