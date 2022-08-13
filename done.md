@@ -1,5 +1,8 @@
 # TODO
 ```
+- make it clear that things are scrollable with a bar below and a short shadow coming out
+- support for north shadow
+- if cannot scroll down, hide south shadow
 - add time delay when auto getting money
 - text fade in text effect spine
 - show money dropped 
