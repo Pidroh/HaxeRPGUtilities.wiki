@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add magic armor
 - add new magic skills
 - add magic buffs
 - nap recover MP

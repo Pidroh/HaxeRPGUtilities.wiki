@@ -1,5 +1,6 @@
 # TODO
 ```
+- add magic armor
 - add magic mods
 - fix problem of scroll shadow being hovered
 # CLOSE HERE AND PREPARE FOR TRAILER
