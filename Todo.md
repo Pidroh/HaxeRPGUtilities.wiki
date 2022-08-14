@@ -1,25 +1,14 @@
 # GOAL: Steam beta with test achievements
 ```
-- record footage
-- get image of the logo full
-- get image of the logo separated
-
-- add dev build in unstable_phaser2
-- record footage on the mac
-
-A girl fights monsters to grow stronger
-And get new equipment.
-She does more than fight. She will explore, learn skills, and perform dark rituals for the pagan gods. Everything for more power.
-But she also needs to be wise.
-Quick and fast enemies can kill you fast, but if you focus on defense, they can't hurt you.
-A bastard sword is great against slow, armored foes. A dagger can deal a lot more damage to unprotected enemies. You have to choose the best equipment and the best skill for each situation.
-She is on a quest for revenge...
-This is an RPG. A Generic RPG Idle.
 
 
 
 # CLOSE HERE AND PREPARE FOR TRAILER
 
+- fix problem of scroll shadow being hovered
+- add magic mods
+- add magic armor
+- add new magic skills
 
  - VIEW:
   - icon appears when enemy dead
@@ -490,3 +479,14 @@ Have periodical amount of enemies that get stronger culminating in a boss fight 
 1, 2, 3, 4, 8, with '4' having most enemies. Then 2 4 6 8 12. Not necessarily like that but similar. I mean, not necessarily the boss having 4 levels higher but maybe having higher stat multiplers in a balance way? Has to figure it out and be careful balancing. 
 Have advanced items which only drops in higher areas, at a lower probability (high DPS katanas which are much stronger than daggers but a bit slower, while also having some pierce damage, Gigas Blade which is the slowest weapon but has better DPS than normal items including daggers, worse than katanas though. And Hyperknife, which has the best DPS of all those. Furthermore, those items take more resources to upgrade AND the chance of one of them dropping as a magical item is also reduced)
 READ THIS WHILE DESIGNING: https://gamebalanceconcepts.wordpress.com/2010/07/07/level-1-intro-to-game-balance/
+
+
+A girl fights monsters to grow stronger
+And get new equipment.
+She does more than fight. She will explore, learn skills, and perform dark rituals for the pagan gods. Everything for more power.
+But she also needs to be wise.
+Quick and fast enemies can kill you fast, but if you focus on defense, they can't hurt you.
+A bastard sword is great against slow, armored foes. A dagger can deal a lot more damage to unprotected enemies. You have to choose the best equipment and the best skill for each situation.
+She is on a quest for revenge...
+This is an RPG. A Generic RPG Idle.
+

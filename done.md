@@ -1,5 +1,8 @@
 # TODO
 ```
+- artwork 1280x720 and 1920x1080
+- get image of the logo separated
+- get image of the logo full 
 - fix small bugs
 - add blood splatter
 - create animation of backgroudn blood

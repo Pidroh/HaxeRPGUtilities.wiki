@@ -27,3 +27,4 @@
 - [ ] play Lu a little
 - [ ] try all settings (outside editor)
 - [ ] quit button (outside editor)
+- [ ] full version is not demo
