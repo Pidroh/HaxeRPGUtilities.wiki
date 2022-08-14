@@ -1,5 +1,6 @@
 # TODO
 ```
+- add new magic skills
 - add magic armor
 - add magic mods
 - fix problem of scroll shadow being hovered
