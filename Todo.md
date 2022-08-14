@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add magic mods
 - add magic armor
 - add new magic skills
 - add magic buffs

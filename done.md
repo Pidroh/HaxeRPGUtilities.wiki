@@ -1,5 +1,6 @@
 # TODO
 ```
+- add magic mods
 - fix problem of scroll shadow being hovered
 # CLOSE HERE AND PREPARE FOR TRAILER
 - artwork 1280x720 and 1920x1080
