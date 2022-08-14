@@ -1,5 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
+- create animation of backgroudn blood
+- add blood splatter
 - fix small bugs
 - record footage
 - get image of the logo full
@@ -37,6 +39,7 @@ This is an RPG. A Generic RPG Idle.
 - add money icon to game by updating GriPngs
 - start writing data classes for prizes
 - have to credit Kyrise somewhere if use icons
+
 
 
 
