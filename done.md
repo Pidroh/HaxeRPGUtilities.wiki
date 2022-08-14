@@ -1,5 +1,7 @@
 # TODO
 ```
+- add blood splatter
+- create animation of backgroudn blood
 - create animation on spine
 - separate gif into sprite sheet
 - fix button help thing not working
