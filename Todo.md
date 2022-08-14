@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add magic buffs
 - nap recover MP
 
  - VIEW:

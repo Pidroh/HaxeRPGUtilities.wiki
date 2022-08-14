@@ -1,5 +1,6 @@
 # TODO
 ```
+- add magic buffs
 - add new magic skills
 - add magic armor
 - add magic mods
