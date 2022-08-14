@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix small bugs
 - add blood splatter
 - create animation of backgroudn blood
 - create animation on spine

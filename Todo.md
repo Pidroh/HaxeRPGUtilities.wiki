@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- fix small bugs
 - record footage
 - get image of the logo full
 - get image of the logo separated
