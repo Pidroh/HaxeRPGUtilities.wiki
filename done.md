@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix button help thing not working
 - stop too strong elite enemies from appearing too early (thus allowing simple elites to appear more often, which is the intended experience) ??
 - make it clear that things are scrollable with a bar below and a short shadow coming out
 - support for north shadow
