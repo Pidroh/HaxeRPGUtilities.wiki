@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- nap recover MP
 
  - VIEW:
   - icon appears when enemy dead

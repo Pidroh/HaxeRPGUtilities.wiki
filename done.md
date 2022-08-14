@@ -1,5 +1,6 @@
 # TODO
 ```
+- nap recover MP
 - add magic buffs
 - add new magic skills
 - add magic armor
