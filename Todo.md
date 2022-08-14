@@ -1,7 +1,17 @@
 # GOAL: Steam beta with test achievements
 ```
-- stop too strong elite enemies from appearing too early (thus allowing simple elites to appear more often, which is the intended experience) ??
 - add one more restricted area for Lu level in Isabel (level 35 somewhere in chapter 2)
+
+A girl fights monsters to grow stronger
+And get new equipment.
+She does more than fight. She will explore, learn skills, and perform dark rituals for the pagan gods. Everything for more power.
+But she also needs to be wise.
+Quick and fast enemies can kill you fast, but if you focus on defense, they can't hurt you.
+A bastard sword is great against slow, armored foes. A dagger can deal a lot more damage to unprotected enemies. You have to choose the best equipment and the best skill for each situation.
+She is on a quest for revenge...
+This is an RPG. A Generic RPG Idle.
+
+
 
 # CLOSE HERE AND PREPARE FOR TRAILER
 
