@@ -1,14 +1,10 @@
 # GOAL: Steam beta with test achievements
 ```
-
-
-
-# CLOSE HERE AND PREPARE FOR TRAILER
-
-- fix problem of scroll shadow being hovered
 - add magic mods
 - add magic armor
 - add new magic skills
+- add magic buffs
+- nap recover MP
 
  - VIEW:
   - icon appears when enemy dead
