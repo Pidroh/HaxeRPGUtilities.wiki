@@ -1,6 +1,12 @@
 # GOAL: Steam beta with test achievements
 ```
-- add one more restricted area for Lu level in Isabel (level 35 somewhere in chapter 2)
+- fix small bugs
+- record footage
+- get image of the logo full
+- get image of the logo separated
+
+- add dev build in unstable_phaser2
+- record footage on the mac
 
 A girl fights monsters to grow stronger
 And get new equipment.
@@ -30,7 +36,7 @@ This is an RPG. A Generic RPG Idle.
   - remove the prize from the list once the view has disappeared (make it null, actually)
 - add money icon to game by updating GriPngs
 - start writing data classes for prizes
-- have to credit Kyrise somewhere
+- have to credit Kyrise somewhere if use icons
 
 
 
