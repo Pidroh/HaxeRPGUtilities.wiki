@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- stop all skills from being usable outside of battle
  - possibly excepting cure
 - change upgrade in equipment menu to enhance
 - 
