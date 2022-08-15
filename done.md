@@ -1,5 +1,6 @@
 # TODO
 ```
+- change upgrade in equipment menu to enhance
 - stop all skills from being usable outside of battle
 - remove buffs when resting
 - nap recover MP

@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
- - possibly excepting cure
-- change upgrade in equipment menu to enhance
 - 
 
 - [ ] play test game to find problems and fix them
