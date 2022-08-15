@@ -1,5 +1,6 @@
 # TODO
 ```
+- remove buffs when resting
 - nap recover MP
 - add magic buffs
 - add new magic skills

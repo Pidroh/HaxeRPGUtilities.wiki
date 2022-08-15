@@ -1,5 +1,10 @@
 # GOAL: Steam beta with test achievements
 ```
+- stop all skills from being usable outside of battle
+ - possibly excepting cure
+- change upgrade in equipment menu to enhance
+- 
+
 - [ ] play test game to find problems and fix them
 - [ ] make sure you are using the correct save file (beta / not beta)
 - [ ] add a save from the in-dev version to the save list
