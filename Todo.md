@@ -1,39 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- 
-
-- [ ] play test game to find problems and fix them
-- [ ] make sure you are using the correct save file (beta / not beta)
-- [ ] add a save from the in-dev version to the save list
-- [ ] Run tests
-- [ ] Try soul crush
-- [ ] Manually test old save (will automate later I guess)
-- [ ] Run tests 2
-- [ ] Update version name on GRIViewTitle.hx
-- [ ] Update world version on WorldData
-- [ ] Update version name on analytics
-- [ ] Go to currently running version and export a valid save file to the node "saves" folder
-- [ ] update Home.md
-- [ ] check that release.hxml has text resources set up
-- [ ] create release build
-- [ ] play test release build a little
-
-### Unity check list
-- [ ] try import save in-unity
-- [ ] soul crush
-- [ ] discord link and steam link
-- [ ] try battling foes
-- [ ] try scrolling with mouse wheel
-- [ ] try scrolling with mouse button
-- [ ] try keyboard
-- [ ] play Isabel a little
-- [ ] play Lu a little
-- [ ] try all settings (outside editor)
-- [ ] quit button (outside editor)
-- [ ] full version is not demo
-
-
-- do a release thingy to update steam beta AND also release browser beta
 
 - update Steam text and about this
 
