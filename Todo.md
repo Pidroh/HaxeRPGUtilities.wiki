@@ -1,8 +1,9 @@
 # GOAL: Steam beta with test achievements
 ```
-- next frame button
-- create gifs and screens for new steam page (both zoomed and not)
+- look at fall guys page
+- create gifs for steam page (battle) (equip) (arcania)
 - write text and layout for steam page
+
 - save photos of that dude's UI from incremental games
 
  - VIEW:

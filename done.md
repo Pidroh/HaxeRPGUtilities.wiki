@@ -1,5 +1,10 @@
 # TODO
 ```
+- create screens for steam page
+- next frame button
+- if frame skip is higher than 0, decrease one and run update once
+- if press M, make frame skip be one
+- int for frame skip on globalsettings
 - pause button
 - do a release thingy to update steam beta AND also release browser beta
 - change upgrade in equipment menu to enhance

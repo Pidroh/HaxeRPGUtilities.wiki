@@ -18,8 +18,10 @@
 - [ ] create release build
 - [ ] play test release build a little
 - [ ] Update steam diary if any unreported changes
+- [ ] test if scaled screen, scrolled view click on button bug is fixed (browser)
 
 ### Unity check list
+- [ ] test if scaled screen, scrolled view click on button bug is fixed (unity)
 - [ ] try import save in-unity
 - [ ] soul crush
 - [ ] discord link and steam link
