@@ -1,3 +1,6 @@
+# TODO (delete as done)
+- Update Steam page description one week after the screenshot zoom thing IF not final update release "
+
 # Title: v0.n
 - [ ] make sure you are using the correct save file (beta / not beta)
 - [ ] add a save from the in-dev version to the save list
@@ -14,6 +17,7 @@
 - [ ] check that release.hxml has text resources set up
 - [ ] create release build
 - [ ] play test release build a little
+- [ ] Update steam diary if any unreported changes
 
 ### Unity check list
 - [ ] try import save in-unity

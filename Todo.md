@@ -1,7 +1,9 @@
 # GOAL: Steam beta with test achievements
 ```
-
-- update Steam text and about this
+- next frame button
+- create gifs and screens for new steam page (both zoomed and not)
+- write text and layout for steam page
+- save photos of that dude's UI from incremental games
 
  - VIEW:
   - icon appears when enemy dead
@@ -177,13 +179,17 @@ NEXT ACTION POSSIBITLIEIS
 
 
 # TO DISCUSS
+- zspec is an awesome user (present in r/incremental_games discord channel knows lots of games)
+- maybe a good flow is: (1) decide good high concept using Chris / vlambeer feedback (2) break the high concept down into pieces that should be developed first (3) see if you can develop the piece as idle game (4) create a marketable elevator pitch for that piece only as an idle game
+     - example: high concept: vampire strategy RPG |  strategy RPG needs to be developed  | Final Fantasy Tactics X Cookie Clicker
 - Vampire game bullshit using arcania and the same battle system with some differences?
 - List of game ideas to talk with Chris with:
-  - Vampire clan simulator (managing + crafting) + turn based RPG
-  - battle oriented 4X
-  - Blacksmith simulator (managing + crafting) + turn based RPG
-  - King's Elite Squad - City builder + turn based RPG
-  - Sweeties shop + turn based RPG
+  - Vampire clan simulator (managing / crafting / building) + tactics RPG
+  - single-player classic 4X with a focus on combat
+  - Blacksmith simulator (managing + crafting) + tactics RPG
+  - King's Elite Squad - realm simulator/city builder + tactics RPG
+  - Dessert shop + turn-based / tactics RPG
+  - College life simulator + tactics RPG
 - MONSTER 
    - make sure you revise chara archetypes for guys because you need strong dude (who plays basketball?)
    - hyper mode where you become half naked
