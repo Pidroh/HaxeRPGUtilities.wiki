@@ -1,9 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- look at fall guys page
-- create gifs for steam page (battle) (equip) (arcania)
-- write text and layout for steam page
 
+- start looking up how to do sounds in 
 - save photos of that dude's UI from incremental games
 
  - VIEW:

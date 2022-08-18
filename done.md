@@ -1,5 +1,8 @@
 # TODO
 ```
+- create banner for update
+- pick a backgroudn
+- create gifs for steam page (battle) (equip) (arcania) 600x200
 - create screens for steam page
 - next frame button
 - if frame skip is higher than 0, decrease one and run update once
