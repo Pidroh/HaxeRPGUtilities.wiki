@@ -1,5 +1,6 @@
 # TODO
 ```
+- export data and create portuguese language version of current strings
 - add tab names to localization
 - create banner for update
 - pick a backgroudn

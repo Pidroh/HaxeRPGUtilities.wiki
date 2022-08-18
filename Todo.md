@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- export data and create portuguese language version of current strings
 - access portuguese version?
 - keep going with interesting localize system
 
