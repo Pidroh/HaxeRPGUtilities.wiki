@@ -1,5 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
+- export data and create portuguese language version of current strings
+- access portuguese version?
+- keep going with interesting localize system
 
 - start looking up how to do sounds in 
 - save photos of that dude's UI from incremental games

@@ -1,5 +1,6 @@
 # TODO
 ```
+- add tab names to localization
 - create banner for update
 - pick a backgroudn
 - create gifs for steam page (battle) (equip) (arcania) 600x200
