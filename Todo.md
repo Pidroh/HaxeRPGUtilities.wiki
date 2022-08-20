@@ -1,8 +1,11 @@
 # GOAL: Steam beta with test achievements
 ```
-- access portuguese version?
-- keep going with interesting localize system
 
+- things you can do:
+  - sound
+  - UI with icons
+  - localization
+    - need to write whole story...?
 - start looking up how to do sounds in 
 - save photos of that dude's UI from incremental games
 
@@ -178,6 +181,7 @@ NEXT ACTION POSSIBITLIEIS
 
  RATING = ease to develop / marketing value / gameplay richness
 
+# 
 
 # TO DISCUSS
 - zspec is an awesome user (present in r/incremental_games discord channel knows lots of games)

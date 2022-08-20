@@ -1,5 +1,11 @@
 # TODO
 ```
+- call start attack method
+- either have an attack event or have an array of cards that attacked this frame in CCBM
+- or just add bool for attack that gets deactivated
+- patch browser beta
+- fix browser beta mouse problem
+- access portuguese version?
 - export data and create portuguese language version of current strings
 - add tab names to localization
 - create banner for update
