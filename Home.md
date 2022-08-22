@@ -13,6 +13,18 @@ Welcome to the HaxeRPGUtilities wiki!
   - mouse bugs
 --- VERSION 0.17 browser & steam
 
+- new arcania content!
+- graphic effects
+- New battle exploration system
+- center battle UI and region UI
+- new capsule on Steam
+- game rebalance
+- removed XP cap
+- typo fixes: beserker, agressive
+- fixed selling icon bug
+- add full screen settings button
+--- VERSION 0.19
+
 # IDLE ROADMAP
 
 ## NEXT VERSIONS
@@ -30,8 +42,6 @@ Welcome to the HaxeRPGUtilities wiki!
 - typo fixes: beserker, agressive
 - fixed selling icon bug
 - add full screen settings button
-TODO:
-- test full screen button
 --- EA VR UPDATE 1 (August 11 but maybe later)
 
 - get from backlog

@@ -1,13 +1,21 @@
 # GOAL: Steam beta with test achievements
 ```
+- remake release builds for browser
+- release GRI after work on Akatsuki
 
+- get submission ready on itch
+- get submission ready on NG
+- redo event
+- write somewhere why you should wait more before trying to focus on improving this game or localizing it.
 - things you can do:
   - sound
   - UI with icons
   - localization
     - need to write whole story...?
 - start looking up how to do sounds in 
-- save photos of that dude's UI from incremental games
+- save photos of tha dude's UI from incremental games
+
+
 
  - VIEW:
   - icon appears when enemy dead
@@ -184,6 +192,8 @@ NEXT ACTION POSSIBITLIEIS
 # 
 
 # TO DISCUSS
+- to discuss: make your own sprite for Isabel? 
+- translation: https://crowdin.com/pricing#annual
 - zspec is an awesome user (present in r/incremental_games discord channel knows lots of games)
 - maybe a good flow is: (1) decide good high concept using Chris / vlambeer feedback (2) break the high concept down into pieces that should be developed first (3) see if you can develop the piece as idle game (4) create a marketable elevator pitch for that piece only as an idle game
      - example: high concept: vampire strategy RPG |  strategy RPG needs to be developed  | Final Fantasy Tactics X Cookie Clicker

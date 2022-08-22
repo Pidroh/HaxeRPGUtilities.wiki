@@ -1,5 +1,10 @@
 # TODO
 ```
+- upload zip
+- create zip
+- check to see if UNSTABLE is gone
+- regenerate Steam build without UNSTABLE label
+- upload game on Steam
 - call start attack method
 - either have an attack event or have an array of cards that attacked this frame in CCBM
 - or just add bool for attack that gets deactivated
