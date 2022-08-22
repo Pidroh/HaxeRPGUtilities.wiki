@@ -1,5 +1,6 @@
 # TODO
 ```
+- remake release builds for browser
 - upload zip
 - create zip
 - check to see if UNSTABLE is gone

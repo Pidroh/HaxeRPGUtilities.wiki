@@ -1,6 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- remake release builds for browser
+- create image time replace for capsule
+- update trailer and screens
 - release GRI after work on Akatsuki
 
 - get submission ready on itch
