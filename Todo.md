@@ -1,7 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- create image time replace for capsule
-- update trailer and screens
+- publish on itch
 - release GRI after work on Akatsuki
 
 - get submission ready on itch

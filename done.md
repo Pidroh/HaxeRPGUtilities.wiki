@@ -1,5 +1,8 @@
 # TODO
 ```
+- update descriptions
+- update trailer and screens
+- create image time replace for capsule
 - remake release builds for browser
 - upload zip
 - create zip
