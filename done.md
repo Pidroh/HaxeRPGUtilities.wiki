@@ -1,5 +1,13 @@
 # TODO
 ```
+- prepare comission info for two new characters
+- get comission ready for basketball dude
+- redo event
+- get submission ready on NG
+- get submission ready on itch
+
+- release GRI after work on Akatsuki
+- publish on itch
 - update descriptions
 - update trailer and screens
 - create image time replace for capsule

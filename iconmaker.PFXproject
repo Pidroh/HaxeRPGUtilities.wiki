@@ -1,0 +1,141 @@
+FileVersion=1.1.0.000
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_00.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_01.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_02.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_03.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_04.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_05.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_10.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_11.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_12.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_13.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_14.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_15.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_20.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_21.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_22.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_23.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_24.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_25.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_30.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_31.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_32.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_33.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_34.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_35.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_40.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_41.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_42.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_43.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_44.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_45.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_50.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_51.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_52.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_53.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_54.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_55.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_60.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_61.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_62.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_63.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_64.png>
+<IMAGE:C:\Users\user\Documents\gamedev\resources\rpginventory_fantasydaggers_windows\Sliced\\Fantasy_Daggers_65.png>
+<EFFECT:effect_extendcanvas>
+{
+	selection=0;
+	selectioncolor_blue=255;
+	extend_getoutputsize=0;
+	selectioncolorthreshold=100;
+	enabled=1;
+	blendingmode=1;
+	extend_height=38;
+	caption="RESIZE CANVAS";
+	selectionfeather=0;
+	selectiontype=0;
+	extend_offsety=0;
+	selectioncolor_red=255;
+	selectionrangemaxthreshold=100;
+	uniqueid="do759921187330812928H307";
+	extend_width=38;
+	selection_edgethreshold=50;
+	extend_offsetx=0;
+	selectioncolor_green=255;
+	selection_brushsize=10;
+	selectionrangeminthreshold=0;
+	inputlayerid="prev";
+	group_id="none";
+	blendingamount=100;
+	blending=0;
+	output_size=38;
+	selection_edgesize=1;
+	extend_position=0;
+	inputlayername="Previous module";
+};
+<EFFECT:effect_alphaoutline>
+{
+	selection=1;
+	selectioncolor_blue=255;
+	selectioncolorthreshold=100;
+	enabled=0;
+	outlinecolor_r=147.88;
+	blendingmode=1;
+	outlinethreshold=0;
+	caption="ALPHA OUTLINE";
+	selectionfeather=0;
+	selectiontype=0;
+	selectioncolor_red=255;
+	outlinewidth=1;
+	selectionrangemaxthreshold=100;
+	outlinecolor_b=209.33;
+	uniqueid="vY497912573170393984o826";
+	selection_edgethreshold=50;
+	selectioncolor_green=255;
+	selection_brushsize=10;
+	selectionrangeminthreshold=0;
+	inputlayerid="prev";
+	outlinecolor_g=208.23;
+	group_id="none";
+	blendingamount=100;
+	blending=1;
+	output_size=38;
+	outlinedetail=1;
+	selection_edgesize=1;
+	inputlayername="Previous module";
+};
+<EFFECT:effect_alphashadow>
+{
+	selection=1;
+	selectioncolor_blue=255;
+	alphashadow_shadowcolor_r=24.96;
+	selectioncolorthreshold=100;
+	enabled=1;
+	blendingmode=1;
+	alphashadow_reverse=0;
+	alphashadow_xoffset=1;
+	caption="ALPHA SHADOW";
+	selectionfeather=0;
+	selectiontype=0;
+	alphashadow_blurradius=0;
+	selectioncolor_red=255;
+	alphashadow_shadowcolor_b=39.33;
+	selectionrangemaxthreshold=100;
+	alphashadow_shear=0;
+	uniqueid="Kr810042916956919424B359";
+	alphashadow_yscale=1;
+	selection_edgethreshold=50;
+	alphashadow_angle=0;
+	selectioncolor_green=255;
+	alphashadow_shadowcolor_g=19.57;
+	selection_brushsize=10;
+	selectionrangeminthreshold=0;
+	inputlayerid="prev";
+	group_id="none";
+	blendingamount=100;
+	blending=1;
+	output_size=38;
+	alphashadow_xscale=1;
+	selection_edgesize=1;
+	alphashadow_yoffset=3;
+	inputlayername="Previous module";
+};

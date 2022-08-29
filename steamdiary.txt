@@ -8,3 +8,7 @@
 2022/08/01 - capsule update
 2022/08/10 - tag update
 2022/08/15 - zoomed screenshot
+2022/08/22 - major update
+2022/08/24 - incremental game post
+2022/08/25 - activated visibility round at night
+2022/08/28  - incremental graphics post

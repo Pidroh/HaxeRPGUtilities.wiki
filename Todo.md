@@ -1,11 +1,33 @@
 # GOAL: Steam beta with test achievements
 ```
-- publish on itch
-- release GRI after work on Akatsuki
+- treetrunk sprite
+- make sprite into separate UI element
 
-- get submission ready on itch
-- get submission ready on NG
-- redo event
+- HP bar hero and enemy different place in mockup
+- skill icons too big
+
+- only put necessary graphic assets on assets/common
+- all 3 armors icon
+
+- get icon for each equip type (or buy or make)
+- create equipment slot button without equipment
+- create equipment button 
+- rethink about general headers for every tab
+- look at references to add headers to the various sections
+
+
+- sounds
+- icons
+- notifications
+- story
+- landscapes
+- cooking
+- general arcania
+- battlers
+- pixel art porting
+
+https://www.fiverr.com/wowbleu/create-and-animate-pixel-art-characters-and-objects?context_referrer=search_gigs_with_recommendations_row_3&source=top-bar&ref_ctx_id=ed781b7d12f43a5b32c67c8ed6a0ff3e&pckg_id=1&pos=8&context_type=auto&funnel=ed781b7d12f43a5b32c67c8ed6a0ff3e&imp_id=10d522e6-8e82-49b3-9495-9efb8ea3f5a5
+
 - write somewhere why you should wait more before trying to focus on improving this game or localizing it.
 - things you can do:
   - sound
