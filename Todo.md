@@ -1,8 +1,11 @@
 # GOAL: Steam beta with test achievements
 ```
-- text for item level
-- text for item enhance
-- icons for mod 1 and mod 2
+- feed item level
+- feed item enhance
+- pick missing icons for mods
+- create array for mod sprites with all mods
+- instantiate mod icon element
+- feed icons for mod 1 and mod 2
 - HP bar hero and enemy different place in mockup
 - skill icons too big
 

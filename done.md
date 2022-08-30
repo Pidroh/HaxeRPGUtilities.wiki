@@ -1,5 +1,7 @@
 # TODO
 ```
+- text for item enhance
+- text for item level
 - make sprite into separate UI element
 - treetrunk sprite
 - prepare comission info for two new characters
