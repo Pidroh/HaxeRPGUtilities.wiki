@@ -1,5 +1,7 @@
 # TODO
 ```
+- make sprite into separate UI element
+- treetrunk sprite
 - prepare comission info for two new characters
 - get comission ready for basketball dude
 - redo event

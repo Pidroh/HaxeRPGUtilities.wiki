@@ -1,8 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
-- treetrunk sprite
-- make sprite into separate UI element
-
+- text for item level
+- text for item enhance
+- icons for mod 1 and mod2
 - HP bar hero and enemy different place in mockup
 - skill icons too big
 
