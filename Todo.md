@@ -2,7 +2,7 @@
 ```
 - text for item level
 - text for item enhance
-- icons for mod 1 and mod2
+- icons for mod 1 and mod 2
 - HP bar hero and enemy different place in mockup
 - skill icons too big
 
