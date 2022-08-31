@@ -1,14 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- instantiate mod icon element
-- feed icons for mod 1 and mod 2
-- HP bar hero and enemy different place in mockup
-- skill icons too big
-
-- only put necessary graphic assets on assets/common
-- all 3 armors icon
-
-- get icon for each equip type (or buy or make)
+- change equipped layout to be horizontal
 - create equipment slot button without equipment
 - create equipment button 
 - rethink about general headers for every tab

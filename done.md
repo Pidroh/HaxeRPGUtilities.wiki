@@ -1,5 +1,10 @@
 # TODO
 ```
+- get icon for each equip type (or buy or make)
+- all 3 armors icon
+- only put necessary graphic assets on assets/common
+- feed icons for mod 1 and mod 2
+- instantiate mod icon element
 - create array for mod sprites with all mods
 - pick missing icons for mods
 - feed item enhance
