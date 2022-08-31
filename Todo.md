@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- pick missing icons for mods
-- create array for mod sprites with all mods
 - instantiate mod icon element
 - feed icons for mod 1 and mod 2
 - HP bar hero and enemy different place in mockup

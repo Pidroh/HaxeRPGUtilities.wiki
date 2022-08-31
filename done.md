@@ -1,5 +1,7 @@
 # TODO
 ```
+- create array for mod sprites with all mods
+- pick missing icons for mods
 - feed item enhance
 - feed item level
 - text for item enhance
