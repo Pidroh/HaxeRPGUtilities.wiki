@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- export new sprite for set buttons
 - new equipment set buttons with new image
 
 

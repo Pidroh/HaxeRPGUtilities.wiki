@@ -1,5 +1,6 @@
 # TODO
 ```
+- export new sprite for set buttons
 - new filter buttons with weapon image scale 0.5
 - emoticon system with emoticons in attributes
 - fix game not updating bug
