@@ -1,6 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
-- change equipped layout to be horizontal
+- if skill set make the icon be a book
+- fix game not updating bug
+- 
 - create equipment slot button without equipment
 - create equipment button 
 - rethink about general headers for every tab

@@ -1,5 +1,6 @@
 # TODO
 ```
+- change equipped layout to be horizontal
 - get icon for each equip type (or buy or make)
 - all 3 armors icon
 - only put necessary graphic assets on assets/common
