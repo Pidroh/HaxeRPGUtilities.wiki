@@ -1,7 +1,12 @@
 # GOAL: Steam beta with test achievements
 ```
-- new equipment set buttons with new image
-
+- blood thirst icon with description
+- fix position of main button layout  
+- update look of attribute numbers and their distance
+- Add header to EQUIPMENT SLOT 
+- Add header to PLAYER STATS
+- add header to filter
+- add header to inventory
 
 
 - rethink about general headers for every tab
