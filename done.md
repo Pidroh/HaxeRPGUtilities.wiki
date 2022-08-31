@@ -1,5 +1,6 @@
 # TODO
 ```
+- new filter buttons with weapon image scale 0.5
 - emoticon system with emoticons in attributes
 - fix game not updating bug
 - if skill set make the icon be a book

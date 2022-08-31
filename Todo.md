@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- new filter buttons with weapon image scale 0.5
 - export new sprite for set buttons
 - new equipment set buttons with new image
 
