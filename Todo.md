@@ -1,9 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- fix game not updating bug
-- 
-- create equipment slot button without equipment
-- create equipment button 
 - rethink about general headers for every tab
 - look at references to add headers to the various sections
 
