@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- feed item level
-- feed item enhance
 - pick missing icons for mods
 - create array for mod sprites with all mods
 - instantiate mod icon element

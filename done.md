@@ -1,5 +1,7 @@
 # TODO
 ```
+- feed item enhance
+- feed item level
 - text for item enhance
 - text for item level
 - make sprite into separate UI element
