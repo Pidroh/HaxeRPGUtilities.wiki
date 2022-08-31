@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- if skill set make the icon be a book
 - fix game not updating bug
 - 
 - create equipment slot button without equipment
