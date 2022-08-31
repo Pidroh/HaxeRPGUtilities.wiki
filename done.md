@@ -1,5 +1,6 @@
 # TODO
 ```
+- emoticon system with emoticons in attributes
 - fix game not updating bug
 - if skill set make the icon be a book
 - change equipped layout to be horizontal

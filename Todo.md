@@ -1,5 +1,11 @@
 # GOAL: Steam beta with test achievements
 ```
+- new filter buttons with weapon image scale 0.5
+- export new sprite for set buttons
+- new equipment set buttons with new image
+
+
+
 - rethink about general headers for every tab
 - look at references to add headers to the various sections
 
