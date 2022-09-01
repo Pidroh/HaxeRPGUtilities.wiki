@@ -1,5 +1,6 @@
 # TODO
 ```
+- blood thirst icon with description
 - new equipment set buttons with new image
 - export new sprite for set buttons
 - new filter buttons with weapon image scale 0.5
