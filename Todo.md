@@ -1,10 +1,10 @@
 # GOAL: Steam beta with test achievements
 ```
-- actor view tweak to say ENEMY STATS when appropriate
 - Add header to EQUIPMENT SLOT 
 - tweak header of equipment sets
 - add header to filter
 - add header to inventory
+- flame edge icon
 
 
 - rethink about general headers for every tab
