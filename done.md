@@ -1,5 +1,6 @@
 # TODO
 ```
+- update look of attribute numbers and their distance
 - fix position of main button layout  
 - blood thirst icon with description
 - new equipment set buttons with new image

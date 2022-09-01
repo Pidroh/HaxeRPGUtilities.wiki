@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- update look of attribute numbers and their distance
 - Add header to EQUIPMENT SLOT 
 - Add header to PLAYER STATS
 - add header to filter
