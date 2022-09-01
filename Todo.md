@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- fix position of main button layout  
 - update look of attribute numbers and their distance
 - Add header to EQUIPMENT SLOT 
 - Add header to PLAYER STATS
