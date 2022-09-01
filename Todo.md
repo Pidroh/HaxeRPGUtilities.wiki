@@ -1,11 +1,11 @@
 # GOAL: Steam beta with test achievements
 ```
+- take a look at lol references for headers
 - flame edge icon
 - Thunderrod icon
 - fix hover header going inside main text hover
+- reposition layouts according to svg
 
-- rethink about general headers for every tab
-- look at references to add headers to the various sections
 
 
 - sounds
