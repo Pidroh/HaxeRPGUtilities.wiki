@@ -1,5 +1,8 @@
 # TODO
 ```
+- add header to inventory
+- add header to filter
+- tweak header of equipment sets
 - Add header to EQUIPMENT SLOT
 - actor view tweak to say ENEMY STATS when appropriate
 - send marlon Nova Hyper mode instructions for MC and for basketball dude

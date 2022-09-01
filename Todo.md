@@ -1,8 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- tweak header of equipment sets
-- add header to filter
-- add header to inventory
 - flame edge icon
 - Thunderrod icon
 - fix hover header going inside main text hover
