@@ -1,11 +1,11 @@
 # GOAL: Steam beta with test achievements
 ```
-- Add header to EQUIPMENT SLOT 
 - tweak header of equipment sets
 - add header to filter
 - add header to inventory
 - flame edge icon
-
+- Thunderrod icon
+- fix hover header going inside main text hover
 
 - rethink about general headers for every tab
 - look at references to add headers to the various sections

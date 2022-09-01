@@ -1,5 +1,6 @@
 # TODO
 ```
+- Add header to EQUIPMENT SLOT
 - actor view tweak to say ENEMY STATS when appropriate
 - send marlon Nova Hyper mode instructions for MC and for basketball dude
 - Add header to PLAYER STATS
