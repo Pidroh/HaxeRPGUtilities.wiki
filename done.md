@@ -1,5 +1,7 @@
 # TODO
 ```
+- Add header to PLAYER STATS
+- LATO FONT FOR HEADER EXPORT BMFONT
 - update look of attribute numbers and their distance
 - fix position of main button layout  
 - blood thirst icon with description

@@ -1,7 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
+- actor view tweak to say ENEMY STATS when appropriate
 - Add header to EQUIPMENT SLOT 
-- Add header to PLAYER STATS
+- tweak header of equipment sets
 - add header to filter
 - add header to inventory
 

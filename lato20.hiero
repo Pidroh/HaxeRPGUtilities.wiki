@@ -1,0 +1,32 @@
+font.name=Viner Hand ITC
+font.size=20
+font.bold=false
+font.italic=true
+font.gamma=1.8
+font.mono=false
+
+font2.file=C:\Users\user\Documents\gamedev\resources\Lato\Lato-Bold.ttf
+font2.use=true
+
+pad.top=1
+pad.right=1
+pad.bottom=1
+pad.left=1
+pad.advance.x=-1
+pad.advance.y=-1
+
+glyph.native.rendering=false
+glyph.page.width=512
+glyph.page.height=512
+glyph.text=Equipment Sets
+
+render_type=0
+
+effect.class=com.badlogic.gdx.tools.hiero.unicodefont.effects.OutlineEffect
+effect.Color=333333
+effect.Width=2.0
+effect.Join=2
+
+effect.class=com.badlogic.gdx.tools.hiero.unicodefont.effects.ColorEffect
+effect.Color=ffffff
+
