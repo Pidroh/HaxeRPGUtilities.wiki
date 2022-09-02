@@ -1,5 +1,6 @@
 # TODO
 ```
+- reposition layouts according to svg
 - fix story of full verison saying it is next update problems
 - separate story_main.json final cutscene into a separate file
 - stop doing text resources instead do text as compile-time loading to simplify code

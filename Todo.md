@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- reposition layouts according to svg
 
 
  
