@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix lu lock when you play without using Lu
 - fix hover header going inside main text hover
 - Thunderrod icon
 - flame edge icon
