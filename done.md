@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix hover header going inside main text hover
 - Thunderrod icon
 - flame edge icon
 - add header to inventory

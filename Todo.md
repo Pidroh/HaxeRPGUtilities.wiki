@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- fix hover header going inside main text hover
 - reposition layouts according to svg
 
 
