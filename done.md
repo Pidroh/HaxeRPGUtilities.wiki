@@ -1,5 +1,7 @@
 # TODO
 ```
+- Thunderrod icon
+- flame edge icon
 - add header to inventory
 - add header to filter
 - tweak header of equipment sets
