@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- fix story of full verison saying it is next update problems
 - reposition layouts according to svg
 
 

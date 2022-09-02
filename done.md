@@ -1,5 +1,8 @@
 # TODO
 ```
+- fix story of full verison saying it is next update problems
+- separate story_main.json final cutscene into a separate file
+- stop doing text resources instead do text as compile-time loading to simplify code
 - fix lu lock when you play without using Lu
 - fix hover header going inside main text hover
 - Thunderrod icon
