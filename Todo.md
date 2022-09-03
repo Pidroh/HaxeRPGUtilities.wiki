@@ -1,8 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- create code to update notification data when rendered
-- create code to remove notification data when element is ignored
-- create mechanism to update and remove notification for tab buttons
+- create mechanism to update and remove notification for tab buttons (maybe just remove when hovered or selected?)
 
 - I want to have a system that I can input data through battle control and have equipment be notified. If possible, done "automagically".
  - one idea is that you input the notification data and the data is only removed when the object is rendered on screen AND THEN is skipped!
