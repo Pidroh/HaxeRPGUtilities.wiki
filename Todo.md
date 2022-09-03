@@ -1,6 +1,18 @@
 # GOAL: Steam beta with test achievements
 ```
+- move data strin / id of equipment button to battle manager
+- add notification data when getting equipment for tab
+- add notification data for equip button
+- create code to render notification data (just render a red square to the upper right of the element that blinks)
+- create code to update notification data when rendered
+- create code to remove notification data when element is ignored
 
+- I want to have a system that I can input data through battle control and have equipment be notified. If possible, done "automagically".
+ - one idea is that you input the notification data and the data is only removed when the object is rendered on screen AND THEN is skipped!
+    - this would be the best easiest to manage implementation of this
+ - one challenge is the ID of the equipment view?
+ - one way to do this whole thing is by using the data string / data int of the UI elements. You can move the data string of the equipment UI views to battle manager or battleconstants. Then you can just use that to feed into the notification system. Then you have a separate one for the equipment UI in general. They are all managed in a map so you don't have to worry about saving.
+- notification system
 
  
 - sounds

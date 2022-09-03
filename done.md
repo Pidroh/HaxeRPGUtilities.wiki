@@ -1,5 +1,6 @@
 # TODO
 ```
+- create data structure for notification system in reusable
 - reposition layouts according to svg
 - fix story of full verison saying it is next update problems
 - separate story_main.json final cutscene into a separate file
