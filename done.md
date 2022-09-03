@@ -1,5 +1,6 @@
 # TODO
 ```
+- move data strin / id of equipment button to battle manager
 - create data structure for notification system in reusable
 - reposition layouts according to svg
 - fix story of full verison saying it is next update problems

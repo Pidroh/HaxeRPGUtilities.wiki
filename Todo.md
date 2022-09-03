@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- move data strin / id of equipment button to battle manager
 - add notification data when getting equipment for tab
 - add notification data for equip button
 - create code to render notification data (just render a red square to the upper right of the element that blinks)
