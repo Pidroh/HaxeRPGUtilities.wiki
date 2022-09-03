@@ -1,6 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-
+- think of next tasks
 
 - sounds
 - icons
