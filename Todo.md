@@ -1,6 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- think of next tasks
+- consider ordering the Isabel sprite
+- release tasks???? Or wait more?
 
 - sounds
 - icons

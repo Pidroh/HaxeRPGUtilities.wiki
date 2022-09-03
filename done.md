@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix numbers in equipment stat view
 - create mechanism to update and remove notification for tab buttons (maybe just remove when hovered or selected?)
 - create code to remove notification data when element is ignored
 - create code to update notification data when rendered
