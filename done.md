@@ -1,5 +1,6 @@
 # TODO
 ```
+- create mechanism to update and remove notification for tab buttons (maybe just remove when hovered or selected?)
 - create code to remove notification data when element is ignored
 - create code to update notification data when rendered
 - create code to render notification data (just render a red square to the upper right of the element that blinks)

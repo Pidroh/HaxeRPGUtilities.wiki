@@ -1,15 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- create mechanism to update and remove notification for tab buttons (maybe just remove when hovered or selected?)
 
-- I want to have a system that I can input data through battle control and have equipment be notified. If possible, done "automagically".
- - one idea is that you input the notification data and the data is only removed when the object is rendered on screen AND THEN is skipped!
-    - this would be the best easiest to manage implementation of this
- - one challenge is the ID of the equipment view?
- - one way to do this whole thing is by using the data string / data int of the UI elements. You can move the data string of the equipment UI views to battle manager or battleconstants. Then you can just use that to feed into the notification system. Then you have a separate one for the equipment UI in general. They are all managed in a map so you don't have to worry about saving.
-- notification system
 
- 
 - sounds
 - icons
 - notifications
