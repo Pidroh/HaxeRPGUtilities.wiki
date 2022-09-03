@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add notification data when getting equipment for tab
-- add notification data for equip button
 - create code to render notification data (just render a red square to the upper right of the element that blinks)
 - create code to update notification data when rendered
 - create code to remove notification data when element is ignored

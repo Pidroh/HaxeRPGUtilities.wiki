@@ -1,5 +1,7 @@
 # TODO
 ```
+- add notification data for equip button
+- add notification data when getting equipment for tab
 - initialize notification pers if null during save or load
 - feed notification persistence when saving
 - move data strin / id of equipment button to battle manager
