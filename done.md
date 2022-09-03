@@ -1,5 +1,6 @@
 # TODO
 ```
+- create code to render notification data (just render a red square to the upper right of the element that blinks)
 - add notification data for equip button
 - add notification data when getting equipment for tab
 - initialize notification pers if null during save or load
