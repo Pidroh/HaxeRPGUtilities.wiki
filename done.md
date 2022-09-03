@@ -1,5 +1,7 @@
 # TODO
 ```
+- initialize notification pers if null during save or load
+- feed notification persistence when saving
 - move data strin / id of equipment button to battle manager
 - create data structure for notification system in reusable
 - reposition layouts according to svg
