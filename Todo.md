@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- stop having text in skill button
 - add correct icon to skill button
 - add mp to upper left of skill button
 - gather all backgroudns for battle (volcano mountain etc) - possibly japanese site?

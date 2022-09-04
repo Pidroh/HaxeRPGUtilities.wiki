@@ -1,5 +1,6 @@
 # TODO
 ```
+- stop having text in skill button
 - add icon to skill button
 - change size of skill button to new size
 - new archetype for skill button
