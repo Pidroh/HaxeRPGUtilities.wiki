@@ -1,7 +1,48 @@
 # GOAL: Steam beta with test achievements
 ```
-- consider ordering the Isabel sprite
-- release tasks???? Or wait more?
+- get icons for skills 
+- change the way you do skill buttons
+- gather all backgroudns for battle (volcano mountain etc) - possibly japanese site?
+  - https://nanamiyuki.com/?s=%E6%B4%9E%E7%AA%9F HAS EVERYTHING and is free
+  - https://joelsteudler.itch.io/overworld-battlebacks
+  - https://joelsteudler.itch.io/cursed-kingdoms-battlebacks
+  - https://joelsteudler.itch.io/aethereal-planes-battlebacks-vol-2 (volcano )
+  - https://tylerjwarren.itch.io/tyler-warren-rpg-16-bit-backgrounds
+
+- options
+ - remake the battle UI without updating player sprites
+   - needs to finish up inkscape mockup
+ - create mockups for Arcania
+
+One problem I have is that:
+ - Improving the game experience
+ - Improving graphics
+ - Aiming for meaningful content updates (Halloween version?) 
+Feel like different goals. And they are all huge time sinks. Like, I could add a "Unlocked bla" message to the game. But that won't make the game more interesting for Nintendo I think, or improve the experience of the game in the long term, only short-term. On the other hand, adding polish, animations, improving the UI, and brainstorming graphic gimmicks (Arcania catch flower and have some cool animations or whatever lol or feeding into this cool looking energy abll that grows larger and larger)
+
+- Current goals?
+  - Improve Steam popularity
+    - plan content updates
+    - improve Steam page 
+  - Pitch to nintendo
+    - improve the game graphically
+    - use steam results to increase desirability of the game
+
+- When can I release the next Steam update?
+  - Right after Steam next fest (after October 10th)
+  - after the halloween sale
+    - Halloween update? Is this meaningful?
+      - "Halloween of Blood" centered around blood mechanics
+  
+
+
+
+
+
+
+- new unlock message skeleton on Spine based on fidget spinner RPG?
+- release tasks???? Or wait more? (aim to update on next week? Consider reposting on incremental plaza somehow? Not sure. )
+- post on incremental subreddit after updatin equipment UI
 
 - sounds
 - icons

@@ -1,5 +1,5 @@
 # ROADMAP
-Current Goal: release update 1 of GRI
+Current Goal: ???
 Concurrent Goal: Monster Card prototype
 
 Focus: Turn-based combat where you manage multiple builds instead of just one
@@ -7,7 +7,6 @@ Focus: Turn-based combat where you manage multiple builds instead of just one
 Quality game with a focus => Good Reviews => Console Release
 
 Current Priority List:
-- get early access update 1 ready
 - after update 1: monster card "beautiful" / "life sim" steam page setup
 - for full version (tentative)
  - learning experiences

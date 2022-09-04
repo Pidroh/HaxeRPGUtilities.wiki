@@ -1,5 +1,9 @@
 # TODO
 ```
+- Equipment sets mistyped as equipment slots
+  - https://github.com/vegardit/haxe-strings/blob/4e3f10d3fc1cd5a424c7404fd4cbaf1c2d233957/src/hx/strings/Strings.hx something like the java one which seems simple
+- change localized string thing to a hash algorithm
+- consider ordering the Isabel sprite
 - fix numbers in equipment stat view
 - create mechanism to update and remove notification for tab buttons (maybe just remove when hovered or selected?)
 - create code to remove notification data when element is ignored
