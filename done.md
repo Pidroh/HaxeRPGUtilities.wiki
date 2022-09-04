@@ -1,5 +1,6 @@
 # TODO
 ```
+- add icon to skill button
 - change size of skill button to new size
 - new archetype for skill button
 - create code to generate map of skill to icon from skill proto data
