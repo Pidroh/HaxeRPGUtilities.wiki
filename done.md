@@ -1,5 +1,6 @@
 # TODO
 ```
+- add mp to upper left of skill button
 - add correct icon to skill button
 - stop having text in skill button
 - add icon to skill button
