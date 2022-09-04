@@ -1,5 +1,7 @@
 # TODO
 ```
+- change size of skill button to new size
+- new archetype for skill button
 - create code to generate map of skill to icon from skill proto data
 - get icons for skills 
 - Equipment sets mistyped as equipment slots
