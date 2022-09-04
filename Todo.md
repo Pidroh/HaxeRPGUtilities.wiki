@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- don't show level text  on equipment screen for skill set
 - gather all backgroudns for battle (volcano mountain etc) - possibly japanese site?
   - https://nanamiyuki.com/?s=%E6%B4%9E%E7%AA%9F HAS EVERYTHING and is free
   - https://joelsteudler.itch.io/overworld-battlebacks

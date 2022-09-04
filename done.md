@@ -1,5 +1,6 @@
 # TODO
 ```
+- don't show level text  on equipment screen for skill set
 - make skill button icon and text change collor when disabled
 - add mp to upper left of skill button
 - add correct icon to skill button
