@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add correct icon to skill button
 - add mp to upper left of skill button
 - gather all backgroudns for battle (volcano mountain etc) - possibly japanese site?
   - https://nanamiyuki.com/?s=%E6%B4%9E%E7%AA%9F HAS EVERYTHING and is free
