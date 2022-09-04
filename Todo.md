@@ -1,6 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- get icons for skills 
+- create code to generate map of skill to icon from skill proto data
 - change the way you do skill buttons
 - gather all backgroudns for battle (volcano mountain etc) - possibly japanese site?
   - https://nanamiyuki.com/?s=%E6%B4%9E%E7%AA%9F HAS EVERYTHING and is free
