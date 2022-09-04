@@ -1,5 +1,6 @@
 # TODO
 ```
+- create code to generate map of skill to icon from skill proto data
 - get icons for skills 
 - Equipment sets mistyped as equipment slots
   - https://github.com/vegardit/haxe-strings/blob/4e3f10d3fc1cd5a424c7404fd4cbaf1c2d233957/src/hx/strings/Strings.hx something like the java one which seems simple
