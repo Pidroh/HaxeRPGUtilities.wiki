@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- instantiate skill icons and offset them correctly
 - make skill icon visible if skill set and invisible if not
 - feed skill icon with correct sprite
 - gather all backgroudns for battle (volcano mountain etc) - possibly japanese site?

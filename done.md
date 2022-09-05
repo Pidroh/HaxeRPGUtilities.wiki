@@ -1,5 +1,6 @@
 # TODO
 ```
+- instantiate skill icons and offset them correctly
 - add skill icon elements to equipview
 - don't show level text  on equipment screen for skill set
 - make skill button icon and text change collor when disabled
