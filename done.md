@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix light slash icon situation (should remove space when getting skill icon?)
 - feed skill icon with correct sprite
 - make skill icon visible if skill set and invisible if not
 - instantiate skill icons and offset them correctly
