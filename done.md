@@ -1,5 +1,7 @@
 # TODO
 ```
+- feed skill icon with correct sprite
+- make skill icon visible if skill set and invisible if not
 - instantiate skill icons and offset them correctly
 - add skill icon elements to equipview
 - don't show level text  on equipment screen for skill set
