@@ -1,5 +1,6 @@
 # TODO
 ```
+- pick out monsters for the game
 - added backgrounds to wiki
 - fix light slash icon situation (should remove space when getting skill icon?)
 - feed skill icon with correct sprite
