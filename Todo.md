@@ -1,11 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- gather all backgroudns for battle (volcano mountain etc) - possibly japanese site?
-  - https://nanamiyuki.com/?s=%E6%B4%9E%E7%AA%9F HAS EVERYTHING and is free
-  - https://joelsteudler.itch.io/overworld-battlebacks
-  - https://joelsteudler.itch.io/cursed-kingdoms-battlebacks
-  - https://joelsteudler.itch.io/aethereal-planes-battlebacks-vol-2 (volcano )
-  - https://tylerjwarren.itch.io/tyler-warren-rpg-16-bit-backgrounds
+- pick out monsters for the game
 
 - options
  - remake the battle UI without updating player sprites
@@ -240,7 +235,10 @@ NEXT ACTION POSSIBITLIEIS
 # 
 
 # TO DISCUSS
-- to discuss: make your own sprite for Isabel? 
+- save nanamiyuki link somewhere. Great monsters, visual novel characters, backgrounds
+  - https://nanamiyuki.com/?s=%E6%B4%9E%E7%AA%9F HAS EVERYTHING and is free
+- nanamiyuki sprites are great, you could make a solid idle game / strategy RPG using those graphics I think. The remaining issues would be the job system :( maybe you could use some kind of reincarnation system instead of 
+- make your own sprite for Isabel? 
 - translation: https://crowdin.com/pricing#annual
 - zspec is an awesome user (present in r/incremental_games discord channel knows lots of games)
 - maybe a good flow is: (1) decide good high concept using Chris / vlambeer feedback (2) break the high concept down into pieces that should be developed first (3) see if you can develop the piece as idle game (4) create a marketable elevator pitch for that piece only as an idle game
