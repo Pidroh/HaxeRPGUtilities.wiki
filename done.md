@@ -1,5 +1,6 @@
 # TODO
 ```
+- array of monster names
 - array of monster files
 - pick out monsters for the game
 - added backgrounds to wiki
