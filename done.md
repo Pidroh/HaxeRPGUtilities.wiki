@@ -1,5 +1,7 @@
 # TODO
 ```
+- create main battle view new class 
+- create new battle ui branch from 
 - fix the enhance UI
 - create system to take aekashics file, rename them and put them in the commons folder
 - array of monster names
