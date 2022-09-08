@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix the enhance UI
 - create system to take aekashics file, rename them and put them in the commons folder
 - array of monster names
 - array of monster files
