@@ -1,5 +1,6 @@
 # TODO
 ```
+- create new Level and XP layout
 - create main battle view new class 
 - create new battle ui branch from 
 - fix the enhance UI

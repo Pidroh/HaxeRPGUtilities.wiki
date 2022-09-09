@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- create new Level and XP layout
 - decide around here if will create GriBattleControl or try to do everything frmo giant gri control
 - implement new level and XP button as different game concepts
 
