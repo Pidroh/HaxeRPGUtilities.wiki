@@ -1,5 +1,6 @@
 # TODO
 ```
+- decide around here if will create GriBattleControl or try to do everything frmo giant gri control
 - create new Level and XP layout
 - create main battle view new class 
 - create new battle ui branch from 
