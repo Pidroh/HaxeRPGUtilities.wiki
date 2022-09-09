@@ -1,5 +1,6 @@
 # TODO
 ```
+- update new level and XP button at the new control
 - add new level and XP button at the new control
 - update layout
 - decide around here if will create GriBattleControl or try to do everything frmo giant gri control

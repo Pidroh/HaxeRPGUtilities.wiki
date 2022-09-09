@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- update new level and XP button at the new control
 
 - play some lootun
 - options
@@ -251,6 +250,7 @@ NEXT ACTION POSSIBITLIEIS
   - King's Elite Squad - realm simulator/city builder + tactics RPG
   - Dessert shop + turn-based / tactics RPG
   - College life simulator + tactics RPG
+  - "Dragon Ball" simulator + tactics RPG / RPG
 - MONSTER 
    - make sure you revise chara archetypes for guys because you need strong dude (who plays basketball?)
    - hyper mode where you become half naked
