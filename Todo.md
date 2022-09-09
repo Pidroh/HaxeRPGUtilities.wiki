@@ -1,6 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- implement new level and XP button at the new control
+- update new level and XP button at the new control
 
 - play some lootun
 - options
