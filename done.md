@@ -1,5 +1,7 @@
 # TODO
 ```
+- reposition battle buttons
+- automate layout id reading
 - resize battle buttons
 - reposition nap and lv+ buttons
 - add layout label to view

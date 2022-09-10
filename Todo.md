@@ -1,7 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- reposition battle buttons
-- reposition set buttons and have option to disable header
+- have option to disable header in set button
+- reposition set buttons
 - reposition MP bar
 
 - options
