@@ -1,7 +1,13 @@
 # GOAL: Steam beta with test achievements
 ```
-- change feedback-error button style and size
 - select first triple choice button after enemy is dead
+- make sure set buttons are working fine
+- remove old MP bar
+- remove old XP bar
+- remove weird XP bar extra 
+- remove old level label
+- remove old set buttons
+- add a backgroudn and list down the related issues
 
 - options
  - remake the battle UI without updating player sprites

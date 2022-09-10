@@ -1,5 +1,6 @@
 # TODO
 ```
+- change feedback-error button style and size
 - stop hiding battle buttons
 - update new mp bar
 - reposition MP bar
