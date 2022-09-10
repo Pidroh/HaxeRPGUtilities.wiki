@@ -1,5 +1,6 @@
 # TODO
 ```
+- stop hiding battle buttons
 - update new mp bar
 - reposition MP bar
 - reposition set buttons

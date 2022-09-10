@@ -1,7 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- stop hiding battle buttons
 - change feedback-error button style and size
+- select first triple choice button after enemy is dead
 
 - options
  - remake the battle UI without updating player sprites
