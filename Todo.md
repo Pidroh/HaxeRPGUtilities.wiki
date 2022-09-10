@@ -1,7 +1,10 @@
 # GOAL: Steam beta with test achievements
 ```
+- resize battle buttons
+- reposition battle buttons
+- reposition set buttons and have option to disable header
+- reposition MP bar
 
-- play some lootun
 - options
  - remake the battle UI without updating player sprites
  - create mockups for Arcania
@@ -234,6 +237,7 @@ NEXT ACTION POSSIBITLIEIS
 # 
 
 # TO DISCUSS
+- auto - battle if not on battle tab
 - save nanamiyuki link somewhere. Great monsters, visual novel characters, backgrounds
   - https://nanamiyuki.com/?s=%E6%B4%9E%E7%AA%9F HAS EVERYTHING and is free
 - nanamiyuki sprites are great, you could make a solid idle game / strategy RPG using those graphics I think. The remaining issues would be the job system :( maybe you could use some kind of reincarnation system instead of 

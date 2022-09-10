@@ -1,5 +1,8 @@
 # TODO
 ```
+- reposition nap and lv+ buttons
+- add layout label to view
+- export layout
 - update new level and XP button at the new control
 - add new level and XP button at the new control
 - update layout
