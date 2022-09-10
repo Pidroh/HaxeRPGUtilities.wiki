@@ -1,7 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- update new mp bar
 - stop hiding battle buttons
+- change feedback-error button style and size
 
 - options
  - remake the battle UI without updating player sprites

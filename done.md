@@ -1,5 +1,6 @@
 # TODO
 ```
+- update new mp bar
 - reposition MP bar
 - reposition set buttons
 - have option to disable header in set button
