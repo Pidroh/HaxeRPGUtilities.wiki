@@ -1,5 +1,7 @@
 # TODO
 ```
+- reposition set buttons
+- have option to disable header in set button
 - reposition battle buttons
 - automate layout id reading
 - resize battle buttons

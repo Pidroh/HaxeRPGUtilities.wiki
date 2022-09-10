@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- have option to disable header in set button
-- reposition set buttons
 - reposition MP bar
 
 - options
