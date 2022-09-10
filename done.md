@@ -1,5 +1,6 @@
 # TODO
 ```
+- convert backgroudn to mulpix palette and make resolution 25%
 - remove old set buttons
 - remove old level label
 - remove weird XP bar extra 

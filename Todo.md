@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-
-- convert backgroudn to mulpix palette and make resolution 25%
 - add a backgroudn and list down the related issues
 
 - options
