@@ -1,5 +1,8 @@
 # TODO
 ```
+- remove old set buttons
+- remove old level label
+- remove weird XP bar extra 
 - remove old XP bar
 - remove old XP bar
 - select first triple choice button after enemy is dead

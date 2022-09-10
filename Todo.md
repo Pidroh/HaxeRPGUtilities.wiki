@@ -1,8 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- remove weird XP bar extra 
-- remove old level label
-- remove old set buttons
 - add a backgroudn and list down the related issues
 
 - options
