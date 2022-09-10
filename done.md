@@ -1,5 +1,6 @@
 # TODO
 ```
+- remove old XP bar
 - select first triple choice button after enemy is dead
 - change feedback-error button style and size
 - stop hiding battle buttons
