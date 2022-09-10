@@ -1,5 +1,6 @@
 # TODO
 ```
+- resize battle buttons
 - reposition nap and lv+ buttons
 - add layout label to view
 - export layout

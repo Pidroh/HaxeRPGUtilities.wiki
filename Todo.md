@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- resize battle buttons
 - reposition battle buttons
 - reposition set buttons and have option to disable header
 - reposition MP bar
