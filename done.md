@@ -1,5 +1,6 @@
 # TODO
 ```
+- reposition MP bar
 - reposition set buttons
 - have option to disable header in set button
 - reposition battle buttons
