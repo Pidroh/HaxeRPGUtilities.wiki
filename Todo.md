@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- select first triple choice button after enemy is dead
 - make sure set buttons are working fine
 - remove old MP bar
 - remove old XP bar
