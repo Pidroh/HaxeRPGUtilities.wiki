@@ -1,6 +1,25 @@
 # GOAL: Steam beta with test achievements
 ```
-- add a backgroudn and list down the related issues
+- auto adjust backgroudn size
+- make buttons have a color for backgroudn when disabled
+- have tab buttons have a background color
+- have tab buttons have bg color when selected
+- disabel background in other tabs
+- fix tags of battle elements (MP bar visible in other tabs)
+
+- send tasks to Marlon
+ - Akane Sekigami  朱神 赤音
+ - Ren Sumeragi 皇連
+ - Kazuma Houou 鳳凰和真
+ - Kazane Saotome   早乙女風音
+
+- add names to some Monster document
+
+ - Rei Sumeragi 皇麗 (queen)
+
+- fix cursor groups
+
+
 
 - options
  - remake the battle UI without updating player sprites
