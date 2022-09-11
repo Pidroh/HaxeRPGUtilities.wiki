@@ -1,19 +1,16 @@
 # GOAL: Steam beta with test achievements
 ```
-- disabel background in other tabs
 - fix tags of battle elements (MP bar visible in other tabs)
+- add background to tab buttons
+- fix cursor groups
 
-- send tasks to Marlon
+- add names to some Monster document
  - Akane Sekigami  朱神 赤音
  - Ren Sumeragi 皇連
  - Kazuma Houou 鳳凰和真
  - Kazane Saotome   早乙女風音
-
-- add names to some Monster document
-
  - Rei Sumeragi 皇麗 (queen)
 
-- fix cursor groups
 
 
 

@@ -1,5 +1,6 @@
 # TODO
 ```
+- disabel background in other tabs
 - have tab buttons have bg color when selected
 - have tab buttons have a background color
 - make buttons have a color for backgroudn when disabled
