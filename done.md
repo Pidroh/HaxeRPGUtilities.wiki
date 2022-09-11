@@ -1,5 +1,6 @@
 # TODO
 ```
+- auto adjust backgroudn size
 - add a backgroudn and list down the related issues
 - convert backgroudn to mulpix palette and make resolution 25%
 - remove old set buttons

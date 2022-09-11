@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- auto adjust backgroudn size
 - make buttons have a color for backgroudn when disabled
 - have tab buttons have a background color
 - have tab buttons have bg color when selected
