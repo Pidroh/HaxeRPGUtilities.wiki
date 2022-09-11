@@ -1,5 +1,6 @@
 # TODO
 ```
+- make buttons have a color for backgroudn when disabled
 - auto adjust backgroudn size
 - add a backgroudn and list down the related issues
 - convert backgroudn to mulpix palette and make resolution 25%
