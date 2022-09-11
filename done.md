@@ -1,5 +1,6 @@
 # TODO
 ```
+- have tab buttons have a background color
 - make buttons have a color for backgroudn when disabled
 - auto adjust backgroudn size
 - add a backgroudn and list down the related issues

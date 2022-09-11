@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- have tab buttons have a background color
 - have tab buttons have bg color when selected
 - disabel background in other tabs
 - fix tags of battle elements (MP bar visible in other tabs)
