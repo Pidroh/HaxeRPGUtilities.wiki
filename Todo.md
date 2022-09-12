@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- create system to fit size to pivot through offsets
 - make background of tab buttons auto size
 - fix cursor groups
 
