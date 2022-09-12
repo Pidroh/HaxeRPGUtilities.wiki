@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- make background of tab buttons auto size
 - fix cursor groups
 
 - go to bank tuesday morning Shinsei

@@ -1,5 +1,7 @@
 # TODO
 ```
+- make background of tab buttons auto size
+- fix selector graph on hovering
 - create system to fit size to pivot through offsets
 - add background to tab buttons
 - fix tags of battle elements (MP bar visible in other tabs)
