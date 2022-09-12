@@ -1,5 +1,6 @@
 # TODO
 ```
+- add background to tab buttons
 - fix tags of battle elements (MP bar visible in other tabs)
 - disabel background in other tabs
 - have tab buttons have bg color when selected
