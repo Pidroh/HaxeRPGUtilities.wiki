@@ -1,5 +1,6 @@
 # TODO
 ```
+  - west / south relationship with main buttons
   - north relation with upper buttons
 - create separate cursor group just for triple choice
 - make set cursor group have horizontal relationship with main buttons cursor
