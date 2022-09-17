@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- if exploration, upper buttons SOUTH is triple choice group
 - if explration set EAST is triple choice group
 - leaving exploration reverts back to normal cursor group relationships
 - look at screen and decide next task
