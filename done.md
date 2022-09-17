@@ -1,5 +1,6 @@
 # TODO
 ```
+- if exploration, select triple choice group
   - west / south relationship with main buttons
   - north relation with upper buttons
 - create separate cursor group just for triple choice
