@@ -1,8 +1,34 @@
 # GOAL: Steam beta with test achievements
 ```
-- fix cursor groups
+- create separate cursor group just for triple choice
+  - north relation with upper buttons
+  - west / south relationship with main buttons
+- if exploration, select triple choice group
+- if exploration, main group and set NORTH is triple choice group 
+- if exploration, upper buttons SOUTH is triple choice group
+- if explration set EAST is triple choice group
+- leaving exploration reverts back to normal cursor group relationships
+- look at screen and decide next task
+- think about how you want to integrate with triple choice buttons
+  - if they become a cursor group that only exists sometimes, it is complicated
 
-- go to bank tuesday morning Shinsei
+- integration with triple choice buttons ..?
+- fix other issues
+- enemy sprites
+
+
+- continue battle UI porting and enemy sprites etc while waiting for full on player sprites
+- organize the room after 15:00 + roomba
+- do laundry some time tomorrow
+
+- create long term schedule for today and future, with some goals in priority order
+
+- I feel like GRI should be higher priority 
+  - worst case scenario you can use Kemco or Playism to get access to consoles for GRI, no? As long as you have graphics. Or you could just send it to Nintendo lol directly. 
+
+- do some monster tasks
+
+
 
 - add names to some Monster document
  - Akane Sekigami  朱神 赤音
@@ -10,6 +36,7 @@
  - Kazuma Houou 鳳凰和真
  - Kazane Saotome   早乙女風音
  - Rei Sumeragi 皇麗 (queen)
+
 
 
 

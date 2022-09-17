@@ -1,5 +1,6 @@
 # TODO
 ```
+- make set cursor group have horizontal relationship with main buttons cursor
 - make background of tab buttons auto size
 - fix selector graph on hovering
 - create system to fit size to pivot through offsets
