@@ -1,5 +1,6 @@
 # TODO
 ```
+- create separate cursor group just for triple choice
 - make set cursor group have horizontal relationship with main buttons cursor
 - make background of tab buttons auto size
 - fix selector graph on hovering

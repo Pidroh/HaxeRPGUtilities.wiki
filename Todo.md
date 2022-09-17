@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- create separate cursor group just for triple choice
   - north relation with upper buttons
   - west / south relationship with main buttons
 - if exploration, select triple choice group
