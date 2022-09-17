@@ -1,5 +1,6 @@
 # TODO
 ```
+- if exploration, main group and set NORTH is triple choice group 
 - if exploration, select triple choice group
   - west / south relationship with main buttons
   - north relation with upper buttons
