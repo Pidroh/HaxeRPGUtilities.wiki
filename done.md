@@ -1,5 +1,7 @@
 # TODO
 ```
+- leaving exploration reverts back to normal cursor group relationships
+- if explration set EAST is triple choice group
 - if exploration, upper buttons SOUTH is triple choice group
 - if exploration, main group and set NORTH is triple choice group 
 - if exploration, select triple choice group

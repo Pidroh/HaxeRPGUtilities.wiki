@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- if explration set EAST is triple choice group
-- leaving exploration reverts back to normal cursor group relationships
 - look at screen and decide next task
 - think about how you want to integrate with triple choice buttons
   - if they become a cursor group that only exists sometimes, it is complicated
