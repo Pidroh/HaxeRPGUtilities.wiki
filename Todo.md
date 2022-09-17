@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-  - north relation with upper buttons
   - west / south relationship with main buttons
 - if exploration, select triple choice group
 - if exploration, main group and set NORTH is triple choice group 
