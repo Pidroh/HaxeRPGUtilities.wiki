@@ -1,5 +1,10 @@
 # GOAL: Steam beta with test achievements
 ```
+- add bit operation portion to render code
+- just have a child bone with a name like EF1:bla and that will apply the effect to bla through transform X
+
+
+- make spine send bit operation portion
 - figure out how you are going to do damage animations
 - add hero sprite
 - make sure hero sprite is visible only when supposed

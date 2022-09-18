@@ -1,5 +1,6 @@
 # TODO
 ```
+- bit operation class with 4 bit number extractor
 - make sure enemy sprite is only visible when supposed to be visible
 - add enemy sprite in correct position in battle main view
 - leaving exploration reverts back to normal cursor group relationships
