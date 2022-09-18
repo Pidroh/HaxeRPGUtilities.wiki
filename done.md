@@ -1,5 +1,6 @@
 # TODO
 ```
+- add enemy sprite in correct position in battle main view
 - leaving exploration reverts back to normal cursor group relationships
 - if explration set EAST is triple choice group
 - if exploration, upper buttons SOUTH is triple choice group

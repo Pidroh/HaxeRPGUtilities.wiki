@@ -1,17 +1,19 @@
 # GOAL: Steam beta with test achievements
 ```
-- look at screen and decide next task
-- think about how you want to integrate with triple choice buttons
-  - if they become a cursor group that only exists sometimes, it is complicated
+- make sure enemy sprite is only visible when supposed to be visible
+- add hero sprite
+- make sure hero sprite is visible only when supposed
+- remove icon from actor view
+- 
 
-- integration with triple choice buttons ..?
+- look at screen and decide next task
+
 - fix other issues
 - enemy sprites
 
 
 - continue battle UI porting and enemy sprites etc while waiting for full on player sprites
-- organize the room after 15:00 + roomba
-- do laundry some time tomorrow
+- do laundry some time tomorrow (after 18:00)
 
 - create long term schedule for today and future, with some goals in priority order
 
