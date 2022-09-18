@@ -1,7 +1,11 @@
 # GOAL: Steam beta with test achievements
 ```
-- add bit operation portion to render code
-- just have a child bone with a name like EF1:bla and that will apply the effect to bla through transform X
+- create meta info support for ui element rendering
+- transfer Spine render meta info to UI element support
+- add empty bone for the special render meta info in actor skeleton
+
+- create material array in C# renderer and change based on meta info
+- feed material array in renderer the white and red materials
 
 
 - make spine send bit operation portion

@@ -1,5 +1,7 @@
 # TODO
 ```
+- add bit operation portion to render code in spine
+- spine data formats for the meta render information
 - bit operation class with 4 bit number extractor
 - make sure enemy sprite is only visible when supposed to be visible
 - add enemy sprite in correct position in battle main view
