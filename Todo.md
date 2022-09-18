@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- create hit animation in actor 
 - code to bind render meta info to actor
 - create material array in C# renderer and change based on meta info
 - feed material array in renderer the white and red materials
