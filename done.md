@@ -1,5 +1,6 @@
 # TODO
 ```
+- add empty bone for the special render meta info in actor skeleton
 - transfer Spine render meta info to UI element support
 - create meta info support for ui element rendering
 - add bit operation portion to render code in spine
