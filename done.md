@@ -1,5 +1,7 @@
 # TODO
 ```
+- transfer Spine render meta info to UI element support
+- create meta info support for ui element rendering
 - add bit operation portion to render code in spine
 - spine data formats for the meta render information
 - bit operation class with 4 bit number extractor

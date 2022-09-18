@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- create meta info support for ui element rendering
-- transfer Spine render meta info to UI element support
 - add empty bone for the special render meta info in actor skeleton
 
 - create material array in C# renderer and change based on meta info
