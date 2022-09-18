@@ -1,5 +1,6 @@
 # TODO
 ```
+- code to bind render meta info to actor
 - create hit animation in actor 
 - add empty bone for the special render meta info in actor skeleton
 - transfer Spine render meta info to UI element support

@@ -1,12 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
-- code to bind render meta info to actor
 - create material array in C# renderer and change based on meta info
 - feed material array in renderer the white and red materials
 
-
-- make spine send bit operation portion
-- figure out how you are going to do damage animations
 - add hero sprite
 - make sure hero sprite is visible only when supposed
 - remove icon from actor view
