@@ -1,6 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- make sure enemy sprite is only visible when supposed to be visible
+- figure out how you are going to do damage animations
 - add hero sprite
 - make sure hero sprite is visible only when supposed
 - remove icon from actor view
