@@ -1,5 +1,6 @@
 # TODO
 ```
+- create attack animation
 - add sprites for still and running to commons
 - create hero skeleton in spine
 - add tint during animation

@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- create attack animation
 - add hero skeleton to new battle UI
 - make hero attack animation play
 - remove icon from actor view
