@@ -1,12 +1,12 @@
 # GOAL: Steam beta with test achievements
 ```
-
-- add hero sprite
-- make sure hero sprite is visible only when supposed
+- create attack animation
+- add hero skeleton to new battle UI
+- make hero attack animation play
 - remove icon from actor view
-- 
-
 - look at screen and decide next task
+- change MP bar to have MP icon
+- remove XP text in XP bar?
 
 - fix other issues
 - enemy sprites

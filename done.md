@@ -1,5 +1,7 @@
 # TODO
 ```
+- add sprites for still and running to commons
+- create hero skeleton in spine
 - add tint during animation
 - add tint support in engine
 - feed material array in renderer the white and red materials
