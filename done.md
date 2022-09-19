@@ -1,5 +1,7 @@
 # TODO
 ```
+- feed material array in renderer the white and red materials
+- create material array in C# renderer and change based on meta info
 - code to bind render meta info to actor
 - create hit animation in actor 
 - add empty bone for the special render meta info in actor skeleton

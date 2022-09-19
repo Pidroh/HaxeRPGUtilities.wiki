@@ -1,8 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- change to URP 
-- create material array in C# renderer and change based on meta info
-- feed material array in renderer the white and red materials
 
 - add hero sprite
 - make sure hero sprite is visible only when supposed
