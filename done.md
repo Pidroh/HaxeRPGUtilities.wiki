@@ -1,5 +1,6 @@
 # TODO
 ```
+- look up how to go back to still animation hero
 - invert enemy attack animation
 - make hero attack animation play
 - support for skeleton scaling if not there yet

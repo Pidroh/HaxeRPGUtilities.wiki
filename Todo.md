@@ -1,6 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- look up how to go back to still animation hero
+- fix stuck in hit frame by adding still frame to hit animation
 - remove icon from actor view
 - look at screen and decide next task
 - change MP bar to have MP icon
