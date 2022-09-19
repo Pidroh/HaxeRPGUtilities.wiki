@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add tint during animation
 
 - add hero sprite
 - make sure hero sprite is visible only when supposed

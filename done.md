@@ -1,5 +1,6 @@
 # TODO
 ```
+- add tint during animation
 - add tint support in engine
 - feed material array in renderer the white and red materials
 - create material array in C# renderer and change based on meta info
