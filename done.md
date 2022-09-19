@@ -1,5 +1,6 @@
 # TODO
 ```
+- recenter slots on bones and redo animations to adapt if necessary
 - add hero skeleton to new battle UI
 - investigate why hero won't get drawn 
 - create attack animation

@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- recenter slots on bones and redo animations to adapt if necessary
 - support for skeleton scaling if not there yet
 - make hero attack animation play
 - remove icon from actor view
