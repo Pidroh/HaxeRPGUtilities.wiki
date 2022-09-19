@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix stuck in hit frame by adding still frame to hit animation
 - look up how to go back to still animation hero
 - invert enemy attack animation
 - make hero attack animation play
