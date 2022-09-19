@@ -1,7 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- support for skeleton scaling if not there yet
-- make hero attack animation play
+- invert enemy attack animation
+- look up how to go back to still animation hero
 - remove icon from actor view
 - look at screen and decide next task
 - change MP bar to have MP icon

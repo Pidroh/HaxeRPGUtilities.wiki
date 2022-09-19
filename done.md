@@ -1,5 +1,7 @@
 # TODO
 ```
+- make hero attack animation play
+- support for skeleton scaling if not there yet
 - recenter slots on bones and redo animations to adapt if necessary
 - add hero skeleton to new battle UI
 - investigate why hero won't get drawn 
