@@ -1,5 +1,7 @@
 # TODO
 ```
+- add hero skeleton to new battle UI
+- investigate why hero won't get drawn 
 - create attack animation
 - add sprites for still and running to commons
 - create hero skeleton in spine

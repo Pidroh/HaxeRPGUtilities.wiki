@@ -1,6 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- add hero skeleton to new battle UI
+- recenter slots on bones and redo animations to adapt if necessary
+- support for skeleton scaling if not there yet
 - make hero attack animation play
 - remove icon from actor view
 - look at screen and decide next task
