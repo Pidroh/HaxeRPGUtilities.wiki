@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- invert enemy attack animation
 - look up how to go back to still animation hero
 - remove icon from actor view
 - look at screen and decide next task

@@ -1,5 +1,6 @@
 # TODO
 ```
+- invert enemy attack animation
 - make hero attack animation play
 - support for skeleton scaling if not there yet
 - recenter slots on bones and redo animations to adapt if necessary
