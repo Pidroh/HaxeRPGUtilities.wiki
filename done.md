@@ -1,5 +1,6 @@
 # TODO
 ```
+- control new HP bar visibility
 - update new HP bar values
 - instantiate horizontal kizon HP bar in new UI battleactorsview
 - fix stuck in hit frame by adding still frame to hit animation

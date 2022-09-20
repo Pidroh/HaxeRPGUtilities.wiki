@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- control new HP bar visibility
 - buff icons in new UI
 - update buff icons
 - buff icons hover functional
