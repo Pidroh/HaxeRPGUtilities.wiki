@@ -1,11 +1,11 @@
 # GOAL: Steam beta with test achievements
 ```
-- update new HP bar values
 - control new HP bar visibility
 - buff icons in new UI
 - update buff icons
 - buff icons hover functional
 - make sure MP bar has hover like before
+- spawn animation for enemy sprite
 - remove actor view 
 - remove icon from actor view
 - look at screen and decide next task
