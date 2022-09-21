@@ -1,6 +1,9 @@
 # GOAL: Steam beta with test achievements
 ```
-- enemy sprite update
+- background update
+- cactuar sprite not getting sent
+- no reaper
+- debug command to unlock every challenge area
 - remove actor view 
 - remove icon from actor view
 - look at screen and decide next task
