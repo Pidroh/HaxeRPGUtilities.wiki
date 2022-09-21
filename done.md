@@ -1,5 +1,6 @@
 # TODO
 ```
+- make sure MP bar has hover like before
 - buff icons hover functional
 - update buff icons
 - buff icons in new UI

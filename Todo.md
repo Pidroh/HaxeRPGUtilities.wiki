@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- make sure MP bar has hover like before
 - spawn animation for enemy sprite
 - remove actor view 
 - remove icon from actor view
