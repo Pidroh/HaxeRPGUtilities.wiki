@@ -1,5 +1,6 @@
 # TODO
 ```
+- buff icons hover functional
 - update buff icons
 - buff icons in new UI
 - control new HP bar visibility
