@@ -1,5 +1,6 @@
 # TODO
 ```
+- buff icons in new UI
 - control new HP bar visibility
 - update new HP bar values
 - instantiate horizontal kizon HP bar in new UI battleactorsview

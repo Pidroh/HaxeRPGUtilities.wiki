@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- buff icons in new UI
 - update buff icons
 - buff icons hover functional
 - make sure MP bar has hover like before
