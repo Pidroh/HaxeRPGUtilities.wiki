@@ -1,5 +1,6 @@
 # TODO
 ```
+- spawn animation for enemy sprite
 - make sure MP bar has hover like before
 - buff icons hover functional
 - update buff icons

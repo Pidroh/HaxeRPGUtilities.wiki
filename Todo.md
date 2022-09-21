@@ -1,6 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- spawn animation for enemy sprite
+- enemy sprite update
 - remove actor view 
 - remove icon from actor view
 - look at screen and decide next task
