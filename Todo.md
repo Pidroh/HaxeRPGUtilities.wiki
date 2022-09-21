@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- update buff icons
 - buff icons hover functional
 - make sure MP bar has hover like before
 - spawn animation for enemy sprite
