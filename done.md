@@ -1,5 +1,7 @@
 # TODO
 ```
+- feed background data during story
+- monday report
 - background update challenge
 - redo backgrounds with normal contrast
 - background update for lagrima

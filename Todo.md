@@ -1,12 +1,12 @@
 # GOAL: Steam beta with test achievements
 ```
-- feed background data during story
 - background update for story
-
-- feed backgroudn into area render
 - cactuar sprite not getting sent
 - no reaper
 - debug command to unlock every challenge area
+- move damage effect into player skeleton
+- tag support for skeleton group? (stopping player skeleton drawing in popup)
+  - maybe just hide skeletons during popup (or tag monopolization of visibility)
 - remove actor view 
 - remove icon from actor view
 - look at screen and decide next task
