@@ -1,5 +1,6 @@
 # TODO
 ```
+- background update for story
 - feed background data during story
 - monday report
 - background update challenge

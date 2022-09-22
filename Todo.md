@@ -1,8 +1,11 @@
 # GOAL: Steam beta with test achievements
 ```
-- background update for story
+- add backgroudns to story places too  (make sprite not be null to force all)
+
+
 - cactuar sprite not getting sent
 - no reaper
+- no stray cat enemy
 - debug command to unlock every challenge area
 - move damage effect into player skeleton
 - tag support for skeleton group? (stopping player skeleton drawing in popup)
