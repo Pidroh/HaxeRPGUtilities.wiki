@@ -1,5 +1,7 @@
 # TODO
 ```
+- see if all challenge areas are fine
+- debug command to unlock every challenge area
 - remake monsters in mulpix
 - no stray cat enemy
 - no reaper

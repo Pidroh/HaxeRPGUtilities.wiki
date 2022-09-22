@@ -1,14 +1,13 @@
 # GOAL: Steam beta with test achievements
 ```
-- debug command to unlock every challenge area
-- see if all challenge areas are fine
 - move damage effect into player skeleton
 - tag support for skeleton group? (stopping player skeleton drawing in popup)
   - maybe just hide skeletons during popup (or tag monopolization of visibility)
+- 
 - remove actor view 
 - remove icon from actor view
 - look at screen and decide next task
-- change MP bar to have MP icon
+- change MP bar to have MP icon?
 - remove XP text in XP bar?
 
 - fix other issues
