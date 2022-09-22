@@ -1,11 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-
-
-- cactuar sprite not getting sent
-- no reaper
-- no stray cat enemy
 - debug command to unlock every challenge area
+- see if all challenge areas are fine
 - move damage effect into player skeleton
 - tag support for skeleton group? (stopping player skeleton drawing in popup)
   - maybe just hide skeletons during popup (or tag monopolization of visibility)
