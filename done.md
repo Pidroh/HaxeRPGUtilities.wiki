@@ -1,5 +1,6 @@
 # TODO
 ```
+- background update challenge
 - redo backgrounds with normal contrast
 - background update for lagrima
 - enemy sprite update

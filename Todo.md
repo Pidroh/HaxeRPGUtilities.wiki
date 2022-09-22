@@ -1,8 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- background update challenge
-
-- background update
+- feed background data during story
+- background update for story
 
 - feed backgroudn into area render
 - cactuar sprite not getting sent
