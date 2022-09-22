@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add backgroudns to story places too  (make sprite not be null to force all)
 
 
 - cactuar sprite not getting sent

@@ -1,5 +1,6 @@
 # TODO
 ```
+- add backgroudns to story places too  (make sprite not be null to force all)
 - background update for story
 - feed background data during story
 - monday report
