@@ -1,5 +1,6 @@
 # TODO
 ```
+- background update for lagrima
 - enemy sprite update
 - spawn animation for enemy sprite
 - make sure MP bar has hover like before

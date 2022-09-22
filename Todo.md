@@ -1,6 +1,10 @@
 # GOAL: Steam beta with test achievements
 ```
+- background update challenge
+- redo backgrounds with normal contrast
 - background update
+
+- feed backgroudn into area render
 - cactuar sprite not getting sent
 - no reaper
 - debug command to unlock every challenge area

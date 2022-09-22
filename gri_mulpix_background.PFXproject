@@ -1,17 +1,15 @@
 FileVersion=1.1.0.1
-<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\cave.jpg>
-<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\desert.jpg>
-<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\fields.jpg>
-<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\firecave.jpg>
-<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\forest.jpg>
-<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\inactivevolcano.jpg>
-<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\inside.jpg>
-<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\mountains.jpg>
-<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\mysticforest.jpg>
-<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\seaside.jpg>
-<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\snow.jpg>
-<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\streets.jpg>
-<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\thunder.jpg>
+<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_cave.jpg>
+<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_desert.jpg>
+<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_fields.jpg>
+<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_firecavevolcano.jpg>
+<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_forest.jpg>
+<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_inside.jpg>
+<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_mountains.jpg>
+<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_seaside.jpg>
+<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_snowmountain.jpg>
+<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_streets.jpg>
+<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_thunder.jpg>
 <EFFECT:effect_scale>
 {
 	selection_edgesize=1;
@@ -34,8 +32,8 @@ FileVersion=1.1.0.1
 	inputlayerid="prev";
 	selection_brushsize=10;
 	blendingamount=100;
-	selectionrangeminthreshold=0;
 	scale=9;
+	selectionrangeminthreshold=0;
 	uniqueid="/r464757280754704320R826";
 	blending=1;
 };
@@ -64,7 +62,7 @@ FileVersion=1.1.0.1
 	selectioncolor_green=255;
 	inputlayerid="prev";
 	selection_brushsize=10;
-	blendingamount=59;
+	blendingamount=85;
 	selectionrangeminthreshold=0;
 	uniqueid="s*998630168445916544m503";
 	blending=1;
@@ -182,11 +180,11 @@ FileVersion=1.1.0.1
 	selection=1;
 	selectioncolor_blue=255;
 	outputblack=0;
-	enabled=0;
+	enabled=1;
 	blendingmode=1;
 	selectioncolorthreshold=100;
 	group_id="none";
-	contrast=0.80;
+	contrast=0.50;
 	caption="ADJUSTMENTS";
 	selectionfeather=0;
 	selectiontype=0;
@@ -396,8 +394,8 @@ FileVersion=1.1.0.1
 	softpixelate_pgreen249=54;
 	softpixelate_pred191=8;
 	softpixelate_pblue132=193;
-	softpixelate_pgreen74=29;
 	selectionfeather=0;
+	softpixelate_pgreen74=29;
 	softpixelate_pred16=49;
 	softpixelate_pblue214=104;
 	softpixelate_pgreen156=31;
