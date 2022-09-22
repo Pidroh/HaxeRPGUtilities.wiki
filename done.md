@@ -1,5 +1,6 @@
 # TODO
 ```
+- redo backgrounds with normal contrast
 - background update for lagrima
 - enemy sprite update
 - spawn animation for enemy sprite

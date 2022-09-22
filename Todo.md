@@ -1,7 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
 - background update challenge
-- redo backgrounds with normal contrast
+
 - background update
 
 - feed backgroudn into area render
