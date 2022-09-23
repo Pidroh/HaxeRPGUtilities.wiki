@@ -1,7 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-
-- tweak hit effect and level up effect
+- hover hero 
+- hover enemy
 
 - remove actor view 
 - remove icon from actor view
