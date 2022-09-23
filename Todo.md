@@ -1,10 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
-- remove actor view 
-- remove icon from actor view
 - try to add effects yourself to attack animation
 - stat visualization in battle outside of hover
-
+- adjust bars
 - look at screen and decide next task
 
 - animation commission

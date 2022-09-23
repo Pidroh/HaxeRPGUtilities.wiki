@@ -1,5 +1,7 @@
 # TODO
 ```
+- remove icon from actor view
+- remove actor view 
 - blood animations move to enemy new sprite
 - battle prize adaptation to use new enemy sprite
 - recover text on top of actor
