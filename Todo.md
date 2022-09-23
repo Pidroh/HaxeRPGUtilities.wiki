@@ -1,11 +1,12 @@
 # GOAL: Steam beta with test achievements
 ```
-- move damage effect into player skeleton
 - tag support for skeleton group? (stopping player skeleton drawing in popup)
   - maybe just hide skeletons during popup (or tag monopolization of visibility)
-- 
+- level up animation in skeleton
+
 - remove actor view 
 - remove icon from actor view
+- try to add effects yourself to attack animation
 - look at screen and decide next task
 - change MP bar to have MP icon?
 - remove XP text in XP bar?
