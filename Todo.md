@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- tag support for skeleton group? (stopping player skeleton drawing in popup)
-  - maybe just hide skeletons during popup (or tag monopolization of visibility)
 - level up animation in skeleton
 
 - remove actor view 
