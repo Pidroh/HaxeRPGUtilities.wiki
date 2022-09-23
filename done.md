@@ -1,5 +1,6 @@
 # TODO
 ```
+- level up animation in skeleton
   - maybe just hide skeletons during popup (or tag monopolization of visibility)
 - tag support for skeleton group? (stopping player skeleton drawing in popup)
 - move damage effect into player skeleton

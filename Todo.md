@@ -1,6 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- level up animation in skeleton
+
+- tweak hit effect and level up effect
 
 - remove actor view 
 - remove icon from actor view
