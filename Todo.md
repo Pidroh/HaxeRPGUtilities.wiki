@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- hover hero 
 
 
 - remove actor view 

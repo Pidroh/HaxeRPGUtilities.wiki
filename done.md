@@ -1,5 +1,6 @@
 # TODO
 ```
+- hover hero 
 - hover enemy
 - move enemy hover west
 - fix battle actor hover size and positioning
