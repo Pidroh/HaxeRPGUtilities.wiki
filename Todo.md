@@ -1,7 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
 - hover hero 
-- hover enemy
+
 
 - remove actor view 
 - remove icon from actor view

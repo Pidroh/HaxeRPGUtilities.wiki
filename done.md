@@ -1,5 +1,8 @@
 # TODO
 ```
+- hover enemy
+- move enemy hover west
+- fix battle actor hover size and positioning
 - tweak hit effect and level up effect
 - level up animation in skeleton
   - maybe just hide skeletons during popup (or tag monopolization of visibility)
