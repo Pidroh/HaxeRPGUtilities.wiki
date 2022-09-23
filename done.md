@@ -1,5 +1,9 @@
 # TODO
 ```
+- recover text on top of actor
+- transparent sprite during recover
+- transparent sprite during rest
+- Rest text on top of actor
 - hover hero 
 - hover enemy
 - move enemy hover west

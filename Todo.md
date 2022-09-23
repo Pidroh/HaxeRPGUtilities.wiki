@@ -1,11 +1,21 @@
 # GOAL: Steam beta with test achievements
 ```
-
-
+- battle prize adaptation to use new enemy sprite
+- blood animations move to enemy new sprite
 - remove actor view 
 - remove icon from actor view
 - try to add effects yourself to attack animation
+- stat visualization in battle outside of hover
+
 - look at screen and decide next task
+
+- animation commission
+ - sleeping (2 / 3 frames)
+ - dying (2 / 3 frames)
+ - casting a spell (1 frame)
+
+
+
 - change MP bar to have MP icon?
 - remove XP text in XP bar?
 
