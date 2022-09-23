@@ -1,5 +1,7 @@
 # TODO
 ```
+- blood animations move to enemy new sprite
+- battle prize adaptation to use new enemy sprite
 - recover text on top of actor
 - transparent sprite during recover
 - transparent sprite during rest

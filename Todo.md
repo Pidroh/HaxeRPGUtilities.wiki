@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- battle prize adaptation to use new enemy sprite
-- blood animations move to enemy new sprite
 - remove actor view 
 - remove icon from actor view
 - try to add effects yourself to attack animation
