@@ -1,5 +1,8 @@
 # TODO
 ```
+- if enemy is magical, add enemy attack and player magic defense
+- if enemy is not magical, add enemy attack and player defense
+- always show attack and magic attack of player
 - have arrays of stats to show in battlemanager for enemy and hero
 - Unbuffer skill icon wrong
 - backgrounds for home areas

@@ -1,8 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- always show attack and magic attack of player
-- if enemy is not magical, add enemy attack and player defense
-- if enemy is magical, add enemy attack and player magic defense
 - show pierce of both
 - show safeguard of both
 - show elemental damage of both
