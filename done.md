@@ -1,5 +1,7 @@
 # TODO
 ```
+- support for no name stat view
+- support for backgroundless
 - feed battleactorsview for battle stats visualized
 - create support for feeding battle actorsview with a filter
 - create actor views in battleactorsview for battle stats
