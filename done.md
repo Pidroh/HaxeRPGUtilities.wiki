@@ -1,5 +1,6 @@
 # TODO
 ```
+- can't click on level up button
 - move level up button
 - reposition mission buttons
 - different animations for magic attacks in-game
