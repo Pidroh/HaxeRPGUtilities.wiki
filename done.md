@@ -1,5 +1,6 @@
 # TODO
 ```
+- skill ids in battle events
 - new attack animation on Spine
 - try to add effects yourself to attack animation
 - remove icon from actor view

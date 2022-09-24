@@ -1,7 +1,18 @@
 # GOAL: Steam beta with test achievements
 ```
+- create temp magic attack animation in spine
+- different animations for magic attacks in-game
+- different animations for slashes
+- reposition mission buttons
+- fix cursor groups
+- backgrounds for home areas
+- Unbuffer skill icon wrong
 - stat visualization in battle outside of hover
-- adjust bars
+- adjust bar height and appearance
+- move HP bar further up
+- take a look at mockup
+
+- add black black stuff to UI
 - look at screen and decide next task
 
 - animation commission
