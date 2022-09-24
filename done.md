@@ -1,5 +1,6 @@
 # TODO
 ```
+- move level up button
 - reposition mission buttons
 - different animations for magic attacks in-game
 - create temp magic attack animation in spine
