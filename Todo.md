@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- show pierce of both
-- show safeguard of both
 - show elemental damage of both
 - stat visualization in battle outside of hover
 - adjust bar height and appearance

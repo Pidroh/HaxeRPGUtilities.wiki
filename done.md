@@ -1,5 +1,7 @@
 # TODO
 ```
+- show safeguard of both
+- show pierce of both
 - if enemy is magical, add enemy attack and player magic defense
 - if enemy is not magical, add enemy attack and player defense
 - always show attack and magic attack of player
