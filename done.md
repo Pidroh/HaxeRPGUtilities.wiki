@@ -1,5 +1,6 @@
 # TODO
 ```
+- create support for feeding battle actorsview with a filter
 - create actor views in battleactorsview for battle stats
 - create both layouts for battleactorsview in battle
 - show elemental damage of both

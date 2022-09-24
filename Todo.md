@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- create support for feeding battle actorsview with a filter
 - feed battleactorsview for battle stats visualized
 - visual modifications to battleactorsview (support for backgroundless?)
 - stat visualization in battle outside of hover
