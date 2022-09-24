@@ -1,7 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- feed battleactorsview for battle stats visualized
-- visual modifications to battleactorsview (support for backgroundless?)
+- support for backgroundless
+- support for no name stat view
 - stat visualization in battle outside of hover
 - adjust bar height and appearance
 - move HP bar further up
