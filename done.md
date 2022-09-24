@@ -1,5 +1,6 @@
 # TODO
 ```
+- create both layouts for battleactorsview in battle
 - show elemental damage of both
 - show safeguard of both
 - show pierce of both

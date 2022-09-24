@@ -1,5 +1,9 @@
 # GOAL: Steam beta with test achievements
 ```
+- create actor views in battleactorsview for battle stats
+- create support for feeding battle actorsview with a filter
+- feed battleactorsview for battle stats visualized
+- visual modifications to battleactorsview (support for backgroundless?)
 - stat visualization in battle outside of hover
 - adjust bar height and appearance
 - move HP bar further up
