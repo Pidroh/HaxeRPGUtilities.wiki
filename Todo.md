@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- Unbuffer skill icon wrong
 - stat visualization in battle outside of hover
 - adjust bar height and appearance
 - move HP bar further up
