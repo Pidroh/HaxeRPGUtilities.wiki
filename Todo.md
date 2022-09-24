@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- fix cursor groups
-- backgrounds for home areas
 - Unbuffer skill icon wrong
 - stat visualization in battle outside of hover
 - adjust bar height and appearance

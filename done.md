@@ -1,5 +1,6 @@
 # TODO
 ```
+- backgrounds for home areas
 - can't click on level up button
 - move level up button
 - reposition mission buttons
