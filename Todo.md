@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- show elemental damage of both
 - stat visualization in battle outside of hover
 - adjust bar height and appearance
 - move HP bar further up
