@@ -1,13 +1,12 @@
 # GOAL: Steam beta with test achievements
 ```
-- try to add effects yourself to attack animation
 - stat visualization in battle outside of hover
 - adjust bars
 - look at screen and decide next task
 
 - animation commission
- - sleeping (2 / 3 frames)
  - dying (2 / 3 frames)
+ - relaxed body with eyes closed - standing up sleeping (2 frames)
  - casting a spell (1 frame)
 
 

@@ -1,5 +1,6 @@
 # TODO
 ```
+- try to add effects yourself to attack animation
 - remove icon from actor view
 - remove actor view 
 - blood animations move to enemy new sprite
