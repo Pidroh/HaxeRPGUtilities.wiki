@@ -1,5 +1,6 @@
 # TODO
 ```
+- have arrays of stats to show in battlemanager for enemy and hero
 - Unbuffer skill icon wrong
 - backgrounds for home areas
 - can't click on level up button
