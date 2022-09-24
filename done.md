@@ -1,5 +1,7 @@
 # TODO
 ```
+- different animations for magic attacks in-game
+- create temp magic attack animation in spine
 - skill ids in battle events
 - new attack animation on Spine
 - try to add effects yourself to attack animation
