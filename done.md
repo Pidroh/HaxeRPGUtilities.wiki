@@ -1,5 +1,6 @@
 # TODO
 ```
+- reposition mission buttons
 - different animations for magic attacks in-game
 - create temp magic attack animation in spine
 - skill ids in battle events

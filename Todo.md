@@ -1,6 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- reposition mission buttons
+- level up button
 - fix cursor groups
 - backgrounds for home areas
 - Unbuffer skill icon wrong
