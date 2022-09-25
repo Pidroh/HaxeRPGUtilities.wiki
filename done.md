@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix text of battle button possibly changing MP button to MP icon
 - move level up and XP bar to new idea, tweak text size if appropriate
 - place XP bar in layout with some X and some Y possibly
 - place level UP label with new off set in layout (X 0, y 0, maybe)

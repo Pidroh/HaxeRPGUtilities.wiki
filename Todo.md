@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- fix text of battle button possibly changing MP button to MP icon
 - fix overlapping of UI elements in minimum resolution
   - adjust bar height and appearance
   - move HP bar further up
