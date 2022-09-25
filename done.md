@@ -1,5 +1,9 @@
 # TODO
 ```
+- move level up and XP bar to new idea, tweak text size if appropriate
+- place XP bar in layout with some X and some Y possibly
+- place level UP label with new off set in layout (X 0, y 0, maybe)
+- reposition XP level layout in haxeui main with the appropriate padding
 - move nap - sleep layout further down (hugging the back of the screen)
 - if enemy is null, hide his stats
 - make sure battleView.actorsView.actorStatInBattle has a tag

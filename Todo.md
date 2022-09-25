@@ -1,9 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- reposition XP level layout in haxeui main with the appropriate padding
-- place level UP label with new off set in layout (X 0, y 0, maybe)
-- place XP bar in layout with some X and some Y possibly
-- move level up and XP bar to new idea, tweak text size if appropriate
+- fix text of battle button possibly changing MP button to MP icon
 - fix overlapping of UI elements in minimum resolution
   - adjust bar height and appearance
   - move HP bar further up
