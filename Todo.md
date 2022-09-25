@@ -1,8 +1,10 @@
 # GOAL: Steam beta with test achievements
 ```
-- stat visualization in battle outside of hover
-- adjust bar height and appearance
-- move HP bar further up
+- if enemy is null, hide his stats
+- fix overlapping of UI elements in minimum resolution
+  - adjust bar height and appearance
+  - move HP bar further up
+- reduce distance between stats for hero and enemy
 - add black black stuff to UI
 - different animations for slashes
  take a look at mockup look at screen and decide next task

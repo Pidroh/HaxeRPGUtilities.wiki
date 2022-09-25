@@ -1,5 +1,6 @@
 # TODO
 ```
+- stat visualization in battle outside of hover
 - support for no name stat view
 - support for backgroundless
 - feed battleactorsview for battle stats visualized
