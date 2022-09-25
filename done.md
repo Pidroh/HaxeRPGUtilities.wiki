@@ -1,5 +1,8 @@
 # TODO
 ```
+- move nap - sleep layout further down (hugging the back of the screen)
+- if enemy is null, hide his stats
+- make sure battleView.actorsView.actorStatInBattle has a tag
 - stat visualization in battle outside of hover
 - support for no name stat view
 - support for backgroundless
