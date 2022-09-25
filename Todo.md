@@ -1,12 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- try to manually fix the bg inside 
-- fix BG problem (how? cut off height of some of the worse BGs?)
-  - inside is a problem, what else? beach might be an issue too
-  - could also add some kind of fade out to below backgroudn...? or move backgroudn to start from above black area?
-- fix overlapping of UI elements in minimum resolution
-  - adjust bar height and appearance
-  - move HP bar further up
 - reduce distance between stats for hero and enemy
 - add black black stuff to UI
 - different animations for slashes

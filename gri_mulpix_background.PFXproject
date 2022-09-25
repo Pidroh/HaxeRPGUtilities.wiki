@@ -4,7 +4,7 @@ FileVersion=1.1.0.1
 <IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_fields.jpg>
 <IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_firecavevolcano.jpg>
 <IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_forest.jpg>
-<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_inside.jpg>
+<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_inside.png>
 <IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_mountains.jpg>
 <IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_seaside.jpg>
 <IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\backgrounds\\back_snowmountain.jpg>
@@ -246,7 +246,7 @@ FileVersion=1.1.0.1
 	group_id="none";
 	oilpaint_fillcolor_r=255;
 	oilpaint_BILATERALsigma_r2=4;
-	oilpaint_KuwaharasigmaIntensity1=3;
+	oilpaint_KuwaharasigmaIntensity1=10;
 	caption="INK & PAINT (SMOOTHIMAGE)";
 	oilpaint_graphsegmentationksize=500;
 	oilpaint_epsilon=0.45;
@@ -277,7 +277,7 @@ FileVersion=1.1.0.1
 	oilpaint_mode=0;
 	oilpaint_DOGprec=2;
 	selectionfeather=0;
-	oilpaint_Kuwaharasmoothnessalpha1=5;
+	oilpaint_Kuwaharasmoothnessalpha1=9.43;
 	selectiontype=0;
 	oilpaint_graphsegmentationminsizemultiplier=1;
 	oilpaint_quantize=0;
@@ -286,7 +286,7 @@ FileVersion=1.1.0.1
 	oilpaint_fillcolor_b=255;
 	oilpaint_DOGsigma2=1.25;
 	selection_edgethreshold=50;
-	oilpaint_Kuwahararadius1=4;
+	oilpaint_Kuwahararadius1=5;
 	oilpaint_graphsegmentationminsize=80;
 	oilpaint_nbins=2;
 	oilpaint_Kuwaharasmoothnessalpha2=5;
@@ -2875,8 +2875,8 @@ FileVersion=1.1.0.1
 	inputlayerid="prev";
 	selection_brushsize=10;
 	blendingamount=100;
-	scale=9;
 	selectionrangeminthreshold=0;
+	scale=9;
 	uniqueid="Dh655629779299507456t894";
 	blending=1;
 };
