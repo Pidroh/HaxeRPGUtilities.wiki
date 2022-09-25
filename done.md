@@ -1,5 +1,7 @@
 # TODO
 ```
+- move HP bar up
+- move character up
 - adjust set buttons positions
 - adjust MP bar position
 - fix text of battle button possibly changing MP button to MP icon
