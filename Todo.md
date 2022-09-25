@@ -1,5 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
+
 - fix overlapping of UI elements in minimum resolution
   - adjust bar height and appearance
   - move HP bar further up

@@ -1,5 +1,7 @@
 # TODO
 ```
+- adjust set buttons positions
+- adjust MP bar position
 - fix text of battle button possibly changing MP button to MP icon
 - move level up and XP bar to new idea, tweak text size if appropriate
 - place XP bar in layout with some X and some Y possibly
