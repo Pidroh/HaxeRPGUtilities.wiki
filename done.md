@@ -1,5 +1,6 @@
 # TODO
 ```
+- move level and XP further right so no overlap with button hover in skill
 - redo idle animation
 - remove dropped equipment 
 - move area UI to be anchored above

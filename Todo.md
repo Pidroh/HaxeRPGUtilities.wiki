@@ -1,6 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
-- move level and XP further right so no overlap with button hover in skill
+- fix animation problem with using multiple tracks
+  - fix Spine situation to correctly queue animations
+  - stop using multiple tracks
 - add shadows
 - icons for 3 elemental damage stat
 
