@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- increase outline for all fonts
 - add black black stuff to UI
 - different animations for slashes
  - take a look at mockup look at screen and decide next task

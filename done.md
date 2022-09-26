@@ -1,5 +1,6 @@
 # TODO
 ```
+- increase outline for all fonts
 - reduce distance between stats for hero and enemy
 - check if home problem and too smooth enemies problem is really gone
   - could also add some kind of fade out to below backgroudn...? or move backgroudn to start from above black area?
