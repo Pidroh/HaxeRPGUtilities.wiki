@@ -1,10 +1,9 @@
 # GOAL: Steam beta with test achievements
 ```
-- move area UI to be anchored above
-- remove dropped equipment 
 - redo idle animation
 - move level and XP further right so no overlap with button hover in skill
 - add shadows
+- icons for 3 elemental damage stat
 
 - wait for new animations or play test game to find issues
 

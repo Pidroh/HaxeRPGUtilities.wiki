@@ -1,5 +1,7 @@
 # TODO
 ```
+- remove dropped equipment 
+- move area UI to be anchored above
 - move turn order 
 - add black black stuff to UI
 - increase outline for all fonts
