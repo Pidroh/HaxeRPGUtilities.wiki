@@ -1,33 +1,24 @@
 # GOAL: Steam beta with test achievements
 ```
+- move area UI to be anchored above
+- remove dropped equipment 
+- redo idle animation
+- move level and XP further right so no overlap with button hover in skill
+- add shadows
+
+- wait for new animations or play test game to find issues
+
+- playtest game to find problems and other things
+
+
 - different animations for slashes
  - take a look at mockup look at screen and decide next task
  - decide if tweak XP bar width
-
-- animation commission
- - dying (2 / 3 frames)
- - relaxed body with eyes closed - standing up sleeping (2 frames)
- - casting a spell (1 frame)
-
-
 
 - change MP bar to have MP icon?
 - remove XP text in XP bar?
 
 - fix other issues
-- enemy sprites
-
-
-- continue battle UI porting and enemy sprites etc while waiting for full on player sprites
-- do laundry some time tomorrow (after 18:00)
-
-- create long term schedule for today and future, with some goals in priority order
-
-- I feel like GRI should be higher priority 
-  - worst case scenario you can use Kemco or Playism to get access to consoles for GRI, no? As long as you have graphics. Or you could just send it to Nintendo lol directly. 
-
-- do some monster tasks
-
 
 
 - add names to some Monster document
@@ -49,7 +40,7 @@ One problem I have is that:
  - Improving the game experience
  - Improving graphics
  - Aiming for meaningful content updates (Halloween version?) 
-Feel like different goals. And they are all huge time sinks. Like, I could add a "Unlocked bla" message to the game. But that won't make the game more interesting for Nintendo I think, or improve the experience of the game in the long term, only short-term. On the other hand, adding polish, animations, improving the UI, and brainstorming graphic gimmicks (Arcania catch flower and have some cool animations or whatever lol or feeding into this cool looking energy abll that grows larger and larger)
+Feel like different goals. And they are all huge time sinks. Like, I could add a "Unlocked bla" message to the game. But that won't make the game more interesting for Nintendo I think, or improve the experience of the game in the long term, only short-term. On the other hand, adding polish, animations, improving the UI, and brainstorming graphic gimmicks (Arcania catch flower and have some cool animations or whatever lol or feeding into this cool looking energy abll that grows larger and larger) is more effective for Nintendo
 
 - Current goals?
   - Improve Steam popularity

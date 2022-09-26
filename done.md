@@ -1,5 +1,6 @@
 # TODO
 ```
+- move turn order 
 - add black black stuff to UI
 - increase outline for all fonts
 - reduce distance between stats for hero and enemy
