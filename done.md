@@ -1,5 +1,6 @@
 # TODO
 ```
+- add black black stuff to UI
 - increase outline for all fonts
 - reduce distance between stats for hero and enemy
 - check if home problem and too smooth enemies problem is really gone

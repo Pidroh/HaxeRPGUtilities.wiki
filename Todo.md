@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add black black stuff to UI
 - different animations for slashes
  - take a look at mockup look at screen and decide next task
  - decide if tweak XP bar width
@@ -274,10 +273,17 @@ NEXT ACTION POSSIBITLIEIS
 # 
 
 # TO DISCUSS
+- next game:
+  - I want to do the job system sphere grid without a tactics battle system
+  - if GRI new graphics work on boosting sales, do another 1X1 game using Castlevania graphics, but with improved GRI system
+    - if GRI new graphics don not boost sales 
+      - do a party game X party RPG battle
+        - similar to dungeon soda
+        - or maybe something closer to dark souls
 - auto - battle if not on battle tab
 - save nanamiyuki link somewhere. Great monsters, visual novel characters, backgrounds
   - https://nanamiyuki.com/?s=%E6%B4%9E%E7%AA%9F HAS EVERYTHING and is free
-- nanamiyuki sprites are great, you could make a solid idle game / strategy RPG using those graphics I think. The remaining issues would be the job system :( maybe you could use some kind of reincarnation system instead of 
+- nanamiyuki sprites are great, you could make a solid idle game / strategy RPG using those graphics I think. The remaining issues would be the job system :( maybe you could use some kind of reincarnation system instead of character jobs
 - make your own sprite for Isabel? 
 - translation: https://crowdin.com/pricing#annual
 - zspec is an awesome user (present in r/incremental_games discord channel knows lots of games)
