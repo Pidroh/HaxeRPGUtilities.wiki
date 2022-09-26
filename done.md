@@ -1,5 +1,6 @@
 # TODO
 ```
+- redo idle animation
 - remove dropped equipment 
 - move area UI to be anchored above
 - move turn order 

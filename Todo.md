@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- redo idle animation
 - move level and XP further right so no overlap with button hover in skill
 - add shadows
 - icons for 3 elemental damage stat
