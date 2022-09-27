@@ -1,8 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- fix animation problem with using multiple tracks
-  - fix Spine situation to correctly queue animations
-  - stop using multiple tracks
 - add shadows
 - icons for 3 elemental damage stat
 

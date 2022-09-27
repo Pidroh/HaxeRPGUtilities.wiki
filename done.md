@@ -1,5 +1,8 @@
 # TODO
 ```
+  - stop using multiple tracks
+  - fix Spine situation to correctly queue animations
+- fix animation problem with using multiple tracks
 - move level and XP further right so no overlap with button hover in skill
 - redo idle animation
 - remove dropped equipment 
