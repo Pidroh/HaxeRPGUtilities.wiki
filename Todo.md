@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add shadows
 - icons for 3 elemental damage stat
 
 - wait for new animations or play test game to find issues

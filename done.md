@@ -1,5 +1,6 @@
 # TODO
 ```
+- add shadows
   - stop using multiple tracks
   - fix Spine situation to correctly queue animations
 - fix animation problem with using multiple tracks
