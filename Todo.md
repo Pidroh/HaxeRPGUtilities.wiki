@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- only nap on story sequence IF area of story is a battle area
 - animation of a bag going to equipment tab on equipment drop
 - play as lu button and enemy "icon" text are overlapping... decrease icon text width or move it further to the right
 - wait for new animations or play test game to find issues

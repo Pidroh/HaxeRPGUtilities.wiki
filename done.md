@@ -1,5 +1,6 @@
 # TODO
 ```
+- only nap on story sequence IF area of story is a battle area
 - if click on hero wake up
 - icons for 3 elemental damage stat
 - add shadows
