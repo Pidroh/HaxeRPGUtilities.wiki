@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-
 - wait for new animations or play test game to find issues
 - animation of a bag going to equipment tab on equipment drop (?) will take time
 
