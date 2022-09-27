@@ -1,5 +1,6 @@
 # TODO
 ```
+- icons for 3 elemental damage stat
 - add shadows
   - stop using multiple tracks
   - fix Spine situation to correctly queue animations
