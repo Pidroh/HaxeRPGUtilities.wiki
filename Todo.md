@@ -1,8 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
-- animation of a bag going to equipment tab on equipment drop
-- play as lu button and enemy "icon" text are overlapping... decrease icon text width or move it further to the right
+
 - wait for new animations or play test game to find issues
+- animation of a bag going to equipment tab on equipment drop (?) will take time
 
 - playtest game to find problems and other things
 
