@@ -1,5 +1,6 @@
 # TODO
 ```
+- if click on hero wake up
 - icons for 3 elemental damage stat
 - add shadows
   - stop using multiple tracks
