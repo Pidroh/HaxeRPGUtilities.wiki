@@ -1,5 +1,6 @@
 # TODO
 ```
+- add bag icon to assets
 - do movement using easing
 - add easing library
 - have a data structure to pass on generation parameters and have a default gen parameter that is replace-able (maybe have a default library of those?)

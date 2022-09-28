@@ -1,7 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- add bag icon to assets
-- 
+- figure out how to get tab button position for bag animation
 - animation of a bag going to equipment tab on equipment drop (?) will take time
 - wait for new animations or play test game to find issues
 
