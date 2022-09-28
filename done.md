@@ -1,5 +1,6 @@
 # TODO
 ```
+- call SimpleMovementEffect on view generation code just to test
 - add ui element when creating simple movement so it gets drawn
 - create data structure for simple movement
 - create reusable SimpleMovementEffect class

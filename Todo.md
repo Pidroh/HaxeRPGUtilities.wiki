@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- call SimpleMovementEffect on view generation code just to test
-
 - do functional simple movement without easing 
 - have a data structure to pass on generation parameters and have a default gen parameter that is replace-able (maybe have a default library of those?)
 - animation of a bag going to equipment tab on equipment drop (?) will take time
