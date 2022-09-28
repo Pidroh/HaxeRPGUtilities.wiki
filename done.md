@@ -1,5 +1,7 @@
 # TODO
 ```
+- animation of a bag going to equipment tab on equipment drop (?) will take time
+- figure out how to get tab button position for bag animation
 - add bag icon to assets
 - do movement using easing
 - add easing library
