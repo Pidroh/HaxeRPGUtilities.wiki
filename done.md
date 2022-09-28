@@ -1,5 +1,6 @@
 # TODO
 ```
+- story areas with enemies and boss
 - have some actions not advance
 - animation of a bag going to equipment tab on equipment drop (?) will take time
 - figure out how to get tab button position for bag animation

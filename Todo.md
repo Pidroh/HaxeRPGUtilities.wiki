@@ -1,5 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
+- setup cutscenes for chapter 2 second half
 - wait for new animations or play test game to find issues
 
 
