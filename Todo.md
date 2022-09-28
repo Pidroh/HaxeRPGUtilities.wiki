@@ -1,6 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
 - do functional simple movement without easing 
+- call 
+- have a data structure to pass on generation parameters and have a default gen parameter that is replace-able (maybe have a default library of those?)
 - animation of a bag going to equipment tab on equipment drop (?) will take time
 - wait for new animations or play test game to find issues
 
