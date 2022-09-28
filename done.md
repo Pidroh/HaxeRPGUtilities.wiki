@@ -1,5 +1,6 @@
 # TODO
 ```
+- add ui element when creating simple movement so it gets drawn
 - create data structure for simple movement
 - create reusable SimpleMovementEffect class
 - fix button size for story and region tab
