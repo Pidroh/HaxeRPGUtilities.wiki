@@ -1,5 +1,9 @@
 # TODO
 ```
+- do movement using easing
+- add easing library
+- have a data structure to pass on generation parameters and have a default gen parameter that is replace-able (maybe have a default library of those?)
+- do functional simple movement without easing 
 - call SimpleMovementEffect on view generation code just to test
 - add ui element when creating simple movement so it gets drawn
 - create data structure for simple movement
