@@ -1,5 +1,7 @@
 # TODO
 ```
+- create data structure for simple movement
+- create reusable SimpleMovementEffect class
 - fix button size for story and region tab
 - play as lu button and enemy "icon" text are overlapping... decrease icon text width or move it further to the right
 - only nap on story sequence IF area of story is a battle area

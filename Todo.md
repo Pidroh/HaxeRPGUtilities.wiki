@@ -1,7 +1,9 @@
 # GOAL: Steam beta with test achievements
 ```
-- wait for new animations or play test game to find issues
+- do functional simple movement without easing 
 - animation of a bag going to equipment tab on equipment drop (?) will take time
+- wait for new animations or play test game to find issues
+
 
 - playtest game to find problems and other things
 
