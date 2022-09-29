@@ -1,6 +1,9 @@
 # GOAL: Steam beta with test achievements
 ```
-- fix enemy sheet id in story second part
+- dying animation
+- attack animation
+- sleep animation
+- feedback button check
 - wait for new animations or play test game to find issues
 
 

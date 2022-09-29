@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix enemy sheet id in story second part
 - setup cutscenes for chapter 2 second half
 - story ids for all cutscenes
 - story names for all cutscenes
