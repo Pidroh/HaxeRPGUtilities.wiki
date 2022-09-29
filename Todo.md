@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- setup cutscenes for chapter 2 second half
 - fix enemy sheet id in story second part
 - wait for new animations or play test game to find issues
 

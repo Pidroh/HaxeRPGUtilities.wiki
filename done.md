@@ -1,5 +1,6 @@
 # TODO
 ```
+- setup cutscenes for chapter 2 second half
 - story ids for all cutscenes
 - story names for all cutscenes
 - story areas with enemies and boss
