@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- tweak layout to take less space (zero x distance, closer to screen X)
-- feedback button check
 - add highlights for cost in arcania (in model logic)
 - pressing down on set buttons should go down
 

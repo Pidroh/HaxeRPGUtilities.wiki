@@ -1,5 +1,7 @@
 # TODO
 ```
+- feedback button check
+- tweak layout to take less space (zero x distance, closer to screen X)
 - create new button archetype for feedback button that is slightly less width
 = fix layout X updating code
 - fix problem of cursor not showing when having black UI thing on UI (move black UI thing to background layer)
