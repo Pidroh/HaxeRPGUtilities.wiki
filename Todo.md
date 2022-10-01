@@ -1,9 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
-- create new button archetype for feedback button that is slightly less width
 - tweak layout to take less space (zero x distance, closer to screen X)
 - feedback button check
-- add highlights for cost
+- add highlights for cost in arcania (in model logic)
 - pressing down on set buttons should go down
 
 - proceed with company registration (on monday)

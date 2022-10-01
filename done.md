@@ -1,5 +1,7 @@
 # TODO
 ```
+- create new button archetype for feedback button that is slightly less width
+= fix layout X updating code
 - fix problem of cursor not showing when having black UI thing on UI (move black UI thing to background layer)
 - magic attack animation
 - fix enemy sheet id in story second part
