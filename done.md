@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix problem of cursor not showing when having black UI thing on UI (move black UI thing to background layer)
 - magic attack animation
 - fix enemy sheet id in story second part
 - setup cutscenes for chapter 2 second half

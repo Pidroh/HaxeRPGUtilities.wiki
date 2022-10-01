@@ -1,8 +1,17 @@
 # GOAL: Steam beta with test achievements
 ```
+- create new button archetype for feedback button that is slightly less width
+- tweak layout to take less space (zero x distance, closer to screen X)
+- feedback button check
+- add highlights for cost
+- pressing down on set buttons should go down
+
+- proceed with company registration (on monday)
+
+
+- from 12:00 do mokuhyou settei
 - dying animation
 - sleep animation
-- feedback button check
 - wait for new animations or play test game to find issues
 
 
@@ -262,6 +271,7 @@ NEXT ACTION POSSIBITLIEIS
 # 
 
 # TO DISCUSS
+- Look at google docs game structure and decide next game to play
 - next game:
   - I want to do the job system sphere grid without a tactics battle system
   - if GRI new graphics work on boosting sales, do another 1X1 game using Castlevania graphics, but with improved GRI system
