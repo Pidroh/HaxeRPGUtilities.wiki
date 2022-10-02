@@ -1,14 +1,14 @@
 # GOAL: Steam beta with test achievements
 ```
-- go to arcania model and check which are externalhighlighted, setting the highlightType of the get actions
+- enforce spotlight on resource drawing
+- 
+- mokuhyou tomorrow morning
 - see how much highlight help 
 - add highlights for cost in arcania (in model logic)
 - pressing down on set buttons should go down
 
 - proceed with company registration (on monday)
 
-
-- from 12:00 do mokuhyou settei
 - dying animation
 - sleep animation
 - wait for new animations or play test game to find issues

@@ -1,5 +1,6 @@
 # TODO
 ```
+- go to arcania model and check which are externalhighlighted, setting the highlightType of the get actions
 - go to arcania model and check which are externalhighlighted, setting the highlightType of the cost actions
 - set which action is externalHighlighted in arcania control
 - feedback button check
