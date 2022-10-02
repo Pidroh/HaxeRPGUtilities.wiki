@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- go to arcania model and check which are externalhighlighted, setting the highlightType of the cost actions
 - go to arcania model and check which are externalhighlighted, setting the highlightType of the get actions
 - see how much highlight help 
 - add highlights for cost in arcania (in model logic)
