@@ -1,5 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
+- go to arcania model and check which are externalhighlighted, setting the highlightType of the cost actions
+- go to arcania model and check which are externalhighlighted, setting the highlightType of the get actions
+- see how much highlight help 
 - add highlights for cost in arcania (in model logic)
 - pressing down on set buttons should go down
 
@@ -268,6 +271,7 @@ NEXT ACTION POSSIBITLIEIS
 # 
 
 # TO DISCUSS
+- buy webcam
 - Look at google docs game structure and decide next game to play
 - next game:
   - I want to do the job system sphere grid without a tactics battle system

@@ -1,5 +1,6 @@
 # TODO
 ```
+- set which action is externalHighlighted in arcania control
 - feedback button check
 - tweak layout to take less space (zero x distance, closer to screen X)
 - create new button archetype for feedback button that is slightly less width
