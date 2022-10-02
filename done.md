@@ -1,5 +1,6 @@
 # TODO
 ```
+- investigate spotlight not working
 - create color spotlight for spotlight value to color
 - go to arcania model and check which are externalhighlighted, setting the highlightType of the get actions
 - go to arcania model and check which are externalhighlighted, setting the highlightType of the cost actions
