@@ -1,15 +1,10 @@
 # GOAL: Steam beta with test achievements
 ```
-- create property with frame count (updatableproperty)
-- consider if frame updating be part of engine or not (wish it would...)
 - enforce spotlight on resource drawing
 - 
-- mokuhyou tomorrow morning
 - see how much highlight help 
 - add highlights for cost in arcania (in model logic)
 - pressing down on set buttons should go down
-
-- proceed with company registration (on monday)
 
 - dying animation
 - sleep animation

@@ -1,5 +1,9 @@
 # TODO
 ```
+- remove hovering from background
+- fix errors 
+- pay
+- create property with frame count (updatableproperty)
 - create frame count system 
 - company
 - investigate spotlight not working
