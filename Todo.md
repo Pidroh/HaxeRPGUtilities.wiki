@@ -1,9 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- enforce spotlight on resource drawing
-- 
-- see how much highlight help 
-- add highlights for cost in arcania (in model logic)
 - pressing down on set buttons should go down
 
 - dying animation

@@ -1,5 +1,6 @@
 # TODO
 ```
+- enforce spotlight on resource drawing
 - remove hovering from background
 - fix errors 
 - pay
