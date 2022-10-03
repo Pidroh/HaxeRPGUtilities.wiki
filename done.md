@@ -1,5 +1,8 @@
 # TODO
 ```
+- sleep with button bug
+  - skill buttons / lvl / nap should also work fine
+- pressing down on set buttons should go down on cursor group
 - if not enough resource change color
 - enforce spotlight on resource drawing
 - remove hovering from background
