@@ -1,5 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
+- create property with frame count (updatableproperty)
+- consider if frame updating be part of engine or not (wish it would...)
 - enforce spotlight on resource drawing
 - 
 - mokuhyou tomorrow morning
