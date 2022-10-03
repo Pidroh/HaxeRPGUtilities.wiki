@@ -1,7 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
-- pressing down on set buttons should go down
-
+- write report
+- pressing down on set buttons should go down on cursor group
+  - skill buttons / lvl / nap should also work fine
 - dying animation
 - sleep animation
 - wait for new animations or play test game to find issues

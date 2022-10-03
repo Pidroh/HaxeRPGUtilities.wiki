@@ -1,5 +1,6 @@
 # TODO
 ```
+- if not enough resource change color
 - enforce spotlight on resource drawing
 - remove hovering from background
 - fix errors 
