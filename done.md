@@ -1,5 +1,7 @@
 # TODO
 ```
+- sleep animation
+- dying animation
 - sleep with button bug
   - skill buttons / lvl / nap should also work fine
 - pressing down on set buttons should go down on cursor group

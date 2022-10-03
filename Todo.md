@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- dying animation
-- sleep animation
 - wait for new animations or play test game to find issues
 
 
