@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- filters bugging weirdly
 - 
 
 - playtest game to find problems and other things

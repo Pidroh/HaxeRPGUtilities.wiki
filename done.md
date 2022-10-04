@@ -1,5 +1,7 @@
 # TODO
 ```
+- filters bugging weirdly
+- check discrepancies with abbreviation array (may be able to remove it all together)
 - skill button level 2 to unlock not getting removed
 - sleep animation
 - dying animation
