@@ -1,5 +1,6 @@
 # TODO
 ```
+- skill button level 2 to unlock not getting removed
 - sleep animation
 - dying animation
 - sleep with button bug
