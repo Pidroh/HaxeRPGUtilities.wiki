@@ -1,6 +1,11 @@
 # GOAL: Steam beta with test achievements
 ```
-- 
+- replace Lu's image 
+- typos
+  - "She can be pretty scare, huh" "Didn't me for you to get"
+- finish chapter two
+- beta release
+- beta version upload and share
 
 - playtest game to find problems and other things
 

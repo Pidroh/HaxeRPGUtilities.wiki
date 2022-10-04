@@ -1,5 +1,6 @@
 # TODO
 ```
+- chapter two unlock too soon (Lu dream got added)
 - filters bugging weirdly
 - check discrepancies with abbreviation array (may be able to remove it all together)
 - skill button level 2 to unlock not getting removed
