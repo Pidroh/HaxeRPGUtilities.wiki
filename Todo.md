@@ -1,9 +1,9 @@
 # GOAL: Steam beta with test achievements
 ```
-- replace Lu's image 
 - typos
   - "She can be pretty scare, huh" "Didn't me for you to get"
-- finish chapter two
+- from 08:30 company
+- finish chapter two testing
 - beta release
 - beta version upload and share
 
@@ -18,14 +18,6 @@
 - remove XP text in XP bar?
 
 - fix other issues
-
-
-- add names to some Monster document
- - Akane Sekigami  朱神 赤音
- - Ren Sumeragi 皇連
- - Kazuma Houou 鳳凰和真
- - Kazane Saotome   早乙女風音
- - Rei Sumeragi 皇麗 (queen)
 
 
 
