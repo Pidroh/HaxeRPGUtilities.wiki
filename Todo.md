@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- consider making the overlay have an alpha background for heavens's sake
-- from 08:30 company
 - finish chapter two testing
 - beta release
 - beta version upload and share
