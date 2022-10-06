@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix battle button skill position of overlay on keyboard and on mouse
 - raise Isabel max level considerably
   - "She can be pretty scare, huh" "Didn't me for you to get"
 - typos

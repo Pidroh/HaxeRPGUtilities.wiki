@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- fix battle button skill position of overlay on keyboard and on mouse
 - consider making the overlay have an alpha background for heavens's sake
 - from 08:30 company
 - finish chapter two testing
