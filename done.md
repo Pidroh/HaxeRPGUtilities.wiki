@@ -1,5 +1,8 @@
 # TODO
 ```
+- raise Isabel max level considerably
+  - "She can be pretty scare, huh" "Didn't me for you to get"
+- typos
 - replace Lus image 
 - chapter two unlock too soon (Lu dream got added)
 - filters bugging weirdly
