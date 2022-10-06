@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- finish chapter two testing
 - beta release
 - beta version upload and share
 
