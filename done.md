@@ -1,5 +1,6 @@
 # TODO
 ```
+- fix backgroudn issue in unity scale
 - finish chapter two testing
 - consider making the overlay have an alpha background for heavens's sake
 - fix battle button skill position of overlay on keyboard and on mouse
