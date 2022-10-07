@@ -12,7 +12,7 @@
 - [ ] Update version name on GRIViewTitle.hx
 - [ ] Update world version on WorldData
 - [ ] Update version name on analytics
-- [ ] Go to currently running version and export a valid save file to the node "saves" folder
+- [ ] Go to currently running version and export a valid save file to the node "saves" folder as alphaV.json
 - [ ] update Home.md
 - [ ] check that release.hxml has text resources set up
 - [ ] create release build

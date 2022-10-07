@@ -1,11 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- beta release issue (with light testing)
-- beta version upload and share
-
-- create trailer and screens
-- share trailer on news in-game steam and maybe discord and maybe gamejolt?
-- 
+- instead of a trailer just add comparison gifs 
 
 - playtest game to find problems and other things
 

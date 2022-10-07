@@ -1,5 +1,12 @@
 # TODO
 ```
+- fix reset bug
+- share beta on Discord (copy old message)
+- news on Steam page
+- upload beta version on browser
+- upload beta version on unstable branch
+- regenerate and zip unity build
+- beta release issue (with light testing)
 - fix backgroudn issue in unity scale
 - finish chapter two testing
 - consider making the overlay have an alpha background for heavens's sake

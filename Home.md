@@ -4,15 +4,6 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # CURRENT    2022 / 06 / 29
 
-- Rebalanced soul crush (since balance changed so much I have reset progress on all challenge areas and permanent stat boosts. Affected player will get a 10 bonus to a new special stat called "Veteran")
-- Nerfed Noblesse
-- UI updated for easier to read text
-- Double resolution support for big screens (around 1920x1080)
-- PATCHED: 
-  - mystic elf bug
-  - mouse bugs
---- VERSION 0.17 browser & steam
-
 - new arcania content!
 - graphic effects
 - New battle exploration system
@@ -23,26 +14,22 @@ Welcome to the HaxeRPGUtilities wiki!
 - typo fixes: beserker, agressive
 - fixed selling icon bug
 - add full screen settings button
---- VERSION 0.19
+--- VERSION 0.19 browser & steam 
 
 # IDLE ROADMAP
 
 ## NEXT VERSIONS
 
-- preview features on browser and mobile
-0.18 UNSTABLE
- 
-- new arcania content!
-- graphic effects
-- New battle exploration system
-- center battle UI and region UI
-- new capsule on Steam
-- game rebalance
-- removed XP cap
-- typo fixes: beserker, agressive
-- fixed selling icon bug
-- add full screen settings button
---- EA VR UPDATE 1 (August 11 but maybe later)
+- New animated graphics for hero
+- Backgrounds in battle
+- New graphics for enemies
+- Equipments have icons
+- Stats have icons
+- Redone battle UI
+- Redone equipment UI
+- Notifications on new equipment
+- Arcania has highlights on resources
+--- 0.3 Visions of Glory update
 
 - get from backlog
 - Chapter 2 done
@@ -172,6 +159,14 @@ THINGS TO FIX
 
 ## PAST VERSIONS
 
+- Rebalanced soul crush (since balance changed so much I have reset progress on all challenge areas and permanent stat boosts. Affected player will get a 10 bonus to a new special stat called "Veteran")
+- Nerfed Noblesse
+- UI updated for easier to read text
+- Double resolution support for big screens (around 1920x1080)
+- PATCHED: 
+  - mystic elf bug
+  - mouse bugs
+--- VERSION 0.17 browser & steam ???
 
 - keyboard support for village
 - showing hover of equipping information when hovering over it
