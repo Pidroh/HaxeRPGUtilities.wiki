@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- Q and E for moving areas
 - consider adding text that says "press X to advance" when no enemies left in area and no autoadvance or autorepeat
 - instead of a trailer just add comparison gifs 
 

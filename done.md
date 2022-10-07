@@ -1,5 +1,6 @@
 # TODO
 ```
+- Z and X for moving areas
 - tab and shift tab change tabs
 - reduce character animation frequency
 - fix reset bug
