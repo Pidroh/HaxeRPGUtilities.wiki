@@ -1,5 +1,6 @@
 # TODO
 ```
+- reduce character animation frequency
 - fix reset bug
 - share beta on Discord (copy old message)
 - news on Steam page
