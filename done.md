@@ -1,5 +1,6 @@
 # TODO
 ```
+- tab and shift tab change tabs
 - reduce character animation frequency
 - fix reset bug
 - share beta on Discord (copy old message)
