@@ -1,8 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- consider adding text that says "press X to advance" when no enemies left in area and no autoadvance or autorepeat
-- instead of a trailer just add comparison gifs 
 
+- instead of a trailer just add comparison gifs 
 - playtest game to find problems and other things
 
 

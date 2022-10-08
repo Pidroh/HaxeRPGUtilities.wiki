@@ -1,5 +1,10 @@
 # TODO
 ```
+- create two gifs comparing battles
+- try to put them both together 
+- create gif of old graphics
+- create gif of new graphics
+- consider adding text that says "press X to advance" when no enemies left in area and no autoadvance or autorepeat
 - Z and X for moving areas
 - tab and shift tab change tabs
 - reduce character animation frequency
