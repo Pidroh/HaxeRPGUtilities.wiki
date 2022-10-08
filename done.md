@@ -1,5 +1,10 @@
 # TODO
 ```
+- icons for new items and spells
+   - Ruby / Elmdore (reduce DEF, reduce MDEF reduce maxLIFE, increases MgcAttack and new stat)
+   - Crimson / Vincent (reduce DEF, reduce MDEF reduce maxLIFE, increases Attack and increases new stat)
+- item mod 
+- bloody slash - consumes HP to deal damage
 - new stat that boosts damage if HP is under 10% or under 10
 - support for skills that cost HP and cannot be used when HP is one
 - create new branch

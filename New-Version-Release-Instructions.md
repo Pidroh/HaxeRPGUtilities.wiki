@@ -19,6 +19,9 @@
 - [ ] play test release build a little
 - [ ] Update steam diary if any unreported changes
 - [ ] test if scaled screen, scrolled view click on button bug is fixed (browser)
+- [ ] check stat icons
+- [ ] check mod icons
+- [ ] check skill icons
 
 ### Unity check list
 - [ ] test if scaled screen, scrolled view click on button bug is fixed (unity)
