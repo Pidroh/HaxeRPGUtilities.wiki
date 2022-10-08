@@ -1,5 +1,6 @@
 # TODO
 ```
+- new stat that boosts damage if HP is under 10% or under 10
 - support for skills that cost HP and cannot be used when HP is one
 - create new branch
 - plan stuff for the halloween update

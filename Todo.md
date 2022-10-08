@@ -1,9 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- new stat that boosts damage if HP is under 10% or under 10
-
-
-
 - bloody slash - consumes HP to deal damage
 - item mod 
    - Crimson / Vincent (reduce DEF, reduce MDEF reduce maxLIFE, increases Attack and increases new stat)
