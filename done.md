@@ -1,5 +1,6 @@
 # TODO
 ```
+- revert branch
 - make reaper increase deathblood
 - make Tonberry increase bloodthirst
 - icons for new items and spells
