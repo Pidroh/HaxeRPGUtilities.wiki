@@ -1,5 +1,8 @@
 # TODO
 ```
+- fix damage overlap problem
+- correctly angle shift damage effect depending on counter amount of enemy damage
+- update enemy damage animation stuff
 - have a counter for enemy damage, a constant for enemy damage reset wait and a time coutner for enemy damage reset
 - revert branch
 - make reaper increase deathblood

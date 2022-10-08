@@ -1,8 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- update enemy damage animation stuff
-- correctly angle shift damage effect depending on counter amount of enemy damage
-- fix damage overlap problem
 - missing skills descriptions
 - checkout localization system
 
