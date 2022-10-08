@@ -1,5 +1,6 @@
 # TODO
 ```
+- have a counter for enemy damage, a constant for enemy damage reset wait and a time coutner for enemy damage reset
 - revert branch
 - make reaper increase deathblood
 - make Tonberry increase bloodthirst

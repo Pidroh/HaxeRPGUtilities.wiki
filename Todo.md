@@ -1,9 +1,10 @@
 # GOAL: Steam beta with test achievements
 ```
-- have a counter for enemy damage, a constant for enemy damage reset wait and a time coutner for enemy damage reset
 - update enemy damage animation stuff
 - correctly angle shift damage effect depending on counter amount of enemy damage
-- skills description
+- fix damage overlap problem
+- missing skills descriptions
+- checkout localization system
 
 - https://youfulca.com/category/music_assets/dungeon_stage/ for the songs
 - https://www.fiverr.com/taigasoundprod/do-unique-sound-design-for-your-project?context=recommendation&context_referrer=logged_in_homepage&source=based_on_saved_gig likely this guy for the sounds. Hire only AFTER the graphics update I guess
