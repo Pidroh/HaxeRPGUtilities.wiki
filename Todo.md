@@ -1,5 +1,22 @@
 # GOAL: Steam beta with test achievements
 ```
+- new stat that boosts damage if HP is under 10% or under 10
+
+
+
+- bloody slash - consumes HP to deal damage
+- item mod 
+   - Crimson / Vincent (reduce DEF, reduce MDEF reduce maxLIFE, increases Attack and increases new stat)
+   - Ruby / Elmdore (reduce DEF, reduce MDEF reduce maxLIFE, increases MgcAttack and new stat)
+
+- https://youfulca.com/category/music_assets/dungeon_stage/ for the songs
+- https://www.fiverr.com/taigasoundprod/do-unique-sound-design-for-your-project?context=recommendation&context_referrer=logged_in_homepage&source=based_on_saved_gig likely this guy for the sounds. Hire only AFTER the graphics update I guess
+
+- release new graphics version on monday? Be sure to return branch from halloween
+
+- ABANDONED
+  - special event that 
+  
 
 - instead of a trailer just add comparison gifs 
 - playtest game to find problems and other things

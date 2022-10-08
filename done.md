@@ -1,5 +1,8 @@
 # TODO
 ```
+- support for skills that cost HP and cannot be used when HP is one
+- create new branch
+- plan stuff for the halloween update
 - create two gifs comparing battles
 - try to put them both together 
 - create gif of old graphics
