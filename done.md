@@ -1,5 +1,7 @@
 # TODO
 ```
+- make reaper increase deathblood
+- make Tonberry increase bloodthirst
 - icons for new items and spells
    - Ruby / Elmdore (reduce DEF, reduce MDEF reduce maxLIFE, increases MgcAttack and new stat)
    - Crimson / Vincent (reduce DEF, reduce MDEF reduce maxLIFE, increases Attack and increases new stat)
