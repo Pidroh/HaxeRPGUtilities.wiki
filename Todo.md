@@ -1,7 +1,9 @@
 # GOAL: Steam beta with test achievements
 ```
-- missing skills descriptions
 - checkout localization system
+- double check all skill descriptions
+- double check all skill icons
+- double check all stat icons
 
 - https://youfulca.com/category/music_assets/dungeon_stage/ for the songs
 - https://www.fiverr.com/taigasoundprod/do-unique-sound-design-for-your-project?context=recommendation&context_referrer=logged_in_homepage&source=based_on_saved_gig likely this guy for the sounds. Hire only AFTER the graphics update I guess

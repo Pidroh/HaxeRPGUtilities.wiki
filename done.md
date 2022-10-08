@@ -1,5 +1,6 @@
 # TODO
 ```
+- missing skills descriptions
 - fix damage overlap problem
 - correctly angle shift damage effect depending on counter amount of enemy damage
 - update enemy damage animation stuff
