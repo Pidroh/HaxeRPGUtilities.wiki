@@ -1,5 +1,7 @@
 # TODO
 ```
+- removed outline from enemy sprite
+- checkout localization system
 - missing skills descriptions
 - fix damage overlap problem
 - correctly angle shift damage effect depending on counter amount of enemy damage
