@@ -1,9 +1,28 @@
 # GOAL: Steam beta with test achievements
 ```
-- double check all skill icons
-- double check all stat icons
-- double check all mod icons
+- [ ] Manually test old save (will automate later I guess)
+- [ ] Run tests 2
+- [ ] Update version name on GRIViewTitle.hx
+- [ ] Update world version on WorldData
+- [ ] Update version name on analytics
+- [ ] Go to currently running version and export a valid save file to the node "saves" folder as alphaV.json
+- [ ] update Home.md
+- [ ] check that release.hxml has text resources set up
+- [ ] create release build
+- [ ] play test release build a little
+- [ ] Update steam diary if any unreported changes
+- [ ] test if scaled screen, scrolled view click on button bug is fixed (browser)
+- [ ] check stat icons
+- [ ] check mod icons
+- [ ] check skill icons
 
+
+- release notes
+
+
+- make experiment for webaudio work
+- code music player
+ - https://web.dev/webaudio-intro/
 - https://youfulca.com/category/music_assets/dungeon_stage/ for the songs
 - https://www.fiverr.com/taigasoundprod/do-unique-sound-design-for-your-project?context=recommendation&context_referrer=logged_in_homepage&source=based_on_saved_gig likely this guy for the sounds. Hire only AFTER the graphics update I guess
 
@@ -28,7 +47,7 @@
 
 
 
-
+- once you start doing localization for real, you might have to stop putting the english pure strings in the code, because you might hurt yourself D: or just add a release check to cut off duplicate text and unused localization data... Or a playtest in portuguese?
 
 - options
  - remake the battle UI without updating player sprites

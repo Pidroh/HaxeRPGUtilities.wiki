@@ -1,5 +1,10 @@
 # TODO
 ```
+- change Isabel and Lu description
+- create experimentation javascript webpage
+- double check all mod icons
+- double check all stat icons
+- double check all skill icons
 - double check all skill descriptions
 - add empty line in item description
 - removed outline from enemy sprite
