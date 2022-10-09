@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- double check all skill descriptions
 - double check all skill icons
 - double check all stat icons
 - double check all mod icons

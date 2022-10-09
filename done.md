@@ -1,5 +1,6 @@
 # TODO
 ```
+- double check all skill descriptions
 - add empty line in item description
 - removed outline from enemy sprite
 - checkout localization system
