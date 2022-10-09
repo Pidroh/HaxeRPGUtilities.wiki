@@ -1,5 +1,6 @@
 # TODO
 ```
+- add empty line in item description
 - removed outline from enemy sprite
 - checkout localization system
 - missing skills descriptions

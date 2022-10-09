@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add empty line in item description
-- another look at chris feedback
 - double check all skill descriptions
 - double check all skill icons
 - double check all stat icons
