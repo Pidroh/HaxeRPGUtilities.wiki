@@ -2,24 +2,9 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # GENERIC RPG IDLE - VERSIONS AND ROADMAP
 
-# CURRENT    2022 / 06 / 29
+# CURRENT  2022/10/10
 
-- new arcania content!
-- graphic effects
-- New battle exploration system
-- center battle UI and region UI
-- new capsule on Steam
-- game rebalance
-- removed XP cap
-- typo fixes: beserker, agressive
-- fixed selling icon bug
-- add full screen settings button
---- VERSION 0.19 browser & steam 
-
-# IDLE ROADMAP
-
-## NEXT VERSIONS
-
+- Chapter 2 of Isabel complete
 - New animated graphics for hero
 - Backgrounds in battle
 - New graphics for enemies
@@ -29,17 +14,15 @@ Welcome to the HaxeRPGUtilities wiki!
 - Redone equipment UI
 - Notifications on new equipment
 - Arcania has highlights on resources
---- 0.3 Visions of Glory update
+--- 0.3 Visions of Glory update 
 
-- get from backlog
-- Chapter 2 done
-- nerf mods of new items (too strong)
---- EA VR UPDATE 1 STRETCH CANDIDATES
 
-- ritual skill
-- change equipment set without changing equipment
-- more sets to use instead of just 5
-- warning on advance button that pressing it will trigger the story or go to boss
+
+# IDLE ROADMAP
+
+## NEXT VERSIONS
+
+
 - time boost button system ???
     - time boosting action
     - dot typedefs 
@@ -52,7 +35,6 @@ Welcome to the HaxeRPGUtilities wiki!
     - support for actions to have icon
     - look up buffs in Arcanum
     - use a buff related system for speeding up time in general? (smart time up system doesn't feel that good... and a bit confusing for new players too)
---- VERSION 0.19
 
 - Extra story and more skills
 - offline progress?
@@ -60,16 +42,14 @@ Welcome to the HaxeRPGUtilities wiki!
 --- EA VR UPDATE 2
 
 
-- final content of the game
-  - four chapters of story
+- tentative final content of the game
+  - three chapters of story
   - chinese localization
   - japanese localization
   - visual effects
   - sound effects
-  - Arcania
-    - 3 skills (spiritology, selling, cooking)
-  - redone Steam page
-    - pay for artwork
+  - redone Steam page 
+    - pay for artwork (Maybe don't and just focus on a new game?)
 --- OFFICIAL RELEASE
 
 ### UNDECIDED
@@ -158,6 +138,18 @@ THINGS TO FIX
 - cursor image KH style that moves around
 
 ## PAST VERSIONS
+
+- new arcania content!
+- graphic effects
+- New battle exploration system
+- center battle UI and region UI
+- new capsule on Steam
+- game rebalance
+- removed XP cap
+- typo fixes: beserker, agressive
+- fixed selling icon bug
+- add full screen settings button
+--- VERSION 0.19 browser & steam  2022 / 06 / 29
 
 - Rebalanced soul crush (since balance changed so much I have reset progress on all challenge areas and permanent stat boosts. Affected player will get a 10 bonus to a new special stat called "Veteran")
 - Nerfed Noblesse

@@ -1,23 +1,29 @@
 # GOAL: Steam beta with test achievements
 ```
-- [ ] Manually test old save (will automate later I guess)
-- [ ] Run tests 2
-- [ ] Update version name on GRIViewTitle.hx
-- [ ] Update world version on WorldData
-- [ ] Update version name on analytics
-- [ ] Go to currently running version and export a valid save file to the node "saves" folder as alphaV.json
-- [ ] update Home.md
-- [ ] check that release.hxml has text resources set up
-- [ ] create release build
-- [ ] play test release build a little
-- [ ] Update steam diary if any unreported changes
-- [ ] test if scaled screen, scrolled view click on button bug is fixed (browser)
-- [ ] check stat icons
-- [ ] check mod icons
-- [ ] check skill icons
+- plan out the halloween update and sound adding
+- saturday post about new graphics in a bunch of places
 
 
-- release notes
+- start looking up how to submit game to Nintendo
+
+
+- update incremental plaza to point to a legacy folder holding a working version of GRI
+- for next versions 
+    - you might want to change the "You can now proceed" when Isabel gets blocked by Lu to a "You can now proceed by pressing X"
+    - if you get rare loot, make the rare loot thing have a special animation or text
+
+- discuss
+ - Option 1
+   - Tactics game (tg) => Life sim tg => Persona-like tg
+     more complex system that can also be turned into a FFT-like
+     Might allienate Persona fans
+ - Option 2
+   - Party turn RPG (trpg) => life sim trpg => persona-like trpg
+   - can be made interesting by using DDFFOO mechanics of breaking and brave/hp
+   - While turn-based RPGs have a bad rep because of RPG maker,
+     you can avoid that by using side-scrolling exploration instead of top-down RPG-maker style.
+     Having beautiful sprites and a job system should seal the package nicely
+     can expand to tactics later, which has a higher cost (path finding, area based skills, etc)
 
 
 - make experiment for webaudio work

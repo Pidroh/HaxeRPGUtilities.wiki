@@ -1,5 +1,15 @@
 # TODO
 ```
+- deactivate beta app tomorrow morning (but try to leave requests open just in case, no downloads available)
+- see if capsule is back to old version
+- update demo
+- update steam page
+- activate official build
+- write news but don't publish
+- get the screenshot of battle and equipment ready (where are they...?)
+- see if you can test out steam page and preview
+- upload Steam but don't activate
+- finish retesting the story
 - change Isabel and Lu description
 - create experimentation javascript webpage
 - double check all mod icons

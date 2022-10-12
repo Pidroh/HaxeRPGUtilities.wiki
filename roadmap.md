@@ -55,7 +55,7 @@ Current Priority List:
 
 **___TAKE IT EASY, A GOOD DEVELOPER IS A HAPPY DEVELOPER____**
 
-2022 Goals: launch game in Steam with over 30 reviews (not-free keys)
+2022 Goals: have a game in Steam with over 30 reviews (not-free keys)
 
 2025 Goals: have game on Switch or PS4. Have a game that makes 20000 in revenue.
 
