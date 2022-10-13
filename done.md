@@ -1,5 +1,6 @@
 # TODO
 ```
+- make sure new buffs if any have descriptions
 - fix death blood increase bug
 - deathblood icon
 - deathblood description
