@@ -1,5 +1,7 @@
 # TODO
 ```
+- deathblood description
+- make sure new skills have descriptions
 - deactivate beta app tomorrow morning (but try to leave requests open just in case, no downloads available)
 - see if capsule is back to old version
 - update demo

@@ -1,5 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
+- deathblood icon
+- fix death blood increase bug
+- make sure new buffs if any have descriptions
 - plan out the halloween update and sound adding
 - saturday post about new graphics in a bunch of places
 
@@ -14,11 +17,11 @@
 
 - discuss
  - Option 1
-   - Tactics game (tg) => Life sim tg => Persona-like tg
+   - Tactics game (trpg) => Life sim trpg => Persona-like trpg
      more complex system that can also be turned into a FFT-like
      Might allienate Persona fans
  - Option 2
-   - Party turn RPG (trpg) => life sim trpg => persona-like trpg
+   - Party turn RPG => life sim rpg => persona-like rpg
    - can be made interesting by using DDFFOO mechanics of breaking and brave/hp
    - While turn-based RPGs have a bad rep because of RPG maker,
      you can avoid that by using side-scrolling exploration instead of top-down RPG-maker style.
