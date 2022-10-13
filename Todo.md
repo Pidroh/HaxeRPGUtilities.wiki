@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- deathblood icon
-- fix death blood increase bug
 - make sure new buffs if any have descriptions
 - plan out the halloween update and sound adding
 - saturday post about new graphics in a bunch of places

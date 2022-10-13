@@ -1,5 +1,7 @@
 # TODO
 ```
+- fix death blood increase bug
+- deathblood icon
 - deathblood description
 - make sure new skills have descriptions
 - deactivate beta app tomorrow morning (but try to leave requests open just in case, no downloads available)
