@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- attempt to load a music file
 - play a music file
 
 - add credits for music
