@@ -1,5 +1,10 @@
 # TODO
 ```
+- clean up JS and move to GRI
+- create JS play method with multiple channels
+- create JS function to load music and audios
+- managed to load sounds in JS
+- plan out the halloween update and sound adding
 - make sure new buffs if any have descriptions
 - fix death blood increase bug
 - deathblood icon

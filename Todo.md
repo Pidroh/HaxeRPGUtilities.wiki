@@ -1,10 +1,25 @@
 # GOAL: Steam beta with test achievements
 ```
-- plan out the halloween update and sound adding
+- haxe code to autogenerate code to load sound files in an array and create constants with index
+- go back to doing sounds
 - saturday post about new graphics in a bunch of places
 
+- post this about halloween later https://imgur.com/a/bsLPq1W
 
 - start looking up how to submit game to Nintendo
+
+- Audio roadmap
+ - Pick music
+   - Isabel normal
+   - Isabel boss
+   - Isabel story?
+   - Lu normal
+   - Lu boss / challenge 
+ - Add music
+ - decide what effects will enter in the game
+   - elemental magic?
+   - more complex attack effects?
+     - would be nice to have at least one cool sword slash but... hmm dou darou
 
 
 - update incremental plaza to point to a legacy folder holding a working version of GRI
