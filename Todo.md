@@ -1,10 +1,25 @@
 # GOAL: Steam beta with test achievements
 ```
+- add music to asset folder
+- attempt to load a music file
+- play a music file
+
+- First create music playing example code before writing generators
+  - still need to load the files though lol
+
+
+- load both music and sound same time (different return methods, different buffers)
+
+- create loadMusicFunction
+- audio reader
+
+- use music manually at first before autogen
+
 - haxe code to autogenerate code to load sound files in an array and create constants with index
-- go back to doing sounds
+- audio roadmap
 - saturday post about new graphics in a bunch of places
 
-- post this about halloween later https://imgur.com/a/bsLPq1W
+- post this about halloween later? Way after saturday https://imgur.com/a/bsLPq1W
 
 - start looking up how to submit game to Nintendo
 
