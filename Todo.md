@@ -1,8 +1,9 @@
 # GOAL: Steam beta with test achievements
 ```
-- add music to asset folder
 - attempt to load a music file
 - play a music file
+
+- add credits for music
 
 - First create music playing example code before writing generators
   - still need to load the files though lol
@@ -157,6 +158,7 @@ https://www.fiverr.com/wowbleu/create-and-animate-pixel-art-characters-and-objec
 - add money icon to game by updating GriPngs
 - start writing data classes for prizes
 - have to credit Kyrise somewhere if use icons
+- credit Fulca after adding music
 
 
 

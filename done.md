@@ -1,5 +1,6 @@
 # TODO
 ```
+- add music to asset folder
 - adapt soudn loading js code to load both sounds and music separately
 - clean up JS and move to GRI
 - create JS play method with multiple channels
