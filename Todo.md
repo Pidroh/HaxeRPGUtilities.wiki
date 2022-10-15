@@ -1,9 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
 - play a music file
-
 - add credits for music
-
 - First create music playing example code before writing generators
   - still need to load the files though lol
 
@@ -22,6 +20,25 @@
 - post this about halloween later? Way after saturday https://imgur.com/a/bsLPq1W
 
 - start looking up how to submit game to Nintendo
+
+## effects
+#### Overall comment
+ - you can sue effekseer effects but you have to export them from effekseer and then transform into pixel art. Have to test them to see if they work. They do look nice.
+ - have to remember attacks are instant in my game though. 
+ - I would rather just pixel art and be done
+  - pixel art also has to go through filtering but it is fine.
+#### resources
+- very nice: https://dreamypixelart.itch.io/
+- very nice2: https://creativekind.itch.io/
+- https://craftpix.net/product/water-effects-pixel-art-set/?num=2&count=123&sq=effect&pos=2
+ - good ice spells
+- https://craftpix.net/product/pixel-art-magic-sprite-effects-and-icons-pack/?num=1&count=123&sq=effect&pos=3
+   - last one seems good for the fire spell
+   - also has okay thunder
+- https://craftpix.net/freebies/11-free-pixel-art-explosion-sprites/?num=1&count=123&sq=effect&pos=5 
+   - this works too
+- https://craftpix.net/freebies/free-animated-explosion-sprite-pack/?num=1&count=123&sq=effect&pos=11
+ - not pixel art but okay
 
 - Audio roadmap
  - Pick music

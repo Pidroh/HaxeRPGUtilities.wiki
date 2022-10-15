@@ -1,5 +1,6 @@
 # TODO
 ```
+- compile a list of possible assets to use for spells and others
 - attempt to load a music file
 - add music to asset folder
 - adapt soudn loading js code to load both sounds and music separately
