@@ -1,5 +1,7 @@
 # TODO
 ```
+- add method to check if soudn system is ready
+- add queued music file
 - compile a list of possible assets to use for spells and others
 - attempt to load a music file
 - add music to asset folder

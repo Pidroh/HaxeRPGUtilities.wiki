@@ -1,5 +1,11 @@
 # GOAL: Steam beta with test achievements
 ```
+- add update method to sound player
+- when playing song, if not ready, queue the music
+- in update if sound system is ready and has queued play it and clear it
+- instantiate soudn player in gri control
+- call update method of sound player in gri control
+
 - play a music file
 - add credits for music
 - First create music playing example code before writing generators
