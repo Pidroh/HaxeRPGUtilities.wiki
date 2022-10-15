@@ -1,10 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- fix bug of music not loading
-- instantiate soudn player in gri control
-- call update method of sound player in gri control
-
-- play a music file
+- 
 - add credits for music
 - First create music playing example code before writing generators
   - still need to load the files though lol

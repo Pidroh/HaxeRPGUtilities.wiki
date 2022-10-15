@@ -1,5 +1,9 @@
 # TODO
 ```
+- play a music file
+- call update method of sound player in gri control
+- instantiate soudn player in gri control
+- fix bug of music not loading
 - in update if sound system is ready and has queued play it and clear it
 - when playing song, if not ready, queue the music
 - add update method to sound player
