@@ -1,5 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
+- fix bug of music not loading
 - instantiate soudn player in gri control
 - call update method of sound player in gri control
 
