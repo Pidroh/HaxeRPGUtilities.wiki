@@ -1,5 +1,6 @@
 # TODO
 ```
+- move music playing and sound instances to grisoundcontrol
 - create GriSoundControl to actually hold the playlists
 - go to next randomly music if ended
 - method to check if music ended

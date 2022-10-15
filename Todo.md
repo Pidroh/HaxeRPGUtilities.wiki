@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- move music playing and sound instances to grisoundcontrol
 - register playlist
 - instead of playing a music, play a random option from playlist in GriSoundControl
 - create slider view
@@ -13,6 +12,9 @@
 - make slider view change each volume
 - hide SE volume for now since no SE
 - write unity audio backend
+- make audio.js add music one by one to the array somehow
+- have a method not to check if audiosystem is ready, but if that specific audio id can be played
+- test: speed up audio.js loading to not have to wait until all audio
 
 - study how volume works in unity (master volume or by audio source only?)
   - both systems have a master volume
