@@ -1,5 +1,6 @@
 # TODO
 ```
+- keep track of music played to stop music when changing music
 - play a music file
 - call update method of sound player in gri control
 - instantiate soudn player in gri control

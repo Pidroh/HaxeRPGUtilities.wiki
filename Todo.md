@@ -1,9 +1,27 @@
 # GOAL: Steam beta with test achievements
 ```
-- 
+- method to check if music ended
+- go to next randomly music if ended
+- create slider view
+  - keyboard behavior
+    - does nothing keyboard if not active
+    - pressing enter when selected will disable
+  - mouse behavior
+    - clicking will change the position of the slider
+
+- study how volume works in unity (master volume or by audio source only?)
+  - both systems have a master volume
 - add credits for music
 - First create music playing example code before writing generators
   - still need to load the files though lol
+
+- music system minimum requirements:
+ - loops through sound track
+ - can adjust volume with slider
+ - story should have no battle music
+- Nice to have:
+ - can pick which song you want
+ - unique music for story
 
 
 - load both music and sound same time (different return methods, different buffers)
