@@ -1,5 +1,6 @@
 # TODO
 ```
+- go to next randomly music if ended
 - method to check if music ended
 - keep track of music played to stop music when changing music
 - play a music file
