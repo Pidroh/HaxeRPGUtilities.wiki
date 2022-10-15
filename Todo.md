@@ -1,11 +1,18 @@
 # GOAL: Steam beta with test achievements
 ```
+- move music playing and sound instances to grisoundcontrol
+- register playlist
+- instead of playing a music, play a random option from playlist in GriSoundControl
 - create slider view
   - keyboard behavior
     - does nothing keyboard if not active
     - pressing enter when selected will disable
   - mouse behavior
     - clicking will change the position of the slider
+- add slider view in settings for master volume, SE volume and music volume
+- make slider view change each volume
+- hide SE volume for now since no SE
+- write unity audio backend
 
 - study how volume works in unity (master volume or by audio source only?)
   - both systems have a master volume
