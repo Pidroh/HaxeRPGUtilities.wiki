@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- method to check if music ended
 - go to next randomly music if ended
 - create slider view
   - keyboard behavior
