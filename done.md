@@ -1,5 +1,8 @@
 # TODO
 ```
+- in update if sound system is ready and has queued play it and clear it
+- when playing song, if not ready, queue the music
+- add update method to sound player
 - add method to check if soudn system is ready
 - add queued music file
 - compile a list of possible assets to use for spells and others
