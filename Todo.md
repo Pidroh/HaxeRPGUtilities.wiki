@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- register playlist
 - instead of playing a music, play a random option from playlist in GriSoundControl
 - create slider view
   - keyboard behavior
