@@ -1,5 +1,7 @@
 # TODO
 ```
+- main text bar
+- left text bar 
 - create slider control class
 - create moving portion
 - create create fill

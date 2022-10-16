@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-  - break
-- other barview stuff
 - add with offset version of bar creation
 - add wihtout offset version of bar creation
 - array of slider controls in manager
