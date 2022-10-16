@@ -1,5 +1,9 @@
 # TODO
 ```
+- if selected and buttons hold right, go right by miliseconds*speed
+- if selected and buttons hold left, go left by miliseconds*speed
+- if selected and buttons down right, go right by 1
+- if selected and buttons down left, go left by 1
 - if hovered through not mouse becomes selected
 - read mouse input correctly
 - have public function to calculate slider progress
