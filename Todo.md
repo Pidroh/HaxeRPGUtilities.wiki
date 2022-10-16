@@ -1,7 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- add with offset version of bar creation
-- add wihtout offset version of bar creation
+- add with offset in slider 
 - array of slider controls in manager
 - create ControlUnit for UIElements with access to keyboardmanager
 - create update method of slidercontrol

@@ -1,5 +1,7 @@
 # TODO
 ```
+- add wihtout offset version of bar creation
+- add with offset version of bar creation
 - main text bar
 - left text bar 
 - create slider control class
