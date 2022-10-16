@@ -1,5 +1,6 @@
 # TODO
 ```
+- instead of playing a music, play a random option from playlist in GriSoundControl
 - register playlist
 - move music playing and sound instances to grisoundcontrol
 - create GriSoundControl to actually hold the playlists
