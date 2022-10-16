@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- create moving portion
 - create slider control class
   - break
 - other barview stuff
