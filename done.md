@@ -1,5 +1,6 @@
 # TODO
 ```
+- create slider control class
 - create moving portion
 - create create fill
 - create BG

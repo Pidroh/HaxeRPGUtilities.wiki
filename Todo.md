@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- create slider control class
   - break
 - other barview stuff
 - add with offset version of bar creation
