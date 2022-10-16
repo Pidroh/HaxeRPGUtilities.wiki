@@ -1,5 +1,6 @@
 # TODO
 ```
+- if hovered through not mouse becomes selected
 - read mouse input correctly
 - have public function to calculate slider progress
 - create update method of slidercontrol
