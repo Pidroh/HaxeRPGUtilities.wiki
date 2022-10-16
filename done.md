@@ -1,5 +1,6 @@
 # TODO
 ```
+- create create fill
 - create BG
 - take a look griview to see how they do adding bars
 - empty addBar method

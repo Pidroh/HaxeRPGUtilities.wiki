@@ -1,16 +1,16 @@
 # GOAL: Steam beta with test achievements
 ```
-- create create fill
 - create moving portion
 - create slider control class
   - break
 - other barview stuff
+- add with offset version of bar creation
+- add wihtout offset version of bar creation
 - array of slider controls in manager
 - create ControlUnit for UIElements with access to keyboardmanager
 - create update method of slidercontrol
 - have public var with slider progress
 - read mouse input correctly
-- 
 
 ### slider view
   - keyboard behavior
