@@ -1,6 +1,20 @@
 # GOAL: Steam beta with test achievements
 ```
-- create slider view
+- create creation UIcreation method for slider view with width, fill color and border color (same as bg color), optional height, optional bordersize
+- create parent
+- create BG with border
+- create create fill
+- create moving portion
+- create slider control class
+  - break
+- array of slider controls in manager
+- create ControlUnit for UIElements with access to keyboardmanager
+- create update method of slidercontrol
+- have public var with slider progress
+- read mouse input correctly
+- 
+
+### slider view
   - keyboard behavior
     - does nothing keyboard if not active
     - pressing enter when selected will disable
