@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- create update method of slidercontrol
-- have public var with slider progress
 - read mouse input correctly
 
 ### slider view

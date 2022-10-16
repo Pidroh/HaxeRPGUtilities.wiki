@@ -1,5 +1,7 @@
 # TODO
 ```
+- have public function to calculate slider progress
+- create update method of slidercontrol
 - create ControlUnit for UIElements with access to keyboardmanager
 - array of slider controls in manager
 - add with offset in slider 
