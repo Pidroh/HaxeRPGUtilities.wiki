@@ -1,5 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
+- fix music and audio isn't getting loaded twice
 - test
 
 ### slider view

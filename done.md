@@ -1,5 +1,7 @@
 # TODO
 ```
+- change color of slider to be dark backgroudn
+- call update on slider manager
 - add the slider for volume in settings
 - if selected and buttons hold right, go right by miliseconds*speed
 - if selected and buttons hold left, go left by miliseconds*speed
