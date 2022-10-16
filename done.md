@@ -1,5 +1,6 @@
 # TODO
 ```
+- read mouse input correctly
 - have public function to calculate slider progress
 - create update method of slidercontrol
 - create ControlUnit for UIElements with access to keyboardmanager

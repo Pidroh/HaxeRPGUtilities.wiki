@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- read mouse input correctly
 
 ### slider view
   - keyboard behavior
