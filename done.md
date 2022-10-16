@@ -1,5 +1,7 @@
 # TODO
 ```
+- create ControlUnit for UIElements with access to keyboardmanager
+- array of slider controls in manager
 - add with offset in slider 
 - add wihtout offset version of bar creation
 - add with offset version of bar creation

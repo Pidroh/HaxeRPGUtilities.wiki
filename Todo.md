@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- array of slider controls in manager
-- create ControlUnit for UIElements with access to keyboardmanager
 - create update method of slidercontrol
 - have public var with slider progress
 - read mouse input correctly
