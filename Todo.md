@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- create creation UIcreation method for slider view with width, fill color and border color (same as bg color), optional height, optional bordersize
 - create parent
 - create BG with border
 - create create fill

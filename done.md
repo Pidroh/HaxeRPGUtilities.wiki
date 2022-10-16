@@ -1,5 +1,6 @@
 # TODO
 ```
+- create creation UIcreation method for slider view with width, fill color and border color (same as bg color), optional height, optional bordersize
 - add all 5 elements to slider and empty constructor
 - create class for slider view
 - instead of playing a music, play a random option from playlist in GriSoundControl
