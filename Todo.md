@@ -1,10 +1,12 @@
 # GOAL: Steam beta with test achievements
 ```
-- create BG with border
+- take a look griview to see how they do adding bars
+- create BG
 - create create fill
 - create moving portion
 - create slider control class
   - break
+- other barview stuff
 - array of slider controls in manager
 - create ControlUnit for UIElements with access to keyboardmanager
 - create update method of slidercontrol
