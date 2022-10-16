@@ -1,5 +1,6 @@
 # TODO
 ```
+- add with offset in slider 
 - add wihtout offset version of bar creation
 - add with offset version of bar creation
 - main text bar
