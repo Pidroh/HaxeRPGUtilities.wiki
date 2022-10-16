@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add the slider for volume in settings
 - test
 
 ### slider view

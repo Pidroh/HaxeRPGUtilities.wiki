@@ -1,5 +1,6 @@
 # TODO
 ```
+- add the slider for volume in settings
 - if selected and buttons hold right, go right by miliseconds*speed
 - if selected and buttons hold left, go left by miliseconds*speed
 - if selected and buttons down right, go right by 1
