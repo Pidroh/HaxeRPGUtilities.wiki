@@ -1,5 +1,7 @@
 # TODO
 ```
+- create BG
+- take a look griview to see how they do adding bars
 - empty addBar method
 - create parent
 - create creation UIcreation method for slider view with width, fill color and border color (same as bg color), optional height, optional bordersize

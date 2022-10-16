@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- take a look griview to see how they do adding bars
-- create BG
 - create create fill
 - create moving portion
 - create slider control class
