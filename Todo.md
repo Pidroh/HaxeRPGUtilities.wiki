@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- create parent
 - create BG with border
 - create create fill
 - create moving portion
