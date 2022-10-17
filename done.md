@@ -1,5 +1,6 @@
 # TODO
 ```
+- add master volume support to GRISoundManager
 - stop settting volume in backend and instead just send a volume when playing sound
 - volume support for playAudio in audio.js
 - CrossTarget function to set master volume
