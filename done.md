@@ -1,5 +1,7 @@
 # TODO
 ```
+- stop settting volume in backend and instead just send a volume when playing sound
+- volume support for playAudio in audio.js
 - CrossTarget function to set master volume
 - center bar and moving
 - increase label size

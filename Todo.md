@@ -1,6 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- set master volume function in javascript
+
 - fix music and audio isn't getting loaded twice
 
 
