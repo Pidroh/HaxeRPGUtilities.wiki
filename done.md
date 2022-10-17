@@ -1,5 +1,9 @@
 # TODO
 ```
+- load mastervolume and set the bar at beginning
+- save chosen volume to mastervolume
+- persistent data for mastervolume
+- test slider view
 - change color of slider to be dark backgroudn
 - call update on slider manager
 - add the slider for volume in settings

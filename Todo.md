@@ -1,7 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
+- change volume text to master volume number
 - fix music and audio isn't getting loaded twice
-- test
+
 
 ### slider view
   - keyboard behavior
