@@ -1,5 +1,6 @@
 # TODO
 ```
+- change volume text to master volume number
 - load mastervolume and set the bar at beginning
 - save chosen volume to mastervolume
 - persistent data for mastervolume
