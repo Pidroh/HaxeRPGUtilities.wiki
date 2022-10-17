@@ -1,5 +1,7 @@
 # TODO
 ```
+- audio.js: create method to set volume of each music
+- audio.js: add a gain node for each sound
 - audio.js: make soudn effect loading be only once
 - add master volume support to GRISoundManager
 - stop settting volume in backend and instead just send a volume when playing sound
