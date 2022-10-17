@@ -1,5 +1,6 @@
 # TODO
 ```
+- audio.js: make soudn effect loading be only once
 - add master volume support to GRISoundManager
 - stop settting volume in backend and instead just send a volume when playing sound
 - volume support for playAudio in audio.js

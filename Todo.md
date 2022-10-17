@@ -1,6 +1,39 @@
 # GOAL: Steam beta with test achievements
 ```
-- fix music and audio isn't getting loaded twice
+- audio.js: add a gain node for each sound
+- audio.js: create method to set volume of each music
+- decide if whenever you change music volume you change the volume of only currently playing song or all of them (only currently playing should minimize cross-platform usage BUT the methods are the same I think)
+- if there is a music playing, adjust that music's volume
+
+- question: do you need a master volume node?
+
+- For the switch, you only need enough for a trailer. Even one song and a couple of sound effects would be enough. Not even Unity support. 
+- For a fun game, you don't even need cross fading between musics or fading at all. Just have a playlist and some way to mute the music. 
+- Never the less, I do want volume control for each individual SFX. This is something you just need.
+
+- MINIMUM FEATURES FOR SWITCH DECIDE THAT FIRST. THEN MINIMUM FEATURES FOR FUN.
+
+
+- DECIDE WHAT TO DO: adjusting master audio music audio and sfx audio from settings problem
+  - WRITE ONE IDEAL SOLUTION FOR THIS
+   - CANKILL SFX BUT NEED TO BE ABLE TO ADJUST MUSIC IN REAL TIME FOR FADE OUT AND SLIDERS
+   - SAME TIME CROSSFADEIN FADE OUT IS ALSO A FEATURE? TOO MUCH? DECIDE
+- add a gain node for each sound in JS
+
+
+   
+
+
+  - OPTION 1
+    - add master gain node in JS and one gain node for each thing in JS
+    - set master gain node every time it changes
+    - also have nodes for music and SFX...? No. Just kill all SFX lol. And adjust music...
+  - OPTION 2
+    - keep track of audio playing in engine
+    - when you change volume, manually change the volume of every single audio playing
+    - SHIT
+  - OPTION 3
+- fix music and audio isn't getting loaded twice problem
 
 
 ### slider view
