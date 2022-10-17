@@ -1,8 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- increase label size
-- center bar and moving
-- CrossTarget function to set master volume
 - set master volume function in javascript
 - fix music and audio isn't getting loaded twice
 

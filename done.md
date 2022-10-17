@@ -1,5 +1,8 @@
 # TODO
 ```
+- CrossTarget function to set master volume
+- center bar and moving
+- increase label size
 - change volume text to master volume number
 - load mastervolume and set the bar at beginning
 - save chosen volume to mastervolume
