@@ -1,5 +1,6 @@
 # TODO
 ```
+- remove buffer based audio system
 - test audio element instead
 - play audio on click
 - audio.js: create method to set volume of each music
