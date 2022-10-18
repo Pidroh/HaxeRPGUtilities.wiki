@@ -1,5 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
+- test audio element instead
 - decide if whenever you change music volume you change the volume of only currently playing song or all of them (only currently playing should minimize cross-platform usage BUT the methods are the same I think)
 - if there is a music playing, adjust that music's volume
 
