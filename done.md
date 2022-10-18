@@ -1,5 +1,6 @@
 # TODO
 ```
+- test audio element instead
 - play audio on click
 - audio.js: create method to set volume of each music
 - audio.js: add a gain node for each sound
