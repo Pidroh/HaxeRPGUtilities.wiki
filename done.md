@@ -1,5 +1,11 @@
 # TODO
 ```
+- disable music for halloween
+- double check the event and try to publish it
+- create discount
+- write down features and descriptions of the event
+  - probably not. better off testing it in a more casual environment and possibly including SFX aswell...?
+- decide if will use music or not in halloween
 - prepare artwork for halloween either using inkscape or combo
 - remove buffer based audio system
 - test audio element instead

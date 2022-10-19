@@ -1,8 +1,9 @@
 # GOAL: Steam beta with test achievements
 ```
-- decide if will use music or not
-  - probably not.
-- prepare checklist for halloween event
+- release issue and prepare for halloween release
+- create build in Steam
+- prepare build soon so you can get approved
+- 
 
 - decide if whenever you change music volume you change the volume of only currently playing song or all of them (only currently playing should minimize cross-platform usage BUT the methods are the same I think)
 - if there is a music playing, adjust that music's volume
