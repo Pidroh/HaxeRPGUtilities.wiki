@@ -1,5 +1,6 @@
 # TODO
 ```
+- get the problems reported in discord here
 - disable music for halloween
 - double check the event and try to publish it
 - create discount
