@@ -1,5 +1,6 @@
 # TODO
 ```
+- prepare artwork for halloween either using inkscape or combo
 - remove buffer based audio system
 - test audio element instead
 - play audio on click
