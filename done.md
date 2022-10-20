@@ -1,5 +1,6 @@
 # TODO
 ```
+- hide BEFORE number IF stat is above 1000
 - get the problems reported in discord here
 - disable music for halloween
 - double check the event and try to publish it
