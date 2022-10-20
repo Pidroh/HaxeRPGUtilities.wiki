@@ -1,5 +1,9 @@
 # TODO
 ```
+- fix new mods
+- mod icon
+- skill icon
+- play a bit as Lu before continuing release issue
 - fix height of resource column individual stats 
 - test: hide BEFORE number IF stat is above 1000
 - hide BEFORE number IF stat is above 1000

@@ -1,5 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
+
 - release issue and prepare for halloween release
 - create build in Steam
 - prepare build soon so you can get approved
@@ -122,6 +123,7 @@
     - if you get rare loot, make the rare loot thing have a special animation or text
 
 - discuss
+ - setup webcam and think about streams
  - Option 1
    - Tactics game (trpg) => Life sim trpg => Persona-like trpg
      more complex system that can also be turned into a FFT-like
@@ -397,7 +399,6 @@ NEXT ACTION POSSIBITLIEIS
 # 
 
 # TO DISCUSS
-- buy webcam
 - Look at google docs game structure and decide next game to play
 - next game:
   - I want to do the job system sphere grid without a tactics battle system

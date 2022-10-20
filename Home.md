@@ -4,18 +4,12 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # CURRENT  2022/10/10
 
-- Chapter 2 of Isabel complete
-- New animated graphics for hero
-- Backgrounds in battle
-- New graphics for enemies
-- Equipments have icons
-- Stats have icons
-- Redone battle UI
-- Redone equipment UI
-- Notifications on new equipment
-- Arcania has highlights on resources
---- 0.3 Visions of Glory update 
-
+- New skills that cost HP
+- Deathblood: Attribute that increases damage once HP is low
+- star pumpkin: New challenge area boss
+- Tonberry and Reaper now give blood related attributes
+- small fixes
+--- 0.31 Bloody Halloween update 2022/10/25
 
 
 # IDLE ROADMAP
@@ -138,6 +132,19 @@ THINGS TO FIX
 - cursor image KH style that moves around
 
 ## PAST VERSIONS
+
+- Chapter 2 of Isabel complete
+- New animated graphics for hero
+- Backgrounds in battle
+- New graphics for enemies
+- Equipments have icons
+- Stats have icons
+- Redone battle UI
+- Redone equipment UI
+- Notifications on new equipment
+- Arcania has highlights on resources
+--- 0.3 Visions of Glory update 2022/10/10
+
 
 - new arcania content!
 - graphic effects
