@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- test: hide BEFORE number IF stat is above 1000
-- fix height of resource column individual stats 
 - release issue and prepare for halloween release
 - create build in Steam
 - prepare build soon so you can get approved

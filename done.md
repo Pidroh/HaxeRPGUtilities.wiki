@@ -1,5 +1,7 @@
 # TODO
 ```
+- fix height of resource column individual stats 
+- test: hide BEFORE number IF stat is above 1000
 - hide BEFORE number IF stat is above 1000
 - get the problems reported in discord here
 - disable music for halloween
