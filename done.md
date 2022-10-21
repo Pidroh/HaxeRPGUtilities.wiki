@@ -1,5 +1,9 @@
 # TODO
 ```
+- build 0.31R uploaded but not published
+- prepare build soon so you can get approved
+- create build in Steam
+- release issue and prepare for halloween release
 - fix new mods
 - mod icon
 - skill icon

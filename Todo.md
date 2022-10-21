@@ -1,10 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-
-- release issue and prepare for halloween release
-- create build in Steam
-- prepare build soon so you can get approved
-- 
+- decide content of the PV to send to Switch
 
 - decide if whenever you change music volume you change the volume of only currently playing song or all of them (only currently playing should minimize cross-platform usage BUT the methods are the same I think)
 - if there is a music playing, adjust that music's volume
@@ -123,6 +119,10 @@
     - if you get rare loot, make the rare loot thing have a special animation or text
 
 - discuss
+ - New idea: roguelike deckbuilder with single player combat and transformations / character switching
+   - this is the best idea for interesting complexity with less animation costs
+   - character switching can be used to get a new hand
+   - allows you to have to maintain one deck for each form / character
  - setup webcam and think about streams
  - Option 1
    - Tactics game (trpg) => Life sim trpg => Persona-like trpg

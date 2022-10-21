@@ -48,5 +48,5 @@
 - [ ] try all settings (outside editor)
 - [ ] quit button (outside editor)
 - [ ] full version is not demo
-- Run unityzip.sh
-- Upload on Steam
+- [ ] Run unityzip.sh
+- [ ] Upload on Steam
