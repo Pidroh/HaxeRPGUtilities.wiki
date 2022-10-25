@@ -1,5 +1,6 @@
 # TODO
 ```
+- binding to sprite sheet in skeleton
 - read fire effect sprite sheet in-game
 - code to read sprite sheet
 - sprite sheet database in spine 
