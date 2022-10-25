@@ -1,5 +1,6 @@
 # TODO
 ```
+- support for custom hit animation
 - array of SKILL TO HIT ANIMATION
 - use pixage to create the spell effects in common assets
 - fire attack animation on spine
