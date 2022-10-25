@@ -1342,9 +1342,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.56467944"
-     inkscape:cx="25575.573"
-     inkscape:cy="-4289.1592"
+     inkscape:zoom="0.36359311"
+     inkscape:cx="21920.107"
+     inkscape:cy="-1438.4211"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -1372,6 +1372,31 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1">
+    <rect
+       style="opacity:0.812065;fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.73678;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect68260"
+       width="198.26321"
+       height="63.04834"
+       x="6367.6455"
+       y="-1178.8514" />
+    <rect
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.18993;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect30239-9"
+       width="217.17924"
+       height="100.87392"
+       x="5731.248"
+       y="-991.90198"
+       inkscape:export-filename="C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\promo\halloween\steam460.png"
+       inkscape:export-xdpi="53.505737"
+       inkscape:export-ydpi="53.505737" />
+    <image
+       width="365.56128"
+       height="170.26608"
+       preserveAspectRatio="none"
+       xlink:href="bg.png"
+       id="image63537"
+       x="5184.1289"
+       y="-644.67792" />
     <rect
        style="opacity:0.812065;fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.42238;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="rect68260-6"
@@ -1408,6 +1433,14 @@
        x="4846.3169"
        y="-574.25061" />
     <image
+       width="314.23291"
+       height="146.35907"
+       preserveAspectRatio="none"
+       xlink:href="bg.png"
+       id="image4081-1-6"
+       x="5727.7183"
+       y="-513.43243" />
+    <image
        width="431.29428"
        height="502.20572"
        preserveAspectRatio="none"
@@ -1416,14 +1449,6 @@
        x="4730.7451"
        y="-595.67413" />
     <image
-       width="365.56128"
-       height="170.26608"
-       preserveAspectRatio="none"
-       xlink:href="bg.png"
-       id="image63537"
-       x="5184.1289"
-       y="-644.67792" />
-    <image
        width="280.42981"
        height="130.61473"
        preserveAspectRatio="none"
@@ -1431,13 +1456,6 @@
        id="image68134"
        x="6366.7773"
        y="-1223.7462" />
-    <rect
-       style="opacity:0.812065;fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.73678;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       id="rect68260"
-       width="198.26321"
-       height="63.04834"
-       x="6367.6455"
-       y="-1178.8514" />
     <image
        width="280.42981"
        height="130.61473"
@@ -1486,6 +1504,14 @@
        id="image67270"
        x="5628.1821"
        y="-1019.1863" />
+    <image
+       width="534.80164"
+       height="622.73126"
+       preserveAspectRatio="none"
+       xlink:href="com%20%20sangue%20-%20sem%20fundo_hallow.png"
+       id="image67270-1"
+       x="6305.9893"
+       y="-1232.8173" />
     <image
        width="314.23291"
        height="146.35907"
@@ -4736,7 +4762,7 @@
     </g>
     <g
        id="g30227-0"
-       transform="matrix(1.3251519,0,0,1.3251519,2730.5004,-570.32331)"
+       transform="matrix(1.3251519,0,0,1.3251519,3006.5329,-338.98183)"
        style="opacity:1">
       <g
          id="g30201-3"
@@ -5207,16 +5233,6 @@
          x="1244.5546"
          y="378.27985" />
     </g>
-    <rect
-       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:1.18993;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       id="rect30239-9"
-       width="217.17924"
-       height="100.87392"
-       x="5731.248"
-       y="-991.90198"
-       inkscape:export-filename="C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\update_capsule.png"
-       inkscape:export-xdpi="53.505737"
-       inkscape:export-ydpi="53.505737" />
     <image
        width="404.02258"
        height="621.93506"

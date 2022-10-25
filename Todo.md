@@ -1,6 +1,41 @@
 # GOAL: Steam beta with test achievements
 ```
-- decide content of the PV to send to Switch
+- sprite sheet database in spine 
+- rendering code in spine for sprite sheet animation
+- fire attack animation on spine
+- fire attack in-game
+
+
+# SPRITE SHEET SYSTEM SPECIFICATION
+You define a sprite sheet in-code that will go through an array of sprites. You can access sprite sheet information through a string key. If a skeleton has a slot named "sps:", that means that slot is actually for rendering sprite sheets. You will use alpha to go through the animation. So if alpha is 0 to 255, and the sprites are 1 to 10, alpha 0 is sprite 1. Alpha 128 is sprite 5. And so on.
+
+- thunder attack
+- ice attack
+
+
+- current roadmap
+ - ice attack
+ - thunder attack
+ - slash skills animation
+ - special animation for heavy slash and darkness
+ - buff effect
+ - debuff effect
+ - name of skill on skill use somewhere
+ - decide if enough or if will include more
+   - effect on button press
+   - special effect on button press ()
+
+## Possible polish 
+- 
+
+## Battle animations I want to include guaranteed
+ - ice effect
+ - thunder effect
+ - fire effect
+ - buff effect
+ - debuff effect
+ - two normal attack animations that change randomly
+ - two different slash attack animations for the different slashes
 
 - decide if whenever you change music volume you change the volume of only currently playing song or all of them (only currently playing should minimize cross-platform usage BUT the methods are the same I think)
 - if there is a music playing, adjust that music's volume
