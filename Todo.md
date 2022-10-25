@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- rendering code in spine for sprite sheet animation
 - fire attack animation on spine
 - use pixage to create the spell effects in common assets
 - fire attack in-game
