@@ -1,5 +1,7 @@
 # TODO
 ```
+- code to read sprite sheet
+- sprite sheet database in spine 
 - possibly merge halloween into main
 - create new branch
 - build 0.31R uploaded but not published
