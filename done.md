@@ -1,5 +1,6 @@
 # TODO
 ```
+- read fire effect sprite sheet in-game
 - code to read sprite sheet
 - sprite sheet database in spine 
 - possibly merge halloween into main
