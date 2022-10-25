@@ -1,5 +1,6 @@
 # TODO
 ```
+- use pixage to create the spell effects in common assets
 - fire attack animation on spine
 - rendering code in spine for sprite sheet animation
 - binding to sprite sheet in skeleton

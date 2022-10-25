@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- use pixage to create the spell effects in common assets
 - fire attack in-game
 
 
