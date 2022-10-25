@@ -1,5 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
+- support for custom hit animation
 - fire attack in-game
 
 
