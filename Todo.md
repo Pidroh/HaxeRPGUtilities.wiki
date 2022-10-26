@@ -1,11 +1,11 @@
 # GOAL: Steam beta with test achievements
 ```
+- normal slash be attack anim2
+- heavy slash and darkness be anim3
+- 
 
 # SPRITE SHEET SYSTEM SPECIFICATION
 You define a sprite sheet in-code that will go through an array of sprites. You can access sprite sheet information through a string key. If a skeleton has a slot named "sps:", that means that slot is actually for rendering sprite sheets. You will use alpha to go through the animation. So if alpha is 0 to 255, and the sprites are 1 to 10, alpha 0 is sprite 1. Alpha 128 is sprite 5. And so on.
-
-- thunder attack
-- ice attack
 
 
 - current roadmap

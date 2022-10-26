@@ -1,5 +1,8 @@
 # TODO
 ```
+- attack slash anim 3 spine
+- attack slash anim 2 spine
+- attack slash anim 1 spine
 - thunder attack in game
 - ice attack in game
 - thunder attack spine
