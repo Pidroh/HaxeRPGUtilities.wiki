@@ -1,5 +1,9 @@
 # TODO
 ```
+- thunder attack in game
+- ice attack in game
+- thunder attack spine
+- ice attack spine
 - load ice and thunder sprite sheets by splicing
 - code support for splicing a sprite instead of each frame an iamge
 - regen on pixage
