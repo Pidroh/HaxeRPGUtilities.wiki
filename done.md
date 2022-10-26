@@ -1,5 +1,6 @@
 # TODO
 ```
+- code support for splicing a sprite instead of each frame an iamge
 - regen on pixage
 - sprites for ice and thunder
 - fire attack in-game
