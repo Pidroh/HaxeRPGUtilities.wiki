@@ -1,8 +1,12 @@
 # GOAL: Steam beta with test achievements
 ```
-- sprites for ice and thunder
+- regen on pixage
+- code support for splicing a sprite instead of each frame an iamge
+- load ice and thunder sprite sheets by splicing
 - ice attack spine
 - thunder attack spine
+- ice attack in game
+- thunder attack in game
 
 # SPRITE SHEET SYSTEM SPECIFICATION
 You define a sprite sheet in-code that will go through an array of sprites. You can access sprite sheet information through a string key. If a skeleton has a slot named "sps:", that means that slot is actually for rendering sprite sheets. You will use alpha to go through the animation. So if alpha is 0 to 255, and the sprites are 1 to 10, alpha 0 is sprite 1. Alpha 128 is sprite 5. And so on.

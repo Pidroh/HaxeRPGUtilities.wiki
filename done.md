@@ -1,5 +1,6 @@
 # TODO
 ```
+- sprites for ice and thunder
 - fire attack in-game
 - support for custom hit animation
 - array of SKILL TO HIT ANIMATION
