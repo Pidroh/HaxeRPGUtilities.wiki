@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- regen on pixage
 - code support for splicing a sprite instead of each frame an iamge
 - load ice and thunder sprite sheets by splicing
 - ice attack spine

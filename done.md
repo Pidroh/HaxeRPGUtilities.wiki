@@ -1,5 +1,6 @@
 # TODO
 ```
+- regen on pixage
 - sprites for ice and thunder
 - fire attack in-game
 - support for custom hit animation

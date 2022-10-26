@@ -11,6 +11,8 @@ FileVersion=1.1.0.1
 <IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\spells\\fxFire10.png>
 <IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\spells\\fxFire11.png>
 <IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\spells\\fxFire12.png>
+<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\spells\\fxIce.png>
+<IMAGE:C:\Users\user\Documents\gamedev\_haxe\HaxeRPGUtilities.wiki\spells\\fxThunder.png>
 <EFFECT:effect_scale>
 {
 	selection_edgesize=1;
@@ -139,7 +141,7 @@ FileVersion=1.1.0.1
 	inputwhite=255;
 	selectioncolor_red=255;
 	selectionrangemaxthreshold=100;
-	brightness=0;
+	brightness=0.55;
 	selection_edgethreshold=50;
 	inputblack=0;
 	selectioncolor_green=255;
@@ -267,6 +269,34 @@ FileVersion=1.1.0.1
 	blendingamount=100;
 	selectionrangeminthreshold=0;
 	uniqueid="DM281134497743333632k921";
+};
+<EFFECT:effect_huesaturation>
+{
+	selection_edgesize=1;
+	inputlayername="Previous module";
+	selection=1;
+	selectioncolor_blue=255;
+	enabled=0;
+	blendingmode=1;
+	selectioncolorthreshold=100;
+	group_id="none";
+	vibrance=1.15;
+	caption="HUE/SATURATION";
+	selectionfeather=0;
+	selectiontype=0;
+	selectioncolor_red=255;
+	saturation=1.30;
+	selectionrangemaxthreshold=100;
+	selection_edgethreshold=50;
+	selectioncolor_green=255;
+	inputlayerid="prev";
+	selection_brushsize=10;
+	hue=0;
+	blendingamount=100;
+	selectionrangeminthreshold=0;
+	uniqueid="Xa569283981912207296p175";
+	temperature=3414;
+	blending=1;
 };
 <EFFECT:effect_pixelate_1>
 {
