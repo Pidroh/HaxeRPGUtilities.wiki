@@ -1,5 +1,7 @@
 # TODO
 ```
+- heavy slash and darkness be anim3
+- normal slash be attack anim2
 - attack slash anim 3 spine
 - attack slash anim 2 spine
 - attack slash anim 1 spine
