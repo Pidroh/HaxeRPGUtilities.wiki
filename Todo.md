@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- load ice and thunder sprite sheets by splicing
 - ice attack spine
 - thunder attack spine
 - ice attack in game

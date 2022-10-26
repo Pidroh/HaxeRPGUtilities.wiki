@@ -1,5 +1,6 @@
 # TODO
 ```
+- load ice and thunder sprite sheets by splicing
 - code support for splicing a sprite instead of each frame an iamge
 - regen on pixage
 - sprites for ice and thunder
