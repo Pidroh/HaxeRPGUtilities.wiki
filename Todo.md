@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- random attack animation for normal attack
 - custom version of anim2 for normal slash
 - custom version of heavy slash and darkness be anim3
 - all 3 non-custom animations can be normal attack animations
