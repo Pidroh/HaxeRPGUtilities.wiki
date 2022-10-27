@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- read the effects in game
 - add the animations on spine
 - create support for self target skills to have animations
 - add the animations in-game 

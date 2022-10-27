@@ -1,5 +1,6 @@
 # TODO
 ```
+- read the effects in game
 - pixage them 
 - add fxDebuff to gri wiki (darkness animation thingy)
 - fxBuff added to gri wiki
