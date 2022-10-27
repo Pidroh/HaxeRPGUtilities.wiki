@@ -1,5 +1,7 @@
 # TODO
 ```
+- custom version of heavy slash and darkness be anim3
+- custom version of anim2 for normal slash
 - random attack animation for normal attack
 - heavy slash and darkness be anim3
 - normal slash be attack anim2
