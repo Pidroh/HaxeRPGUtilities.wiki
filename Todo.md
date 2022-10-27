@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add fxDebuff to gri wiki (darkness animation thingy)
 - pixage them 
 - read the effects in game
 - add the animations on spine

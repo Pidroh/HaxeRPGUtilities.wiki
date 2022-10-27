@@ -1,5 +1,6 @@
 # TODO
 ```
+- add fxDebuff to gri wiki (darkness animation thingy)
 - fxBuff added to gri wiki
 - custom version of heavy slash and darkness be anim3
 - custom version of anim2 for normal slash
