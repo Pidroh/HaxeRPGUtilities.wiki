@@ -1,6 +1,17 @@
 # GOAL: Steam beta with test achievements
 ```
-- debug: all 3 non-custom animations can be normal attack animations
+- add fxDebuff to gri wiki (darkness animation thingy)
+- pixage them 
+- read the effects in game
+- add the animations on spine
+- create support for self target skills to have animations
+- add the animations in-game 
+
+- extra polish:
+  - make attack animation of normal attack be random instead of sequence
+  - change position of ice and fire and thunder damage animation to be align top Y
+  - change heavy slash to have point of impact shock
+
 
 # SPRITE SHEET SYSTEM SPECIFICATION
 You define a sprite sheet in-code that will go through an array of sprites. You can access sprite sheet information through a string key. If a skeleton has a slot named "sps:", that means that slot is actually for rendering sprite sheets. You will use alpha to go through the animation. So if alpha is 0 to 255, and the sprites are 1 to 10, alpha 0 is sprite 1. Alpha 128 is sprite 5. And so on.
