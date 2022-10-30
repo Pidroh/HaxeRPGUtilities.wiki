@@ -1,5 +1,9 @@
 # TODO
 ```
+  - debuff or buff information
+  - a target
+- add an event to adding a buff which has
+- attempt to use heal and see what happens
 - add the animations on spine
 - fixed slash animation on spine
 - asked dude about unlock animation

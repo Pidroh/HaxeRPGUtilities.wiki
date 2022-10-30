@@ -1,7 +1,9 @@
 # GOAL: Steam beta with test achievements
 ```
-- attempt to use heal and see what happens
+- add hit animation to buff animation
+- add hit animation to heal animation
 - create support for self target skills to have hit animations
+- contact yohann monday morning on sunday night about the possible schedule (also has organize a bit when you can let him do the PR)
 - heal and cutting here https://pimen.itch.io/cutting-and-healing/download/eyJpZCI6NTcwMTc3LCJleHBpcmVzIjoxNjY2OTExODA5fQ%3d%3d.Z96lo2ZVffNHv6Oif4fk4mzH2XM%3d
 
 - add the animations in-game 
