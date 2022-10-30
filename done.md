@@ -1,5 +1,7 @@
 # TODO
 ```
+- add hit animation to buff animation
+- debug why buff animation doesn't work
   - debuff or buff information
   - a target
 - add an event to adding a buff which has
