@@ -1,5 +1,6 @@
 # TODO
 ```
+- add the animations on spine
 - fixed slash animation on spine
 - asked dude about unlock animation
 - find out what aozora needs

@@ -1,8 +1,9 @@
 # GOAL: Steam beta with test achievements
 ```
-- add the animations on spine
+- attempt to use heal and see what happens
+- create support for self target skills to have hit animations
 - heal and cutting here https://pimen.itch.io/cutting-and-healing/download/eyJpZCI6NTcwMTc3LCJleHBpcmVzIjoxNjY2OTExODA5fQ%3d%3d.Z96lo2ZVffNHv6Oif4fk4mzH2XM%3d
-- create support for self target skills to have animations
+
 - add the animations in-game 
 
 - extra polish:
