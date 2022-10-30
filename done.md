@@ -1,5 +1,9 @@
 # TODO
 ```
+- fixed slash animation on spine
+- asked dude about unlock animation
+- find out what aozora needs
+- start aozora ginkou account process
 - read the effects in game
 - pixage them 
 - add fxDebuff to gri wiki (darkness animation thingy)
