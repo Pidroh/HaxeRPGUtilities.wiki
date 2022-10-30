@@ -1,5 +1,9 @@
 # TODO
 ```
+- add  heal animation to spine
+- setup webcam
+- contact yohann monday morning on sunday night about the possible schedule (also has organize a bit when you can let him do the PR)
+- setup webcam
 - add sprite animation for heal by loading in-code
 - add hit animation to buff animation
 - debug why buff animation doesn't work
