@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- add sprite animation for heal by loading in-code
 - add  heal animation to spine
 - add hit animation to heal animation
 - contact yohann monday morning on sunday night about the possible schedule (also has organize a bit when you can let him do the PR)

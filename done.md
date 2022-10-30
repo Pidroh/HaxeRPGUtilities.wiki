@@ -1,5 +1,6 @@
 # TODO
 ```
+- add sprite animation for heal by loading in-code
 - add hit animation to buff animation
 - debug why buff animation doesn't work
   - debuff or buff information
