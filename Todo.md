@@ -1,10 +1,9 @@
 # GOAL: Steam beta with test achievements
 ```
+- think of other polish before going to extra optional
 - I want to make HEAL and BUFFs usable IF it's not on rest mode or sleep mode or exploration mode AND there is an enemy that will be fought
 
-- add the animations in-game 
-
-- extra polish:
+- extra optional polish:
   - make attack animation of normal attack be random instead of sequence
   - change position of ice and fire and thunder damage animation to be align top Y
   - change heavy slash to have point of impact shock

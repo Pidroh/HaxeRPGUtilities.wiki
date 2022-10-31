@@ -1,5 +1,6 @@
 # TODO
 ```
+- make exploration mode turn on and turn off battle skill usable (except for cure)
 - add hit animation to heal animation
 - create method to load sprites vertically
 - add  heal animation to spine
