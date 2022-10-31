@@ -1,5 +1,6 @@
 # TODO
 ```
+- add hit animation to heal animation
 - create method to load sprites vertically
 - add  heal animation to spine
 - setup webcam

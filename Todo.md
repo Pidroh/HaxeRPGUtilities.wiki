@@ -1,9 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- add back heal animation to itch io
-- add hit animation to heal animation
-
-- heal and cutting here https://pimen.itch.io/cutting-and-healing/download/eyJpZCI6NTcwMTc3LCJleHBpcmVzIjoxNjY2OTExODA5fQ%3d%3d.Z96lo2ZVffNHv6Oif4fk4mzH2XM%3d
+- I want to make HEAL and BUFFs usable IF it's not on rest mode or sleep mode or exploration mode AND there is an enemy that will be fought
 
 - add the animations in-game 
 
