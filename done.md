@@ -1,5 +1,6 @@
 # TODO
 ```
+- create method to load sprites vertically
 - add  heal animation to spine
 - setup webcam
 - contact yohann monday morning on sunday night about the possible schedule (also has organize a bit when you can let him do the PR)

@@ -1,5 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
+- add back heal animation to itch io
 - add hit animation to heal animation
 
 - heal and cutting here https://pimen.itch.io/cutting-and-healing/download/eyJpZCI6NTcwMTc3LCJleHBpcmVzIjoxNjY2OTExODA5fQ%3d%3d.Z96lo2ZVffNHv6Oif4fk4mzH2XM%3d
