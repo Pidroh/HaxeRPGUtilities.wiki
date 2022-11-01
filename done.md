@@ -1,5 +1,10 @@
 # TODO
 ```
+- create mockup of unlock effect on inkscape
+- get reference of spinner game rpg
+- get reference of diablo immortal
+- get reference of diablo III
+- I want to make HEAL and BUFFs usable IF it's not on rest mode or sleep mode or exploration mode AND there is an enemy that will be fought
 - make exploration mode turn on and turn off battle skill usable (except for cure)
 - add hit animation to heal animation
 - create method to load sprites vertically

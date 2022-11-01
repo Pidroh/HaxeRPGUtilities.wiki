@@ -1,12 +1,25 @@
 # GOAL: Steam beta with test achievements
 ```
+- create unlock popup effect yourself
+- play my game and watch other games
+  - diablo 3
+  - clash of titans
+  - brawl stars? (their studio in general might be interesting)
+  - league of legends
+  - potionomics
 - think of other polish before going to extra optional
-- I want to make HEAL and BUFFs usable IF it's not on rest mode or sleep mode or exploration mode AND there is an enemy that will be fought
+- get equipment effect when the loot goes in
+- unlock something effect of lock break
+- unlock something unlock pop up
+
 
 - extra optional polish:
   - make attack animation of normal attack be random instead of sequence
   - change position of ice and fire and thunder damage animation to be align top Y
   - change heavy slash to have point of impact shock
+
+- bugs: 
+ - pressing tab doesn't work with keyboard
 
 
 # SPRITE SHEET SYSTEM SPECIFICATION
@@ -14,16 +27,18 @@ You define a sprite sheet in-code that will go through an array of sprites. You 
 
 
 - current roadmap
- - ice attack
- - thunder attack
- - slash skills animation
- - special animation for heavy slash and darkness
- - buff effect
- - debuff effect
  - name of skill on skill use somewhere
+ - done
+   - ice attack
+   - thunder attack
+   - slash skills animation
+   - special animation for heavy slash and darkness
+   - buff effect
+   - debuff effect
+ 
  - decide if enough or if will include more
    - effect on button press
-   - special effect on button press ()
+   - special effect on button press (??)
 
 ## Possible polish 
 - 
