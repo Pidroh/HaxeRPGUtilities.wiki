@@ -1,10 +1,10 @@
 # GOAL: Steam beta with test achievements
 ```
-- instantiate parent
 - background
 - header
 - message
-- offset everybody
+- offset parent to screen
+- offset everybody else
 - code to show message on tabs
 - think about unlock animation pixel art thing
 
