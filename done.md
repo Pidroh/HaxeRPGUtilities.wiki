@@ -1,5 +1,6 @@
 # TODO
 ```
+- call gri unlock setup view at title screen
 - instantiate gri unlock somewhere
 - offset everybody else
 - offset parent to screen
