@@ -1,5 +1,6 @@
 # TODO
 ```
+- instante notification system thingy somewhere (create gri notification class? Or gri unlock central or something)
 - queue notification function
 - remove from active tag invisible
 - remove from active time up

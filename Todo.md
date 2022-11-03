@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- instante notification system thingy somewhere (create gri notification class? Or gri unlock central or something)
 - instantiate parent
 - background
 - header
