@@ -1,5 +1,6 @@
 # TODO
 ```
+- offset everybody else
 - offset parent to screen
 - message
 - header

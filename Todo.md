@@ -1,9 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- start stream
-
-- offset everybody else
-- 
+- instantiate gri unlock somewhere
+- call gri unlock setup view at title screen
 - code to show message as soon as tab unlock (temporary)
 - code to show message as soon as skill slot is unlocked
 - end stream
