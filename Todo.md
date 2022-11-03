@@ -1,9 +1,13 @@
 # GOAL: Steam beta with test achievements
 ```
 - start stream
-- offset parent to screen
+
 - offset everybody else
-- code to show message on tabs
+- 
+- code to show message as soon as tab unlock (temporary)
+- code to show message as soon as skill slot is unlocked
+- end stream
+
 - think about unlock animation pixel art thing
 
 # NOTES
