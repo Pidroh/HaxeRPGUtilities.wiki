@@ -1,5 +1,8 @@
 # TODO
 ```
+- fade out
+- keep
+- fade in
 - logic to show message
 - logic to start showing message
 - method to queue notification

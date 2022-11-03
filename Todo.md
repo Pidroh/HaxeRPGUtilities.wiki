@@ -1,8 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- fade in
-- keep
-- fade out
+- all 3 state transitions
 - remove from queue
 - remove from active time up
 - remove from active tag invisible
