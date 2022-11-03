@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- make sure it is above more things in-screen 
 - find out why not updating tab unlock
 - consider starting the tab buttons as visible since it is bugging (might not work well)
 - code to show message as soon as skill slot is unlocked

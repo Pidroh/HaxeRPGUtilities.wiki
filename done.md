@@ -1,5 +1,6 @@
 # TODO
 ```
+- make sure it is above more things in-screen 
 - code to show message as soon as tab unlock (temporary)
 - call gri unlock setup view at title screen
 - instantiate gri unlock somewhere
