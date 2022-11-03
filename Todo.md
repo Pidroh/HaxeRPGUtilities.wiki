@@ -1,7 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- remove from active tag invisible
-
+- queue notification function
 - think about unlock animation pixel art thing
 
 # NOTES

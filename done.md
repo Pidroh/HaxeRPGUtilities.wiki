@@ -1,5 +1,6 @@
 # TODO
 ```
+- remove from active tag invisible
 - remove from active time up
 - remove from queue
 - all 3 state transitions
