@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- remove from active time up
 - remove from active tag invisible
 
 - think about unlock animation pixel art thing
