@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- all 3 state transitions
-- remove from queue
 - remove from active time up
 - remove from active tag invisible
 

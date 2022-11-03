@@ -1,5 +1,7 @@
 # TODO
 ```
+- remove from queue
+- all 3 state transitions
 - fade out
 - keep
 - fade in
