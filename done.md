@@ -1,5 +1,10 @@
 # TODO
 ```
+- logic to show message
+- logic to start showing message
+- method to queue notification
+- created notificationmessage class
+- check for existing notification systems in the codebase
 - create mockup of unlock effect on inkscape
 - get reference of spinner game rpg
 - get reference of diablo immortal

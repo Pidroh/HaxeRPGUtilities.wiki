@@ -1,5 +1,51 @@
 # GOAL: Steam beta with test achievements
 ```
+- fade in
+- keep
+- fade out
+- remove from queue
+- remove from active time up
+- remove from active tag invisible
+
+- think about unlock animation pixel art thing
+
+# NOTES
+
+UNLOCK SYSTEM:
+ - I need to figure out a way to draw sprite sheets without using spine skeletons which are "expensive"
+ - I think I'll just create a system that will swap an UIelement STYLE SPRITE to the sprites in a sprite sheet
+  - I can add the sprite sheet "receiver" as an offset to the tab buttons
+  - in the future, to the arcania UI aswell
+ - needs retention (separated by character so not in general settings save)
+
+NEW MESSAGE SYSTEM
+- Need retention so you have to figure that out
+- NOtifications need to not be shown if they are in the wrong tab
+- if you see SOME (more than 30%?) of a message, it can get skipped by changing tabs
+- notifications use a Spine skeleton for rendering with an animation and all
+- No reason to support multiple messages output places right now
+
+NOTIFICATION MESSAGE WITH SPINE AND RETENTION:
+
+## TAG UNLOCK+NOTIFICATION SYSTEM (SEPARATED)
+- You have the tab system which has tab visibility control done through battle actions
+- You need to communicate with the notification system to inform the system if it wants to unlock something
+- if it is LOCKED but it wants to be visible, it changes state to UNLOCK_REQUEST
+- if you hover with mouse or keyboard, it changes state from UNLOCK_REQUEST to UNLOCK_ANIMATION
+
+## REQUIREMENTS:
+- State 1 : LOCKED (old invisible)
+- State 2 : UNLOCK_REQUEST
+  - if you reload the game, it is still in unlock request 
+  - lock starts going crazy loop
+- State 3 : UNLOCK_ANIMATION
+  - lock explode animation
+     after: CHANGE TO UNLOCKED
+  - if you load the game during the animation, you can see the aanimation again
+- State 4 : UNLOCKED            
+  - it loads the notification when it enters this state  
+  - if you reload the game it doesn't show you again
+
 - create unlock popup effect yourself
 - play my game and watch other games
   - diablo 3
