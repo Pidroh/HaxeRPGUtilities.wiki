@@ -1,8 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- background
-- header
-- message
+- start stream
 - offset parent to screen
 - offset everybody else
 - code to show message on tabs

@@ -1,5 +1,8 @@
 # TODO
 ```
+- message
+- header
+- background
 - instantiate parent
 - instante notification system thingy somewhere (create gri notification class? Or gri unlock central or something)
 - queue notification function
