@@ -1,5 +1,7 @@
 # TODO
 ```
+- find out why not updating tab unlock
+- consider starting the tab buttons as visible since it is bugging (might not work well)
 - make sure it is above more things in-screen 
 - code to show message as soon as tab unlock (temporary)
 - call gri unlock setup view at title screen

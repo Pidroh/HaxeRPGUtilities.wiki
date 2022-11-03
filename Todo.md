@@ -1,9 +1,7 @@
 # GOAL: Steam beta with test achievements
 ```
-- find out why not updating tab unlock
-- consider starting the tab buttons as visible since it is bugging (might not work well)
+- enforce alpha in message
 - code to show message as soon as skill slot is unlocked
-- end stream
 
 - think about unlock animation pixel art thing
 
