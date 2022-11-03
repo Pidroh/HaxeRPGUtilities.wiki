@@ -1,6 +1,8 @@
 # GOAL: Steam beta with test achievements
 ```
-- code to show message as soon as tab unlock (temporary)
+- make sure it is above more things in-screen 
+- find out why not updating tab unlock
+- consider starting the tab buttons as visible since it is bugging (might not work well)
 - code to show message as soon as skill slot is unlocked
 - end stream
 
@@ -492,6 +494,7 @@ NEXT ACTION POSSIBITLIEIS
 # 
 
 # TO DISCUSS
+- use job system game could use Loop Hero palette
 - Look at google docs game structure and decide next game to play
 - next game:
   - I want to do the job system sphere grid without a tactics battle system
