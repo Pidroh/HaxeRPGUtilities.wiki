@@ -1,5 +1,6 @@
 # TODO
 ```
+- queue notification function
 - remove from active tag invisible
 - remove from active time up
 - remove from queue

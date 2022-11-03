@@ -1,6 +1,12 @@
 # GOAL: Steam beta with test achievements
 ```
-- queue notification function
+- instante notification system thingy somewhere (create gri notification class? Or gri unlock central or something)
+- instantiate parent
+- background
+- header
+- message
+- offset everybody
+- code to show message on tabs
 - think about unlock animation pixel art thing
 
 # NOTES
