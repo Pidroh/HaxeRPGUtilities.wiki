@@ -1,6 +1,6 @@
 # GOAL: Steam beta with test achievements
 ```
-- code to show message as soon as skill slot is unlocked
+- code to show message 
 
 - think about unlock animation pixel art thing
 
@@ -210,6 +210,15 @@ You define a sprite sheet in-code that will go through an array of sprites. You 
     - if you get rare loot, make the rare loot thing have a special animation or text
 
 - discuss
+ - Soda Dungeon with light persona elements and job system (?)
+   - or maybe just a adventure guild upgrade element which could be used in the persona game?
+   - Loop hero is too complex 
+   - Fantasies
+     - tavern owner
+     - guild leader
+     - Commander
+     - black smith who hires adventurers
+     - The black smith and the high schooler
  - Loop Hero Multiple heroes => Loop Hero with job system
    - possibly some light dating sim instead of town building
  - FTL but there are no ship battles, just RPG battles

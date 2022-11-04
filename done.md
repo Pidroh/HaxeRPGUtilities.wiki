@@ -1,5 +1,6 @@
 # TODO
 ```
+- code to show message as soon as skill slot is unlocked
 - enforce alpha in message
 - find out why not updating tab unlock
 - consider starting the tab buttons as visible since it is bugging (might not work well)
