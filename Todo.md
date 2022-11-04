@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 ```
-- enforce alpha in message
 - code to show message as soon as skill slot is unlocked
 
 - think about unlock animation pixel art thing
@@ -211,6 +210,12 @@ You define a sprite sheet in-code that will go through an array of sprites. You 
     - if you get rare loot, make the rare loot thing have a special animation or text
 
 - discuss
+ - Loop Hero Multiple heroes => Loop Hero with job system
+   - possibly some light dating sim instead of town building
+ - FTL but there are no ship battles, just RPG battles
+   - Black background for battles
+   - Can keep character progress between runs
+   - harder routes (?) since you grow stronger
  - New idea: roguelike deckbuilder with single player combat and transformations / character switching
    - this is the best idea for interesting complexity with less animation costs
    - character switching can be used to get a new hand

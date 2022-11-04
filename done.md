@@ -1,5 +1,6 @@
 # TODO
 ```
+- enforce alpha in message
 - find out why not updating tab unlock
 - consider starting the tab buttons as visible since it is bugging (might not work well)
 - make sure it is above more things in-screen 
