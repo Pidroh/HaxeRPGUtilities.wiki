@@ -1,8 +1,15 @@
 # GOAL: Steam beta with test achievements
-```
-- code to show message 
-
+$$$$$
+- skill for darkness is broken show correct animation and add it to the video
+- create video for basic attacks
+- think about creating video for the dude
+ - do explain about the situation with the lock and the extra sound effect
+- fix magic spells
+- maybe not show the unknown tab AT ALL in the trailer
+  - hard to market
 - think about unlock animation pixel art thing
+
+- despell icon broke somehow
 
 # NOTES
 
@@ -505,6 +512,7 @@ NEXT ACTION POSSIBITLIEIS
 # 
 
 # TO DISCUSS
+- final boss of chapter 3 is one child of sahi who gets absorbed by Tau
 - use job system game could use Loop Hero palette
 - Look at google docs game structure and decide next game to play
 - next game:
@@ -513,7 +521,7 @@ NEXT ACTION POSSIBITLIEIS
     - if GRI new graphics don not boost sales 
       - do a party game X party RPG battle
         - similar to dungeon soda
-        - or maybe something closer to dark souls
+        - or maybe something closer to darkest dungeon
 - auto - battle if not on battle tab
 - save nanamiyuki link somewhere. Great monsters, visual novel characters, backgrounds
   - https://nanamiyuki.com/?s=%E6%B4%9E%E7%AA%9F HAS EVERYTHING and is free

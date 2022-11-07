@@ -1,5 +1,6 @@
 # TODO
-```
+$$$$$
+- created video just for skills
 - code to show message as soon as skill slot is unlocked
 - enforce alpha in message
 - find out why not updating tab unlock
