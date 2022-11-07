@@ -1,14 +1,13 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- skill for darkness is broken show correct animation and add it to the video
+- video for darkness
 - create video for basic attacks
 - think about creating video for the dude
  - do explain about the situation with the lock and the extra sound effect
 - fix magic spells
 - maybe not show the unknown tab AT ALL in the trailer
   - hard to market
-- think about unlock animation pixel art thing
-
+- think about unlock animation pixel art thing implementation
 - despell icon broke somehow
 
 # NOTES

@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- skill for darkness is broken show correct animation 
 - created video just for skills
 - code to show message as soon as skill slot is unlocked
 - enforce alpha in message
