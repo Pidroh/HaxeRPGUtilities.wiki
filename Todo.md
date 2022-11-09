@@ -1,14 +1,82 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- video for darkness
-- create video for basic attacks
-- think about creating video for the dude
- - do explain about the situation with the lock and the extra sound effect
+- create ui element lock system integration class
+- create constants for the lock states
+- create class for the sprite sheet 
+- create the class for a unit of the lock system
+- create persistence unit for the lock system typedef
+- have a map of persistence units as a typedef too
+- create register method for the lock system
+- instantiate lock system on gri control
+- tab buttons should be not visibility controled by the battle manager
+- compare the bool from the battle manager with the lock change bool
+- create GriLockControl
+- have an array of locks each one for each tab button inside new gri lock control
+- when it wants to unlock, compare with hovered, go to "unlock animation" state
+- figure out how to do the sprite sheet animation delta time management (separate management or update the delta inside the lock system)
+- start animation for the sprite sheet
+- have a timer for the final notification of the unlock
+
+
+
+
+
+- create system to swap sprite of uielement for sprite sheet
+
+
+
+- GRI: Furikaeri? Started from a clear goal: infinite game with interesting equipment choices
+- instructions for SFX
+  - if possible put the audio added to the video (can pay a little extra)
+    - doesn't have to put audio in the whole video, just one sample is enough
+  - how do revisions work?
+  - how much directing should I do for each sound?
+  - specific questions:
+    - hurt soudns should feel meaty and cutting through living flesh (blood effects might be added later)
+    - UI sounds serious sounds and realistic sounds are better, high frequency sounds can be annoying but I trust the professional
+- what is a good hover soudn? I feel like I had heard one before but forgot where I heard it...
+- figure out what to do next (lock animation higher priority?)
 - fix magic spells
 - maybe not show the unknown tab AT ALL in the trailer
   - hard to market
 - think about unlock animation pixel art thing implementation
 - despell icon broke somehow
+- create market plan for press coverage and showing the game to nintendo
+
+## SFX list
+### MISC
+Mouse hovers over a button 
+Change tab (change UI mode, change equipment set, same sound)
+Pressing disabled button
+### Battle
+slash (all 3 normal attacks same)
+change area (steps)
+Get loot
+Get gold (similar to diablo get gold sound?)
+Upgrade item (same as enhance item)
+Area clear effect
+Hero get hurt
+Enemy get hurt
+Enemy die
+Hero resting (when the hero is sleeping, maybe no sound here is better)
+Hero recovering (recovering loop sound, nothing too strong, maybe something similar to the super metroid elevator sound)
+#### Skills:
+- special slash (all 3 same)
+- red slash
+- black slash
+- fire
+- ice
+- thunder
+- buff
+- debuff
+- heal
+- skill use(short sound common to all skills ?)
+### Equip
+Equip item
+Sell item (same as sell all)
+Enhance item (same as upgrade item)
+### Story
+Advance message
 
 # NOTES
 
@@ -216,6 +284,8 @@ You define a sprite sheet in-code that will go through an array of sprites. You 
     - if you get rare loot, make the rare loot thing have a special animation or text
 
 - discuss
+ - https://store.steampowered.com/news/app/1535210/view/3398555399431443926 -> I should format my announcements similarly to this!!
+   
  - Soda Dungeon with light persona elements and job system (?)
    - or maybe just a adventure guild upgrade element which could be used in the persona game?
    - Loop hero is too complex 

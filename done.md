@@ -1,5 +1,24 @@
 # TODO
 $$$$$
+- create reusable lock system model class
+- monster: finish up registering kick
+- do explain about the situation with the lock and the extra sound effect
+- list out sounds as you watch the videos
+- share the video folder
+- list out sounds as you watch the videos
+- name videos
+- think about creating video for the dude
+- story footage
+ - upgrade wallet
+ - upgrade equipment (same sound as enhance)
+ - get money
+- triple choice
+ - change between sets, navigate with keyboard
+ - equip, dequip, change between modes, sell, upgrade, sell all (same sound as sell)
+- equipment screen footage
+- area clear effect footage
+- create video for basic attacks
+- video for darkness
 - skill for darkness is broken show correct animation 
 - created video just for skills
 - code to show message as soon as skill slot is unlocked
