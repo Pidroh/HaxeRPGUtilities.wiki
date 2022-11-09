@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- instantiate gri lock control on gri control
-- tab buttons should be not visibility controled by the battle manager
 - compare the bool from the battle manager with the lock change bool
 - have an array of locks each one for each tab button inside new gri lock control
 - when it wants to unlock, compare with hovered, go to "unlock animation" state
