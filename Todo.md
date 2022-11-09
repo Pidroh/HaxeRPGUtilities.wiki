@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- create class for the sprite sheet 
 - create the class for a unit of the lock system
 - create persistence unit for the lock system typedef
 - have a map of persistence units as a typedef too

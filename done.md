@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- create class for the sprite sheet 
 - create constants for the lock states
 - create ui element lock system integration class
 - create reusable lock system model class
