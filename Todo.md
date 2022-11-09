@@ -1,10 +1,9 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- create register method for the lock system
-- instantiate lock system on gri control
+- create GriLockControl
+- instantiate gri lock control on gri control
 - tab buttons should be not visibility controled by the battle manager
 - compare the bool from the battle manager with the lock change bool
-- create GriLockControl
 - have an array of locks each one for each tab button inside new gri lock control
 - when it wants to unlock, compare with hovered, go to "unlock animation" state
 - figure out how to do the sprite sheet animation delta time management (separate management or update the delta inside the lock system)

@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- create register method for the lock system
 - have a map of persistence units
 - create persistence unit for the lock system typedef
 - create the class for a unit of the lock system
