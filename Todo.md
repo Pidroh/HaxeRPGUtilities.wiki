@@ -1,8 +1,5 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- create the class for a unit of the lock system
-- create persistence unit for the lock system typedef
-- have a map of persistence units as a typedef too
 - create register method for the lock system
 - instantiate lock system on gri control
 - tab buttons should be not visibility controled by the battle manager

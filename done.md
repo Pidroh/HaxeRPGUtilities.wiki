@@ -1,5 +1,8 @@
 # TODO
 $$$$$
+- have a map of persistence units
+- create persistence unit for the lock system typedef
+- create the class for a unit of the lock system
 - create class for the sprite sheet 
 - create constants for the lock states
 - create ui element lock system integration class
