@@ -1,7 +1,5 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- create ui element lock system integration class
-- create constants for the lock states
 - create class for the sprite sheet 
 - create the class for a unit of the lock system
 - create persistence unit for the lock system typedef
