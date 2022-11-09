@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- create GriLockControl
 - instantiate gri lock control on gri control
 - tab buttons should be not visibility controled by the battle manager
 - compare the bool from the battle manager with the lock change bool

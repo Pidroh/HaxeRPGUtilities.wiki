@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- create GriLockControl
 - create register method for the lock system
 - have a map of persistence units
 - create persistence unit for the lock system typedef
