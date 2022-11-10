@@ -1,10 +1,15 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- check how tab visibility is being update now and also call a method inside gri unlock control
-- have an array of locks each one for each tab button inside new gri lock control
-- when it wants to unlock, compare with hovered, go to "unlock animation" state
-- figure out how to do the sprite sheet animation delta time management (separate management or update the delta inside the lock system)
+
+# sprite sheet animation
+
+
+- design sprite sheet animation system @_@
+  - figure out how to do the sprite sheet animation delta time management (separate management or update the delta inside the lock system)
+- create lock child when registering lock
 - start animation for the sprite sheet
+
+- when it wants to unlock, compare with hovered, go to "unlock animation" state
 - have a timer for the final notification of the unlock
 
 
@@ -12,6 +17,7 @@ $$$$$
 
 
 - create system to swap sprite of uielement for sprite sheet
+
 
 
 

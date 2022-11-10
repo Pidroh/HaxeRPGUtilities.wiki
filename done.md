@@ -1,5 +1,8 @@
 # TODO
 $$$$$
+- change to WANT_TO_UNLOCK when appropriate
+- have an array of locks each one for each tab button inside new gri lock control
+- check how tab visibility is being update now and also call a method inside gri unlock control
 - call setup methods for locks on each tab
 - created tab buttons fields for gri view
 - tab buttons should be not visibility controled by the battle manager
