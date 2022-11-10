@@ -1,6 +1,6 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- compare the bool from the battle manager with the lock change bool
+- check how tab visibility is being update now and also call a method inside gri unlock control
 - have an array of locks each one for each tab button inside new gri lock control
 - when it wants to unlock, compare with hovered, go to "unlock animation" state
 - figure out how to do the sprite sheet animation delta time management (separate management or update the delta inside the lock system)

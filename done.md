@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- created tab buttons fields for gri view
 - tab buttons should be not visibility controled by the battle manager
 - create GriLockControl
 - create register method for the lock system
