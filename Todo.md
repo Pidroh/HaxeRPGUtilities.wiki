@@ -1,21 +1,7 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- enforce frame replace on animation update method
-- to monster notes : Su- as translator (kinda part of the team)
-
-
-
-# sprite sheet animation design
-- should be a centralized system accessible through UIElementManager
-- should have a bool for both animation done and animationDoneThisFrame (maybe can use the same thing as the UIelement thing for state)
-
-- Ask Yuuka if she wants to do it more often
-
-- design sprite sheet animation system @_@
-  - figure out how to do the sprite sheet animation delta time management (separate management or update the delta inside the lock system)
 - create lock child when registering lock
-- start animation for the sprite sheet
-
+- start animation for the sprite sheet for want to unlock
 - when it wants to unlock, compare with hovered, go to "unlock animation" state
 - have a timer for the final notification of the unlock
 

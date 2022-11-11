@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- enforce frame replace on animation update method
 - update method
 - run_state in sprite sheet animations
 - array of Animations
