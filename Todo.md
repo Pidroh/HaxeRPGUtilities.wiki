@@ -1,7 +1,12 @@
 # GOAL: Steam beta with test achievements
 $$$$$
+- do Monster (get Yuuka translation)
+- Data for Animation with runtime data and config data (spritesheet?)
+- array of Animations
 
-# sprite sheet animation
+# sprite sheet animation design
+- should be a centralized system accessible through UIElementManager
+- should have a bool for both animation done and animationDoneThisFrame (maybe can use the same thing as the UIelement thing for state)
 
 
 - design sprite sheet animation system @_@
