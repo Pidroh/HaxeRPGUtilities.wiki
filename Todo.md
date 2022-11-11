@@ -1,13 +1,16 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- do Monster (get Yuuka translation)
-- Data for Animation with runtime data and config data (spritesheet?)
-- array of Animations
+- run_state in sprite sheet animations
+- update method
+- to monster notes : Su- as translator (kinda part of the team)
+
+
 
 # sprite sheet animation design
 - should be a centralized system accessible through UIElementManager
 - should have a bool for both animation done and animationDoneThisFrame (maybe can use the same thing as the UIelement thing for state)
 
+- Ask Yuuka if she wants to do it more often
 
 - design sprite sheet animation system @_@
   - figure out how to do the sprite sheet animation delta time management (separate management or update the delta inside the lock system)

@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- array of Animations
+- Data for Animation with runtime data and config data (spritesheet?)
 - Instantiate it in UIElementManager
 - create SpriteSheetManager class
 - change to WANT_TO_UNLOCK when appropriate
