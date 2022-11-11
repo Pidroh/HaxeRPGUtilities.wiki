@@ -1,6 +1,6 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- update method
+- enforce frame replace on animation update method
 - to monster notes : Su- as translator (kinda part of the team)
 
 
