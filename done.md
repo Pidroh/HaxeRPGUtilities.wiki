@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- run_state in sprite sheet animations
 - array of Animations
 - Data for Animation with runtime data and config data (spritesheet?)
 - Instantiate it in UIElementManager

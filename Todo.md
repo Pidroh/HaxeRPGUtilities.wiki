@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- run_state in sprite sheet animations
 - update method
 - to monster notes : Su- as translator (kinda part of the team)
 
