@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- start animation for the sprite sheet for want to unlock
 - when it wants to unlock, compare with hovered, go to "unlock animation" state
 - stop want to unlock animation when go into unlock animation state
 - start unlock animation
