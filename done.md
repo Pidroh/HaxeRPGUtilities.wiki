@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- create a spritesheetanimation object for both
 - register both animations 
 - create code to read the sprite sheet by copying from the code used to make sprites in Spine
 - create lock child when registering lock
