@@ -1,15 +1,15 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- create lock child when registering lock
+- create code to read the sprite sheet by copying from the code used to make sprites in Spine
+- register both animations 
 - start animation for the sprite sheet for want to unlock
 - when it wants to unlock, compare with hovered, go to "unlock animation" state
+- stop want to unlock animation when go into unlock animation state
+- start unlock animation
 - have a timer for the final notification of the unlock
 
+- "once you are a bit into the game the number of areas in Lagrima Continent gets so long, that scrolling down to the current one takes some time. Would it be possible to have them sorted DESC as default? As most of the time people will not want to go to the oldest simplest area ??"
 
-
-
-
-- create system to swap sprite of uielement for sprite sheet
 
 
 
@@ -20,6 +20,8 @@ $$$$$
     - doesn't have to put audio in the whole video, just one sample is enough
   - how do revisions work?
   - how much directing should I do for each sound?
+
+  
   - specific questions:
     - hurt soudns should feel meaty and cutting through living flesh (blood effects might be added later)
     - UI sounds serious sounds and realistic sounds are better, high frequency sounds can be annoying but I trust the professional
