@@ -1,6 +1,5 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- create code to read the sprite sheet by copying from the code used to make sprites in Spine
 - register both animations 
 - start animation for the sprite sheet for want to unlock
 - when it wants to unlock, compare with hovered, go to "unlock animation" state
