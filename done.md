@@ -1,5 +1,9 @@
 # TODO
 $$$$$
+- fixed weird animation bug
+- start unlock animation
+- stop want to unlock animation when go into unlock animation state
+- when it wants to unlock, compare with hovered, go to "unlock animation" state
 - start animation for the sprite sheet for want to unlock
 - create a spritesheetanimation object for both
 - register both animations 

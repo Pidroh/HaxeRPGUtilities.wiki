@@ -1,8 +1,8 @@
 # GOAL: Steam beta with test achievements
 $$$$$
-- when it wants to unlock, compare with hovered, go to "unlock animation" state
-- stop want to unlock animation when go into unlock animation state
-- start unlock animation
+- call locksystemui update method somewhere
+- stop hovering on the animation thing
+
 - have a timer for the final notification of the unlock
 
 - "once you are a bit into the game the number of areas in Lagrima Continent gets so long, that scrolling down to the current one takes some time. Would it be possible to have them sorted DESC as default? As most of the time people will not want to go to the oldest simplest area ??"
