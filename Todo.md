@@ -1,13 +1,30 @@
-# GOAL: Steam beta with test achievements
+# GOAL: 
 $$$$$
-- call locksystemui update method somewhere
 - stop hovering on the animation thing
 
 - have a timer for the final notification of the unlock
 
+- video edition by brazilian OR just do fiverr OR freelancer (contest with 300 dollars?)
+- consider getting steam deck for video edition
+  - should consider getting Steam deck NOW and also make sure the monitor allows for the kind of streaming you need
+- I need to organize my priorities in the roadmap and define a clear goal
+  - I am lost regarding trailer creation, Switch goal of 2022 (probably needs to be canceled, cannot make it 45 days since I still need sound, trailer and press release)
+  - The current situation is that:
+    - I benefit from polishing the game to a certain extent because it can get on Switch
+    - there is no reason to over-polish this if you can't get it on Switch guaranteed
+      - Might be better to polish only the battle
+      - If you can't get there by yourself after press release and trailer, ask for a publisher
+        - The guy on reddit posted an interesting publisher
+        - There is also the higashi hiroshima one, but I would prefer to avoid it (bad fame in the West?)
+    - There is still some stuff to do
+      - Lock system finish up
+      - align magic attack effects
+      - after you get those two done, align press-release with update
+
+
 - "once you are a bit into the game the number of areas in Lagrima Continent gets so long, that scrolling down to the current one takes some time. Would it be possible to have them sorted DESC as default? As most of the time people will not want to go to the oldest simplest area ??"
 
-
+- trailer maker list here: http://mwiebe.com/portfolio/
 
 
 

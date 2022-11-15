@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- call locksystemui update method somewhere
 - fixed weird animation bug
 - start unlock animation
 - stop want to unlock animation when go into unlock animation state
