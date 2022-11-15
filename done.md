@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- stop hovering on the animation thing
 - call locksystemui update method somewhere
 - fixed weird animation bug
 - start unlock animation

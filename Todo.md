@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- stop hovering on the animation thing
 
 - have a timer for the final notification of the unlock
 
