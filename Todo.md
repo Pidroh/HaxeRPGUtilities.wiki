@@ -1,9 +1,9 @@
 # GOAL: 
 $$$$$
-
-- have a timer for the final notification of the unlock
+- hide the sprite in the end of the animation - show it in beginning
 
 - video edition by brazilian OR just do fiverr OR freelancer (contest with 300 dollars?)
+  - might aswell consider doing it yourself since you pretty much have to record all the footage and think of the trailer story
 - consider getting steam deck for video edition
   - should consider getting Steam deck NOW and also make sure the monitor allows for the kind of streaming you need
 - I need to organize my priorities in the roadmap and define a clear goal

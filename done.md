@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- to fix the current explosion
 - stop hovering on the animation thing
 - call locksystemui update method somewhere
 - fixed weird animation bug
