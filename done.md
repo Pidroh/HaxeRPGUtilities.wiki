@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- not all tabs have lock systems
+- hide the sprite in the end of the animation - show it in beginning
 - to fix the current explosion
 - stop hovering on the animation thing
 - call locksystemui update method somewhere

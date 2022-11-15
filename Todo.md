@@ -1,10 +1,11 @@
 # GOAL: 
 $$$$$
-- hide the sprite in the end of the animation - show it in beginning
+- you need to save AND load lock information
+- edit lock default to not have white outline
 
 - video edition by brazilian OR just do fiverr OR freelancer (contest with 300 dollars?)
-  - might aswell consider doing it yourself since you pretty much have to record all the footage and think of the trailer story
-- consider getting steam deck for video edition
+  - might aswell consider doing it yourself since you pretty much have to record all the footage and think of the trailer story to get a fiverr person AND a non-fiverr is too expensive... But Freelancer might also work
+- consider getting steam deck for video edition & recording
   - should consider getting Steam deck NOW and also make sure the monitor allows for the kind of streaming you need
 - I need to organize my priorities in the roadmap and define a clear goal
   - I am lost regarding trailer creation, Switch goal of 2022 (probably needs to be canceled, cannot make it 45 days since I still need sound, trailer and press release)
@@ -22,6 +23,8 @@ $$$$$
 
 
 - "once you are a bit into the game the number of areas in Lagrima Continent gets so long, that scrolling down to the current one takes some time. Would it be possible to have them sorted DESC as default? As most of the time people will not want to go to the oldest simplest area ??"
+- add a background image on the equipment slots when there is no equip
+- 
 
 - trailer maker list here: http://mwiebe.com/portfolio/
 
