@@ -1,8 +1,13 @@
 # GOAL: 
 $$$$$
+- hide text and disable button while locked
+- right after setup everything (persistence and locks), if "want to unlock" state, start the animation
+- right after setup everything (persistence and locks), if NOT locked state and NOT want to unlock, hide the lock graphic
 - test: save AND load lock information
 - edit lock default to not have white outline
-- hide text and disable button while locked
+- support for sprite animations with scale
+- try out both of the animations with double size graphics and decide
+
 
 - video edition by brazilian OR just do fiverr OR freelancer (contest with 300 dollars?)
   - might aswell consider doing it yourself since you pretty much have to record all the footage and think of the trailer story to get a fiverr person AND a non-fiverr is too expensive... But Freelancer might also work
