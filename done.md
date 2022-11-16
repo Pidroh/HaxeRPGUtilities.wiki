@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- load from json the generalAllDimension object (initialize with size two using config array size OR hard code 2)
 - save generalalldimension
 - commit: tochuu progress on general aall dimension save
 - fix tests

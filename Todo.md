@@ -1,7 +1,6 @@
 # GOAL: 
 $$$$$
-- load from json the generalAllDimension object (initialize with size two using config array size OR hard code 2)
-- you need to save AND load lock information
+- test: save AND load lock information
 - edit lock default to not have white outline
 - hide text and disable button while locked
 
