@@ -1,11 +1,12 @@
 # GOAL: 
 $$$$$
-- tab being able to go to hidden place
 - right after setup everything (persistence and locks), if "want to unlock" state, start the animation
-- test: save AND load lock information
 - edit lock default to not have white outline
 - support for sprite animations with scale
 - try out both of the animations with double size graphics and decide
+
+- problem: tab change button does not unlock tab button (think about risou?)
+  - think about risou
 
 
 - video edition by brazilian OR just do fiverr OR freelancer (contest with 300 dollars?)
