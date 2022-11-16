@@ -1,8 +1,7 @@
 # GOAL: 
 $$$$$
-- hide text and disable button while locked
+- if unlock animation ends and is on animation unlock during update, transition to done unlocking
 - right after setup everything (persistence and locks), if "want to unlock" state, start the animation
-- right after setup everything (persistence and locks), if NOT locked state and NOT want to unlock, hide the lock graphic
 - test: save AND load lock information
 - edit lock default to not have white outline
 - support for sprite animations with scale
