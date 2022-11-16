@@ -1,7 +1,9 @@
 # GOAL: 
 $$$$$
+- save and load from json the generalAllDimension object (initialize with size two using config array size OR hard code 2)
 - you need to save AND load lock information
 - edit lock default to not have white outline
+- hide text and disable button while locked
 
 - video edition by brazilian OR just do fiverr OR freelancer (contest with 300 dollars?)
   - might aswell consider doing it yourself since you pretty much have to record all the footage and think of the trailer story to get a fiverr person AND a non-fiverr is too expensive... But Freelancer might also work

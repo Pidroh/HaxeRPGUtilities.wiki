@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- commit: tochuu progress on general aall dimension save
+- fix tests
 - not all tabs have lock systems
 - hide the sprite in the end of the animation - show it in beginning
 - to fix the current explosion
