@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- if unlock animation ends and is on animation unlock during update, transition to done unlocking
+- debug the thing below: :( not working even though implemented
 - hide text and disable button while locked, hide lock graphic if done unlocking
 - hide text support
 - make sure different dimensions are setting to different lock saves

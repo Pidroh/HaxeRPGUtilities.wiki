@@ -1,6 +1,6 @@
 # GOAL: 
 $$$$$
-- if unlock animation ends and is on animation unlock during update, transition to done unlocking
+- tab being able to go to hidden place
 - right after setup everything (persistence and locks), if "want to unlock" state, start the animation
 - test: save AND load lock information
 - edit lock default to not have white outline
