@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- if button is disabled, instead of going to the next tab, you just select the button and do not change the tab.
+- when changing tab through keyboard, overwrite the current tab number if any tab buttons are hovered
 - make the default be 2 (for now) and do an override when registering the tab lock
 - support for an override scale option when registering a lock
 - support for sprite animations with scale
