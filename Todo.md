@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- problem: lock show during story
 
 
 - video edition by brazilian OR just do fiverr OR freelancer (contest with 300 dollars?)

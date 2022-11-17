@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- problem: lock show during story
 - add tags of original to the lock graphic
 - problem: can tab during story
 - if button is disabled, instead of going to the next tab, you just select the button and do not change the tab.
