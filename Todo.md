@@ -1,12 +1,10 @@
 # GOAL: 
 $$$$$
-
-- problem: can tab during story
 - problem: lock show during story
 
 
 - video edition by brazilian OR just do fiverr OR freelancer (contest with 300 dollars?)
-  - might aswell consider doing it yourself since you pretty much have to record all the footage and think of the trailer story to get a fiverr person AND a non-fiverr is too expensive... But Freelancer might also work
+  - might aswell consider doing it yourself since you pretty much have to record all the footage and think of the trailer story to get a fiverr person AND a non-fiverr is too expensive... But Freelancer might also work, specially a contest
 - consider getting steam deck for video edition & recording
   - should consider getting Steam deck NOW and also make sure the monitor allows for the kind of streaming you need
 - I need to organize my priorities in the roadmap and define a clear goal
