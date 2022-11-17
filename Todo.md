@@ -1,6 +1,9 @@
 # GOAL: 
 $$$$$
+- add a background image on the equipment slots when there is no equip
 
+- show unlock message after you unlock the tab
+- add lock button to skill button too
 
 - video edition by brazilian OR just do fiverr OR freelancer (contest with 300 dollars?)
   - might aswell consider doing it yourself since you pretty much have to record all the footage and think of the trailer story to get a fiverr person AND a non-fiverr is too expensive... But Freelancer might also work, specially a contest
@@ -19,13 +22,9 @@ $$$$$
       - Lock system finish up
       - align magic attack effects
       - after you get those two done, align press-release with update
+ 
 
-
-- "once you are a bit into the game the number of areas in Lagrima Continent gets so long, that scrolling down to the current one takes some time. Would it be possible to have them sorted DESC as default? As most of the time people will not want to go to the oldest simplest area ??"
-- add a background image on the equipment slots when there is no equip
-- 
-
-- trailer maker list here: http://mwiebe.com/portfolio/
+- trailer maker list here: http://mwiebe.com/portfolio/ (too expensive)
 
 
 
