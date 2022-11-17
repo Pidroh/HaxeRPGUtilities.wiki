@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- support for sprite animations with scale
 - edit lock default to not have white outline
 - right after setup everything (persistence and locks), if "want to unlock" state, start the animation
 - tab being able to go to hidden place

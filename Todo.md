@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- support for sprite animations with scale
 - try out both of the animations with double size graphics and decide
 
 - problem: tab change button does not unlock tab button (think about risou?)
