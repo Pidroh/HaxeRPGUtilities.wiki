@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- edit lock default to not have white outline
+- right after setup everything (persistence and locks), if "want to unlock" state, start the animation
 - tab being able to go to hidden place
 - if unlock animation ends and is on animation unlock during update, transition to done unlocking
 - debug the thing below: :( not working even though implemented
