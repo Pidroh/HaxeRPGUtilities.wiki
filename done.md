@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- make the default be 2 (for now) and do an override when registering the tab lock
+- support for an override scale option when registering a lock
 - support for sprite animations with scale
 - edit lock default to not have white outline
 - right after setup everything (persistence and locks), if "want to unlock" state, start the animation

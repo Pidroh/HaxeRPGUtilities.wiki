@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- try out both of the animations with double size graphics and decide
 
 - problem: tab change button does not unlock tab button (think about risou?)
   - think about risou (if button disabled, maybe you just select the button instead of changing the tab, and BEFORE using the current tab, you should check if there are any tab buttons hovered, because if there are, then you can use those as a base for the keyboard base tab changing instead!! <- genius, more intuitive maybe)
