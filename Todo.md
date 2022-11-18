@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- add a background image on the equipment slots when there is no equip
 
 - show unlock message after you unlock the tab
 - add lock button to skill button too

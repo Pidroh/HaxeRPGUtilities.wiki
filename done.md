@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- add a background image on the equipment slots when there is no equip
 - "once you are a bit into the game the number of areas in Lagrima Continent gets so long, that scrolling down to the current one takes some time. Would it be possible to have them sorted DESC as default? As most of the time people will not want to go to the oldest simplest area ??"
 - problem: lock show during story
 - add tags of original to the lock graphic
