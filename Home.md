@@ -16,6 +16,24 @@ Welcome to the HaxeRPGUtilities wiki!
 
 ## NEXT VERSIONS
 
+- New animations
+- Sound effects and music
+- Small quality-of-life improvements
+--- THE SOUND OF ART UPDATE
+
+- updated screenshots of the game
+   - zoom in on the battle so it's easier to understand 
+   - zoom in on equipment choosing
+   - story
+   - zoom in on skill learning and unknown tab in general
+   - zoomed out battle screen
+--- ??
+
+- Extra story and more skills
+- offline progress?
+- localization in Japanese or chinese (pick only one at first if possible)
+- auto - battle if not on battle tab?
+--- EA VR UPDATE 2
 
 - time boost button system ???
     - time boosting action
@@ -30,10 +48,7 @@ Welcome to the HaxeRPGUtilities wiki!
     - look up buffs in Arcanum
     - use a buff related system for speeding up time in general? (smart time up system doesn't feel that good... and a bit confusing for new players too)
 
-- Extra story and more skills
-- offline progress?
-- localization in Japanese or chinese (pick only one at first if possible)
---- EA VR UPDATE 2
+
 
 
 - tentative final content of the game

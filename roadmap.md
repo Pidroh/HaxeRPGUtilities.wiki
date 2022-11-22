@@ -1,6 +1,7 @@
 # ROADMAP
-Current Goal: ???
-Concurrent Goal: Monster Card prototype
+Current Goal: Prepare GRI trailer to send to Nintendo
+Concurrent Goal: Monster Card Steam page
+Concurrent Goal 2: Decide next game structure
 
 Focus: Turn-based combat where you manage multiple builds instead of just one
 
@@ -16,10 +17,9 @@ Current Priority List:
 
 
 ## Minimum Full Version of GRI
-- 4 chapters
+- 3 chapters
 - updated capsule art (to get experience in that)
 - sounds & effects (to get experience and enhance the engine)
-- hopefully I can do one full visibility round with an update before launching
 - home.md has further info
 #### simplest minimum schedule
  - August 11 ~ September 11 

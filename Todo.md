@@ -1,6 +1,8 @@
 # GOAL: 
 $$$$$
-
+- field for notification message in lock 
+- after it transitions to unlocked after animation, play message
+- when loading and transitioning to unlocked, play message
 - show unlock message after you unlock the tab
 - add lock button to skill button too
 
@@ -288,9 +290,10 @@ You define a sprite sheet in-code that will go through an array of sprites. You 
     - if you get rare loot, make the rare loot thing have a special animation or text
 
 - discuss
- - https://store.steampowered.com/news/app/1535210/view/3398555399431443926 -> I should format my announcements similarly to this!!
+ 
    
  - Soda Dungeon with light persona elements and job system (?)
+   - playing more of Soda Dungeon shows that it is VERY content-heavy and seems hard to balance
    - or maybe just a adventure guild upgrade element which could be used in the persona game?
    - Loop hero is too complex 
    - Fantasies
@@ -351,6 +354,7 @@ You define a sprite sheet in-code that will go through an array of sprites. You 
 
 
 - once you start doing localization for real, you might have to stop putting the english pure strings in the code, because you might hurt yourself D: or just add a release check to cut off duplicate text and unused localization data... Or a playtest in portuguese?
+- - translation: https://crowdin.com/pricing#annual
 
 - options
  - remake the battle UI without updating player sprites
@@ -585,60 +589,7 @@ NEXT ACTION POSSIBITLIEIS
 # 
 
 # TO DISCUSS
-- final boss of chapter 3 is one child of sahi who gets absorbed by Tau
-- use job system game could use Loop Hero palette
-- Look at google docs game structure and decide next game to play
-- next game:
-  - I want to do the job system sphere grid without a tactics battle system
-  - if GRI new graphics work on boosting sales, do another 1X1 game using Castlevania graphics, but with improved GRI system
-    - if GRI new graphics don not boost sales 
-      - do a party game X party RPG battle
-        - similar to dungeon soda
-        - or maybe something closer to darkest dungeon
-- auto - battle if not on battle tab
-- save nanamiyuki link somewhere. Great monsters, visual novel characters, backgrounds
-  - https://nanamiyuki.com/?s=%E6%B4%9E%E7%AA%9F HAS EVERYTHING and is free
-- nanamiyuki sprites are great, you could make a solid idle game / strategy RPG using those graphics I think. The remaining issues would be the job system :( maybe you could use some kind of reincarnation system instead of character jobs
-- make your own sprite for Isabel? 
-- translation: https://crowdin.com/pricing#annual
-- zspec is an awesome user (present in r/incremental_games discord channel knows lots of games)
-- maybe a good flow is: (1) decide good high concept using Chris / vlambeer feedback (2) break the high concept down into pieces that should be developed first (3) see if you can develop the piece as idle game (4) create a marketable elevator pitch for that piece only as an idle game
-     - example: high concept: vampire strategy RPG |  strategy RPG needs to be developed  | Final Fantasy Tactics X Cookie Clicker
-- Vampire game bullshit using arcania and the same battle system with some differences?
-- List of game ideas to talk with Chris with:
-  - Vampire clan simulator (managing / crafting / building) + tactics RPG
-  - single-player classic 4X with a focus on combat
-  - Blacksmith simulator (managing + crafting) + tactics RPG
-  - King's Elite Squad - realm simulator/city builder + tactics RPG
-  - Dessert shop + turn-based / tactics RPG
-  - College life simulator + tactics RPG
-  - "Dragon Ball" simulator + tactics RPG / RPG
-- MONSTER 
-   - make sure you revise chara archetypes for guys because you need strong dude (who plays basketball?)
-   - hyper mode where you become half naked
-- Chapter 3 notes
- - Isabel finds out about a test of loyalty from saci but doesn't know what it is. She plans to prepare for it though. King lets her know of the party and that he will invite Sahi people. She then tells Saci to gather monsters to attack the town, create a distraction, make herself and her friends look like heroes and avoid whatever the King is planning. On the day of the party, though, after they defeat the monsters, the King tells Isabel that it was the children of Sahi who must have summoned the monsters and orders Isabel to kill them all. She struggles for a second but kills them for the mission, and takes their dead corpses to the king. The king says he wasn't expecting her to ACTUALLY bring the corpses. 
-- consider adding a cutscene in chapter 2 to introduce one of Isabel's sahi friends, to setup chapter 3
-- add some drop shadows to the game in the UI background, from below the screen? might give it a visual boost and separate background from not background (not sure if a good idea)
-- improving marketability of the game - switch appeal
-  - if you are thinkinking about mainly switch appeal, adding background (could be very simple ones just on hero and enemy? with fades) and battlers would be the best bet
-    - since adding new content to the game would become much harder with this, only Isabel could have the new battle UI, with Lu having the old UI and enemies
-  - if you are thinking about Steam too, not only battlers but the UI needs to be eye catching and give foresight to the experiences entailed (just increasing polish of the equipment screen and improving something about arcania might increase marketability a lot)
-- consider adding special effects - filters in Unity? like auras behind the player or something
-- for screenshots of the game
-   - zoom in on the battle so it's easier to understand 
-   - zoom in on equipment choosing
-   - story
-   - zoom in on skill learning and unknown tab in general
-   - zoomed out battle screen
-- post announcement on steam page about the new capsule and how the new update is coming
-- schedule post on gamedev
-- If your end goal is retention: create a huge goal system (?)
-  - mission system gives early game goals which then changes into procedural alternating goals
-   - this encourages players to interact with all the systems
-  - have a place to see missions, achievements, best stats, etc instead of the achievement tab
-  - Things give currencies which feed into power up building which follows fibonnaci progression
-    - similar to cat game, very steep unlock rate which results in bigger and bigger upgrades
+
 
  # TIME SYSTEM
 - time is a resource
@@ -722,6 +673,7 @@ DONE
 https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module
 
 
+
 # MAIN QUEST SYSTEM
 my current idea is to have lagrima continent as it is, free progression, and have the story area be a single region called main quest where you have a bunch of areas. And have the main quest reset whenever you lose (state this somewhere). The main quest is procedurally generated but mainly from hand inputted data. The story will trigger whenever you clear an area. There will be areas without enemies(what does this mean? Like travelling between regions?).
 
@@ -777,6 +729,12 @@ WINNER: Battle Result button
 - Marino can no longer advance because of a force field, Isabel goes meet Iracema by herself
 - Iracema says that Isabel is "the real thing". That she really might be able to kill Pedro and also fulfill Iracema's wish. Isabel asks Iracema what her wish is, she says it is not yet time she knows.
 - they all return home (after some battles in an area called 'way home'?), when she gets home, Saci tells her he heard Iracema and Pedro talk about manipulating Isabel for their wishes and that they plan to make Isabel "The Knight of 1" for her deeds. Pedro says she will have to prove her loyalty, Iracema leaves him to think of how. Pedro, when alone, then says the tests for Isabel to prove her loyalty will be really extreme. (END CHAPTER HERE?)
+
+### Chapter 3 notes
+- Chapter 3 notes
+- final boss of chapter 3 is one child of sahi who gets absorbed by Tau (ADD THIS TO CHAPTER 3 NOTES)
+ - Isabel finds out about a test of loyalty from saci but doesn't know what it is. She plans to prepare for it though. King lets her know of the party and that he will invite Sahi people. She then tells Saci to gather monsters to attack the town, create a distraction, make herself and her friends look like heroes and avoid whatever the King is planning. On the day of the party, though, after they defeat the monsters, the King tells Isabel that it was the children of Sahi who must have summoned the monsters and orders Isabel to kill them all. She struggles for a second but kills them for the mission, and takes their dead corpses to the king. The king says he wasn't expecting her to ACTUALLY bring the corpses. 
+- consider adding a cutscene in chapter 2 to introduce one of Isabel's sahi friends, to setup chapter 3
 - Isabel goes off to meet the king, he says he plans to promote her to Knight of One. He says it is the most loyal position to the king. He then says that she must spend the night in celebration for accepting and there will be a party in 7 days. She says it would be her pleasure. 
 - At night, the king calls her to his bedroom. before she goes, she talks to Saci, Saci asks her if she's ok, she says she's fine. Saci says her body is shaking. She says the mind will surpass the body. That everything is for the sake of her goals.
 - The King takes of his robe to show off the crystal shard on his left chest. He says that this crystal gives him imense power and that usually such power would reduce a man's life. But he says that the real crystal is inside the castle and that he is one with the castle. He will never leave the castle but he will forever be immortal inside it. He tells her this means that he is the eternal king and that joining him is doing God's will, for God has chosen him to rule forever over Brasil. Isabel says she is touched that she is able to serve such a God. Pedro smiles at her and tells her to get ready for bed. She gets ready to leave, then he says she can sleep with him today.
@@ -790,7 +748,7 @@ WINNER: Battle Result button
 
 
 
-### Chapter 3?
+### Chapter 4
 - Character fights 
 - Somewhere along the line Isabel gives Iracema and Victor something to bury in the middle of the city. He records a memory of it of it using Iara's magic ball
 - Character kills little boy to show that he can kill the son of the guard. He does this because he says that the Children of Sahi are proud people and they wouldn't hurt a child. He had to do this because the only other way to cross the gate would be by force, which would ruin the plan. 
