@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- show tab name instead of tab tag
 - add lock button to skill button too
 
 - video edition by brazilian OR just do fiverr OR freelancer (contest with 300 dollars?)

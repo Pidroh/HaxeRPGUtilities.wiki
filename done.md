@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- show tab name instead of tab tag
 - test: show unlock message after you unlock the tab
 - assign notification control variable
 - when loading and transitioning to unlocked, play message
