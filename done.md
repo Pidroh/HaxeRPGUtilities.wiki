@@ -1,5 +1,8 @@
 # TODO
 $$$$$
+- test: show unlock message after you unlock the tab
+- assign notification control variable
+- when loading and transitioning to unlocked, play message
 - after it transitions to unlocked after animation, play message
 - field for notification message in lock 
 - message fields for lock

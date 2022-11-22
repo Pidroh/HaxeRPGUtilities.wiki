@@ -1,7 +1,6 @@
 # GOAL: 
 $$$$$
-- when loading and transitioning to unlocked, play message
-- show unlock message after you unlock the tab
+- show tab name instead of tab tag
 - add lock button to skill button too
 
 - video edition by brazilian OR just do fiverr OR freelancer (contest with 300 dollars?)
