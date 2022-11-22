@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- field for notification message in lock 
 - after it transitions to unlocked after animation, play message
 - when loading and transitioning to unlocked, play message
 - show unlock message after you unlock the tab
