@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- after it transitions to unlocked after animation, play message
 - field for notification message in lock 
 - message fields for lock
 - add a background image on the equipment slots when there is no equip
