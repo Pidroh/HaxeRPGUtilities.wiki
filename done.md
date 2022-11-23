@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- tweak hover look
 - show tab name instead of tab tag
 - test: show unlock message after you unlock the tab
 - assign notification control variable

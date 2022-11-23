@@ -1,5 +1,7 @@
 # GOAL: 
 $$$$$
+- continue investigating unstable hover width
+
 # High priority
 - Create new "private" GRI version on new URL
 - Record on the mac with the game canvas slightly higher than 1920x1080, using OBS
