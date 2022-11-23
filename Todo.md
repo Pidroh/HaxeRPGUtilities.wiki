@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- continue investigating unstable hover width
 
 # High priority
 - Create new "private" GRI version on new URL
