@@ -1,29 +1,21 @@
 # GOAL: 
 $$$$$
-
-# High priority
-- Create new "private" GRI version on new URL
-- Record on the mac with the game canvas slightly higher than 1920x1080, using OBS
-- edit using some software on the mac itself
+- Wait for dude to finish up sounds before sending video
 - send the video to add sound + create music
 - write press release for GamesPR 
 - write press release for japan stating you are considering translating the game to Japanese
 - Wait some time for articles before sending pitch to nintendo (1~2 weeks)
 
-# Low priority
-- add sounds to the game
-## After playable is done (0.31r + sounds, nothing else)
-- pitch the game to armor games browser
-  - Consider other portals but only if not a pain in the ass
-  - leave the link to Steam to only unlock after some time and available on the end of chapter 1
-- upload the game to Newgrounds
+
+- add to reelase check list : unable to use sword slashes while resting
   
 
-- add lock button to skill button too OR just start recording footage
+- add lock button to skill button
 
 
 
 # PLAN
+# High priority
 - Create new "private" GRI version on new URL
 - Record on the mac with the game canvas slightly higher than 1920x1080, using OBS
 - edit using some software on the mac itself
@@ -35,6 +27,15 @@ $$$$$
  - famitsu
  - PRTimes
  - gamer.ne.jp
+- Wait some time for articles before sending pitch to nintendo (1~2 weeks) 
+# Low priority (maybe only after Nintendo replies)
+- add sounds to the game
+## After playable is done (0.31r + sounds, nothing else)
+- pitch the game to armor games browser
+  - Consider other portals but only if not a pain in the ass
+  - leave the link to Steam to only unlock after some time and available on the end of chapter 1
+- upload the game to Newgrounds
+
 
 - video edition by brazilian OR just do fiverr OR freelancer (contest with 300 dollars?)
   - might aswell consider doing it yourself since you pretty much have to record all the footage and think of the trailer story to get a fiverr person AND a non-fiverr is too expensive... But Freelancer might also work, specially a contest

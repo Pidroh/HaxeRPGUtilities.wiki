@@ -1,5 +1,9 @@
 # TODO
 $$$$$
+- edit using some software on the mac itself
+- Record on the mac with the game canvas slightly higher than 1920x1080, using OBS
+- Create new "private" GRI version on new URL
+- continue video editing on shotcut (put the play now on Steam as an isoalted image from the logo)
 - continue investigating unstable hover width
 - tweak hover look
 - show tab name instead of tab tag
