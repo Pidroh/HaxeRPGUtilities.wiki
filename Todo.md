@@ -1,7 +1,8 @@
 # GOAL: 
 $$$$$
-- integrate profiler unity 
-- profile unity
+- use acumulator on arcania to now why update action and resource are so heavy
+- depending on why it is heavy, consider 
+
 
 # Unity measurements 12-2 07:29 am
 - Baseline scene - 70 fps

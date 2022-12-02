@@ -1,5 +1,8 @@
 # TODO
 $$$$$
+- create acumulator profiler
+- profile unity
+- integrate profiler unity 
 - create a frame time calculation tool
 - get some data on Javascript
 - send trailer to music dude later today
