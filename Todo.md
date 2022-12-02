@@ -1,5 +1,103 @@
 # GOAL: 
 $$$$$
+- integrate profiler unity 
+- profile unity
+
+# Unity measurements 12-2 07:29 am
+- Baseline scene - 70 fps
+- title without profiler - 70 fps
+- title with profiler - 50 fps
+  - drawcalls: 244
+  - 5.86ms / 29% renderer method 
+  - 0.74ms / 3.7% update method
+- battle scene - reset
+  - drawcalls: 273
+  - 8.6ms / 18% renderer method 
+  - 21.8ms / 47.1% update method
+
+# Unity measurements 12-2 07:33 am
+- title
+  - update: 0.82ms
+    - logic: 0.43ms
+    - render: 0.15ms
+  - phaser render: 0.76ms
+- battle scene - reset
+  - update: 5.48ms
+    - logic: 0.44ms
+    - render: 1.03ms
+  - phaser render: 0.74ms
+- equipment - rituals18
+  - update: 9.31ms
+    - logic: 6.88ms
+      - GRIView: 1.6ms
+        - UIElementManager: 1.1ms
+      - GRIControlEquip: 1.5ms
+      - arcania: 1.3 ms
+    - render: 2.3ms
+  - phaser render: 2.31ms
+
+  
+
+- state for target decision
+- external function to decide target
+- code that starts the action of a player character if both action and target are decided
+- if enemy, automatically start the action when changing state
+- external code for attack execution if not present yet
+- external code for action ending if not present yet
+
+- tasks for create control code and UI code
+
+
+ 
+
+- boss setup
+1) normal boss that deal two of brave damage, is slow, cancels HP attack when broken
+2) boss that deals wave HP damage that can be healed by character 1
+3) boss that whenever he breaks, gains a bunch of shields and targets one character for insta-kill HP attack
+4) boss that, after losing half of his health, will do a really strong attack that deals 90% of HP damage to all, so he must be killed fast before that happens
+5) boss that will once or twice per battle gain a large amount of shields and, if not broken, will do a insta-kill HP attack
+6) boss that will get super strong buff N times per battle
+
+- 3 Character setup
+1) Rager & Dispeller & Self-buffer (increase HP damage stat for N turns) & weak heal
+  - Skill 1: HP damage * 3 + increase self HP damage base for 5 turns + remove buffs of opponent
+  - Skill 2: break damage + HP damage * 1.5 + other characters shield + 1
+  - passive skill: when you break an enemy, weak heal all
+
+2) Breaker & Shield Tank
+  - Skill 1: break damage * 2 + HP damage one turn immunity
+  - Skill 2: break damage to all * 1.5 + provoke all
+  - passive skill: increase HP attack when you have no shields when attacking  
+
+3) Healer & shield heal & break all
+  - Skill 1: heal one ally for HP, debuff that increases break damage for enemy
+  - Skill 2: shield 3 recovery, HP damage on all, debuff that decreases defense
+
+
+Enemies that require HP damage:
+- boss that does a sure-kill attack after N turns
+
+Enemies that require breaker:
+- Enemies that periodically do a super attack if not broken
+
+
+- 4 character setup
+1) Rager & Self-buffer & single-target debuffer
+2) Breaker & Debuffer
+2) Healer & Buffer
+3) Tank (both) & all-target Debuffer 
+
+- start imagining the - config features of the character class
+  - possibly separate character from battle_character
+- create new proj by cloning HRPG
+- 
+## Game jam
+- 4 character party
+- turn order
+- break system
+- monsters that show targetp
+
+
 - Wait for dude to finish up sounds before sending video
 - send the video to add sound + create music
 - write press release for GamesPR 

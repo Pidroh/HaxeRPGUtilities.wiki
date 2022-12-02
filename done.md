@@ -1,5 +1,29 @@
 # TODO
 $$$$$
+- create a frame time calculation tool
+- get some data on Javascript
+- send trailer to music dude later today
+- call decide action on battle start
+- enemy AI decide action target, position, AND store it
+- method for starting an action pos of a battler
+- method for setting hero party target that sets target for whole party 
+- create intent object for enemy ai decided actions AND for hero targetting system
+- effectify break
+- advance turn order method
+- fix the characterpointers for everyone
+- create all enemies
+- add array of action to characterdata
+- method for single target attack execution with actor and attack data
+- way to represent HP and shield for runtime actor
+- runtime data for actor class
+- code to output a turn order using pointers (party pos + unit pos) based on gri code
+- data variable and class for next 10 turns in turn order
+- simple overall enemy behavior / skill list
+- keep deciding character skills
+- break system class create
+- turn order system class create
+- character class create
+- create new folder and start coding the battle system there 
 - edit using some software on the mac itself
 - Record on the mac with the game canvas slightly higher than 1920x1080, using OBS
 - Create new "private" GRI version on new URL
