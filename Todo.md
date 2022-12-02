@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- use acumulator on arcania to now why update action and resource are so heavy
 - depending on why it is heavy, consider 
 
 

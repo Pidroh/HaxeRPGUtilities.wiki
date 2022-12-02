@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- use acumulator on arcania to now why update action and resource are so heavy
 - create acumulator profiler
 - profile unity
 - integrate profiler unity 
