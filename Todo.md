@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- create tag class
 - port to new tag system
 
 
