@@ -1,6 +1,6 @@
 # GOAL: 
 $$$$$
-- redo unity profiling 
+- think about what to optimize
 
 
 

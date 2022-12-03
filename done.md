@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- redo unity profiling 
 - port to new tag system
 - create tag class
 -  investigate what is taking so long to do inside rendering (investigating C# code too)
