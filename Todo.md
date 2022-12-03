@@ -1,5 +1,12 @@
 # GOAL: 
 $$$$$
+- create tag class
+- port to new tag system
+
+
+- fixing hover situation in resources (> 1ms)
+- 
+
 - depending on why it is heavy, consider 
 
 

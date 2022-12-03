@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+-  investigate what is taking so long to do inside rendering (investigating C# code too)
 - use acumulator on arcania to now why update action and resource are so heavy
 - create acumulator profiler
 - profile unity
