@@ -1,12 +1,15 @@
 # GOAL: 
 $$$$$
-- port to new tag system
+- redo unity profiling 
+
 
 
 - fixing hover situation in resources (> 1ms)
 - 
 
 - depending on why it is heavy, consider 
+
+- fix equipment tab not working well
 
 
 # Unity measurements 12-2 07:29 am
