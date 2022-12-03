@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- optimized a bit equip and village
 - redo unity profiling 
 - port to new tag system
 - create tag class

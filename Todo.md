@@ -4,12 +4,19 @@ $$$$$
 
 
 
+
+
 - fixing hover situation in resources (> 1ms)
+
+
 - 
 
 - depending on why it is heavy, consider 
 
-- fix equipment tab not working well
+- probability you cannot do anything when money is full during triple choice
+- fix equipment tab not working well with hover showing
+- fix BLABLA on lower corner of the screen (arcania optimization)
+- fix money not updating during battle (arcania optimization)
 
 
 # Unity measurements 12-2 07:29 am
