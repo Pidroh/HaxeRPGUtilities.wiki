@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- created canvas-based renderer
 - optimized a bit equip and village
 - redo unity profiling 
 - port to new tag system

@@ -1,5 +1,6 @@
 # GOAL: 
 $$$$$
+- create drawMesh renderer
 - think about what to optimize
 
 
