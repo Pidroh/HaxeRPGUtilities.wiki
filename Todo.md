@@ -1,6 +1,20 @@
 # GOAL: 
 $$$$$
-- create drawMesh renderer
+- make the sprites be animated in groups of 8
+
+
+- consider if should create a gameobject based system (GAVE UP ON)
+  - needs to generate unity spriteatlas (challenge)
+  - worse performance
+  - more graphical options
+    - freedom is bad?
+- -> consider if should create a buffer based system <-
+  - more limited in graphics option
+    - limitation is good?
+    - not necessarily either
+  - better performance
+
+- create drawMesh renderer  
 - think about what to optimize
 
 

@@ -1,5 +1,8 @@
 # TODO
 $$$$$
+- make the sprites animate every frame
+  - look at FPS
+- create scene with 800 sprites just to see draw call number how bad it is
 - created canvas-based renderer
 - optimized a bit equip and village
 - redo unity profiling 
