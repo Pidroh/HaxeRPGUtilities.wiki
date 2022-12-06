@@ -1,7 +1,27 @@
 # GOAL: 
 $$$$$
-- make the sprites be animated in groups of 8
+- move game engine to own repository and build it
 
+- decide what game to prioritize
+ - I think prioritizing RPG should be better because 
+  - Lower dev time means lower time to have a done game
+  - Localization system + new game engine can be created sucessfully
+   - this should streamline the development of a card game
+
+- created embeded post with photo
+  add the photo https://imgur.com/a/WOv8wpd
+- post furikaeri at 9:30 pm
+
+- write some structures for both games (card game and RPG), weight goods and bads of both
+
+- Card game (minimum?)
+ - battle system
+ - deck building
+ - card acquiring
+ - basic structure
+- RPG (minimum?)
+ - battle system
+ - basic structure
 
 - consider if should create a gameobject based system (GAVE UP ON)
   - needs to generate unity spriteatlas (challenge)

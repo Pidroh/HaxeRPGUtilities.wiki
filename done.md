@@ -1,5 +1,16 @@
 # TODO
 $$$$$
+- download soudns and add to wiki
+- create sign up thingy for game developers in mailer list
+- finished furikaeri
+- create requirement list for next mini game
+  - rendering based on drawTexture
+  - maps using string keys at performance critical places
+  - UIelements all processed in the game at the same time
+- create a furikaeri for the game engine
+- Started furikaeri
+- make the sprites be animated in groups of 8
+- ask Schneider if the meat sounds are already there and if he will send me the video withotu the grunt
 - make the sprites animate every frame
   - look at FPS
 - create scene with 800 sprites just to see draw call number how bad it is
