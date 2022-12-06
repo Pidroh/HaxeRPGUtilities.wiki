@@ -1,5 +1,9 @@
 # TODO
 $$$$$
+- move game engine to own repository 
+- post furikaeri at 9:30 pm
+  add the photo https://imgur.com/a/WOv8wpd
+- created embeded post with photo
 - download soudns and add to wiki
 - create sign up thingy for game developers in mailer list
 - finished furikaeri

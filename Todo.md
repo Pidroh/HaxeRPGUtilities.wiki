@@ -1,6 +1,7 @@
 # GOAL: 
 $$$$$
-- move game engine to own repository and build it
+- do experiments to understand how git tree comoitting and branches work
+- build engine in isolated branch on own repository
 
 - decide what game to prioritize
  - I think prioritizing RPG should be better because 
@@ -8,9 +9,7 @@ $$$$$
   - Localization system + new game engine can be created sucessfully
    - this should streamline the development of a card game
 
-- created embeded post with photo
-  add the photo https://imgur.com/a/WOv8wpd
-- post furikaeri at 9:30 pm
+
 
 - write some structures for both games (card game and RPG), weight goods and bads of both
 
