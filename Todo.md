@@ -1,7 +1,9 @@
 # GOAL: 
 $$$$$
-
-- bring files from kanto 
+- setup an Unity project
+- cache line information
+- see how you can optimize rendering (specially text), feedLineInformation can be cached
+- automatize comitting subtree
 
 - decide what game to prioritize
  - I think prioritizing RPG should be better because 
@@ -1047,5 +1049,4 @@ But she also needs to be wise.
 Quick and fast enemies can kill you fast, but if you focus on defense, they can't hurt you.
 A bastard sword is great against slow, armored foes. A dagger can deal a lot more damage to unprotected enemies. You have to choose the best equipment and the best skill for each situation.
 She is on a quest for revenge...
-This is an RPG. A Generic RPG Idle.
-
+This is an RPG. A

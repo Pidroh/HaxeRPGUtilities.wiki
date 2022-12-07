@@ -1,5 +1,19 @@
 # TODO
 $$$$$
+- removed masking
+- move layout to subtree
+- commit subtree
+- create subtree system for uielement
+- migrate ui element manager to subtree system
+- implement methods in subtreemanager
+- create subtree manager with all switchers
+- create subtree switcher which manages only one level
+- create subtree main class
+- create subtree folder
+- remove id of ui element
+- go through pull request to see what can be kept and add them to experiment branch separately
+- bring files from kanto and see what should be committed
+- commit
 - build engine in isolated branch on own repository
 - create git guide on lifeguides
 - do experiments to understand how git tree comoitting and branches work
