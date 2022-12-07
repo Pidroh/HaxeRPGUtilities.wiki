@@ -1,7 +1,7 @@
 # GOAL: 
 $$$$$
-- do experiments to understand how git tree comoitting and branches work
-- build engine in isolated branch on own repository
+
+- bring files from kanto 
 
 - decide what game to prioritize
  - I think prioritizing RPG should be better because 

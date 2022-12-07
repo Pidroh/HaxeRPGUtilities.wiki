@@ -1,5 +1,8 @@
 # TODO
 $$$$$
+- build engine in isolated branch on own repository
+- create git guide on lifeguides
+- do experiments to understand how git tree comoitting and branches work
 - move game engine to own repository 
 - post furikaeri at 9:30 pm
   add the photo https://imgur.com/a/WOv8wpd
