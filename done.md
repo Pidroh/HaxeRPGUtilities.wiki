@@ -1,5 +1,68 @@
 # TODO
 $$$$$
+- unbreak the game
+- write news on how things are going slow because of contractors and also card nova page on Steam, estimated update date on GRI(february ~ May)
+- create image for both characters
+  - not all projects need that
+- setup home folder with project and add those steps to new project checklist aswell
+  - likely clone from repo1 if you push to github?
+- create file with new project checklist, create checklist as you create your new project
+- do manager tasks for both weeks
+- create repository and push it
+- rename repo1 and change it's folder to _haxe
+- finish up moving code, test on unity and JS, push to repository
+- create test for adding UIelement to uielement manager
+- unity working without problems
+- see what you can do to reduce code from [template / game code] to engine code
+- transform hearthxunity into own repository using git subtree split
+   - or this https://github.com/github/gitignore/blob/main/Unity.gitignore
+   - use this https://gist.github.com/linojon/8f92dd5c2e80d31fc23ed72d9d59342f
+- add unity project to repo1 and add appropriate gitignore, making sure nothing bad is getting committed (mainly need asset folder)
+- create UnityCore in hearthxCS
+- move main integration code to hearthxcs
+- create hearthxCsharp folder
+- see if you can get away with not manually loading text
+- move mouse keyboard and savefileimporter thing to phasercore class and adapt until compile
+- create phasercore class
+- add Javascript support to repo1
+- get main and playscene from gri and start adapting them somehow
+- experiment repo1 running on javascript no errors
+- code to read images from autopngs
+- resetup gripngs from GRI but call it something like autopngs
+- fix text resource not getting read 
+  - the two images and the text font two things
+- move necessary assets for engine test to work
+- make playscene do stuff integrate with experiment class control thing
+- test unity with low max count to see if it bugs
+- fix draw count bursting on unity side
+- make sure you can build javascript code
+- revive UIelements and debug any problems there
+- 3 shows a large number of text (two versions of text)
+- 2 shows a large number of sprites (two versions of sprites)
+- 1 shows both sprites and text, nothing much
+- enforce rendering test correctly in unity
+- re paste generated csharp code in unity and keep testing on unity
+- create some rendering test in repo1
+- create a new main class by copying from GRI's main class in unity
+- fix sx and sy
+- create a new shader with Z transform and separated Scale variable
+- see how other sprite rendering libraries are handling layers / z-order
+- create rendering test 7 to call functions of RendererHaxeInstanced
+- committed rendering test
+- populate materialholder by cloning from material and feeding texture
+- call method in new class from RendererHaxe to draw image
+- create renderhaxeinstanced class
+- find out how you are populating the texture map unity side
+- finished rendering API experiment
+- support for color in render 6
+- create new shader to also use scaleY
+- bitmap font vector instead of int map
+- remove default values from rendering methods (create simpler methods if you really need them to avoid default values)
+- make all text classes into struct (letter and line)
+- special multitext drawing method to enforce the cached line information 
+- logic for updating cache line information
+- data class for caching line information
+- make line stuff into classes
 - removed masking
 - move layout to subtree
 - commit subtree

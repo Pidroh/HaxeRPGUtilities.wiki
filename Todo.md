@@ -1,12 +1,84 @@
 # GOAL: 
 $$$$$
-- setup an Unity project
-- cache line information
-- see how you can optimize rendering (specially text), feedLineInformation can be cached
-- automatize comitting subtree
+- add sounds
+- fix the situation with the hover on the equip screen
+- option to disable pixel scaling
+--- THE SOUND OF ART UPDATE
+
+
+# to discuss
+- GRI theme song from here? In the title https://www.fiverr.com/carlosrada/sing-amazing-your-brazilian-song?context_referrer=search_gigs&source=top-bar&ref_ctx_id=94da9da1d305b4d880c654068cc407e4&pckg_id=1&pos=1&context_type=auto&funnel=94da9da1d305b4d880c654068cc407e4&imp_id=156cdc21-0982-4df3-9615-500a2bfe6d78
+
+# to discuss card
+- Kickstarter plans file in Wiki
+- Nier X Bayonetta collaboration (Emi and Norihiko Hibino)
+- for other song vocals: https://www.fiverr.com/shihori/provide-you-top-notch-japanese-vocals-and-lyrics-for-you?context_referrer=search_gigs&source=main_banner&ref_ctx_id=410882a7bf5c757ef373aa4b516ed896&pckg_id=1&pos=6&context_type=auto&funnel=410882a7bf5c757ef373aa4b516ed896&rising_talent=true&imp_id=11e35d9b-af9d-46ff-ba52-98602652dca1
+- for the soundtrack this guy? if he can do lyrics https://www.fiverr.com/mikaelcarnevali/produce-an-original-and-unique-lofi-chillhop-music?context_referrer=user_page&ref_ctx_id=20c811ec45ec0bdf77e9ce6372542a29&pckg_id=1&pos=4&imp_id=b05ce1af-1383-407e-b40c-c84b98c43583
+
+
+# CARD GAME
+- probably no arcania lol I think? decide after you have the basic gameplay loop down
+- There are other ways to get feedback, like fangames, newgrounds, etc
+- One idea that has very high independence between both the card game and other systems is:
+  - Incremental game unlocks tournaments
+  - beating tournaments gets you incremental currency
+  - Which helps unlock more tournaments
+# CARD GAME END
+
+# BATTLE GAME
+- TIME 
+- You can reach the final boss in 5~10 minutes
+  - arcania gameplay here will be exploration / solving puzzles
+  - battle one
+  - get party member
+  - two battles
+  - get party member
+  - one battle + sub boss
+  - get party member
+  - three battles  - final boss which has 3 phases
+- then one optional dungeon which isn't too long (shorter than the final dungeon maybe? or simply have two mid bosses + 1 last boss harder than the final boss?)
+- You can defeat the final boss in the first try
+- write a design book more or less for the next game (use arcania to do dungeon exploring in the final dungeon, making arcania the main thing AND making it easier to get incremental people interested)
+# BATTLE GAME END
+
+# ENGINE STUFF
+- identify a list with all elements in main X gri
+   - keyboard
+   - mouse
+   - rendering
+   - calling update
+   - gamepad?
+   - text asset binding?
+   - resolution fixing
+   - feedback form
+   - steam achievement integration
+   - saving
+   - loading
+   
+- create reusable code for all reusable stuff in GRI, except feedback form
+- include feedback form which you will have to bring back
+
+- things you don't need to optimize now
+  - string char access in text rendering (very low time consumption)
+  - things related to UI element loops (subtrees should greatly help with that)
+
+- see how you can optimize rendering (specially text)
+ - decide if create Unity project or rely on GRI for profiler info
+- consider having your own string format D:
+# ENGINE STUFF END
+
 
 - decide what game to prioritize
- - I think prioritizing RPG should be better because 
+ -  12/13 I think the card game should have a higher priority now
+    - deck building can be replaced by
+      - selling
+      - trading
+      - buying
+    - Can use arcanum to give extra structure and make the game desirable to incremental fans
+        or not x.x
+        Only if you make it really simple
+    - First version of the game can be text based
+ - ~12/01 I think prioritizing RPG should be better because 
   - Lower dev time means lower time to have a done game
   - Localization system + new game engine can be created sucessfully
    - this should streamline the development of a card game
@@ -1049,4 +1121,5 @@ But she also needs to be wise.
 Quick and fast enemies can kill you fast, but if you focus on defense, they can't hurt you.
 A bastard sword is great against slow, armored foes. A dagger can deal a lot more damage to unprotected enemies. You have to choose the best equipment and the best skill for each situation.
 She is on a quest for revenge...
-This is an RPG. A
+This is an RPG. A Generic RPG Idle.
+

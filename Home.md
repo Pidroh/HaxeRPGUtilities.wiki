@@ -33,7 +33,7 @@ Welcome to the HaxeRPGUtilities wiki!
 - offline progress?
 - localization in Japanese or chinese (pick only one at first if possible)
 - auto - battle if not on battle tab?
---- EA VR UPDATE 2
+--- EA VR UPDATE 2 + sale
 
 - time boost button system ???
     - time boosting action
