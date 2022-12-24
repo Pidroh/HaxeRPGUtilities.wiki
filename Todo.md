@@ -1,7 +1,9 @@
 # GOAL: 
 $$$$$
-- create sound reading system which reads through folders too
 - add hurt sound
+- create sound system unity with music and sfx
+- create sound reading system which reads through folders too with unity knowledge
+
 - add sounds
 - fix the situation with the hover on the equip screen
 - option to disable pixel scaling
