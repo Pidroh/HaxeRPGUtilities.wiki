@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- add hurt sound
 - code to load and play sfx
 - start coding SFX system realized unity
 - add sound files to commons

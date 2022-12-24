@@ -1,11 +1,13 @@
 # GOAL: 
 $$$$$
-- add hurt sound
+- fix problem with audio sound path
 - create sound system unity with music and sfx
+- see if you can find out why Steam game isn't working
 - create sound reading system which reads through folders too with unity knowledge
 
+- fix arcanum not updating a lot of stuff and possibly not being idle problem
+
 - add sounds
-- fix the situation with the hover on the equip screen
 - option to disable pixel scaling
 --- THE SOUND OF ART UPDATE
 
