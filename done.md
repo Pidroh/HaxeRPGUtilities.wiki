@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- add sound files to commons
 - unbreak the game
 - write news on how things are going slow because of contractors and also card nova page on Steam, estimated update date on GRI(february ~ May)
 - create image for both characters

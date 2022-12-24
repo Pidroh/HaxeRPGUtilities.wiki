@@ -1,9 +1,13 @@
 # GOAL: 
 $$$$$
+- create sound reading system which reads through folders too
+- add hurt sound
 - add sounds
 - fix the situation with the hover on the equip screen
 - option to disable pixel scaling
 --- THE SOUND OF ART UPDATE
+
+
 
 
 # to discuss
@@ -14,6 +18,7 @@ $$$$$
 - Nier X Bayonetta collaboration (Emi and Norihiko Hibino)
 - for other song vocals: https://www.fiverr.com/shihori/provide-you-top-notch-japanese-vocals-and-lyrics-for-you?context_referrer=search_gigs&source=main_banner&ref_ctx_id=410882a7bf5c757ef373aa4b516ed896&pckg_id=1&pos=6&context_type=auto&funnel=410882a7bf5c757ef373aa4b516ed896&rising_talent=true&imp_id=11e35d9b-af9d-46ff-ba52-98602652dca1
 - for the soundtrack this guy? if he can do lyrics https://www.fiverr.com/mikaelcarnevali/produce-an-original-and-unique-lofi-chillhop-music?context_referrer=user_page&ref_ctx_id=20c811ec45ec0bdf77e9ce6372542a29&pckg_id=1&pos=4&imp_id=b05ce1af-1383-407e-b40c-c84b98c43583
+- guests from Coromon / Disc Creatures / Shovel Knight
 
 
 # CARD GAME
