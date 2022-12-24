@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- sfx and music functional JS
+- fix problem with audio sound path
 - add hurt sound
 - code to load and play sfx
 - start coding SFX system realized unity

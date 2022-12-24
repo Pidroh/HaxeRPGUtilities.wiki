@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- fix problem with audio sound path
 - create sound system unity with music and sfx
 - see if you can find out why Steam game isn't working
 - create sound reading system which reads through folders too with unity knowledge
