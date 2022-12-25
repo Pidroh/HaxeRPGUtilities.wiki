@@ -1,6 +1,6 @@
 # GOAL: 
 $$$$$
-- create sound reading system which reads through folders too with unity knowledge
+- also createe music class
 - delete save and see if Steam version works
 
 - change back to old rendering system instead of canvas
