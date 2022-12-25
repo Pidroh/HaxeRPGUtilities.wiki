@@ -1,5 +1,6 @@
 # GOAL: 
 $$$$$
+- debug music files ending up in sfx
 - delete save and see if Steam version works
 
 - change back to old rendering system instead of canvas

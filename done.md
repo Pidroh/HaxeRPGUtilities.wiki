@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- debug multiple music not working JS (only loads 1)
 - also createe music class
 - create sound reading system which reads through folders too with unity knowledge
 - continue debugging sfxloader
