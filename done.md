@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- also createe music class
 - create sound reading system which reads through folders too with unity knowledge
 - continue debugging sfxloader
 - create sound system unity with music and sfx
