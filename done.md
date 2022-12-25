@@ -1,5 +1,9 @@
 # TODO
 $$$$$
+- create sound system unity with music and sfx
+- fix unity volume
+- only load audio once in csharp side 
+- create test code to play SFX in Unity
 - sfx and music functional JS
 - fix problem with audio sound path
 - add hurt sound
