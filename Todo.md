@@ -1,7 +1,8 @@
 # GOAL: 
 $$$$$
-- debug music files ending up in sfx
 - delete save and see if Steam version works
+
+- wait for nintendo to reply before contacting eastasia
 
 - change back to old rendering system instead of canvas
 
@@ -12,30 +13,9 @@ $$$$$
 --- THE SOUND OF ART UPDATE
 
 
-
-
-# to discuss
+# Theme song
 - GRI theme song from here? In the title https://www.fiverr.com/carlosrada/sing-amazing-your-brazilian-song?context_referrer=search_gigs&source=top-bar&ref_ctx_id=94da9da1d305b4d880c654068cc407e4&pckg_id=1&pos=1&context_type=auto&funnel=94da9da1d305b4d880c654068cc407e4&imp_id=156cdc21-0982-4df3-9615-500a2bfe6d78
-- tax stuff new mail
 
-# to discuss card
-- Start asking Marlon for all characters with all novas
-- Kickstarter plans file in Wiki
-- Nier X Bayonetta collaboration (Emi and Norihiko Hibino)
-- for other song vocals: https://www.fiverr.com/shihori/provide-you-top-notch-japanese-vocals-and-lyrics-for-you?context_referrer=search_gigs&source=main_banner&ref_ctx_id=410882a7bf5c757ef373aa4b516ed896&pckg_id=1&pos=6&context_type=auto&funnel=410882a7bf5c757ef373aa4b516ed896&rising_talent=true&imp_id=11e35d9b-af9d-46ff-ba52-98602652dca1
-- for the soundtrack this guy? if he can do lyrics https://www.fiverr.com/mikaelcarnevali/produce-an-original-and-unique-lofi-chillhop-music?context_referrer=user_page&ref_ctx_id=20c811ec45ec0bdf77e9ce6372542a29&pckg_id=1&pos=4&imp_id=b05ce1af-1383-407e-b40c-c84b98c43583
-- guests from Coromon / Disc Creatures / Shovel Knight
-- branching games?
- - blood card
-   - card nova hyper -> successful game 
-   - card + crush them all (multiple dimensions etc) -> infinite play time
-     - card + crush them all EX + great hook/ art style (alchemy? living creature city builder? blacksmith?)
-- Don't forget of the secondary hook trigger
-- Contact anime news net japanese contact asking about the process of contacting the press
-  - put main chara hyper, gif, dude hyper + normal character story
-  - start with Japanese contact (Japanese contact with the screenshots lol)
-  - if no reply go to general news option
-    - 
 
 
 # CARD GAME
@@ -424,17 +404,11 @@ You define a sprite sheet in-code that will go through an array of sprites. You 
 
 - current roadmap
  - name of skill on skill use somewhere
- - done
-   - ice attack
-   - thunder attack
-   - slash skills animation
-   - special animation for heavy slash and darkness
-   - buff effect
-   - debuff effect
- 
  - decide if enough or if will include more
    - effect on button press
    - special effect on button press (??)
+
+
 
 ## Possible polish 
 - 
@@ -564,41 +538,7 @@ You define a sprite sheet in-code that will go through an array of sprites. You 
     - you might want to change the "You can now proceed" when Isabel gets blocked by Lu to a "You can now proceed by pressing X"
     - if you get rare loot, make the rare loot thing have a special animation or text
 
-- discuss
- 
-   
- - Soda Dungeon with light persona elements and job system (?)
-   - playing more of Soda Dungeon shows that it is VERY content-heavy and seems hard to balance
-   - or maybe just a adventure guild upgrade element which could be used in the persona game?
-   - Loop hero is too complex 
-   - Fantasies
-     - tavern owner
-     - guild leader
-     - Commander
-     - black smith who hires adventurers
-     - The black smith and the high schooler
- - Loop Hero Multiple heroes => Loop Hero with job system
-   - possibly some light dating sim instead of town building
- - FTL but there are no ship battles, just RPG battles
-   - Black background for battles
-   - Can keep character progress between runs
-   - harder routes (?) since you grow stronger
- - New idea: roguelike deckbuilder with single player combat and transformations / character switching
-   - this is the best idea for interesting complexity with less animation costs
-   - character switching can be used to get a new hand
-   - allows you to have to maintain one deck for each form / character
- - setup webcam and think about streams
- - Option 1
-   - Tactics game (trpg) => Life sim trpg => Persona-like trpg
-     more complex system that can also be turned into a FFT-like
-     Might allienate Persona fans
- - Option 2
-   - Party turn RPG => life sim rpg => persona-like rpg
-   - can be made interesting by using DDFFOO mechanics of breaking and brave/hp
-   - While turn-based RPGs have a bad rep because of RPG maker,
-     you can avoid that by using side-scrolling exploration instead of top-down RPG-maker style.
-     Having beautiful sprites and a job system should seal the package nicely
-     can expand to tactics later, which has a higher cost (path finding, area based skills, etc)
+
 
 
 - make experiment for webaudio work
@@ -655,12 +595,6 @@ Feel like different goals. And they are all huge time sinks. Like, I could add a
     - Halloween update? Is this meaningful?
       - "Halloween of Blood" centered around blood mechanics
   
-
-
-
-
-
-
 - new unlock message skeleton on Spine based on fidget spinner RPG?
 - release tasks???? Or wait more? (aim to update on next week? Consider reposting on incremental plaza somehow? Not sure. )
 - post on incremental subreddit after updatin equipment UI

@@ -1,9 +1,8 @@
 # ROADMAP
-Current Goal: Prepare GRI trailer to send to Nintendo
-Concurrent Goal: Monster Card Steam page
-Concurrent Goal 2: Decide next game structure
+GRI Focus: Turn-based combat where you manage multiple builds instead of just one
 
-Focus: Turn-based combat where you manage multiple builds instead of just one
+- If I get switch access, port GRI to hearthx, localize and add theme song?
+  - Brazilian Remix: Generic RPG Idle (remake)
 
 Quality game with a focus => Good Reviews => Console Release
 
