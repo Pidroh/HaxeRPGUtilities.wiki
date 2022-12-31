@@ -1,11 +1,13 @@
 # GOAL: 
 $$$$$
-- fix arcanum not updating a lot of stuff and possibly not being idle bugs
+- add sounds
+- option to disable pixel scaling
+
 
 - wait for nintendo to reply before contacting eastasia
 
-- add sounds
-- option to disable pixel scaling
+
+
 --- THE SOUND OF ART UPDATE
 
 
