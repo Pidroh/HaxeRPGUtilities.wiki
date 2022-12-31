@@ -1,15 +1,16 @@
 # GOAL: 
 $$$$$
+public static var skills_sfx_skill_debuffer = 26;
+  public static var skills_sfx_skill_haste = 28;
 public static var misc_sfx_ui_unlock_tab = 24;
 	public static var misc_sfx_ui_confirm = 19;
 	public static var misc_sfx_ui_hover_old = 22;
-	public static var skills_sfx_skill_debuffer = 26;
-  public static var skills_sfx_skill_haste = 28;
-  public static var skills_sfx_skill_heal = 29;
-  public static var skills_sfx_skill_priest = 31;
+	
+  
   public static var story_sfx_Story_Advance = 35;
   public static var misc_sfx_ui_cancel = 18;
 
+loop sound?? public static var skills_sfx_skill_priest = 31;
   loop sound: public static var battle_sfx_recovery = 9;
 
 - add sounds

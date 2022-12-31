@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+public static var skills_sfx_skill_heal = 29;
 public static var misc_sfx_ui_level_up = 23;
 	public static var misc_sfx_padlok_explode = 17;
 	public static var misc_sfx_padlok_appears = 16;
