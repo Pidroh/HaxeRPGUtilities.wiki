@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+public static var misc_sfx_ui_unlock_tab = 24;
   public static var story_sfx_Story_Advance = 35;
   public static var skills_sfx_skill_haste = 28;
 public static var skills_sfx_skill_debuffer = 26;

@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-public static var misc_sfx_ui_unlock_tab = 24;
 	public static var misc_sfx_ui_confirm = 19;
 	public static var misc_sfx_ui_hover_old = 22;
   public static var misc_sfx_ui_cancel = 18;
