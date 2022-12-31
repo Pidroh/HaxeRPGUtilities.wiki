@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+public static var battle_sfx_upgrade_weapom = 11;
 	public static var battle_sfx_get_loot = 6;
   public static var battle_sfx_getgold = 5;
 	public static var battle_sfx_enemy_die = 2;

@@ -1,8 +1,5 @@
 # GOAL: 
 $$$$$
-
-public static var battle_sfx_recovery = 9;
-public static var battle_sfx_upgrade_weapom = 11;
 	public static var equip_sfx_enhance = 12;
 	public static var equip_sfx_equip = 13;
 	public static var equip_sfx_sell = 14;
@@ -19,6 +16,8 @@ public static var battle_sfx_upgrade_weapom = 11;
   public static var skills_sfx_skill_heal = 29;
   public static var skills_sfx_skill_priest = 31;
   public static var story_sfx_Story_Advance = 35;
+
+  loop sound: public static var battle_sfx_recovery = 9;
 
 - add sounds
 - option to disable pixel scaling
