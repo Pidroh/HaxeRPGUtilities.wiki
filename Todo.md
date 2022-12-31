@@ -1,12 +1,8 @@
 # GOAL: 
 $$$$$
-- delete save and see if Steam version works
+- fix arcanum not updating a lot of stuff and possibly not being idle bugs
 
 - wait for nintendo to reply before contacting eastasia
-
-- change back to old rendering system instead of canvas
-
-- fix arcanum not updating a lot of stuff and possibly not being idle bugs
 
 - add sounds
 - option to disable pixel scaling

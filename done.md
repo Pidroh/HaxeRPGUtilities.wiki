@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- change back to old rendering system instead of canvas
+- delete save and see if Steam version works
 - debug music files ending up in sfx
 - debug multiple music not working JS (only loads 1)
 - also createe music class
