@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- add skill sounds
+- fix arcanum not updating a lot of stuff and possibly not being idle bugs
 - fix arcanum not updating a lot of stuff and possibly not being idle bugs
 - change back to old rendering system instead of canvas
 - delete save and see if Steam version works

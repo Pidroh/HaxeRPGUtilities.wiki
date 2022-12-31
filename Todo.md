@@ -1,8 +1,35 @@
 # GOAL: 
 $$$$$
+  public static var battle_sfx_area_clear = 0;
+	public static var battle_sfx_change_area = 1;
+	public static var battle_sfx_enemy_die = 2;
+  public static var battle_sfx_getgold = 5;
+	public static var battle_sfx_get_loot = 6;
+
+public static var battle_sfx_recovery = 9;
+public static var battle_sfx_upgrade_weapom = 11;
+	public static var equip_sfx_enhance = 12;
+	public static var equip_sfx_equip = 13;
+	public static var equip_sfx_sell = 14;
+	public static var equip_sfx_sell_worse = 15;
+	public static var misc_sfx_padlok_appears = 16;
+	public static var misc_sfx_padlok_explode = 17;
+	public static var misc_sfx_ui_cancel = 18;
+	public static var misc_sfx_ui_confirm = 19;
+	public static var misc_sfx_ui_hover_old = 22;
+	public static var misc_sfx_ui_level_up = 23;
+	public static var misc_sfx_ui_unlock_tab = 24;
+	public static var skills_sfx_skill_debuffer = 26;
+  public static var skills_sfx_skill_haste = 28;
+  public static var skills_sfx_skill_heal = 29;
+  public static var skills_sfx_skill_priest = 31;
+  public static var story_sfx_Story_Advance = 35;
+
 - add sounds
 - option to disable pixel scaling
-
+- mute pause button on below menu
+- title song
+- system to change music when moving away - into boss fight
 
 - wait for nintendo to reply before contacting eastasia
 
