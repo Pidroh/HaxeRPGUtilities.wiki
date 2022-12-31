@@ -1,8 +1,5 @@
 # GOAL: 
 $$$$$
-	public static var equip_sfx_equip = 13;
-	public static var equip_sfx_sell = 14;
-	public static var equip_sfx_sell_worse = 15;
 	public static var misc_sfx_padlok_appears = 16;
 	public static var misc_sfx_padlok_explode = 17;
 	public static var misc_sfx_ui_cancel = 18;
