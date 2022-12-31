@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- transfer locksystemui sfx to the units when creating them
 - feed locksystemUi sfx configs
 	public static var equip_sfx_sell_worse = 15;
 	public static var equip_sfx_sell = 14;
