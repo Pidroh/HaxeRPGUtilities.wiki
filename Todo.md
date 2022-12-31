@@ -1,5 +1,8 @@
 # GOAL: 
 $$$$$
+- transfer locksystemui sfx to the units when creating them
+- add SFX configurations for lock
+- play SFX for lock
 	public static var misc_sfx_padlok_appears = 16;
 	public static var misc_sfx_padlok_explode = 17;
 	public static var misc_sfx_ui_cancel = 18;

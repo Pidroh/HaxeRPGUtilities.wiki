@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- feed locksystemUi sfx configs
 	public static var equip_sfx_sell_worse = 15;
 	public static var equip_sfx_sell = 14;
 	public static var equip_sfx_equip = 13;
