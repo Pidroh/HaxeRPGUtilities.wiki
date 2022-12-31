@@ -1,5 +1,9 @@
 # TODO
 $$$$$
+	public static var misc_sfx_padlok_explode = 17;
+	public static var misc_sfx_padlok_appears = 16;
+- play SFX for lock
+- add SFX configurations for lock
 - transfer locksystemui sfx to the units when creating them
 - feed locksystemUi sfx configs
 	public static var equip_sfx_sell_worse = 15;

@@ -1,9 +1,5 @@
 # GOAL: 
 $$$$$
-- add SFX configurations for lock
-- play SFX for lock
-	public static var misc_sfx_padlok_appears = 16;
-	public static var misc_sfx_padlok_explode = 17;
 	public static var misc_sfx_ui_cancel = 18;
 	public static var misc_sfx_ui_confirm = 19;
 	public static var misc_sfx_ui_hover_old = 22;
