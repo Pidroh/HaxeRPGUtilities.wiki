@@ -1,8 +1,5 @@
 # GOAL: 
 $$$$$
-
-
-	public static var misc_sfx_ui_confirm = 19;
 	public static var misc_sfx_ui_hover_old = 22;
   public static var misc_sfx_ui_cancel = 18;
 loop sound?? public static var skills_sfx_skill_priest = 31;
