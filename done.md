@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+	public static var battle_sfx_change_area = 1;
+  public static var battle_sfx_area_clear = 0;
 - add skill sounds
 - fix arcanum not updating a lot of stuff and possibly not being idle bugs
 - fix arcanum not updating a lot of stuff and possibly not being idle bugs
