@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-	public static var equip_sfx_enhance = 12;
 	public static var equip_sfx_equip = 13;
 	public static var equip_sfx_sell = 14;
 	public static var equip_sfx_sell_worse = 15;
