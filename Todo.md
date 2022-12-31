@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-	public static var battle_sfx_get_loot = 6;
 
 public static var battle_sfx_recovery = 9;
 public static var battle_sfx_upgrade_weapom = 11;
