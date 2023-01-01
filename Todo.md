@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- remove confirm sound of skills if necessary
 - test soudns
 
 

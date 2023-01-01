@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- remove confirm sound of skills if necessary
 - refix skills usable resting
 - can use skills while sleeping
 - remove button sound from story advance
