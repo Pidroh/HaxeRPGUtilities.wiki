@@ -1,7 +1,5 @@
 # GOAL: 
 $$$$$
-- investigate story problems
-- enforce pixel scaling button
 
 - enfroce reset music sliders and pixel scaling on default
 - mute pause button on below menu all screens

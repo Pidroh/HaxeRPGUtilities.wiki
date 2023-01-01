@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- enforce pixel scaling button
+- investigate story problems
 - make sure pixel scaling is retained + save data goukansei
 - make sure music sliders are retained
 - enforce additional sliders for music and SFX
