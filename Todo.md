@@ -1,7 +1,5 @@
 # GOAL: 
 $$$$$
-- player death also possibly not playing
-- hover sound too dead
 - can use skills while sleeping
 - test soudns
 - remove confirm sound of skills if necessary
