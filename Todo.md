@@ -1,7 +1,5 @@
 # GOAL: 
 $$$$$
-- enforce additional sliders for music and SFX
-- make sure music sliders are retained
 - enforce pixel scaling button
 - make sure pixel scaling is retained
 - enfroce reset music sliders and pixel scaling on default
