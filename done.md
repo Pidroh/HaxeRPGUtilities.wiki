@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+public static var misc_sfx_ui_cancel = 18;
 	public static var misc_sfx_ui_confirm = 19;
 in uielementmanager, add soundInfo to data
 public static var misc_sfx_ui_unlock_tab = 24;
