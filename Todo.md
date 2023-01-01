@@ -1,7 +1,8 @@
 # GOAL: 
 $$$$$
-- test soudns
 - remove confirm sound of skills if necessary
+- test soudns
+
 
 - wash clothes at 14 or 15 or after eating and becoming full 
 - clean up appartment later 

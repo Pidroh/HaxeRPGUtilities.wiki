@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- refix skills usable resting
 - can use skills while sleeping
 - remove button sound from story advance
 - master sound not changing SFX soudn
