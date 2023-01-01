@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- enemy death not playing
+- add hover sound to buttons
 - enforce soudn playing of hover sound (somehow? maybe have an array of ints of soudns, and add that sound when you hover, soudns like the best way)
 - enforce playing sound sound data in data object uielement
 - add int for hoversoudn on uielement
