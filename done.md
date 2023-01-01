@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- add int for hoversoudn on uielement
+- create year support for manager.py
 public static var misc_sfx_ui_cancel = 18;
 	public static var misc_sfx_ui_confirm = 19;
 in uielementmanager, add soundInfo to data

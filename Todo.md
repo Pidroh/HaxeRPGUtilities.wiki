@@ -1,7 +1,15 @@
 # GOAL: 
 $$$$$
-	public static var misc_sfx_ui_hover_old = 22;
-  - try out game with soudns
+- enforce playing sound sound data in data object uielement
+- enforce soudn playing of hover sound (somehow? maybe have an array of ints of soudns, and add that sound when you hover, soudns like the best way)
+- add hover sound to buttons
+
+- wash clothes at 14 or 15 or after eating and becoming full 
+- clean up appartment later 
+
+- test soudns
+- remove confirm sound of skills if necessary
+
 loop sound?? public static var skills_sfx_skill_priest = 31;
   loop sound: public static var battle_sfx_recovery = 9;
 
