@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- enforce soudn playing of hover sound (somehow? maybe have an array of ints of soudns, and add that sound when you hover, soudns like the best way)
 - add hover sound to buttons
 
 - wash clothes at 14 or 15 or after eating and becoming full 
