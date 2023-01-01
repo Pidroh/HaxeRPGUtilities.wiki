@@ -1,6 +1,14 @@
 # GOAL: 
 $$$$$
-- test soudns
+- add sliders for msuci and SFX
+- enforce additional sliders for music and SFX
+- make sure music sliders are retained
+- enforce pixel scaling button
+- make sure pixel scaling is retained
+- enfroce reset music sliders and pixel scaling on default
+- mute pause button on below menu all screens
+
+
 
 
 - wash clothes at 14 or 15 or after eating and becoming full 
@@ -11,9 +19,6 @@ $$$$$
 loop sound?? public static var skills_sfx_skill_priest = 31;
   loop sound: public static var battle_sfx_recovery = 9;
 
-- add sounds
-- option to disable pixel scaling
-- mute pause button on below menu
 - title song
 - system to change music when moving away - into boss fight
 
