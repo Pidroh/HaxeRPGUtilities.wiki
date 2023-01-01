@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- make sure pixel scaling is retained + save data goukansei
 - make sure music sliders are retained
 - enforce additional sliders for music and SFX
 - add sliders for msuci and SFX
