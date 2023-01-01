@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- add sliders for msuci and SFX
 - enforce additional sliders for music and SFX
 - make sure music sliders are retained
 - enforce pixel scaling button

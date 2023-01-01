@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- add sliders for msuci and SFX
 - create default and pxel scaling button
 - test soudns
 - remove confirm sound of skills if necessary
