@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- can use skills while sleeping
 - test soudns
 - remove confirm sound of skills if necessary
 
