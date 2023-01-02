@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- enfroce reset music sliders and pixel scaling on default
 - enforce pixel scaling button
 - investigate story problems
 - make sure pixel scaling is retained + save data goukansei

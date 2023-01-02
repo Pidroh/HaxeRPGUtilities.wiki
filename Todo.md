@@ -1,7 +1,6 @@
 # GOAL: 
 $$$$$
-
-- enfroce reset music sliders and pixel scaling on default
+- change layout for settings to be horizontal overflow
 - mute pause button on below menu all screens
 
 
