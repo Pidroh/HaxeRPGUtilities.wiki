@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- change layout for settings to be horizontal overflow
 - mute pause button on below menu all screens
 
 

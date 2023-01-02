@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- change layout for settings to be horizontal overflow
 - enfroce reset music sliders and pixel scaling on default
 - enforce pixel scaling button
 - investigate story problems
