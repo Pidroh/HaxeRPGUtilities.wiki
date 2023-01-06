@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- fix isAUdioReady problem
 - playlist system working (change battle music when it's over)
 - fix upgrading legacy equipment sword bugging whole game
 - change layout for settings to be horizontal overflow

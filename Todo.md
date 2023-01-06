@@ -1,6 +1,7 @@
 # GOAL: 
 $$$$$
-- 
+- separate music into two playlists
+- change music when going from normal battle to boss only if it should
 - system to change music when moving away - into boss fight
 - title song
 - increase spacing from character choices / start game and other buttons
@@ -802,6 +803,8 @@ NEXT ACTION POSSIBITLIEIS
 # 
 
 # TO DISCUSS
+- prepare for crazygames
+- setup adsense (small problem is that you should post graphic version on crazygames first to get the deal)
 
 
  # TIME SYSTEM
