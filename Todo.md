@@ -1,19 +1,15 @@
 # GOAL: 
 $$$$$
-- mute pause button on below menu all screens
+- 
+- system to change music when moving away - into boss fight
+- title song
+- increase spacing from character choices / start game and other buttons
+- investigate why browser version not showing Steam button
 - loop sound?? public static var skills_sfx_skill_priest = 31;
 - loop sound: public static var battle_sfx_recovery = 9;
 
-- title song
-- system to change music when moving away - into boss fight
-
-- increase spacing from character choices / start game and other buttons
-
-- investigate why browser version not showing Steam button
-
 - wait for nintendo to reply before contacting eastasia
-
-- release version TESTING only
+- release version TESTING only, no actual release
 
 - pick update date and create announcement
 
