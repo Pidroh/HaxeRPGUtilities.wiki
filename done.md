@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- fix upgrading legacy equipment sword bugging whole game
 - change layout for settings to be horizontal overflow
 - enfroce reset music sliders and pixel scaling on default
 - enforce pixel scaling button

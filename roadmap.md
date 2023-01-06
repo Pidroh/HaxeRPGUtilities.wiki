@@ -3,6 +3,7 @@ GRI Focus: Turn-based combat where you manage multiple builds instead of just on
 
 - If I get switch access, port GRI to hearthx, localize and add theme song?
   - Brazilian Remix: Generic RPG Idle (remake)
+  - maybe the best strategy would be to NOT localize, port to hearthx, port to Switch, and THEN make the game more desirable (half-dragons + potion/crafting + sphere grid + two chara battle system?), localize, create new Steam page, change game name, and port that to Switch TOO. Heck, with all those features you could even kickstarter it lol
 
 Quality game with a focus => Good Reviews => Console Release
 

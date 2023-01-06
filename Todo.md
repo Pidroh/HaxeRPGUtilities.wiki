@@ -1,23 +1,21 @@
 # GOAL: 
 $$$$$
 - mute pause button on below menu all screens
-
-
-
-
-- wash clothes at 14 or 15 or after eating and becoming full 
-- clean up appartment later 
-
-
-
-loop sound?? public static var skills_sfx_skill_priest = 31;
-  loop sound: public static var battle_sfx_recovery = 9;
+- loop sound?? public static var skills_sfx_skill_priest = 31;
+- loop sound: public static var battle_sfx_recovery = 9;
 
 - title song
 - system to change music when moving away - into boss fight
 
+- increase spacing from character choices / start game and other buttons
+
+- investigate why browser version not showing Steam button
+
 - wait for nintendo to reply before contacting eastasia
 
+- release version TESTING only
+
+- pick update date and create announcement
 
 
 --- THE SOUND OF ART UPDATE
