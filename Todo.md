@@ -1,7 +1,7 @@
 # GOAL: 
 $$$$$
-- loop sound?? public static var skills_sfx_skill_priest = 31;
-- loop sound: public static var battle_sfx_recovery = 9;
+
+- wood sword increasing life max on upgrade D:
 
 - wait for nintendo to reply before contacting eastasia
 - release version TESTING only, no actual release
