@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- pick title song from the thing
 - system to change music when moving away - into boss fight
 - change music when going from normal battle to boss only if it should
 - separate music into two playlists

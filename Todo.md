@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- pick title song from the thing
 - make title song a lonely playlist (should result in a loop)
 - play title song in title
 - increase spacing from character choices / start game and other buttons
@@ -732,8 +731,6 @@ NEXT ACTION POSSIBITLIEIS
 
 - you keep thinking about your goals for the year, but you forget about the players. How to make a great game for the players should be your priority.
 
-```
-
 ###
 
 ## Sahi backlog
@@ -799,11 +796,11 @@ NEXT ACTION POSSIBITLIEIS
 
  RATING = ease to develop / marketing value / gameplay richness
 
-# 
 
 # TO DISCUSS
 - prepare for crazygames
 - setup adsense (small problem is that you should post graphic version on crazygames first to get the deal)
+- https://taiyakimh.wixsite.com/taiyakiya/vravevoicelist/an030 some where in #life
 
 
  # TIME SYSTEM
