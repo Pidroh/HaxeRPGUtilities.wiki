@@ -1,9 +1,8 @@
 # GOAL: 
 $$$$$
-- separate music into two playlists
-- change music when going from normal battle to boss only if it should
-- system to change music when moving away - into boss fight
-- title song
+- pick title song from the thing
+- make title song a lonely playlist (should result in a loop)
+- play title song in title
 - increase spacing from character choices / start game and other buttons
 - investigate why browser version not showing Steam button
 - loop sound?? public static var skills_sfx_skill_priest = 31;

@@ -1,5 +1,8 @@
 # TODO
 $$$$$
+- system to change music when moving away - into boss fight
+- change music when going from normal battle to boss only if it should
+- separate music into two playlists
 - fix isAUdioReady problem
 - playlist system working (change battle music when it's over)
 - fix upgrading legacy equipment sword bugging whole game
