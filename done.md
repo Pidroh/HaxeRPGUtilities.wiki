@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- investigate why browser version not showing Steam button
+- increase spacing from character choices / start game and other buttons
 - play title song in title
 - make title song a lonely playlist (should result in a loop)
 - pick title song from the thing

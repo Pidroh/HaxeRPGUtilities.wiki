@@ -1,14 +1,12 @@
 # GOAL: 
 $$$$$
-- increase spacing from character choices / start game and other buttons
-- investigate why browser version not showing Steam button
 - loop sound?? public static var skills_sfx_skill_priest = 31;
 - loop sound: public static var battle_sfx_recovery = 9;
 
 - wait for nintendo to reply before contacting eastasia
 - release version TESTING only, no actual release
 
-- pick update date and create announcement
+- pick update date and create announcement  
 
 
 --- THE SOUND OF ART UPDATE
