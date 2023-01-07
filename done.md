@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- play title song in title
+- make title song a lonely playlist (should result in a loop)
 - pick title song from the thing
 - system to change music when moving away - into boss fight
 - change music when going from normal battle to boss only if it should

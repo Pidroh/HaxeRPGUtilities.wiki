@@ -1,7 +1,5 @@
 # GOAL: 
 $$$$$
-- make title song a lonely playlist (should result in a loop)
-- play title song in title
 - increase spacing from character choices / start game and other buttons
 - investigate why browser version not showing Steam button
 - loop sound?? public static var skills_sfx_skill_priest = 31;
