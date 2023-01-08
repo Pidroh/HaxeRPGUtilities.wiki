@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- centralize dialog popup text
 - fix title song weird
 - wood sword increasing life max on upgrade D:
 

@@ -1,6 +1,6 @@
 # GOAL: 
 $$$$$
-- centralize dialog popup text
+- find new explosion sound OR make the explosion soudn stronger (best to find a new one)
 - fix the sprite drawing bug
 
 - wait for nintendo to reply before contacting eastasia
