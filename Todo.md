@@ -1,6 +1,7 @@
 # GOAL: 
 $$$$$
 - centralize dialog popup text
+- fix the sprite drawing bug
 
 - wait for nintendo to reply before contacting eastasia
 - release version TESTING only, no actual release

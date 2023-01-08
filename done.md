@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- fix title song weird
 - wood sword increasing life max on upgrade D:
 
 - loop sound: public static var battle_sfx_recovery = 9;
