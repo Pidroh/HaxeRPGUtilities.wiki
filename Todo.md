@@ -1,12 +1,12 @@
 # GOAL: 
 $$$$$
-- fix the sprite drawing bug
 
 - wait for nintendo to reply before contacting eastasia
 - release version TESTING only, no actual release
 
 - pick update date and create announcement  
 
+- create credits button which either takes to external URL or shows credit in hover
 
 --- THE SOUND OF ART UPDATE
 
