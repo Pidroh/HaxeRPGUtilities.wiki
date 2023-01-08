@@ -1,12 +1,15 @@
 # GOAL: 
 $$$$$
 
+- take a look at complaints by dude
+- make staff deal magic damage
+
+
 - wait for nintendo to reply before contacting eastasia
 - release version TESTING only, no actual release
-
 - pick update date and create announcement  
 
-- create credits button which either takes to external URL or shows credit in hover
+
 
 --- THE SOUND OF ART UPDATE
 
@@ -635,7 +638,6 @@ https://www.fiverr.com/wowbleu/create-and-animate-pixel-art-characters-and-objec
 - add money icon to game by updating GriPngs
 - start writing data classes for prizes
 - have to credit Kyrise somewhere if use icons
-- credit Fulca after adding music
 
 
 

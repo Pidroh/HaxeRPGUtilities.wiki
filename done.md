@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- create credits text that shows in settings only instead of logo
+- hide logo and DEMO version etc in title screen
 - fix the sprite drawing bug
 - find new explosion sound OR make the explosion soudn stronger (best to find a new one)
 - centralize dialog popup text
