@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- find new explosion sound OR make the explosion soudn stronger (best to find a new one)
 - centralize dialog popup text
 - fix title song weird
 - wood sword increasing life max on upgrade D:
