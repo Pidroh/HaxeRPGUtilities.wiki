@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- wood sword increasing life max on upgrade D:
+
 - loop sound: public static var battle_sfx_recovery = 9;
 - loop sound?? public static var skills_sfx_skill_priest = 31;
 - investigate why browser version not showing Steam button

@@ -1,7 +1,6 @@
 # GOAL: 
 $$$$$
-
-- wood sword increasing life max on upgrade D:
+- centralize dialog popup text
 
 - wait for nintendo to reply before contacting eastasia
 - release version TESTING only, no actual release
@@ -797,6 +796,8 @@ NEXT ACTION POSSIBITLIEIS
 - prepare for crazygames
 - setup adsense (small problem is that you should post graphic version on crazygames first to get the deal)
 - https://taiyakimh.wixsite.com/taiyakiya/vravevoicelist/an030 some where in #life
+- add KA_DO GE_MU RPG to Japanese title
+- add similar in chinese to chinese titles
 
 
  # TIME SYSTEM
