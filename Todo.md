@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- challenge song always the same?
 - move arcania tab to after equipment
 - ESC takes you to title screen?
 
