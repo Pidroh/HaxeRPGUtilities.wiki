@@ -11,7 +11,7 @@ Current Priority List:
 - after update 1: monster card "beautiful" / "life sim" steam page setup
 - for full version (tentative)
  - learning experiences
-  - localization to chinese / japanese
+  - localization to chinese / japanese (maybe not)
   - improving Steam page
   - Visibility rounds effectiveness
 

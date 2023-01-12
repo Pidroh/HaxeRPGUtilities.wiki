@@ -1,8 +1,9 @@
 # GOAL: 
 $$$$$
-
-- take a look at complaints by dude
+- notification on arcanum free
 - make staff deal magic damage
+- move arcania tab to after equipment
+- ESC takes you to title screen?
 
 
 - wait for nintendo to reply before contacting eastasia
@@ -12,6 +13,9 @@ $$$$$
 
 
 --- THE SOUND OF ART UPDATE
+
+- prepare for crazygames
+- setup adsense (small problem is that you should post graphic version on crazygames first to get the deal)
 
 
 # Theme song
@@ -793,16 +797,11 @@ NEXT ACTION POSSIBITLIEIS
 
  RATING = ease to develop / marketing value / gameplay richness
 
-
 # TO DISCUSS
-- prepare for crazygames
-- setup adsense (small problem is that you should post graphic version on crazygames first to get the deal)
-- https://taiyakimh.wixsite.com/taiyakiya/vravevoicelist/an030 some where in #life
-- add KA_DO GE_MU RPG to Japanese title
-- add similar in chinese to chinese titles
+- https://hansfrederikolsen.dk/resume/ next guy for press releases
 
 
- # TIME SYSTEM
+ # TIME SYSTEM IDEA
 - time is a resource
 - you get time as a linear result of engaging into battles
   - turns and enemy strength, number of enemies killed etc, is irrelevant here
