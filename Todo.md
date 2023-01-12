@@ -1,7 +1,5 @@
 # GOAL: 
 $$$$$
-- notification on arcanum free
-- make staff deal magic damage
 - move arcania tab to after equipment
 - ESC takes you to title screen?
 

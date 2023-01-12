@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- make staff deal magic damage
+- notification on arcanum free
 - freeThisFrame on arcanum
 - create credits text that shows in settings only instead of logo
 - hide logo and DEMO version etc in title screen
