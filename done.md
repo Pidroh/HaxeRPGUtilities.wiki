@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- instead of making rods magical, make one of the magic boosts magical
 - make staff deal magic damage
 - notification on arcanum free
 - freeThisFrame on arcanum
