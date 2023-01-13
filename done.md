@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- fix: on settings screen, bugging on minimum resolution (align text left instead of center, recheck width ())
+- [ ] test if scaled screen, scrolled view click on button bug is fixed (browser)
 - fix bug of skill icons disappearing when pressing play as lu button
 - key board cursor unknown tab wrong order
 - restart music if not on cutscene

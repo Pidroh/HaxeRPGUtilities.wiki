@@ -1,9 +1,5 @@
 # GOAL: 
 $$$$$
-- [ ] play test game to find problems and fix them
-- [ ] Try soul crush
-- [ ] Manually test old save (will automate later I guess)
-- [ ] test if scaled screen, scrolled view click on button bug is fixed (browser)
 
 ### Unity check list
 - Run buildcs.hxml from the command window
