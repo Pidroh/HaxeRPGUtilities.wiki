@@ -1,18 +1,21 @@
 # GOAL: 
 $$$$$
-- ESC takes you to title screen?
-
+- trim array of nulls
+- wrote test for delete inactive problem
+- made sure problem is fixed
+- also add inactive and null skill set info
+- trim array of nulls skill set
+- write test
+- find out exactly what explodes
+- fix exploding save issue
 
 - wait for nintendo to reply before contacting eastasia
 - release version TESTING only, no actual release
 - pick update date and create announcement  
-
-
-
 --- THE SOUND OF ART UPDATE
 
 - prepare for crazygames
-- setup adsense (small problem is that you should post graphic version on crazygames first to get the deal)
+- setup adsense
 
 
 # Theme song
@@ -795,6 +798,7 @@ NEXT ACTION POSSIBITLIEIS
  RATING = ease to develop / marketing value / gameplay richness
 
 # TO DISCUSS
+- ESC takes you to title screen?
 - https://hansfrederikolsen.dk/resume/ next guy for press releases
 - add a significant stat boost that is NOT permanent to challenge areas
 
