@@ -1,5 +1,8 @@
 # TODO
 $$$$$
+- trim array of nulls skill set
+- also add inactive and null skill set info
+- made sure problem is fixed
 - wrote test for delete inactive problem
 - trim array of nulls
 - added inactive to equipment and nulled inactive

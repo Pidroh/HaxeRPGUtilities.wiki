@@ -1,8 +1,5 @@
 # GOAL: 
 $$$$$
-- made sure problem is fixed
-- also add inactive and null skill set info
-- trim array of nulls skill set
 - write test
 - find out exactly what explodes
 - fix exploding save issue
