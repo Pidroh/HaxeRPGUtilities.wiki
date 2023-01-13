@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- key board cursor unknown tab wrong order
 - restart music if not on cutscene
 - if cutscene stop music
 - [ ] check mod icons
