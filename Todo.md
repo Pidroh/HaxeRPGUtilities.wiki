@@ -1,7 +1,6 @@
 # GOAL: 
 $$$$$
-- [ ] test if scaled screen, scrolled view click on button bug is fixed (unity)
-- [ ] try import save in-unity
+
 - [ ] soul crush
 - [ ] discord link and steam link
 - [ ] try battling foes

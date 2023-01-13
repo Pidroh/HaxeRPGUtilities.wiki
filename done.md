@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- fix tests and redo release tasks
 - add line break to dialog in unity
 - implement stop and loop soudn in unity
 - fix: on settings screen, bugging on minimum resolution (align text left instead of center, recheck width ())
