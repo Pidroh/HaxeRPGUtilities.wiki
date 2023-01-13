@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- trim array of nulls
 - wrote test for delete inactive problem
 - made sure problem is fixed
 - also add inactive and null skill set info

@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- trim array of nulls
 - added inactive to equipment and nulled inactive
 - move arcania tab to after equipment
 - challenge song always the same?
