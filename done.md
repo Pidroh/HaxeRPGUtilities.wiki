@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- wrote test for delete inactive problem
 - trim array of nulls
 - added inactive to equipment and nulled inactive
 - move arcania tab to after equipment
