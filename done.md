@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- move arcania tab to after equipment
 - challenge song always the same?
 - instead of making rods magical, make one of the magic boosts magical
 - make staff deal magic damage

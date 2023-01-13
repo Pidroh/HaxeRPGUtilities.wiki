@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- move arcania tab to after equipment
 - ESC takes you to title screen?
 
 
@@ -797,6 +796,7 @@ NEXT ACTION POSSIBITLIEIS
 
 # TO DISCUSS
 - https://hansfrederikolsen.dk/resume/ next guy for press releases
+- add a significant stat boost that is NOT permanent to challenge areas
 
 
  # TIME SYSTEM IDEA
