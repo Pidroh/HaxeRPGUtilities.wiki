@@ -1,9 +1,5 @@
 # GOAL: 
 $$$$$
-
-### Unity check list
-- Run buildcs.hxml from the command window
-- Open project in Unity
 - [ ] test if scaled screen, scrolled view click on button bug is fixed (unity)
 - [ ] try import save in-unity
 - [ ] soul crush
