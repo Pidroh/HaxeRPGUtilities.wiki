@@ -1,8 +1,5 @@
 # GOAL: 
 $$$$$
-- write test
-- find out exactly what explodes
-- fix exploding save issue
 
 - wait for nintendo to reply before contacting eastasia
 - release version TESTING only, no actual release

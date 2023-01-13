@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- fix exploding save issue
+- write test
 - trim array of nulls skill set
 - also add inactive and null skill set info
 - made sure problem is fixed
