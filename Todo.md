@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- fix bug of skill icons disappearing when pressing play as lu button
 - [ ] play test game to find problems and fix them
 - [ ] Try soul crush
 - [ ] Manually test old save (will automate later I guess)

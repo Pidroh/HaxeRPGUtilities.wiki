@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- fix bug of skill icons disappearing when pressing play as lu button
 - key board cursor unknown tab wrong order
 - restart music if not on cutscene
 - if cutscene stop music
