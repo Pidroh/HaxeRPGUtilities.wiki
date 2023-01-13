@@ -1,5 +1,8 @@
 # TODO
 $$$$$
+- restart music if not on cutscene
+- if cutscene stop music
+- [ ] check mod icons
 - fix exploding save issue
 - write test
 - trim array of nulls skill set
