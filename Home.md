@@ -2,24 +2,21 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # GENERIC RPG IDLE - VERSIONS AND ROADMAP
 
-# CURRENT  2022/10/10
+# CURRENT 
 
-- New skills that cost HP
-- Deathblood: Attribute that increases damage once HP is low
-- star pumpkin: New challenge area boss
-- Tonberry and Reaper now give blood related attributes
-- small fixes
---- 0.31 Bloody Halloween update 2022/10/25
+
+- New animations
+- Sound effects and music
+- Small quality-of-life improvements
+--- THE SOUND OF ART UPDATE BETA 2023/01/14 
+
+
 
 
 # IDLE ROADMAP
 
 ## NEXT VERSIONS
 
-- New animations
-- Sound effects and music
-- Small quality-of-life improvements
---- THE SOUND OF ART UPDATE
 
 - updated screenshots of the game
    - zoom in on the battle so it's easier to understand 
@@ -147,6 +144,13 @@ THINGS TO FIX
 - cursor image KH style that moves around
 
 ## PAST VERSIONS
+
+- New skills that cost HP
+- Deathblood: Attribute that increases damage once HP is low
+- star pumpkin: New challenge area boss
+- Tonberry and Reaper now give blood related attributes
+- small fixes
+--- 0.31 Bloody Halloween update 2022/10/25
 
 - Chapter 2 of Isabel complete
 - New animated graphics for hero

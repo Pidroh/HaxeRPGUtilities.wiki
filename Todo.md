@@ -1,45 +1,17 @@
 # GOAL: 
 $$$$$
 
-- [ ] soul crush
-- [ ] discord link and steam link
-- [ ] try battling foes
-- [ ] try scrolling with mouse wheel
-- [ ] try scrolling with mouse button
-- [ ] try keyboard
-- [ ] play Isabel a little
-- [ ] play Lu a little
-- Close editor
+- prepare browser beta, post on feedback friday
 
-### Releasing
-- [ ] make sure you are using the correct save file (beta / not beta)
-  - public static final key = "save data master";
-- [ ] add a save from the in-dev version to the save list
-- [ ] Run tests
-- [ ] Update version name on GRIViewTitle.hx
-- [ ] Update world version on WorldData in BattleManager
-- [ ] Update version name on analytics
-- [ ] Go to currently running version and export a valid save file to the node "saves" folder as alphaV.json
-- [ ] update Home.md
-- [ ] Update steam diary if any unreported changes
+https://youtu.be/pj6t1ohP9g4
+Istructions:
+https://www.reddit.com/r/incremental_games/comments/wmbcx1/comment/ikfzzsl/?utm_source=reddit&utm_medium=web2x&context=3
 
-### Releasing browser
-- [ ] check that release.hxml has text resources set up
-- [ ] create release build
-- [ ] play test release build a little
+Date:
+   Monday morning at 10AM Pacific time  (just make the game go up on monday night)
 
-### Releasing unity
-- Run unity.sh
-- [ ] try all settings (outside editor)
-- [ ] quit button (outside editor)
-- [ ] full version is not demo
-- [ ] Run unityzip.sh
-- [ ] Upload on Steam
 
-- release issue
 
-- pick update date and create announcement on Steam alongside the new beta
---- THE SOUND OF ART BETA
 --- THE SOUND OF ART UPDATE
 
 

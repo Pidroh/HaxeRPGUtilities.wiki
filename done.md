@@ -1,5 +1,14 @@
 # TODO
 $$$$$
+--- THE SOUND OF ART BETA
+- pick update date and create announcement on Steam alongside the new beta
+- release issue
+- give free access to playtest AFTER announcement
+- announce on Steam
+- write announcement
+- prepare instructions for both by looking at previous instructions
+- prepare beta branch of application but unavailable
+- check out current status of beta branch
 - fix tests and redo release tasks
 - add line break to dialog in unity
 - implement stop and loop soudn in unity
