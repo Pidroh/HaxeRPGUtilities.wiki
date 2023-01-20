@@ -5,15 +5,19 @@ GRI Focus: Turn-based combat where you manage multiple builds instead of just on
   - Brazilian Remix: Generic RPG Idle (remake)
   - maybe the best strategy would be to NOT localize, port to hearthx, port to Switch, and THEN make the game more desirable (half-dragons + potion/crafting + sphere grid + two chara battle system?), localize, create new Steam page, change game name, and port that to Switch TOO. Heck, with all those features you could even kickstarter it lol
 
+If you wanna do a press release for the update: - https://hansfrederikolsen.dk/resume/ next guy for press releases
+
 Quality game with a focus => Good Reviews => Console Release
 
 Current Priority List:
-- after update 1: monster card "beautiful" / "life sim" steam page setup
+- after price increase, talk to developer about bundling
 - for full version (tentative)
  - learning experiences
   - localization to chinese / japanese (maybe not)
   - improving Steam page
   - Visibility rounds effectiveness
+
+  
 
 
 ## Minimum Full Version of GRI

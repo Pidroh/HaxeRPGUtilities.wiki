@@ -1,16 +1,8 @@
 # GOAL: 
 $$$$$
 
-- prepare browser beta, post on feedback friday
-
-https://youtu.be/pj6t1ohP9g4
-Istructions:
-https://www.reddit.com/r/incremental_games/comments/wmbcx1/comment/ikfzzsl/?utm_source=reddit&utm_medium=web2x&context=3
-
-Date:
-   Monday morning at 10AM Pacific time  (just make the game go up on monday night)
-
-
+update / sale Date:
+   30th Monday morning at 10AM Pacific time  (just make the game go up on monday night)
 
 --- THE SOUND OF ART UPDATE
 
@@ -949,13 +941,15 @@ WINNER: Battle Result button
 
 ### Chapter 3 notes
 - Chapter 3 notes
-- final boss of chapter 3 is one child of sahi who gets absorbed by Tau (ADD THIS TO CHAPTER 3 NOTES)
+- final boss of chapter 3 is one child of sahi who gets absorbed by Tau
  - Isabel finds out about a test of loyalty from saci but doesn't know what it is. She plans to prepare for it though. King lets her know of the party and that he will invite Sahi people. She then tells Saci to gather monsters to attack the town, create a distraction, make herself and her friends look like heroes and avoid whatever the King is planning. On the day of the party, though, after they defeat the monsters, the King tells Isabel that it was the children of Sahi who must have summoned the monsters and orders Isabel to kill them all. She struggles for a second but kills them for the mission, and takes their dead corpses to the king. The king says he wasn't expecting her to ACTUALLY bring the corpses. 
+ - EXTRA: SACI tells her the king is going to hire an assassin for the graduation day, as he heard from some soldiers. Isabel spends some time thinking about it. and on some other day she realizes that he plans to have the assassin attempt to kill the king and then he would blame her friends.
 - consider adding a cutscene in chapter 2 to introduce one of Isabel's sahi friends, to setup chapter 3
 - Isabel goes off to meet the king, he says he plans to promote her to Knight of One. He says it is the most loyal position to the king. He then says that she must spend the night in celebration for accepting and there will be a party in 7 days. She says it would be her pleasure. 
 - At night, the king calls her to his bedroom. before she goes, she talks to Saci, Saci asks her if she's ok, she says she's fine. Saci says her body is shaking. She says the mind will surpass the body. That everything is for the sake of her goals.
 - The King takes of his robe to show off the crystal shard on his left chest. He says that this crystal gives him imense power and that usually such power would reduce a man's life. But he says that the real crystal is inside the castle and that he is one with the castle. He will never leave the castle but he will forever be immortal inside it. He tells her this means that he is the eternal king and that joining him is doing God's will, for God has chosen him to rule forever over Brasil. Isabel says she is touched that she is able to serve such a God. Pedro smiles at her and tells her to get ready for bed. She gets ready to leave, then he says she can sleep with him today.
-- The next day Isabel is told to go to a nearby village to invite people for her coronation ceremony. It is a village full of children of Sahi. She goes with Victor. (they should have some conversations along the way with Victor potentially being angry)
+- The next day Isabel is told to go to a nearby village to invite people for her coronation ceremony. It is a village full of children of Sahi. She goes with Victor. (they should have some conversations along the way with Victor potentially being angry) and Iracema too, why not
+- Isabel and Victor make out at night. Victor wakes up with a headache, Isabel asks him if she is the cause, the laughs saying obviously it's not. 
 - Isabel meets her old friends (it's not her hometown though, but her parents used to come visit as they were good friends) and invites them to the party
 - Isabel goes back to her home after reporting to the castle (summary cutscene). 
 - Marino tells Isabel he understands she wanting to move fast, but that both Iracema and pedro should not be underestimated as they are dangerous people trying to use her. She says Marino is also trying to use her. He says he is sorry to drag her into his plans, but he also does it to fulfill Isabel's own goals. Isabel says she is sorry and that he shouldnt worry about her. That it is Pedro and Iracema that have to be careful with Isabel and that she has things under control.

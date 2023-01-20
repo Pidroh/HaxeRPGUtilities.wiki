@@ -1,5 +1,16 @@
 # TODO
 $$$$$
+- gri for  bitsummit 01/21
+- prepare browser beta tuesday or wednesday, post on feedback friday
+ play test release build a little
+ create release build
+- pay and send to hans
+- get mail ready hans except payment
+- upload press kit
+- finish up press kit
+- burocracy: get receipts and send to aktsk mail
+- write steam description
+- transfer money to wise
 --- THE SOUND OF ART BETA
 - pick update date and create announcement on Steam alongside the new beta
 - release issue

@@ -1,0 +1,22 @@
+- Short Description:
+An idle RPG where your loot matters. Optimize your equipment, defeat mighty foes, 
+perform dark rituals and enjoy a medieval tale of revenge in a twisted version of Brazil. 
+Elite enemies challenge how optimized your build is while random-free combat ensures 
+attacks never miss.
+
+-----------------------------------------------------
+- DESCRIPTION
+
+Turn-based combat stripped to the core. 
+Get loot, optimize your equipment, defeat mighty foes, enjoy the story.
+
+>>> Features
+- The 3 cores of an RPG without the annoyances
+  - Defeat foes, get better loot, read the cutscenes. 
+  - Exploration, crafting, learning various skills can all be done while fighting.
+- Deadly combat awaits
+- There is always better loot
+- A plot for the r
+eaders, that does not punish the skippers
+- Help villagers, embed flowers with magic, perform rituals for the Lunar Gods
+-----------------------------------------------------
