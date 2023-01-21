@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- The king showing off his crystal in the room, asking her to stay with him longer in the night
 - Isabel meeting her ex-boyfriend with Victor, they having a discussion, Isabel telling Victor he is not her boyfriend
 - "The king asking Isabel kill friends"
 - write "- Isabel meeting her friend seeking revenge in the end"

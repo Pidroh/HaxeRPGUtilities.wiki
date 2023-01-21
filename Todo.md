@@ -1,6 +1,5 @@
 # GOAL: 
 $$$$$
-- The king showing off his crystal in the room, asking her to stay with him longer in the night
 - Isabel and Iracema discussing about why invite Isabel's friends. Iracema explains to use Isabel politically. Then Isabel tells her about the assassin. They discuss about why the King would have an assassin at the party. Isabel asks if he would have her friends killed, Iracema says that it would tarnish his honor to have guests killed in his castle. Isabel nods. 
 
 
