@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- list out character names in chapter 3
 - gri for  bitsummit 01/21
 - prepare browser beta tuesday or wednesday, post on feedback friday
  play test release build a little

@@ -1,5 +1,24 @@
 # GOAL: 
 $$$$$
+- list out strongest chapter 3 scenes
+- write "- Isabel meeting her friend seeking revenge in the end"
+- "The king asking Isabel kill friends"
+
+
+# Chapter 3 names
+Moacir: ex boyfriend
+Mayara: grandma
+Nina: girl who survives
+Thauan: boy who survives
+
+
+# strongest / important scenes
+- Isabel meeting her friend seeking revenge in the end
+- The King asking Isabel to kill her friends
+- The king showing off his crystal in the room, asking her to stay with him longer in the night
+- Isabel meeting her ex-boyfriend with Victor, they having a discussion, Isabel telling Victor he is not her boyfriend
+
+
 
 update / sale Date:
    30th Monday morning at 10AM Pacific time  (just make the game go up on monday night)
