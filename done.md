@@ -1,5 +1,9 @@
 # TODO
 $$$$$
+- Isabel meeting her ex-boyfriend with Victor, they having a discussion, Isabel telling Victor he is not her boyfriend
+- "The king asking Isabel kill friends"
+- write "- Isabel meeting her friend seeking revenge in the end"
+- list out strongest chapter 3 scenes
 - list out character names in chapter 3
 - gri for  bitsummit 01/21
 - prepare browser beta tuesday or wednesday, post on feedback friday

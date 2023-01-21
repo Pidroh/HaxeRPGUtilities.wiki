@@ -1,22 +1,23 @@
 # GOAL: 
 $$$$$
-- list out strongest chapter 3 scenes
-- write "- Isabel meeting her friend seeking revenge in the end"
-- "The king asking Isabel kill friends"
+- The king showing off his crystal in the room, asking her to stay with him longer in the night
+- Isabel and Iracema discussing about why invite Isabel's friends. Iracema explains to use Isabel politically. Then Isabel tells her about the assassin. They discuss about why the King would have an assassin at the party. Isabel asks if he would have her friends killed, Iracema says that it would tarnish his honor to have guests killed in his castle. Isabel nods. 
 
 
 # Chapter 3 names
 Moacir: ex boyfriend
 Mayara: grandma
 Nina: girl who survives
-Thauan: boy who survives
+Thauan: boy who dies
 
 
-# strongest / important scenes
+
+# strong / important scenes
 - Isabel meeting her friend seeking revenge in the end
 - The King asking Isabel to kill her friends
 - The king showing off his crystal in the room, asking her to stay with him longer in the night
 - Isabel meeting her ex-boyfriend with Victor, they having a discussion, Isabel telling Victor he is not her boyfriend
+- Isabel and Iracema discussing about why invite Isabel's friends. Iracema explains to use Isabel politically. Then Isabel tells her about the assassin. They discuss about why the King would have an assassin at the party. Isabel asks if he would have her friends killed, Iracema says that it would tarnish his honor to have guests killed in his castle. Isabel nods. 
 
 
 
