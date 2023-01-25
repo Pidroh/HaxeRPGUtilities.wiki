@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- consider getting a streaming box for GRI
+- checkout process for armor games, etc
 - redo Steam page keywords, text
 - call nenkin, recently created company, only me, no salary, fukugyou, current paying nenkin in my current job
 - 24: revise tax shit for 26

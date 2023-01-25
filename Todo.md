@@ -1,13 +1,5 @@
 # GOAL: 
 $$$$$
-- checkout process for armor games, etc
-- consider getting a streaming box for GRI
-- localized name is possible? Checkout a lenda do heroi
-
-New keywords idea: Brasil, Brazil, Loot, Incremental, Folklore, Crafting, Craft, building, Looter, ARPG
-Old keywords:  RPG, Idle, Brasil, Brazil, Folklore, Crafting, Incremental
-
-- check nintendo switch
 
 - Isabel and Iracema discussing about why invite Isabel's friends. Iracema explains to use Isabel politically. Then Isabel tells her about the assassin. They discuss about why the King would have an assassin at the party. Isabel asks if he would have her friends killed, Iracema says that it would tarnish his honor to have guests killed in his castle. Isabel nods. 
 
