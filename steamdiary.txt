@@ -20,3 +20,8 @@
 2022/09/22 - Steam autumn sale starts (no external promotion) 20% discount
 2022/09/29 - Steam autumn sale ends
 2022/01/14 - posted on incremental
+2022/01/20 - feedback friday
+2022/01/25 - keyword update 
+  - old: RPG, Idle, Brasil, Brazil, Folklore, Crafting, Incremental
+  - new: Loot, Incremental, RPG, Idle, Crafting, Craft, building, Looter, ARPG, Theory of Magic, Arcanum, Diablo-like, Exile, Path, Skilltree, Folklore, Brasil, Brazil
+2022/01/25 - description update 

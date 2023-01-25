@@ -1,7 +1,24 @@
 # GOAL: 
 $$$$$
+- checkout process for armor games, etc
+- consider getting a streaming box for GRI
+- localized name is possible? Checkout a lenda do heroi
+
+New keywords idea: Brasil, Brazil, Loot, Incremental, Folklore, Crafting, Craft, building, Looter, ARPG
+Old keywords:  RPG, Idle, Brasil, Brazil, Folklore, Crafting, Incremental
+
+- check nintendo switch
+
 - Isabel and Iracema discussing about why invite Isabel's friends. Iracema explains to use Isabel politically. Then Isabel tells her about the assassin. They discuss about why the King would have an assassin at the party. Isabel asks if he would have her friends killed, Iracema says that it would tarnish his honor to have guests killed in his castle. Isabel nods. 
 
+update / sale Date:
+   30th Monday morning at 10AM Pacific time  (just make the game go up on monday night)
+
+--- THE SOUND OF ART UPDATE
+
+- buy dev kit
+- get the game running and see how it plays (might need FPS visualizer)
+- DECIDE WHAT TO DO WITH SWITCH VERSION
 
 # Chapter 3 names
 Moacir: ex boyfriend
@@ -9,7 +26,9 @@ Mayara: grandma
 Nina: girl who survives
 Thauan: boy who dies
 
-
+# utm
+## Random incremental
+https://store.steampowered.com/app/1858120/Generic_RPG_Idle/?utm_source=reddit&utm_campaign=incremental
 
 # strong / important scenes
 - Isabel meeting her friend seeking revenge in the end
@@ -18,13 +37,7 @@ Thauan: boy who dies
 - Isabel meeting her ex-boyfriend with Victor, they having a discussion, Isabel telling Victor he is not her boyfriend
 - Isabel and Iracema discussing about why invite Isabel's friends. Iracema explains to use Isabel politically. Then Isabel tells her about the assassin. They discuss about why the King would have an assassin at the party. Isabel asks if he would have her friends killed, Iracema says that it would tarnish his honor to have guests killed in his castle. Isabel nods. 
 
-
-
-update / sale Date:
-   30th Monday morning at 10AM Pacific time  (just make the game go up on monday night)
-
---- THE SOUND OF ART UPDATE
-
+- add "exporting saves is not currently supported" to Steam version
 
 - wait for nintendo to reply before contacting eastasia
 - release version TESTING only, no actual release
@@ -814,9 +827,7 @@ NEXT ACTION POSSIBITLIEIS
  RATING = ease to develop / marketing value / gameplay richness
 
 # TO DISCUSS
-- ESC takes you to title screen?
-- https://hansfrederikolsen.dk/resume/ next guy for press releases
-- add a significant stat boost that is NOT permanent to challenge areas
+
 
 
  # TIME SYSTEM IDEA

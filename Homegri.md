@@ -21,9 +21,8 @@ Welcome to the HaxeRPGUtilities wiki!
 - Chapter 3
 - Offline progress (?)
 - Steam achievements
+- Bundles
 --- THE CONCLUSION UPDATE 
-
-
 
 - add a significant stat boost that is NOT permanent to challenge areas
 - ESC takes you to title screen? Or settings screen? Or opens a pause menu that also pauses the music. (Settings option for muting, pausing the game, etc)
