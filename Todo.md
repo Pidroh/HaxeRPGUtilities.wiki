@@ -1,6 +1,6 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-- consider fixing the unknown tab notification to be always on when idle
+- play the game more 
 - fix pumpkin enemy bug in unity
 - release preparation
 - get a video ready for streaming for GRI
