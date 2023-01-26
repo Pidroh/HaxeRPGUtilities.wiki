@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+  - add empty space between level up and nap to create space for the button
+  - changing the position based on render type to be on the right of the button
   - changing the API to have a render type
 - draw tab shortcuts near tab
 - fix tests

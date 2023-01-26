@@ -1,7 +1,5 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-  - changing the position based on render type to be on the right of the button
-  - add empty space between level up and nap to create space for the button
 - consider adding hover for the import save button like the dude suggested
 - consider fixing the unknown tab notification to be always on when idle
 - fix pumpkin enemy bug in unity
