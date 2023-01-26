@@ -1,7 +1,5 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-- fix button binding issue by
-  - changing the API to have a render type
   - changing the position based on render type to be on the right of the button
   - add empty space between level up and nap to create space for the button
 - consider adding hover for the import save button like the dude suggested

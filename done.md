@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+  - changing the API to have a render type
 - draw tab shortcuts near tab
 - fix tests
 - create draw button method
