@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- fix w key thing wrong
 - consider fixing the unknown tab notification to be always on when idle && fix skill kill bug
 - consider adding hover for the import save button like the dude suggested
   - add empty space between level up and nap to create space for the button
