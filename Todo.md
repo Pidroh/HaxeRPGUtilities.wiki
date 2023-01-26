@@ -1,6 +1,5 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-- add button shortcut for resting
 - add button shortcut for inventory
 - add button shortcut for unknown
 - fix pumpkin enemy bug in unity

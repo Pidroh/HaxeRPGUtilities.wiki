@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- add button shortcut for resting
 - add button shortcut for level up
 - consider getting a streaming box for GRI
 - checkout process for armor games, etc
