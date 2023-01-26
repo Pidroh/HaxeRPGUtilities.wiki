@@ -1,6 +1,5 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-- consider adding hover for the import save button like the dude suggested
 - consider fixing the unknown tab notification to be always on when idle
 - fix pumpkin enemy bug in unity
 - release preparation
