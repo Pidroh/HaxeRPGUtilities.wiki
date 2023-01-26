@@ -1,12 +1,24 @@
-# GOAL: 
+# GOAL: Decide plans for ending early access and Switch release
 $$$$$
+- add button shortcut for resting
+- add button shortcut for inventory
+- add button shortcut for unknown
+- fix pumpkin enemy bug in unity
+- release preparation
+- get a video ready for streaming for GRI
+--- THE SOUND OF ART UPDATE
+
+TO DISCUSS
+- add test for every new enemy in challenge area (unity)
+- add test for completing new story (unity)
+
 
 - Isabel and Iracema discussing about why invite Isabel's friends. Iracema explains to use Isabel politically. Then Isabel tells her about the assassin. They discuss about why the King would have an assassin at the party. Isabel asks if he would have her friends killed, Iracema says that it would tarnish his honor to have guests killed in his castle. Isabel nods. 
 
 update / sale Date:
    30th Monday morning at 10AM Pacific time  (just make the game go up on monday night)
 
---- THE SOUND OF ART UPDATE
+
 
 - buy dev kit
 - get the game running and see how it plays (might need FPS visualizer)

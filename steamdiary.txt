@@ -25,3 +25,4 @@
   - old: RPG, Idle, Brasil, Brazil, Folklore, Crafting, Incremental
   - new: Loot, Incremental, RPG, Idle, Crafting, Craft, building, Looter, ARPG, Theory of Magic, Arcanum, Diablo-like, Exile, Path, Skilltree, Folklore, Brasil, Brazil
 2022/01/25 - description update 
+
