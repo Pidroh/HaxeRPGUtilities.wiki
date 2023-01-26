@@ -1,5 +1,8 @@
 # TODO
 $$$$$
+- draw tab shortcuts near tab
+- fix tests
+- create draw button method
 - add button shortcut for resting
 - add button shortcut for level up
 - consider getting a streaming box for GRI

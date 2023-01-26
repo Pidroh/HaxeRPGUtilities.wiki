@@ -1,7 +1,11 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-- add button shortcut for inventory
-- add button shortcut for unknown
+- fix button binding issue by
+  - changing the API to have a render type
+  - changing the position based on render type to be on the right of the button
+  - add empty space between level up and nap to create space for the button
+- consider adding hover for the import save button like the dude suggested
+- consider fixing the unknown tab notification to be always on when idle
 - fix pumpkin enemy bug in unity
 - release preparation
 - get a video ready for streaming for GRI
@@ -10,6 +14,8 @@ $$$$$
 TO DISCUSS
 - add test for every new enemy in challenge area (unity)
 - add test for completing new story (unity)
+- AUTOMATIC EXPLORATION WHEN NOT IN BATTLE TAB (configurable)
+- If auomatic exploring in Lu lagrima, show text "automatic exploration" or something near the automatic exploration button like a blinking warning
 
 
 - Isabel and Iracema discussing about why invite Isabel's friends. Iracema explains to use Isabel politically. Then Isabel tells her about the assassin. They discuss about why the King would have an assassin at the party. Isabel asks if he would have her friends killed, Iracema says that it would tarnish his honor to have guests killed in his castle. Isabel nods. 
