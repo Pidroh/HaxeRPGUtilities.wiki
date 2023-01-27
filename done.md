@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- fix git situation really weird X_X
 - if outside of battle tab, do not accept selection (or just do not accept selection of invisible elements?)
 - fix w key thing wrong
 - consider fixing the unknown tab notification to be always on when idle && fix skill kill bug
