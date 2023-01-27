@@ -1,7 +1,6 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-- recreate browsre build
-- unformal playthrough of the beta (check done.md)
+- release issues browser beta
 - upload on feedback friday
 - robostreamer thingy setup
 - release issue

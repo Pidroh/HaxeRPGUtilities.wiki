@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- unformal playthrough of the beta (check done.md)
+- recreate browsre build
 - UTM link on Steam
 - get a video ready for streaming for GRI Unity build
 - fix pumpkin enemy bug in unity

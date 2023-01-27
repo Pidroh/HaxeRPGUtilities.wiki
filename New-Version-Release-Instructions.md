@@ -3,13 +3,16 @@
 # Title: v0.n
 
 ### Browser Testing
-- [ ] check mod icons
-- [ ] check skill icons
-- Load skilledV.json files to check mod and skill icons
+- [ ] write tasks for new content in todo.md
+  - [ ] if necessary check mod icons
+  - [ ] if necessary check skill icons
+  - Load skilledV.json files to check mod and skill icons
+- [ ] do tasks for new content
 - [ ] play test game to find problems and fix them
 - [ ] Try soul crush
 - [ ] Manually test old save (will automate later I guess)
 - [ ] test if scaled screen, scrolled view click on button bug is fixed (browser)
+
 
 ### Unity check list
 - Run buildcs.hxml from the command window
@@ -20,7 +23,7 @@
 - [ ] discord link and steam link
 - [ ] try battling foes
 - [ ] battle any new foes you added
-- [ ] look at additions and do all new content
+- [ ] do tasks for new content
 - [ ] check new sprites for black backgrounds in the texture folder
 - [ ] try scrolling with mouse wheel
 - [ ] try scrolling with mouse button
