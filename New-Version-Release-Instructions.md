@@ -19,6 +19,9 @@
 - [ ] soul crush
 - [ ] discord link and steam link
 - [ ] try battling foes
+- [ ] battle any new foes you added
+- [ ] look at additions and do all new content
+- [ ] check new sprites for black backgrounds in the texture folder
 - [ ] try scrolling with mouse wheel
 - [ ] try scrolling with mouse button
 - [ ] try keyboard

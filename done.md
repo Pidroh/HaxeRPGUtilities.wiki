@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- UTM link on Steam
 - get a video ready for streaming for GRI Unity build
 - fix pumpkin enemy bug in unity
 - fix git situation really weird X_X
