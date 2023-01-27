@@ -1,6 +1,6 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-- get a video ready for streaming for GRI Unity build
+- robostreamer thingy
 - release issue
 --- THE SOUND OF ART UPDATE
 
