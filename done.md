@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+- upload on feedback friday
+- release issues browser beta
 - unformal playthrough of the beta (check done.md)
 - recreate browsre build
 - UTM link on Steam

@@ -4,11 +4,16 @@ Welcome to the HaxeRPGUtilities wiki!
 
 # CURRENT 
 
-
+### BETA 1:
 - New animations
 - Sound effects and music
 - Small quality-of-life improvements
---- THE SOUND OF ART UPDATE BETA 2023/01/14 
+### BETA 2:
+- New keyboard shortcuts
+- Tweaked unknown tab notifications
+- Fixed pumpkin enemy graphic for PC version
+- Small bug fixes
+--- THE SOUND OF ART UPDATE BETA 2 2023/01/28
 
 
 
@@ -158,6 +163,11 @@ THINGS TO FIX
 - cursor image KH style that moves around
 
 ## PAST VERSIONS
+
+- New animations
+- Sound effects and music
+- Small quality-of-life improvements
+--- THE SOUND OF ART UPDATE BETA 2023/01/14 
 
 - New skills that cost HP
 - Deathblood: Attribute that increases damage once HP is low

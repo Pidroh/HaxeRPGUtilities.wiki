@@ -35,7 +35,7 @@
 ### Releasing
 - [ ] make sure you are using the correct save file (beta / not beta)
   - public static final key = "save data master";
-- [ ] add a save from the in-dev version to the save list
+- [ ] add a save from the in-dev version to the save list ("dev")
 - [ ] Run tests
 - [ ] Update version name on GRIViewTitle.hx
 - [ ] Update world version on WorldData in BattleManager

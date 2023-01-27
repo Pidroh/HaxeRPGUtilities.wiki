@@ -1,7 +1,5 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-- release issues browser beta
-- upload on feedback friday
 - robostreamer thingy setup
 - release issue
 - upload new builds for game and possibly for beta
