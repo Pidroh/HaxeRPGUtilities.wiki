@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- fix pumpkin enemy bug in unity
 - fix git situation really weird X_X
 - if outside of battle tab, do not accept selection (or just do not accept selection of invisible elements?)
 - fix w key thing wrong

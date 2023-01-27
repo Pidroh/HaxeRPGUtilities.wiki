@@ -1,9 +1,7 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-- play the game more 
-- fix pumpkin enemy bug in unity
-- release preparation
-- get a video ready for streaming for GRI
+- get a video ready for streaming for GRI Unity build
+- release issue
 --- THE SOUND OF ART UPDATE
 
 
