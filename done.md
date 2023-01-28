@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- get newgrounds ready (upload earlier to go through voting)
 - talk to Armor games
 - create armor games build and show it to them
 - setup folder and pipeline for armor games

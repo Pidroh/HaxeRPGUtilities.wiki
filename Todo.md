@@ -1,6 +1,5 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-- get newgrounds ready (upload earlier to go through voting)
 - checkout crazy games
 - get new URL for sound of art to put in incremental compedium site thingy
 
