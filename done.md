@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- prepare itch IO build
 - restore original URL to playable state
 - get new URL for sound of art to put in incremental compedium site thingy
 - upload crazy games build

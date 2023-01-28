@@ -1,6 +1,5 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-- prepare itch IO build
 
 --- THE SOUND OF ART UPDATE
 
