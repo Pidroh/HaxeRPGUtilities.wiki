@@ -1,5 +1,9 @@
 # TODO
 $$$$$
+- pumpkin enemy filter
+- robostreamer thingy setup
+- finish MP4 conversion
+- money on wise
 - upload on feedback friday
 - release issues browser beta
 - unformal playthrough of the beta (check done.md)

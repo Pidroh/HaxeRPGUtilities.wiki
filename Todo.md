@@ -1,16 +1,24 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-- robostreamer thingy setup
-- release issue
-- upload new builds for game and possibly for beta
-- get both tweet and mail list
+- out of battle selection
+- new shortcuts
+
+
+- release issue unity
+- upload new builds for game and possibly for beta on Steam
+- talk to Armor games
+- checkout other websites
+- get newgrounds ready (upload earlier to go through voting)
+- get new URL for sound of art to put in incremental compedium site thingy
+
 --- THE SOUND OF ART UPDATE
+
+- after reply: get both tweet and mail list from clemmy
 
 
 
 TO DISCUSS
-- add test for every new enemy in challenge area (unity)
-- add test for completing new story (unity)
+- great link, lifethoughts somewhere: https://vladimirslav.com/
 - AUTOMATIC EXPLORATION WHEN NOT IN BATTLE TAB (configurable)
 - If auomatic exploring in Lu lagrima, show text "automatic exploration" or something near the automatic exploration button like a blinking warning
 
