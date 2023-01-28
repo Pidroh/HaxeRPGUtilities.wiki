@@ -1,9 +1,7 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-- create armor games build and show it to them
-- talk to Armor games
-- checkout other websites
 - get newgrounds ready (upload earlier to go through voting)
+- checkout crazy games
 - get new URL for sound of art to put in incremental compedium site thingy
 
 --- THE SOUND OF ART UPDATE
