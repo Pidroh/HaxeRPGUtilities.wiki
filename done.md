@@ -1,5 +1,6 @@
 # TODO
 $$$$$
+- setup folder and pipeline for armor games
 - support for no analytics
 - upload new builds for game
 - release issue unity

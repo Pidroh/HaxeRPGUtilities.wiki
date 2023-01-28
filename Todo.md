@@ -1,6 +1,6 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-- create armor games build pipeline and show it to them
+- create armor games build and show it to them
 - talk to Armor games
 - checkout other websites
 - get newgrounds ready (upload earlier to go through voting)
