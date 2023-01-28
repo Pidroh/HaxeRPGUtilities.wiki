@@ -1,5 +1,9 @@
 # TODO
 $$$$$
+- support for no analytics
+- upload new builds for game
+- release issue unity
+- out of battle selection
 - pumpkin enemy filter
 - robostreamer thingy setup
 - finish MP4 conversion

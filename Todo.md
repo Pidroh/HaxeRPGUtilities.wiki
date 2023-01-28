@@ -1,11 +1,6 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-- out of battle selection
-- new shortcuts
-
-
-- release issue unity
-- upload new builds for game and possibly for beta on Steam
+- create armor games build pipeline and show it to them
 - talk to Armor games
 - checkout other websites
 - get newgrounds ready (upload earlier to go through voting)
