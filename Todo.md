@@ -1,6 +1,5 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
-- checkout crazy games
 - get new URL for sound of art to put in incremental compedium site thingy
 
 --- THE SOUND OF ART UPDATE
@@ -13,6 +12,7 @@ TO DISCUSS
 - great link, lifethoughts somewhere: https://vladimirslav.com/
 - AUTOMATIC EXPLORATION WHEN NOT IN BATTLE TAB (configurable)
 - If auomatic exploring in Lu lagrima, show text "automatic exploration" or something near the automatic exploration button like a blinking warning
+- adult games
 
 
 - Isabel and Iracema discussing about why invite Isabel's friends. Iracema explains to use Isabel politically. Then Isabel tells her about the assassin. They discuss about why the King would have an assassin at the party. Isabel asks if he would have her friends killed, Iracema says that it would tarnish his honor to have guests killed in his castle. Isabel nods. 

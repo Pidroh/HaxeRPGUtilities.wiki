@@ -1,5 +1,8 @@
 # TODO
 $$$$$
+- upload crazy games build
+-  test crazy games build
+- setup crazy games pipeline
 - get newgrounds ready (upload earlier to go through voting)
 - talk to Armor games
 - create armor games build and show it to them
