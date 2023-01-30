@@ -1,5 +1,8 @@
 # TODO
 $$$$$
+- post on indie games
+- post on incremental games
+- fix UTM link for sound
 --- THE SOUND OF ART UPDATE
 - after reply: get both tweet and mail list from clemmy
 - prepare itch IO build

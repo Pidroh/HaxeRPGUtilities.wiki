@@ -2,10 +2,6 @@
 $$$$$
 
 
-- post on incremental games
-- post on indie games
-
-
 
 TO DISCUSS
 - great link, lifethoughts somewhere: https://vladimirslav.com/
