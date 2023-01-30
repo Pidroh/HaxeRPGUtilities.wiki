@@ -14,15 +14,17 @@
 2022/08/28 - incremental graphics post
 2022/08/29 - weekly deal over
 2022/09/28 - 10 reviews
-2022/08/07 - posted on feedback friday after getting 10 reviews
-2022/08/10 - graphics update
-2022/08/14 - posted on feedback friday after getting 10 reviews with better graphics
-2022/09/22 - Steam autumn sale starts (no external promotion) 20% discount
-2022/09/29 - Steam autumn sale ends
+2022/10/07 - posted on feedback friday after getting 10 reviews
+2022/10/10 - graphics update
+2022/10/14 - posted on feedback friday after getting 10 reviews with better graphics
+2022/10/25  -  Halloween update 
+2022/11/22 - Steam autumn sale starts (no external promotion) 20% discount
+2022/11/29 - Steam autumn sale ends
 2022/01/14 - posted on incremental
 2022/01/20 - feedback friday
 2022/01/25 - keyword update 
   - old: RPG, Idle, Brasil, Brazil, Folklore, Crafting, Incremental
   - new: Loot, Incremental, RPG, Idle, Crafting, Craft, building, Looter, ARPG, Theory of Magic, Arcanum, Diablo-like, Exile, Path, Skilltree, Folklore, Brasil, Brazil
 2022/01/25 - description update 
-
+2022/01/28  -  Robostream
+2022/01/31 - new version, visibility round, newgrounds, etc

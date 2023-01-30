@@ -1,5 +1,7 @@
 # TODO
 $$$$$
+--- THE SOUND OF ART UPDATE
+- after reply: get both tweet and mail list from clemmy
 - prepare itch IO build
 - restore original URL to playable state
 - get new URL for sound of art to put in incremental compedium site thingy

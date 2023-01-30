@@ -1,9 +1,9 @@
 # GOAL: Decide plans for ending early access and Switch release
 $$$$$
 
---- THE SOUND OF ART UPDATE
 
-- after reply: get both tweet and mail list from clemmy
+- post on incremental games
+- post on indie games
 
 
 
